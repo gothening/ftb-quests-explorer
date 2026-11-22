@@ -915,3 +915,15 @@ input[type="text"] {
     display: none;
   }
 }
+
+/* Animated item textures are vertical frame strips and some mod block sheets
+   are wider than tall; crop to the first frame instead of squashing the strip. */
+.ftbq-chapter-icon,
+.ftbq-quest-icon,
+.ftbq-view-quest-icon,
+.ftbq-list-icon,
+.ftbq-task-button img,
+.ftbq-reward-button img {
+  object-fit: cover;
+  object-position: left top;
+}

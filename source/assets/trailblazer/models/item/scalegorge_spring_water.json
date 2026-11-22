@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "trailblazer:item/scalegorge_spring_water"
+  }
+}

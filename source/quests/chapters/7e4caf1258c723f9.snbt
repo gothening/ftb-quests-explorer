@@ -2,14 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "7e4caf1258c723f9"
-	group: "387494013EF92831"
+	group: "7E18D2B281281CE2"
 	icon: {
 		id: "twilightforest:lich_trophy"
 	}
 	id: "7E4CAF1258C723F9"
 	images: [ ]
-	order_index: 2
-	quest_enhance_chapter_quest_prerequisites: [8855516254442257029L]
+	order_index: 1
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -493,24 +492,17 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "754765A0F030757E"
-			rewards: [
-				{
-					id: "7426BA961BA82675"
-					item: {
-						count: 1
-						id: "projecte:watch_of_flowing_time"
+			rewards: [{
+				id: "3C4E26A089C79865"
+				item: {
+					components: {
+						"excessive_utilities:angel_ring_type": "gold"
 					}
-					type: "item"
+					count: 1
+					id: "excessive_utilities:angel_ring"
 				}
-				{
-					id: "6EF35757FC917B13"
-					item: {
-						count: 1
-						id: "minecraft:beacon"
-					}
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "67EB036FDE694C4C"
 				structure: "twilightforest:final_castle"
@@ -1199,21 +1191,6 @@
 			dependencies: ["7E61267C5D2BCB16"]
 			entity_vis_size: 1.0f
 			id: "585771DEBD7468DB"
-			rewards: [{
-				id: "0361786E7EEDDD48"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:unbreaking": 10
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "749FA7034C3170FE"
 				item: { count: 1, id: "twilightforest:glass_sword" }

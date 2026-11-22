@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "trailblazer:item/at_least_we_gather_for_now"
+  }
+}

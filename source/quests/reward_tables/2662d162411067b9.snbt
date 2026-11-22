@@ -131,7 +131,7 @@
 			id: "6A00346900844FD8"
 			item: {
 				count: 1
-				id: "primogemcraft:ydfms"
+				id: "primogemcraft:stack_of_enchanted_books"
 			}
 		}
 		{
@@ -178,6 +178,14 @@
 				id: "minecraft:dragon_egg"
 			}
 			weight: 0.2f
+		}
+		{
+			count: 40
+			id: "06731F68F8F96191"
+			item: {
+				count: 1
+				id: "primogemcraft:stellar_jade"
+			}
 		}
 	]
 }

@@ -297,7 +297,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:dragonfruit" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: -1.0d
 			y: -17.0d
 		}
 		{
@@ -1250,7 +1250,7 @@
 			tasks: [
 				{
 					id: "6A28A553917D142B"
-					item: { count: 1, id: "kaleidoscope_cookery:tomato" }
+					item: { count: 1, id: "flavor_immersed_daily:tomato" }
 					optional_task: true
 					type: "item"
 				}
@@ -1365,7 +1365,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:durian" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 0.0d
 			y: -17.0d
 		}
 		{
@@ -2392,7 +2392,7 @@
 					id: "4F7B2B70872F76D2"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2422,7 +2422,7 @@
 					id: "585F47BC3A568AEF"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2452,7 +2452,7 @@
 					id: "3DEAED2B42506D54"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2482,7 +2482,7 @@
 					id: "65591D1252EAAD01"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2531,7 +2531,7 @@
 					id: "3E46A33B798ED5EA"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2561,7 +2561,7 @@
 					id: "4AAA86D09794DFD4"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2591,7 +2591,7 @@
 					id: "4C2E1141DD4A6F26"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -2613,25 +2613,52 @@
 			y: -17.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
-			id: "5559CC63917EAC1C"
-			rewards: [{
-				id: "56912B0793BEBB75"
-				item: {
-					count: 1
-					id: "avaritia:ultimate_stew"
-				}
-				type: "item"
-			}]
-			size: 4.0d
+			id: "50D61B0D149D68C3"
 			tasks: [{
-				count: 100L
-				id: "555A25D1E2244928"
-				item: { count: 1, id: "trailblazer:ambergris_of_abundance" }
+				id: "4CC55EA0AD27394F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:shepherds_purse" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: 10.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "168084A8463D5540"
+			tasks: [{
+				id: "0D761098E82A3D7F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:pomelo" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "0309DB04D7AD5E39"
+			tasks: [{
+				id: "2E4F51BD8AF15733"
+				item: { count: 1, id: "flavor_immersed_daily_argo:chestnut" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2A3D43A4CF734EA0"
+			tasks: [{
+				id: "020D1092EAA90824"
+				item: { count: 1, id: "flavor_immersed_daily_argo:guava" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -17.0d
 		}
 	]
 }

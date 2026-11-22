@@ -7,7 +7,52 @@
 		id: "flavor_immersed_daily:icedblacktea"
 	}
 	id: "4145788E27675B06"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font茶"
+			color: 5635925
+			height: 0.4583333333333333d
+			id: "501A5E6079F9122F"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font咖啡"
+			color: 9127187
+			height: 0.4583333333333333d
+			id: "10D013E151BCF5A2"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -12.5d
+			y: 4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font饮料"
+			color: 65535
+			height: 0.4583333333333333d
+			id: "5A9BE6133286F872"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font酒"
+			color: 16776960
+			height: 0.4583333333333333d
+			id: "3259377ECD579AB3"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -12.0d
+			y: -2.5d
+		}
+	]
 	order_index: 3
 	quest_enhance_chapter_quest_prerequisites: [7697154345445960041L]
 	quest_enhance_decorative_lines: [ ]
@@ -31,7 +76,7 @@
 				optional_task: true
 				type: "item"
 			}]
-			x: -3.5d
+			x: -1.5d
 			y: 0.5d
 		}
 		{
@@ -50,18 +95,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:sweetmilk" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: 0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "205C16D88044F9DB"
-			tasks: [{
-				id: "53B2767E0C521CDC"
-				type: "checkmark"
-			}]
-			x: -11.5d
-			y: 2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -174,7 +209,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:assammilk_tea" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.5d
 			y: 3.5d
 		}
 		{
@@ -212,7 +247,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:icedblackteablue" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -1.5d
 			y: 1.5d
 		}
 		{
@@ -231,7 +266,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:sugarfreicedtea" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: 1.5d
 		}
 		{
@@ -250,7 +285,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:icedblacktea" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 0.5d
 			y: 1.5d
 		}
 		{
@@ -269,7 +304,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:hk_milk_tea" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 2.5d
 			y: 0.5d
 		}
 		{
@@ -417,16 +452,6 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "70ACE87AC437C4D5"
-			tasks: [{
-				id: "40ADE47F8B198578"
-				type: "checkmark"
-			}]
-			x: -4.5d
-			y: 3.5d
-		}
-		{
-			entity_vis_size: 1.0f
 			id: "6E70486C8D6AA2A7"
 			rewards: [{
 				id: "1B27B564298870CA"
@@ -441,7 +466,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:healthpeanutmilk" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -1.5d
 			y: 2.5d
 		}
 		{
@@ -460,7 +485,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:healthloquatcream" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: 2.5d
 		}
 		{
@@ -479,7 +504,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:electrolytebeverage" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 0.5d
 			y: 2.5d
 		}
 		{
@@ -498,7 +523,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:sprite" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.5d
 			y: 1.5d
 		}
 		{
@@ -517,7 +542,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:blue_cola" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 2.5d
 			y: 1.5d
 		}
 		{
@@ -536,7 +561,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:cola" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.5d
 			y: 2.5d
 		}
 		{
@@ -555,7 +580,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:yogurt" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.5d
 			y: 0.5d
 		}
 		{
@@ -574,7 +599,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:grenteamilkwithpearl" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: 3.5d
 		}
 		{
@@ -593,7 +618,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:green_tea_lattes" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 0.5d
 			y: 3.5d
 		}
 		{
@@ -612,7 +637,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:redteamilkwithpearl" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -1.5d
 			y: 3.5d
 		}
 		{
@@ -631,7 +656,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:healthwalnutdew" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 2.5d
 			y: 3.5d
 		}
 		{
@@ -650,7 +675,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:wheatmilk" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 0.5d
 			y: 0.5d
 		}
 		{
@@ -669,8 +694,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:kweichow_moutai" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 1.5d
+			x: -9.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -688,8 +713,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:tsingtao_beer" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.5d
+			x: -9.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -707,8 +732,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:kaoliangwine" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.5d
+			x: -10.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -726,7 +751,7 @@
 				item: { count: 1, id: "oneiricconcept:energy_drink" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -1.5d
 			y: 4.5d
 		}
 		{
@@ -745,7 +770,7 @@
 				item: { count: 1, id: "oneiricconcept:punitive_energy" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 0.5d
 			y: 4.5d
 		}
 		{
@@ -764,7 +789,7 @@
 				item: { count: 1, id: "oneiricconcept:energy_drink_sugar_free" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: 4.5d
 		}
 		{
@@ -783,7 +808,7 @@
 				item: { count: 1, id: "oneiricconcept:energy_drink_primogem" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.5d
 			y: 4.5d
 		}
 		{
@@ -794,8 +819,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:madame_shexiang" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.5d
+			x: -10.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -813,8 +838,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:sunset_glow" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.5d
+			x: -8.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -832,8 +857,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:sauvignon_blanc_dry_white" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 0.5d
+			x: -7.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -851,8 +876,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:riesling_dry_white" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.5d
+			x: -6.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -870,8 +895,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:luminous_bride" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 0.5d
+			x: -5.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -889,8 +914,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:glowflower_brew" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.5d
+			x: -4.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -908,8 +933,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:plum_wine" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 0.5d
+			x: -3.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -927,8 +952,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:sweet_berry_wine" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.5d
+			x: -2.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -946,8 +971,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:red_queen" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 0.5d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -965,8 +990,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:watermelon_juice" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 0.5d
+			x: 1.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -984,8 +1009,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:vinegar" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 0.5d
+			x: 2.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1011,8 +1036,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: -8.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1030,8 +1055,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:sakura_wine" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 1.5d
+			x: -7.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1049,8 +1074,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:champagne" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 1.5d
+			x: -6.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1068,8 +1093,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:brandy" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 1.5d
+			x: -5.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1087,8 +1112,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:carignan" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 1.5d
+			x: -4.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1106,8 +1131,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:ice_wine" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 1.5d
+			x: -3.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1125,8 +1150,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:polaris_sweet_white" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 1.5d
+			x: -2.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1144,8 +1169,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:sherry" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 1.5d
+			x: -1.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1163,8 +1188,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:miners_star" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 1.5d
+			x: -0.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1182,8 +1207,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:mother_snow" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 1.5d
+			x: 0.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1201,8 +1226,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:honey_wine" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 1.5d
+			x: 1.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1220,8 +1245,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:vodka" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 1.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1239,8 +1264,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:whiskey" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 0.5d
+			x: -0.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1258,8 +1283,8 @@
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:rum" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.5d
+			x: 0.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1277,8 +1302,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:signature_cocktail" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: -10.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1296,8 +1321,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:mystery_cocktail" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 3.0d
+			x: -9.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1315,8 +1340,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:white_lady" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: -8.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1334,8 +1359,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:emerald" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 3.0d
+			x: -7.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1353,8 +1378,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:brass_heart" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 3.0d
+			x: -6.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1372,8 +1397,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:godfather" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: -5.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1391,8 +1416,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:grasshopper" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 3.0d
+			x: -4.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1410,8 +1435,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:screwdriver" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 3.0d
+			x: -3.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1429,8 +1454,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:mojito" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: -2.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1448,8 +1473,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:allium_garden" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 3.0d
+			x: -1.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1467,8 +1492,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:depth_charge" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 3.0d
+			x: -0.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1486,8 +1511,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:nether_special" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 0.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1505,8 +1530,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:bloody_mary" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 3.0d
+			x: 1.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1524,18 +1549,8 @@
 				item: { count: 1, id: "kaleidoscope_tavern:sculk_special" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "2E1C7686ADC73715"
-			tasks: [{
-				id: "40FE97218C0891AE"
-				type: "checkmark"
-			}]
-			x: -11.5d
-			y: 4.5d
+			x: 2.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f

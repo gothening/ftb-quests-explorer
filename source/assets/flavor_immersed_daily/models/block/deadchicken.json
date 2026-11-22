@@ -2,6 +2,7 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 32],
 	"textures": {
+		"particle": "#0",
 		"0": "flavor_immersed_daily:block/chicken"
 	},
 	"elements": [

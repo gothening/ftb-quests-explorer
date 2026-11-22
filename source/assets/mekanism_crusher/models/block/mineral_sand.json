@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "mekanism_crusher:block/mineral_sand"
-  }
-}

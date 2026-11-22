@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "trailblazer:item/fruitwood_grilled_shantak_moa_drumettes"
+  }
+}

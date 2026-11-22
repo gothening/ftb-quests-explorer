@@ -42,6 +42,18 @@
 			x: -8.5d
 			y: -1.5d
 		}
+		{
+			alpha: 50
+			click_action: "none:"
+			height: 16.0d
+			id: "40A9AEF0BB855BB4"
+			image: "chisel:block/futura/ae2_controller_lights"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 16.0d
+			x: 12.5d
+			y: 0.0d
+		}
 	]
 	order_index: 3
 	quest_enhance_chapter_quest_prerequisites: [4915186275933243418L]
@@ -116,30 +128,12 @@
 			entity_vis_size: 1.0f
 			id: "473F5368CC717AB5"
 			optional: true
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5C1A25F2FA1EFAD0"
-					table_id: 3270814232773299018L
-					type: "loot"
-				}
-				{
-					id: "1F6E4C40F9F0D77A"
-					item: {
-						count: 1
-						id: "ae2lt:advanced_wireless_overloaded_controller"
-					}
-					type: "item"
-				}
-				{
-					id: "71DEE9E962597C34"
-					item: {
-						count: 1
-						id: "ae2lt:overloaded_frequency_card"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C1A25F2FA1EFAD0"
+				table_id: 3270814232773299018L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "63428924810E7BDC"
 				item: { count: 1, id: "ae2:controller" }
@@ -480,7 +474,6 @@
 							"ae2wtlib:has_pattern_access_terminal": { }
 							"ae2wtlib:has_pattern_encoding_terminal": { }
 							"ae2wtlib:has_quantum_crafter_terminal": { }
-							"ae2wtlib:has_tianshu_pattern_encoding_terminal": { }
 						}
 						count: 1
 						id: "ae2wtlib:wireless_universal_terminal"
@@ -560,7 +553,7 @@
 					type: "item"
 				}
 				{
-					id: "063DC21C9451F0CB"
+					id: "1220702F3F0FF090"
 					item: { count: 1, id: "appmek:chemical_storage_cell_256k" }
 					optional_task: true
 					type: "item"
@@ -590,8 +583,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -2.5d
+			x: 13.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["01EA328E0CFEB38D"]
@@ -642,8 +635,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -1.5d
+			x: 13.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["0B5E83FAEE750D97"]
@@ -693,8 +686,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: -2.5d
+			x: 14.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["391111956A947CD2"]
@@ -712,8 +705,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -2.5d
+			x: 15.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["391111956A947CD2"]
@@ -736,8 +729,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -1.5d
+			x: 15.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["5293F47A64FB2D2A"]
@@ -764,8 +757,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: -2.5d
+			x: 16.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2D70700941479AD4"]
@@ -776,8 +769,8 @@
 				item: { count: 1, id: "advanced_ae:quantum_storage_component" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: -1.5d
+			x: 16.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2481680BE826AEBC"]
@@ -788,8 +781,8 @@
 				item: { count: 1, id: "advanced_ae:quantum_storage_128" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: -1.5d
+			x: 17.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["0FAFDAE4C2F409EC"]
@@ -824,8 +817,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: -2.5d
+			x: 17.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["119CFA002BBE8523"]
@@ -836,8 +829,8 @@
 				item: { count: 1, id: "advanced_ae:quantum_storage_256" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: -1.5d
+			x: 18.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -851,8 +844,8 @@
 				item: { count: 1, id: "advanced_ae:quantum_core" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: -2.5d
+			x: 18.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["32821A437FDFC64C"]
@@ -880,604 +873,11 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["473F5368CC717AB5"]
-			entity_vis_size: 1.0f
-			hide_dependency_lines: true
-			id: "2E06DAA800111563"
-			rewards: [{
-				id: "4D40EC592102DFC9"
-				item: {
-					components: {
-						"minecraft:stored_enchantments": {
-							levels: {
-								"minecraft:channeling": 1
-							}
-						}
-					}
-					count: 1
-					id: "minecraft:enchanted_book"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "0375CF0BDBD91029"
-					item: { count: 1, id: "ae2lt:flawed_budding_overload_crystal" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "0139E5EF2F2E2835"
-					item: { count: 1, id: "ae2lt:cracked_budding_overload_crystal" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "5686FD797E40EB6E"
-					item: { count: 1, id: "ae2lt:damaged_budding_overload_crystal" }
-					type: "item"
-				}
-			]
-			x: 12.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["2E06DAA800111563"]
-			entity_vis_size: 1.0f
-			id: "2FCD5445E6220DBE"
-			tasks: [{
-				id: "13871663557EA517"
-				item: { count: 1, id: "ae2lt:overload_crystal" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["2FCD5445E6220DBE"]
-			entity_vis_size: 1.0f
-			id: "25668EE19010F846"
-			tasks: [
-				{
-					id: "0C2D596B94CAF6FF"
-					item: { count: 1, id: "ae2lt:overload_alloy_blank" }
-					type: "item"
-				}
-				{
-					id: "461E9EE609B0F94A"
-					item: { count: 1, id: "ae2lt:overload_alloy" }
-					type: "item"
-				}
-			]
-			x: 14.0d
-			y: 0.5d
-		}
-		{
-			dependencies: [
-				"3F3E1B5427D0C681"
-				"2FCD5445E6220DBE"
-			]
-			entity_vis_size: 1.0f
-			id: "6132BDC18AD6156A"
-			tasks: [{
-				id: "1D59B3F6B4840815"
-				item: { count: 1, id: "ae2lt:unoverloaded_circuit_board" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["2E06DAA800111563"]
-			entity_vis_size: 1.0f
-			id: "3F3E1B5427D0C681"
-			tasks: [{
-				id: "27772FDB54C52466"
-				item: { count: 1, id: "ae2lt:overload_inscriber_press" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["2FCD5445E6220DBE"]
-			entity_vis_size: 1.0f
-			id: "7B87ECB67CE55E09"
-			tasks: [
-				{
-					id: "4A780267DC88127D"
-					item: { count: 1, id: "ae2lt:overload_crystal_block" }
-					type: "item"
-				}
-				{
-					id: "54D7DFA51021F44B"
-					item: { count: 1, id: "ae2lt:flawless_budding_overload_crystal" }
-					type: "item"
-				}
-			]
-			x: 14.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["6132BDC18AD6156A"]
-			entity_vis_size: 1.0f
-			id: "3B7F49BA2A287065"
-			tasks: [{
-				id: "102B635C817D325E"
-				item: { count: 1, id: "ae2lt:overload_circuit_board" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["3B7F49BA2A287065"]
-			entity_vis_size: 1.0f
-			id: "79F7F8B5C5CD95F1"
-			tasks: [{
-				id: "77BC4EA5A79498E3"
-				item: { count: 1, id: "ae2lt:overload_processor" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["25668EE19010F846"]
-			entity_vis_size: 1.0f
-			id: "56A92BFD070A9AE8"
-			tasks: [{
-				id: "44134175B88E7149"
-				item: { count: 1, id: "ae2lt:lightning_simulation_room" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["79F7F8B5C5CD95F1"]
-			entity_vis_size: 1.0f
-			hide_dependency_lines: false
-			hide_until_deps_complete: true
-			hide_until_deps_visible: false
-			id: "4473D749875FE9C9"
-			tasks: [
-				{
-					id: "27BF4CD32B07EE01"
-					item: { count: 1, id: "ae2lt:lightning_collector" }
-					type: "item"
-				}
-				{
-					id: "028D552F1FED59CB"
-					item: { count: 1, id: "ae2lt:lightning_storage_component_i" }
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["56A92BFD070A9AE8"]
-			entity_vis_size: 1.0f
-			id: "156289D4C5852D72"
-			tasks: [{
-				id: "0049CA85EE1E258B"
-				item: { count: 1, id: "ae2lt:overload_alloy_plate" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["156289D4C5852D72"]
-			entity_vis_size: 1.0f
-			id: "2E68044384E72EE3"
-			tasks: [
-				{
-					id: "025A1122E9C33FFB"
-					item: { count: 1, id: "ae2lt:overload_machine_frame" }
-					type: "item"
-				}
-				{
-					id: "79C9E298547ED040"
-					item: { count: 1, id: "ae2lt:tesla_coil" }
-					type: "item"
-				}
-			]
-			x: 17.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["2E68044384E72EE3"]
-			entity_vis_size: 1.0f
-			id: "76E1C30718F689CA"
-			tasks: [
-				{
-					id: "45EF32BD3D02C25C"
-					item: { count: 1, id: "ae2lt:lightning_assembly_chamber" }
-					type: "item"
-				}
-				{
-					id: "60FC56423380A189"
-					item: { count: 1, id: "ae2lt:overloaded_cable" }
-					type: "item"
-				}
-			]
-			x: 18.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["56A92BFD070A9AE8"]
-			entity_vis_size: 1.0f
-			id: "2F54C4507D40E63A"
-			tasks: [
-				{
-					id: "1EE2DDB487800BCA"
-					item: { count: 1, id: "ae2lt:overload_singularity" }
-					type: "item"
-				}
-				{
-					id: "0B60342AE4D01851"
-					item: { count: 1, id: "ae2lt:crystal_catalyzer" }
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["25668EE19010F846"]
-			entity_vis_size: 1.0f
-			id: "1E5697C62E16F5D2"
-			tasks: [
-				{
-					id: "360917699F65FDAD"
-					item: { count: 1, id: "ae2lt:atmospheric_ionizer" }
-					type: "item"
-				}
-				{
-					id: "77505131DFAC0DB6"
-					item: { count: 1, id: "ae2lt:thunderstorm_condensate" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["4473D749875FE9C9"]
-			entity_vis_size: 1.0f
-			id: "4CF83980205109F0"
-			tasks: [{
-				id: "45072B62A22AFF7C"
-				item: { count: 1, id: "ae2lt:electro_chime_crystal" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["4CF83980205109F0"]
-			entity_vis_size: 1.0f
-			id: "012BFCEDA65AC31F"
-			tasks: [{
-				id: "0EC7B3B6F7EDDAAD"
-				item: { count: 1, id: "ae2lt:perfect_electro_chime_crystal" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["012BFCEDA65AC31F"]
-			entity_vis_size: 1.0f
-			id: "104D907C47BF39EB"
-			tasks: [{
-				id: "505F8EB3811AF638"
-				item: { count: 1, id: "ae2lt:lightning_collapse_matrix" }
-				type: "item"
-			}]
-			x: 19.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"156289D4C5852D72"
-				"2F54C4507D40E63A"
-			]
-			entity_vis_size: 1.0f
-			id: "1C47AC2A3D26267A"
-			tasks: [{
-				id: "677445CB76FC7A1B"
-				item: { count: 1, id: "ae2lt:ultimate_overload_core" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["1C47AC2A3D26267A"]
-			entity_vis_size: 1.0f
-			id: "19F0710DE755860F"
-			tasks: [{
-				id: "3D3DD64A2EA9879B"
-				item: { count: 1, id: "ae2lt:overload_processing_factory" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["76E1C30718F689CA"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "ae2lt:wireless_overloaded_controller"
-			}
-			id: "7762DE801699FE1D"
-			tasks: [
-				{
-					id: "131F48CDA3D25385"
-					item: { count: 1, id: "ae2lt:wireless_overloaded_controller" }
-					type: "item"
-				}
-				{
-					id: "52209BC58C8B0842"
-					item: { count: 1, id: "ae2lt:advanced_wireless_overloaded_controller" }
-					type: "item"
-				}
-				{
-					id: "12FDEB41AE2629FF"
-					item: { count: 1, id: "ae2lt:overloaded_frequency_card" }
-					type: "item"
-				}
-				{
-					id: "1064F1E66BED554C"
-					item: { count: 1, id: "ae2lt:overloaded_interface" }
-					type: "item"
-				}
-			]
-			x: 19.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["76E1C30718F689CA"]
-			entity_vis_size: 1.0f
-			id: "75BF4F884FC9E0BC"
-			tasks: [
-				{
-					id: "005636C7A061E4BA"
-					item: { count: 1, id: "ae2lt:overloaded_pattern_provider" }
-					type: "item"
-				}
-				{
-					id: "48C3BC98167AB579"
-					item: { count: 1, id: "ae2lt:extended_overloaded_pattern_provider" }
-					type: "item"
-				}
-				{
-					id: "0FDD8127CBA8C70B"
-					item: { count: 1, id: "ae2lt:overload_pattern_encoder" }
-					type: "item"
-				}
-				{
-					id: "02A7EBD5483AACDC"
-					item: { count: 1, id: "ae2lt:overloaded_pattern_provider_upgrade" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "1262686A752D0449"
-					item: { count: 1, id: "ae2lt:extended_overloaded_pattern_provider_upgrade" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 19.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["2E06DAA800111563"]
-			entity_vis_size: 1.0f
-			hide_dependency_lines: true
-			id: "69AD0F3B9FF71FAA"
-			tasks: [{
-				id: "34588ABCCF881DF6"
-				item: { count: 1, id: "ae2lt:firmament_dust" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["69AD0F3B9FF71FAA"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "ae2lt:firmament_conversion_core"
-			}
-			id: "0B71FB255882B75A"
-			tasks: [{
-				id: "0CC1E629D0F8287F"
-				type: "checkmark"
-			}]
-			x: 13.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["0B71FB255882B75A"]
-			entity_vis_size: 1.0f
-			id: "674C9A43EA93C5B4"
-			tasks: [{
-				id: "39C71DC933E549AB"
-				item: { count: 1, id: "ae2lt:firmament_essence" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["69AD0F3B9FF71FAA"]
-			entity_vis_size: 1.0f
-			id: "0AEA96A0DA6FE3E3"
-			tasks: [{
-				id: "6833DC87C56C380D"
-				item: { count: 1, id: "ae2lt:floating_matter" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["69AD0F3B9FF71FAA"]
-			entity_vis_size: 1.0f
-			id: "11495A74E6874F58"
-			tasks: [{
-				id: "3163EB0F18068203"
-				item: { count: 1, id: "ae2lt:firmament_mixture" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["674C9A43EA93C5B4"]
-			entity_vis_size: 1.0f
-			id: "47246CF301523E6D"
-			tasks: [{
-				id: "2D63C7EC0933D777"
-				item: { count: 1, id: "ae2lt:overload_device_workbench" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["11495A74E6874F58"]
-			entity_vis_size: 1.0f
-			id: "54189AFACEC0282D"
-			tasks: [{
-				id: "2BE109B06292D2FE"
-				item: { count: 1, id: "ae2lt:firmament_alloy_ingot" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["0B71FB255882B75A"]
-			entity_vis_size: 1.0f
-			id: "2F3FEC077CCD03E7"
-			tasks: [
-				{
-					id: "1F2337DE06C04E24"
-					item: { count: 1, id: "ae2lt:firmament_spirit_core_oculus" }
-					type: "item"
-				}
-				{
-					id: "28E6AE7EE4CD4A23"
-					item: { count: 1, id: "ae2lt:firmament_spirit_core_core" }
-					type: "item"
-				}
-				{
-					id: "5294E8F253875D62"
-					item: { count: 1, id: "ae2lt:firmament_spirit_core_conduit" }
-					type: "item"
-				}
-				{
-					id: "4D47F9EC19AE43ED"
-					item: { count: 1, id: "ae2lt:firmament_spirit_core_stride" }
-					type: "item"
-				}
-				{
-					id: "7B9B0B684E59B29F"
-					item: { count: 1, id: "ae2lt:inactive_firmament_spirit_core" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 14.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["2F3FEC077CCD03E7"]
-			entity_vis_size: 1.0f
-			id: "5C99972856E89260"
-			tasks: [
-				{
-					id: "2D3FA191629E34C5"
-					item: { components: { "ae2lt:celestweave_modules": { armor_id: [I; -1904522051, 634669828, -1693233178, -190907525 ], energy_capacity_fe: 0L } }, count: 1, id: "ae2lt:celestweave_oculus" }
-					type: "item"
-				}
-				{
-					id: "02A3DA15A142FEE2"
-					item: { components: { "ae2lt:celestweave_modules": { armor_id: [I; 1757744384, 249317266, -1260774483, 1777548612 ], energy_capacity_fe: 0L } }, count: 1, id: "ae2lt:celestweave_core" }
-					type: "item"
-				}
-				{
-					id: "1A4B934839B6D0D3"
-					item: { components: { "ae2lt:celestweave_modules": { armor_id: [I; 548379164, 1852391773, -1276198306, -1347043440 ], energy_capacity_fe: 0L } }, count: 1, id: "ae2lt:celestweave_conduit" }
-					type: "item"
-				}
-				{
-					id: "0EE96969117FFF07"
-					item: { components: { "ae2lt:celestweave_modules": { armor_id: [I; -1772776918, -717470627, -1727523950, 2068423139 ], energy_capacity_fe: 0L } }, count: 1, id: "ae2lt:celestweave_stride" }
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["54189AFACEC0282D"]
-			entity_vis_size: 1.0f
-			id: "190EAC21C0DA2B85"
-			tasks: [{
-				id: "43D135021916E8D9"
-				item: { count: 1, id: "ae2lt:overload_module_base" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["47246CF301523E6D"]
-			entity_vis_size: 1.0f
-			id: "1072C080F0DACB98"
-			tasks: [
-				{
-					id: "5DEB9442B57ADBD1"
-					item: { count: 1, id: "ae2lt:electromagnetic_railgun" }
-					type: "item"
-				}
-				{
-					id: "7E5278C7B46F28E8"
-					item: { count: 1, id: "ae2lt:railgun_module_core" }
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 4.0d
-		}
-		{
-			dependencies: [
-				"1072C080F0DACB98"
-				"0AEA96A0DA6FE3E3"
-			]
-			entity_vis_size: 1.0f
-			id: "7D94C39A641ED159"
-			tasks: [{
-				id: "4E518C14095092C1"
-				item: { count: 1, id: "ae2lt:railgun_module_overload_execution" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: 3.0d
-		}
-		{
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: false
 			id: "459AC76740555598"
 			rewards: [{
+				count: 64
 				id: "1C14C820F446950D"
 				item: {
 					count: 1
@@ -1751,17 +1151,6 @@
 			y: 2.0d
 		}
 		{
-			entity_vis_size: 1.0f
-			id: "0C74B3818C82915B"
-			tasks: [{
-				id: "2CFC3FAE29EED6DB"
-				item: { count: 1, id: "beyonddimensions:net_creater" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: -1.5d
-		}
-		{
 			dependencies: ["19F9F500BC87D696"]
 			entity_vis_size: 1.0f
 			id: "396E2E6903CAA7F0"
@@ -1770,8 +1159,8 @@
 				item: { count: 1, id: "advanced_ae:quantum_crafter" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: -3.5d
+			x: 18.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["459AC76740555598"]
@@ -1881,8 +1270,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -4.5d
+			x: 13.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["52DE3ECC52C7D2AA"]
@@ -1912,8 +1301,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: -4.5d
+			x: 14.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["52DE3ECC52C7D2AA"]
@@ -1924,8 +1313,8 @@
 				item: { count: 1, id: "extendedae_plus:lattra_crystal" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -3.5d
+			x: 14.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["384E4EBB45E7F923"]
@@ -1936,8 +1325,8 @@
 				item: { count: 1, id: "extendedae:crystal_fixer" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: -4.5d
+			x: 15.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["57C67C528753E21A"]
@@ -1984,8 +1373,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: -4.5d
+			x: 16.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["20764EF962711C23"]
@@ -2018,8 +1407,39 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -3.5d
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["02CD8D2648254A4D"]
+			entity_vis_size: 1.0f
+			id: "3B7C61FDB1F14F6C"
+			tasks: [
+				{
+					id: "2C603CCA81048976"
+					item: { count: 1, id: "beyonddimensions:unstable_space_time_fragment" }
+					type: "item"
+				}
+				{
+					id: "5BD37D8A0707BC15"
+					item: { count: 1, id: "beyonddimensions:net_creater" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B7C61FDB1F14F6C"]
+			entity_vis_size: 1.0f
+			id: "47A3E7B12C84293F"
+			tasks: [{
+				id: "16DE1D9699C7979B"
+				item: { count: 1, id: "beyonddimensions:shattered_space_time_crystallization" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
 		}
 	]
 }

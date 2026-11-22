@@ -108,5 +108,30 @@
 				id: "minecraft:honey_bottle"
 			}
 		}
+		{
+			count: 8
+			id: "502D3A63F2F65999"
+			item: {
+				count: 1
+				id: "minecraft:potato"
+			}
+		}
+		{
+			count: 10
+			id: "72C9C5EEC169476C"
+			item: {
+				count: 1
+				id: "primogemcraft:stellar_jade"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "4841355393B77BEF"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+		}
 	]
 }

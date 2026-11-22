@@ -10,7 +10,28 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "61406BA5173A19A4"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font回收"
+			height: 0.4583333333333333d
+			id: "61E7411F36062B73"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font交易"
+			height: 0.4583333333333333d
+			id: "2AD484AE75AC1394"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -2.0d
+			y: -1.0d
+		}
+	]
 	order_index: 2
 	quest_enhance_chapter_quest_prerequisites: [523607453650156122L]
 	quest_enhance_decorative_lines: [ ]
@@ -34,7 +55,7 @@
 				consume_items: true
 				count: 10L
 				id: "260C6D0026222552"
-				item: { count: 1, id: "primogemcraft:xingqiong" }
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -95,6 +116,9 @@
 		{
 			can_repeat: true
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_log"
+			}
 			id: "33C515AA49EADF73"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -104,9 +128,8 @@
 			}]
 			tasks: [{
 				consume_items: true
-				count: 64L
-				id: "0DB53BDD51A72C89"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "0811B62531D55075"
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -115,6 +138,9 @@
 		{
 			can_repeat: true
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 			id: "5408F830AFCA45C2"
 			progression_mode: "linear"
 			rewards: [{
@@ -125,10 +151,8 @@
 			}]
 			tasks: [{
 				consume_items: true
-				count: 64L
-				id: "49D90A93F5F7FED4"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				only_from_crafting: false
+				id: "0EB4AB7E8419FBF4"
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -222,12 +246,22 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0C210DF6087F1510"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "292203E5848478B5"
-				table_id: 342224790532069426L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "292203E5848478B5"
+					table_id: 342224790532069426L
+					type: "random"
+				}
+				{
+					id: "6C5A501CAD89A928"
+					item: {
+						count: 1
+						id: "primogemcraft:stack_of_enchanted_books"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				consume_items: true
 				count: 10L
@@ -328,7 +362,7 @@
 				consume_items: true
 				count: 25L
 				id: "6BAACBBED1D772BD"
-				item: { count: 1, id: "primogemcraft:xingqiong" }
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -339,7 +373,7 @@
 			entity_vis_size: 1.0f
 			icon: {
 				components: {
-					"ftbquests:icon": "primogemcraft:textures/painting/jinqi_0.png"
+					"ftbquests:icon": "ftbquests:textures/gui/shop.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -360,90 +394,6 @@
 			}]
 			x: -6.0d
 			y: -3.0d
-		}
-		{
-			dependencies: ["62FF92426F8FEE99"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "create:creative_motor"
-			}
-			id: "420DC9F8A555959E"
-			rewards: [{
-				count: 64
-				id: "219B2E6A84DACD29"
-				item: {
-					count: 1
-					id: "create:creative_motor"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2369BA0C13DF179B"
-				type: "checkmark"
-			}]
-			x: -9.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["62FF92426F8FEE99"]
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"minecraft:custom_data": {
-						mode: { }
-					}
-				}
-				id: "avaritia:infinity_clock"
-			}
-			id: "1FF70223AEF1398F"
-			rewards: [{
-				id: "487790D9A228BBEC"
-				item: {
-					components: {
-						"minecraft:custom_data": {
-							mode: { }
-						}
-					}
-					count: 1
-					id: "avaritia:infinity_clock"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7799F63CCC02EB1D"
-				type: "checkmark"
-			}]
-			x: -7.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["62FF92426F8FEE99"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "chisel:futura/controller"
-			}
-			id: "0838AD30463E5FDC"
-			rewards: [{
-				command: "/ae2 channelmode infinite"
-				id: "37131317B738BA6F"
-				type: "command"
-			}]
-			tasks: [{
-				id: "04BBF2932700215A"
-				type: "checkmark"
-			}]
-			x: -8.5d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "62FF92426F8FEE99"
-			tasks: [{
-				id: "2A4E50974DAB71EA"
-				type: "checkmark"
-			}]
-			x: -10.5d
-			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -468,7 +418,7 @@
 			tasks: [{
 				count: 40L
 				id: "516E3E30B836A92D"
-				item: { count: 1, id: "primogemcraft:xingqiong" }
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -571,6 +521,28 @@
 				}
 			]
 			x: 0.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "672EC579C0DBF042"
+			rewards: [{
+				count: 8
+				id: "7869094D7BCB56E9"
+				item: {
+					count: 1
+					id: "primogemcraft:cosmic_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "068F482FAA671A34"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:music_discs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
 			y: 1.0d
 		}
 	]

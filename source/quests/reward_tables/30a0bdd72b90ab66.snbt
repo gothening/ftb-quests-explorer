@@ -4,11 +4,11 @@
 	order_index: 4
 	rewards: [
 		{
-			count: 32
+			count: 16
 			id: "47FF58BE97C1F7CC"
 			item: {
 				count: 1
-				id: "minecraft:redstone"
+				id: "mekanism:enriched_redstone"
 			}
 			random_bonus: 16
 			weight: 0.3f
@@ -95,7 +95,7 @@
 			weight: 0.5f
 		}
 		{
-			count: 32
+			count: 64
 			id: "2B72581D4B04BDDE"
 			item: {
 				count: 1
@@ -104,7 +104,7 @@
 			weight: 0.66f
 		}
 		{
-			count: 10
+			count: 20
 			id: "370073EF7C6E38C7"
 			item: {
 				count: 1
@@ -115,7 +115,7 @@
 			id: "4C345D7C3B3A92D1"
 			item: {
 				count: 1
-				id: "primogemcraft:ydfms"
+				id: "primogemcraft:stack_of_enchanted_books"
 			}
 			weight: 0.5f
 		}
@@ -168,5 +168,21 @@
 			}
 		}
 		{ id: "1DAC646DEB0493BC", item: { count: 1, id: "mek_ex:basic_wind_generator" } }
+		{
+			count: 32
+			id: "188B94120C34442D"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+		}
+		{
+			count: 20
+			id: "4DDFC9ACC0E4D519"
+			item: {
+				count: 1
+				id: "primogemcraft:stellar_jade"
+			}
+		}
 	]
 }

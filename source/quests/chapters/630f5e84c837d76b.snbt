@@ -1,0 +1,2724 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "630f5e84c837d76b"
+	group: "387494013EF92831"
+	icon: {
+		id: "trailblazer:star_rail_pass"
+	}
+	id: "630F5E84C837D76B"
+	images: [ ]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "255E9DD86FE134AC"
+			tasks: [{
+				id: "229510620ADF9E4E"
+				item: { count: 1, id: "trailblazer:abundance_of_luck" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "21B7860823B74191"
+			tasks: [{
+				id: "41BE3683236300BC"
+				item: { count: 1, id: "trailblazer:aeon_balloon" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "498AD5CF44BD23BC"
+			tasks: [{
+				id: "7D19CA675A874506"
+				item: { count: 1, id: "trailblazer:alfalfa_salad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B58387A4A090933"
+			tasks: [{
+				id: "0BEF61FD62870935"
+				item: { count: 1, id: "trailblazer:all_good_potion" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "610A8A559994A793"
+			tasks: [{
+				id: "155E650D8FE5E307"
+				item: { count: 1, id: "trailblazer:amber_huadiao_wine" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5317E67EB78D8F5C"
+			tasks: [{
+				id: "07909536746D11BF"
+				item: { count: 1, id: "trailblazer:amber_lord_jumps_over_the_wall" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2B3AA6703D2EB9FB"
+			tasks: [{
+				id: "3F861C6611A4B5C2"
+				item: { count: 1, id: "trailblazer:ancient_part" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "33625372A9902F55"
+			tasks: [{
+				id: "2854B370DD50E290"
+				item: { count: 1, id: "trailblazer:anti_meme_toy_box" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13CF9FC774E09902"
+			tasks: [{
+				id: "280B5C6F79D7E8FE"
+				item: { count: 1, id: "trailblazer:antimatter_field_generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3773D536706E25B3"
+			tasks: [{
+				id: "304A5620D96FD47A"
+				item: { count: 1, id: "trailblazer:arma_correctional_body_wash" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1943D3CF15BD9D09"
+			tasks: [{
+				id: "0CD9E21727A0BB3C"
+				item: { count: 1, id: "trailblazer:arma_sanctus_medicus_tonic" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "412686530E4B2AA1"
+			tasks: [{
+				id: "2BD5207BC2BA313C"
+				item: { count: 1, id: "trailblazer:artifexs_module" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F27951F6A057F8E"
+			tasks: [{
+				id: "039AD258C24663F3"
+				item: { count: 1, id: "trailblazer:asdanas_white_oak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1ED170C2E174840F"
+			tasks: [{
+				id: "05ACF591B3F3B979"
+				item: { count: 1, id: "trailblazer:astral_express_game_disk" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2224FABAA9DC3B98"
+			tasks: [{
+				id: "2A545738A3D95D9C"
+				item: { count: 1, id: "trailblazer:at_least_we_gather_for_now" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4DDF00EE484D354D"
+			tasks: [{
+				id: "5EB39C7B2914D450"
+				item: { count: 1, id: "trailblazer:authentic_sousa_juice" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "73E3F19FC556DFFB"
+			tasks: [{
+				id: "2B812C97D900422B"
+				item: { count: 1, id: "trailblazer:automatic_wooden_dummy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3DEAE42C5527E3F0"
+			tasks: [{
+				id: "388A3EFF3DA6CA80"
+				item: { count: 1, id: "trailblazer:badge_battle_robe" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "305664AD7D4FF883"
+			tasks: [{
+				id: "076D63151442521A"
+				item: { count: 1, id: "trailblazer:banasocial_etiquette" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "26A20275F41967E5"
+			tasks: [{
+				id: "5FD38F51E83CA481"
+				item: { count: 1, id: "trailblazer:berrypheasant_skewers" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2FF547BCDA9D671C"
+			tasks: [{
+				id: "24A2952733948E5B"
+				item: { count: 1, id: "trailblazer:bestial_remnant" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "00494719F43BF513"
+			tasks: [{
+				id: "6531EC497B2CF4B5"
+				item: { count: 1, id: "trailblazer:boneflute_of_fish_calling" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4DFCF108C5D6BEC4"
+			tasks: [{
+				id: "3C55F83366534F20"
+				item: { count: 1, id: "trailblazer:bottled_quantum_ghost" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3DE6589EBE6B094B"
+			tasks: [{
+				id: "47FC6BFEA60D9F12"
+				item: { count: 1, id: "trailblazer:bottled_soda" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2C8E4AF5E7978552"
+			tasks: [{
+				id: "3D7076417E1E6A02"
+				item: { count: 1, id: "trailblazer:bough_of_thought" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "15EB2F86E6D61078"
+			tasks: [{
+				id: "7DA737709DAB11CA"
+				item: { count: 1, id: "trailblazer:bright_future" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07CF517A7CF8E115"
+			tasks: [{
+				id: "387F20D9E37DEAF3"
+				item: { count: 1, id: "trailblazer:broken_dreams" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2F8752CD4A4BA437"
+			tasks: [{
+				id: "1F7AFAC2D5521E7C"
+				item: { count: 1, id: "trailblazer:broken_strings_roar" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5BB00B0876585B76"
+			tasks: [{
+				id: "45CFCFC7540D9BDB"
+				item: { count: 1, id: "trailblazer:bustling_ambience" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2446E01AD0E7E937"
+			tasks: [{
+				id: "036F30784B1BE9DC"
+				item: { count: 1, id: "trailblazer:childrens_fragrant_orange_pills" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E9089343640BF4A"
+			tasks: [{
+				id: "27814CC56ABB60FB"
+				item: { count: 1, id: "trailblazer:chrysos_heir_dolium" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B7E9CACE363122D"
+			tasks: [{
+				id: "6DDAAC1B5CCA501D"
+				item: { count: 1, id: "trailblazer:classic_soulglad" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "79C7DF5B1DAF2D50"
+			tasks: [{
+				id: "1A511CA8CFC141B7"
+				item: { count: 1, id: "trailblazer:clockie_pizza_single_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5AA4A755329399B1"
+			tasks: [{
+				id: "0B6DC52E5CF66DB9"
+				item: { count: 1, id: "trailblazer:clockie_pizza_whole" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "05CD52ADACE44019"
+			tasks: [{
+				id: "74D95540EEBF742B"
+				item: { count: 1, id: "trailblazer:cold_joke" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C80A702CEA26A59"
+			tasks: [{
+				id: "237725C44260BA87"
+				item: { count: 1, id: "trailblazer:comfort_food" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "010B372E6A7FC91B"
+			tasks: [{
+				id: "4D68008EBCA23CDF"
+				item: { count: 1, id: "trailblazer:confounding" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4447D033B84C0728"
+			tasks: [{
+				id: "422805FB77CCA990"
+				item: { count: 1, id: "trailblazer:conscience" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "240EEECE65B22C9F"
+			tasks: [{
+				id: "10016A183F6FDFE8"
+				item: { count: 1, id: "trailblazer:core_of_ice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "575B507E7976B8F7"
+			tasks: [{
+				id: "3BD6E8EB6BFCF9D1"
+				item: { count: 1, id: "trailblazer:cosmic_fried_rice" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7654484C70D52FA4"
+			tasks: [{
+				id: "5D2FF9D53E403506"
+				item: { count: 1, id: "trailblazer:crystal_lizard_satay" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "01CDBEA9C85C6B9D"
+			tasks: [{
+				id: "755B913B9F50C4D9"
+				item: { count: 1, id: "trailblazer:daring_wager" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "67BA995F16E476FE"
+			tasks: [{
+				id: "2481E66968A841A4"
+				item: { count: 1, id: "trailblazer:dazzling_ninja_provisions" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1C18BAA216C5FE0D"
+			tasks: [{
+				id: "57017809948066FB"
+				item: { count: 1, id: "trailblazer:deep_fried_flying_sea_anemone" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5B1CF4A0572F871D"
+			tasks: [{
+				id: "64A380AF47EB418E"
+				item: { count: 1, id: "trailblazer:deep_fried_honey_curd" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5545C90A3486C344"
+			tasks: [{
+				id: "7AF3754CA6A24342"
+				item: { count: 1, id: "trailblazer:deep_fried_rock_crab" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "24CCD8ED4F104500"
+			tasks: [{
+				id: "6B1EE7408B6C2067"
+				item: { count: 1, id: "trailblazer:delicious_bean_cake" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0192ACD4AE669572"
+			tasks: [{
+				id: "54B64BC9B273DB96"
+				item: { count: 1, id: "trailblazer:delicious_shumai" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3A648F9D66EF00A2"
+			tasks: [{
+				id: "116FCFBE63780492"
+				item: { count: 1, id: "trailblazer:delusion_blocks" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F4D4907092B3E8F"
+			tasks: [{
+				id: "2CAD0E2A23C25F4C"
+				item: { count: 1, id: "trailblazer:diet_fried_rice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1AAFDC81014827FD"
+			tasks: [{
+				id: "289BDB4454DA9828"
+				item: { count: 1, id: "trailblazer:diggertron_1_1_replica_model" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "21BB9E3A7827E2FF"
+			tasks: [{
+				id: "2BFE2D39D4AC67B7"
+				item: { count: 1, id: "trailblazer:discarded_ingenium_parts" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1561DEE229815F89"
+			tasks: [{
+				id: "58E4B82F14CEBFD7"
+				item: { count: 1, id: "trailblazer:disposable_kinetic_arm" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "29B7B0CB77160AB6"
+			tasks: [{
+				id: "7AB0C2A67AF4A939"
+				item: { count: 1, id: "trailblazer:disposable_kinetic_cannon" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "23C9075777DFAA1F"
+			tasks: [{
+				id: "35296FB52CE2BCE1"
+				item: { count: 1, id: "trailblazer:disposable_shield" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4157E5E9ABEC838A"
+			tasks: [{
+				id: "5C5B96E5DAE544CF"
+				item: { count: 1, id: "trailblazer:distinctive_tattered_feather" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "01B9118D05DB3097"
+			tasks: [{
+				id: "45F947995DE72331"
+				item: { count: 1, id: "trailblazer:domesticated_comedic_angel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "11CC23372AF3BF31"
+			tasks: [{
+				id: "2CDE0670AD8DB36A"
+				item: { count: 1, id: "trailblazer:dragon_scale_coral" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0F474046E0C8187C"
+			tasks: [{
+				id: "3B51B7201AC1F749"
+				item: { count: 1, id: "trailblazer:dream_collection_component" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5636915CA7603DAD"
+			tasks: [{
+				id: "2A8DF9D8596DC4C2"
+				item: { count: 1, id: "trailblazer:dream_syrup" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "426C5326DF51DB15"
+			tasks: [{
+				id: "6F8134A23FAF9F2F"
+				item: { count: 1, id: "trailblazer:dreamlight_mixed_sweets" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "170F1721A69AE4B2"
+			tasks: [{
+				id: "2151A64CCB188848"
+				item: { count: 1, id: "trailblazer:dreamville_special" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "217541BBE43464AC"
+			tasks: [{
+				id: "18A191F1D8517FF1"
+				item: { count: 1, id: "trailblazer:dreamy_cone_three_flavors" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07D56DB04516087B"
+			tasks: [{
+				id: "6C0433A8FF391A7B"
+				item: { count: 1, id: "trailblazer:dried_bread" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "18E9E56A2E3FB129"
+			tasks: [{
+				id: "6572865F35CA5E0F"
+				item: { count: 1, id: "trailblazer:dried_sagelore_fruit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "30E5A5F155A6FA0E"
+			tasks: [{
+				id: "39840830DA94070F"
+				item: { count: 1, id: "trailblazer:dromas_steak" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "285EF57E1CA41A97"
+			tasks: [{
+				id: "590B04E949D158A9"
+				item: { count: 1, id: "trailblazer:dry_emergency_light" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1CD47EE64190D285"
+			tasks: [{
+				id: "17344005F4ADFA45"
+				item: { count: 1, id: "trailblazer:duelists_plume" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C503FC42EC008F7"
+			tasks: [{
+				id: "3DF34F9D1DB425FF"
+				item: { count: 1, id: "trailblazer:dust_of_alacrity" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1A458A19CBF559B8"
+			tasks: [{
+				id: "70CC7DB343095D59"
+				item: { count: 1, id: "trailblazer:earth_crystal_ore" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69F89BA260F59428"
+			tasks: [{
+				id: "180A85E8DEBAE8E8"
+				item: { count: 1, id: "trailblazer:embrace_the_mistakenana" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1FB443314950A9A0"
+			tasks: [{
+				id: "15F6A38B72702181"
+				item: { count: 1, id: "trailblazer:enemys_scandal" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BF5C04006A923A6"
+			tasks: [{
+				id: "42F2822726F2F71B"
+				item: { count: 1, id: "trailblazer:enhancement_paste_fire" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "45014E12873F6E85"
+			tasks: [{
+				id: "569A3E514CF85E47"
+				item: { count: 1, id: "trailblazer:enhancement_paste_ice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "081DEF76AE501ED7"
+			tasks: [{
+				id: "3DD2522CEB5961E7"
+				item: { count: 1, id: "trailblazer:enhancement_paste_imaginary" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "10DDD73BF2593C88"
+			tasks: [{
+				id: "118708AEDB7169C3"
+				item: { count: 1, id: "trailblazer:enhancement_paste_lightning" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0F92741FE8C1820C"
+			tasks: [{
+				id: "24B3D62E2AD2EE1C"
+				item: { count: 1, id: "trailblazer:enhancement_paste_physical" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B3D0772A34C6ECB"
+			tasks: [{
+				id: "64D9415ED55C0E55"
+				item: { count: 1, id: "trailblazer:enhancement_paste_quantum" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1BBD5B6761AA5D47"
+			tasks: [{
+				id: "02A072B8898BC348"
+				item: { count: 1, id: "trailblazer:enhancement_paste_wind" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69CA9294E921C75D"
+			tasks: [{
+				id: "742568F8E1CF74A9"
+				item: { count: 1, id: "trailblazer:eternal_endurance" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58EFCBC08F040E6C"
+			tasks: [{
+				id: "4A5CFE18375DEBC2"
+				item: { count: 1, id: "trailblazer:ethereal_omen" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "34EBFDD52D80498A"
+			tasks: [{
+				id: "499D9A2F07F6BCA5"
+				item: { count: 1, id: "trailblazer:everlasting_hatred" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4129C8E53E2D5C4F"
+			tasks: [{
+				id: "1E8E5350B1014882"
+				item: { count: 1, id: "trailblazer:express_special_blend_rustic_infusion" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "11676D8AC7067C0E"
+			tasks: [{
+				id: "694CCB8AD6B9D101"
+				item: { count: 1, id: "trailblazer:extinguished_core" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "19ED2438B3DCD563"
+			tasks: [{
+				id: "54E7C183C9E6DED4"
+				item: { count: 1, id: "trailblazer:extra_sodium_sausage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5A0470A394C466BF"
+			tasks: [{
+				id: "2AC9D6A6F1563C2C"
+				item: { count: 1, id: "trailblazer:extract_of_medicinal_herbs" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "331B4A53A4B3D3A8"
+			tasks: [{
+				id: "68FCE5D421FE42B0"
+				item: { count: 1, id: "trailblazer:eye_of_lightning" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "672E966F6B520898"
+			tasks: [{
+				id: "01716E1A57D33CB1"
+				item: { count: 1, id: "trailblazer:fear_stomped_flesh" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72C16D6F9B3ABB77"
+			tasks: [{
+				id: "482FF75392CDA056"
+				item: { count: 1, id: "trailblazer:feather_of_flame" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "21BAEA0D93BCB080"
+			tasks: [{
+				id: "309BBC1D8CE45E9A"
+				item: { count: 1, id: "trailblazer:fighter_jet_lucky_plaque" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54570093A2FDD062"
+			tasks: [{
+				id: "60960B4F9C449283"
+				item: { count: 1, id: "trailblazer:five_grain_jade_elixir" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "11AB277D567256DB"
+			tasks: [{
+				id: "35BA5CAE23686477"
+				item: { count: 1, id: "trailblazer:flaming_chili_sauce" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "57E9F4CFAC2F4C6D"
+			tasks: [{
+				id: "791638DEA566183A"
+				item: { count: 1, id: "trailblazer:flaming_potent_tea" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "17F907E5609C49DC"
+			tasks: [{
+				id: "2C66496453503F72"
+				item: { count: 1, id: "trailblazer:fleeting_happiness" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "181FAC063AF380EC"
+			tasks: [{
+				id: "4E9142C36841EDB5"
+				item: { count: 1, id: "trailblazer:floatdisc_burger" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68C90E03BE526D60"
+			tasks: [{
+				id: "29CF4DF0EAD7B07E"
+				item: { count: 1, id: "trailblazer:flying_sword_model" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F48877733CE1281"
+			tasks: [{
+				id: "6F4E86AD34C697FD"
+				item: { count: 1, id: "trailblazer:fresh_seed_of_dawn" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35717685EBFB9458"
+			tasks: [{
+				id: "537168220B39EE91"
+				item: { count: 1, id: "trailblazer:frostweave_salmon_bread" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "41E5A80BFD8CE303"
+			tasks: [{
+				id: "09C5364AA1809013"
+				item: { count: 1, id: "trailblazer:fruitwood_grilled_shantak_moa_drumettes" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3D8011E8FCD14D7C"
+			tasks: [{
+				id: "567B44E63953D1C0"
+				item: { count: 1, id: "trailblazer:full_auto_dreampaint_spray" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "148B0C3D22CD6E92"
+			tasks: [{
+				id: "23843B997C885593"
+				item: { count: 1, id: "trailblazer:golden_honeycake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58D28309AE6C7A4D"
+			tasks: [{
+				id: "434D9B5F503AE18E"
+				item: { count: 1, id: "trailblazer:golden_slumbernana" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2C9F0D1221432EE3"
+			tasks: [{
+				id: "1F02573E7D59D7FD"
+				item: { count: 1, id: "trailblazer:gown_of_extermination" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0D1C3F65C4264C66"
+			tasks: [{
+				id: "119336A140958739"
+				item: { count: 1, id: "trailblazer:grande_rejuvepill" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32DDBC143AE60756"
+			tasks: [{
+				id: "7AB50A982751437D"
+				item: { count: 1, id: "trailblazer:greatsword_of_kremnos" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "19954BC2CD714578"
+			tasks: [{
+				id: "4EDAA51DB788D195"
+				item: { count: 1, id: "trailblazer:grudge_notebook" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4A36B606348093CF"
+			tasks: [{
+				id: "4CECF83F179F9964"
+				item: { count: 1, id: "trailblazer:halovian_winged_burger" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0FFB113A6001DB41"
+			tasks: [{
+				id: "789BD8F99AA3681F"
+				item: { count: 1, id: "trailblazer:hard_chip_of_nihility" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5FFE11EF1A66DEC0"
+			tasks: [{
+				id: "4A9F6C2B05AB063F"
+				item: { count: 1, id: "trailblazer:healing_spray" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5EF8B4C2ACB5FDFB"
+			tasks: [{
+				id: "6237F29DA8417BC3"
+				item: { count: 1, id: "trailblazer:health_detox_pill" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62178A4F8EC89E7B"
+			tasks: [{
+				id: "59D12F28E30EBFED"
+				item: { count: 1, id: "trailblazer:hello_and_goodbye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BAF665C9E41EFA0"
+			tasks: [{
+				id: "723E510306797BFF"
+				item: { count: 1, id: "trailblazer:high_tech_protective_gear" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F92E8D5D3C8020F"
+			tasks: [{
+				id: "31C7076C8DD41CE9"
+				item: { count: 1, id: "trailblazer:hollow_bird_toy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "52C39D59FA6EFCD5"
+			tasks: [{
+				id: "6465A5AEC58E59A7"
+				item: { count: 1, id: "trailblazer:hundred_layer_sundae_zero_calories" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "70CC9F3BC4BC6F76"
+			tasks: [{
+				id: "6A5B80B1D01079AC"
+				item: { count: 1, id: "trailblazer:hypnotic_hammer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7DB186F5B5463471"
+			tasks: [{
+				id: "3B6F28882555DAE0"
+				item: { count: 1, id: "trailblazer:immortal_scionette" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0CC6031AA8EEA77D"
+			tasks: [{
+				id: "3BEAC9DD504C539A"
+				item: { count: 1, id: "trailblazer:immortals_delight" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69D9CF26A5ACF92B"
+			tasks: [{
+				id: "64A5BD9D6D560DF9"
+				item: { count: 1, id: "trailblazer:inferior_protective_gear" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "702A7587507CE4BC"
+			tasks: [{
+				id: "074AFFCB8DFE9367"
+				item: { count: 1, id: "trailblazer:interdimensional_leaf" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "516358682B03186E"
+			tasks: [{
+				id: "042BAAAB42087912"
+				item: { count: 1, id: "trailblazer:interstellar_braised_beast" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43D66774120ED31E"
+			tasks: [{
+				id: "09C474D1830CEA42"
+				item: { count: 1, id: "trailblazer:invincible_steak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66061B7A742FD2C7"
+			tasks: [{
+				id: "6F7CFFF66F5B4936"
+				item: { count: 1, id: "trailblazer:izumo_miso" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "01B8ABBA61E06B05"
+			tasks: [{
+				id: "021EC4E75C3F0FB4"
+				item: { count: 1, id: "trailblazer:jade_abacus_unit" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66FEA3D2D84A289D"
+			tasks: [{
+				id: "2BE49AD228BEF210"
+				item: { count: 1, id: "trailblazer:jade_marrow_diffusion" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7807BE2877621628"
+			tasks: [{
+				id: "222656F911FB5F6A"
+				item: { count: 1, id: "trailblazer:jim_roger_bread_soda" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F45CED41BC50BB5"
+			tasks: [{
+				id: "31FB80F675A53715"
+				item: { count: 1, id: "trailblazer:kapo_kali" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "00BBDD163D8FB879"
+			tasks: [{
+				id: "5F139A51F76A9FF7"
+				item: { count: 1, id: "trailblazer:knights_of_loose_change" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E3373C5B7643A9B"
+			tasks: [{
+				id: "022F1E5808B20A6B"
+				item: { count: 1, id: "trailblazer:kremnos_shield" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3A272F140C962ACA"
+			tasks: [{
+				id: "495AAEE5228D2AD7"
+				item: { count: 1, id: "trailblazer:laudatory_press_release" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "45D0EE89E3579ECD"
+			tasks: [{
+				id: "4A0170DBAEAD9C0D"
+				item: { count: 1, id: "trailblazer:leaf_of_imaginary" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "38F266CF62FBAF99"
+			tasks: [{
+				id: "16AF74CDAD92EE9A"
+				item: { count: 1, id: "trailblazer:life_transmitter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "618094E015C5F69D"
+			tasks: [{
+				id: "0C9E7C980F3EC6EC"
+				item: { count: 1, id: "trailblazer:lighthouse_movable_action_model" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3122EAC5C557DB9B"
+			tasks: [{
+				id: "1373339397EAC580"
+				item: { count: 1, id: "trailblazer:longevity_pill_of_cruelty" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3FFC7EF0B1322598"
+			tasks: [{
+				id: "733793CDDA654B05"
+				item: { count: 1, id: "trailblazer:master_thiefs_tentacle" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "50C7E71F6AE3E9EF"
+			tasks: [{
+				id: "3FCAE9851E238C04"
+				item: { count: 1, id: "trailblazer:mechanical_cube" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0DBE331007DF3397"
+			tasks: [{
+				id: "149A9C6878F32DDE"
+				item: { count: 1, id: "trailblazer:mechanical_parts" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "596D084AA8397353"
+			tasks: [{
+				id: "4F7B1AB2114DBD63"
+				item: { count: 1, id: "trailblazer:meteoric_alloy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "21CA074DBD0FF017"
+			tasks: [{
+				id: "391D4D82CD6207CF"
+				item: { count: 1, id: "trailblazer:mineshroom" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1E4119988C6C49C1"
+			tasks: [{
+				id: "446B5C5BC158CB4A"
+				item: { count: 1, id: "trailblazer:momentary_freedom" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A8401E9EEB46B4D"
+			tasks: [{
+				id: "3E3FDF34202A27BE"
+				item: { count: 1, id: "trailblazer:monarchs_maneuver" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "60A572C4204D6751"
+			tasks: [{
+				id: "7A6DEBE348C28131"
+				item: { count: 1, id: "trailblazer:mr_herrings_lemon_tart" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7ED713E5302D3DDC"
+			tasks: [{
+				id: "792D3ECE97B61C83"
+				item: { count: 1, id: "trailblazer:mung_bean_soda" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66B4B099765C9DEF"
+			tasks: [{
+				id: "1107EAE8A824855F"
+				item: { count: 1, id: "trailblazer:mung_bean_soda_sukiyaki" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "20135B0D7BE9D1F2"
+			tasks: [{
+				id: "51232388351929CA"
+				item: { count: 1, id: "trailblazer:murderers_gaze" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2F2297116400A61D"
+			tasks: [{
+				id: "7FDF3983CA24E1B2"
+				item: { count: 1, id: "trailblazer:mythus_knots" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F38555382EABB4E"
+			tasks: [{
+				id: "1AB1CB9BDCE3F218"
+				item: { count: 1, id: "trailblazer:newspaper" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5029E8D9F8FE0842"
+			tasks: [{
+				id: "759CA6BB8A5EC10E"
+				item: { count: 1, id: "trailblazer:nickname_bananapie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6DA206BE124FB310"
+			tasks: [{
+				id: "316AB349EA8FC9E8"
+				item: { count: 1, id: "trailblazer:northern_helm" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1A762CE72EC4D0CD"
+			tasks: [{
+				id: "74B7B61E47AF0FC6"
+				item: { count: 1, id: "trailblazer:oak_cake_rolls" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1048A957C85B0A96"
+			tasks: [{
+				id: "1104ADC5AF213CE8"
+				item: { count: 1, id: "trailblazer:oceanic_tri_flavored_ice_cream" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "344201D1CAFC2306"
+			tasks: [{
+				id: "2C33B903D5CB8C42"
+				item: { count: 1, id: "trailblazer:odd_gummy_candy" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "10AB37EEECFF5A05"
+			tasks: [{
+				id: "6AD59C6D4D63A9C2"
+				item: { count: 1, id: "trailblazer:old_molar" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "321D66FD73DF344B"
+			tasks: [{
+				id: "2026CA12DCEFBA92"
+				item: { count: 1, id: "trailblazer:origami_cake" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "609826ED8FBDCC21"
+			tasks: [{
+				id: "532818D61C8DD883"
+				item: { count: 1, id: "trailblazer:origami_family_bucket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2C822308C9380512"
+			tasks: [{
+				id: "1B629EE10F05243E"
+				item: { count: 1, id: "trailblazer:oronyx_slate" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1F21AACC26882001"
+			tasks: [{
+				id: "7B41E687C3265632"
+				item: { count: 1, id: "trailblazer:phase_flame" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6800AC4965AE212D"
+			tasks: [{
+				id: "1EC0DA8CCAC4B399"
+				item: { count: 1, id: "trailblazer:pika_white_grape_soda" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "017F8B2EABCFA77A"
+			tasks: [{
+				id: "6018F2FAE7A2F985"
+				item: { count: 1, id: "trailblazer:polychromatic_sourness" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4526B3D71B840C00"
+			tasks: [{
+				id: "59D9713EF080766F"
+				item: { count: 1, id: "trailblazer:pom_poms_fried_fowl" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E9094238AA1ED9E"
+			tasks: [{
+				id: "44068798040A3735"
+				item: { count: 1, id: "trailblazer:potato_fries_sundae" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32822E5A15EDDC3B"
+			tasks: [{
+				id: "6210CEA256E2450C"
+				item: { count: 1, id: "trailblazer:prayer_machine" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7247B097410EB2E3"
+			tasks: [{
+				id: "196B70E686D1DCAB"
+				item: { count: 1, id: "trailblazer:proof_of_trust" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "26ADF2D82AD5AF5F"
+			tasks: [{
+				id: "34BE1F4E6F8943ED"
+				item: { count: 1, id: "trailblazer:puffergoat_belly_bliss" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "495B144224CA3EC6"
+			tasks: [{
+				id: "77FF512C974189FE"
+				item: { count: 1, id: "trailblazer:punitive_food" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5DDE2D109640D526"
+			tasks: [{
+				id: "18576C87E8A2567D"
+				item: { count: 1, id: "trailblazer:quantum_ripples" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3BF5DF7CC1213FCA"
+			tasks: [{
+				id: "766180333711454A"
+				item: { count: 1, id: "trailblazer:redsoil_feed" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "571BFCFCCF05A179"
+			tasks: [{
+				id: "3C70941DE8A481DF"
+				item: { count: 1, id: "trailblazer:reduce_bananxiety" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "14E47A21A8C222D9"
+			tasks: [{
+				id: "77E2351DDC7FEC1F"
+				item: { count: 1, id: "trailblazer:rejuvenation_pellet" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 13.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0A1DC16654F14EAA"
+			tasks: [{
+				id: "0016A49BB4B23627"
+				item: { count: 1, id: "trailblazer:rice_plant_panicle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "131F89BDF5421848"
+			tasks: [{
+				id: "44A8A0DEBDBFBA03"
+				item: { count: 1, id: "trailblazer:rough_brew_ambrosia" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4F2F3A984C2049F6"
+			tasks: [{
+				id: "0E403CB94E855E0F"
+				item: { count: 1, id: "trailblazer:ruby_potion" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4393249DBD5C93B5"
+			tasks: [{
+				id: "10A6AC746E582BC3"
+				item: { count: 1, id: "trailblazer:rusty_gear" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0F3F22F53900C99D"
+			tasks: [{
+				id: "684A5E6923472A77"
+				item: { count: 1, id: "trailblazer:rye_bread_soda_iceberg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7BD2DBF17065A306"
+			tasks: [{
+				id: "357A7EDE27D90498"
+				item: { count: 1, id: "trailblazer:scalegorge_spring_water" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3223E4BBEE541178"
+			tasks: [{
+				id: "4CEEE595AAEBDC35"
+				item: { count: 1, id: "trailblazer:scare_box" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "760660E8755C0354"
+			tasks: [{
+				id: "7F9319D6D18DBC08"
+				item: { count: 1, id: "trailblazer:sea_monsters_touch" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35301A65568386F0"
+			tasks: [{
+				id: "69927893E857EBA2"
+				item: { count: 1, id: "trailblazer:self_sufficer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0AB8AC167B750ABD"
+			tasks: [{
+				id: "1228141C2C6B0D02"
+				item: { count: 1, id: "trailblazer:short_rejuvepill" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "521FD37BE97F8AA7"
+			tasks: [{
+				id: "0A0659C53E2D267F"
+				item: { count: 1, id: "trailblazer:signature_chili_oil_beef_offal_stew" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55403572BF2F5FDC"
+			tasks: [{
+				id: "1572CB2FEEF66640"
+				item: { count: 1, id: "trailblazer:silk_spindle" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1566AE06CD2D34C2"
+			tasks: [{
+				id: "6071939B83EEC445"
+				item: { count: 1, id: "trailblazer:silvermane_badge" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47E0B868BCD4F657"
+			tasks: [{
+				id: "68E6AB836D5BC1F9"
+				item: { count: 1, id: "trailblazer:simple_first_aid_device" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3905CEFEE1CEA820"
+			tasks: [{
+				id: "12854CEF7F7A13DB"
+				item: { count: 1, id: "trailblazer:simple_protective_gear" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0D447BDD92074148"
+			tasks: [{
+				id: "41C372989B08F9EF"
+				item: { count: 1, id: "trailblazer:sliced_cake_stargazer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "08F3050D63206775"
+			tasks: [{
+				id: "732E0A61C890CA1F"
+				item: { count: 1, id: "trailblazer:slime_of_harmony" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "300D7C28FCCB0993"
+			tasks: [{
+				id: "02D2DDD3BBF2AE70"
+				item: { count: 1, id: "trailblazer:snapper_jam_appetizer" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5CEFDDA4DB2D9113"
+			tasks: [{
+				id: "2C34F8E374857C88"
+				item: { count: 1, id: "trailblazer:snow_plains_combo_stew" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "433D3AFEA3D34FCB"
+			tasks: [{
+				id: "5EA4B7A52C013930"
+				item: { count: 1, id: "trailblazer:songlotus_cake" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4669E0E264470E04"
+			tasks: [{
+				id: "07C0BC6C384884EE"
+				item: { count: 1, id: "trailblazer:soundless_satisfaction" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35363F0FEDF3B746"
+			tasks: [{
+				id: "58735F2F55C8A870"
+				item: { count: 1, id: "trailblazer:sour_dreams_soft_candy" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4890DF567624448F"
+			tasks: [{
+				id: "24633ED5494CD593"
+				item: { count: 1, id: "trailblazer:sparkles_unlimited_edition_collectible_figure" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40F88E2C63413AF9"
+			tasks: [{
+				id: "5C733D731B74C2C7"
+				item: { count: 1, id: "trailblazer:sparxie_unlimited_edition_collectible_plushie" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 15.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C7F6E65F01452D0"
+			tasks: [{
+				id: "61D9D30093D8C0E1"
+				item: { count: 1, id: "trailblazer:speeding_jet_surfboard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2184719D7DDEF701"
+			tasks: [{
+				id: "557FB93CB28216B3"
+				item: { count: 1, id: "trailblazer:spine_marrow_sparking_blade" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "203078400D06E828"
+			tasks: [{
+				id: "6FE83E5322EAB8F5"
+				item: { count: 1, id: "trailblazer:startaro_bubble" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54CDE853ADD0D347"
+			tasks: [{
+				id: "677A69F82C91902D"
+				item: { count: 1, id: "trailblazer:steamed_puffergoat_milk" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2F81B310C8249335"
+			tasks: [{
+				id: "211ACDEE08DD6364"
+				item: { count: 1, id: "trailblazer:steel_coil" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3C4C1517BC7AD9EB"
+			tasks: [{
+				id: "7F5B3030BE1CFF0E"
+				item: { count: 1, id: "trailblazer:steelclaw_dagger" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07112AC69AC6E9E1"
+			tasks: [{
+				id: "17ADF60A31926F15"
+				item: { count: 1, id: "trailblazer:stone_from_the_everwinter_monument" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2567A8043AB0AC4B"
+			tasks: [{
+				id: "1625D8B06E750A8B"
+				item: { count: 1, id: "trailblazer:stone_grilled_olm" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "586DCB4E7DB6C7BD"
+			tasks: [{
+				id: "14CBA209C04D454D"
+				item: { count: 1, id: "trailblazer:stone_of_the_hunt" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7943D7110D992C45"
+			tasks: [{
+				id: "04AFB1C59CFB5EE4"
+				item: { count: 1, id: "trailblazer:stone_roasted_meat_skewer" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3F104033F2E62C08"
+			tasks: [{
+				id: "7D2F66D64CFB2DBF"
+				item: { count: 1, id: "trailblazer:strange_matter_of_destruction" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5173A20F82B7E280"
+			tasks: [{
+				id: "4DAE2CDC4F63DB63"
+				item: { count: 1, id: "trailblazer:sugarball_fried_viscorpi" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 16.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3D92385F7BBDA5DD"
+			tasks: [{
+				id: "12D88628625FF09E"
+				item: { count: 1, id: "trailblazer:suncake" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "16512889E7D9F0FE"
+			tasks: [{
+				id: "68380740F9818D8A"
+				item: { count: 1, id: "trailblazer:super_livestream_matrix" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1EE39FC478E75B68"
+			tasks: [{
+				id: "3C038C1129636258"
+				item: { count: 1, id: "trailblazer:sweet_dreams_holographic_ticket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55298610918FD16C"
+			tasks: [{
+				id: "05903B916DE99832"
+				item: { count: 1, id: "trailblazer:sweet_dreams_soda" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1EC6CF473B33EA9B"
+			tasks: [{
+				id: "38E272DDCFBB3C1D"
+				item: { count: 1, id: "trailblazer:sword_in_the_stone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "25ADF97B4BCB3FBE"
+			tasks: [{
+				id: "6CF0C0FBD4A07344"
+				item: { count: 1, id: "trailblazer:take_your_life_3000" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1A3727D49407D63F"
+			tasks: [{
+				id: "1965B599681BBF55"
+				item: { count: 1, id: "trailblazer:tasty_field_nutrient_bar" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "712BB1C15560A111"
+			tasks: [{
+				id: "577AF6E649BE7172"
+				item: { count: 1, id: "trailblazer:tatters_of_thought" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1033B18C50F8E087"
+			tasks: [{
+				id: "1873975DE0AC2989"
+				item: { count: 1, id: "trailblazer:tear_crystal_of_glorious_death" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0820C6C511E8507E"
+			tasks: [{
+				id: "77640FAB91DAD968"
+				item: { count: 1, id: "trailblazer:ten_lords_revival_dust" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4321834CAE63B7CF"
+			tasks: [{
+				id: "7D9BF9D25D44618B"
+				item: { count: 1, id: "trailblazer:the_cloud_of_doubt" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A59A329C33A2B08"
+			tasks: [{
+				id: "684E3781574578A6"
+				item: { count: 1, id: "trailblazer:the_fluffy_multi_functional_fan_glowstick" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "685CCE737D25BFF1"
+			tasks: [{
+				id: "45F30825828F1CC1"
+				item: { count: 1, id: "trailblazer:the_moment_before_death" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55C3512BC1839899"
+			tasks: [{
+				id: "7A2D212D14718F5C"
+				item: { count: 1, id: "trailblazer:the_moment_of_betrayal" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1B38ED30455F7F00"
+			tasks: [{
+				id: "7054859C41E9510F"
+				item: { count: 1, id: "trailblazer:the_sound_and_the_fury" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61323DFBF04692D0"
+			tasks: [{
+				id: "42C48AA59F13F4E3"
+				item: { count: 1, id: "trailblazer:the_swimsuit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3B1F2FB1F6F33D63"
+			tasks: [{
+				id: "009F0773FC1F2D8A"
+				item: { count: 1, id: "trailblazer:thermal_gel" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7D9D76134EDE592C"
+			tasks: [{
+				id: "2F0382196F0F81B3"
+				item: { count: 1, id: "trailblazer:thiefs_instinct" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5FBCDA2EC6D5A3C9"
+			tasks: [{
+				id: "3C4C40974229BBA5"
+				item: { count: 1, id: "trailblazer:thundering_appetites" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "34790F45AFB8BEE6"
+			tasks: [{
+				id: "636332F5EC92F561"
+				item: { count: 1, id: "trailblazer:tian_dong" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3041494637E49EE1"
+			tasks: [{
+				id: "0DE78B9E2A616FA5"
+				item: { count: 1, id: "trailblazer:topological_acceleration_band" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F2FC2FFA00B43CA"
+			tasks: [{
+				id: "55DCFF9DFBE290D8"
+				item: { count: 1, id: "trailblazer:tranquil_duster" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "42623B8AEA05730C"
+			tasks: [{
+				id: "688DED8E49EED8A6"
+				item: { count: 1, id: "trailblazer:tranquility" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5BCEE9361F3F1794"
+			tasks: [{
+				id: "7100D5B67DBD1E78"
+				item: { count: 1, id: "trailblazer:trash_sparkling_water" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 18.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2ACC4A5A7166C575"
+			tasks: [{
+				id: "65446A98564C76AD"
+				item: { count: 1, id: "trailblazer:trick_snack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1D28CAB5EC44815F"
+			tasks: [{
+				id: "4543E9B94C0BD247"
+				item: { count: 1, id: "trailblazer:tuskpir_wrap" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58F3A31A7D56D858"
+			tasks: [{
+				id: "05750A4E9712F522"
+				item: { count: 1, id: "trailblazer:unsolvable_cube" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A74ADDE5E273A88"
+			tasks: [{
+				id: "3DA603CA5E6F4EAE"
+				item: { count: 1, id: "trailblazer:veil_bundle" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "16125FA3A04C984C"
+			tasks: [{
+				id: "269484F5DAC04227"
+				item: { count: 1, id: "trailblazer:vibrant_zest_core" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E6139C320E3787D"
+			tasks: [{
+				id: "375E3026F97EEDBC"
+				item: { count: 1, id: "trailblazer:vomit_inducing_agent" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54E32D4E418A02EC"
+			tasks: [{
+				id: "6346F622673EB3D2"
+				item: { count: 1, id: "trailblazer:vortex_of_wind" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "53DFAEDD58BAE205"
+			tasks: [{
+				id: "2C45C4AA24900BA3"
+				item: { count: 1, id: "trailblazer:weary" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6362B37A623EF6E5"
+			tasks: [{
+				id: "5536ECAB4528CD32"
+				item: { count: 1, id: "trailblazer:whimsy_wax" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69AC71EE6F5BE80B"
+			tasks: [{
+				id: "181FEB47828BA03B"
+				item: { count: 1, id: "trailblazer:wild_balaclava" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "115B2203EAF803D4"
+			tasks: [{
+				id: "029A11B0E4EF126B"
+				item: { count: 1, id: "trailblazer:wild_herb_soup" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "127F5B97BB2BB7C1"
+			tasks: [{
+				id: "55B4CE4E2DF5328E"
+				item: { count: 1, id: "trailblazer:wrathful_gauntlets" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C92BA698C0892CD"
+			tasks: [{
+				id: "257025D43790F545"
+				item: { count: 1, id: "trailblazer:wrench_drenched_salad" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3634B0F5D1AC371E"
+			tasks: [{
+				id: "7474CF17B6DE6FA2"
+				item: { count: 1, id: "trailblazer:yucky_fried_rice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7C361D499884E33A"
+			tasks: [{
+				id: "4BF15231033F73FF"
+				item: { count: 1, id: "trailblazer:zagreus_premium_bread_crisps" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "361D928944D2E89E"
+			tasks: [{
+				id: "304F1F1A39284106"
+				item: { count: 1, id: "trailblazer:zagreus_premium_honey_curd" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4F8AE6FE26CFDB89"
+			tasks: [{
+				id: "5B1BEC5E873F6455"
+				item: { count: 1, id: "trailblazer:zagreus_premium_red_beans" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2132E35F8D8DCEC5"
+			tasks: [{
+				id: "7D32E2EA389702F6"
+				item: { count: 1, id: "trailblazer:zagreus_premium_viscorpus" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 20.0d
+		}
+	]
+}

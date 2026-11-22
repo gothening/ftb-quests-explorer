@@ -385,7 +385,7 @@ function renderChapterPanel() {
       <span class="ftbq-group-title"></span>
     `;
     groupButton.querySelector(".ftbq-group-title").innerHTML = group.ungrouped
-      ? "Ungrouped"
+      ? "任务书"
       : renderTextValue(group.title) || group.id;
     el.chapterTree.append(groupButton);
 

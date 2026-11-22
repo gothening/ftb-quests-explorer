@@ -7,7 +7,63 @@
 		id: "mekanism:basic_logistical_transporter"
 	}
 	id: "60DE233B6CFD5604"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font能量"
+			color: 65535
+			height: 0.4583333333333333d
+			id: "3747B010748D45CE"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font物品"
+			color: 65535
+			height: 0.4583333333333333d
+			id: "09BB6A60FB3CB31B"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font流体"
+			color: 65535
+			height: 0.4583333333333333d
+			id: "30C8A7CAF73BA087"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font化学品"
+			color: 65535
+			height: 0.4583333333333333d
+			id: "15AE0329EE0A7C7D"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font无线传输"
+			color: 12582656
+			height: 0.4583333333333333d
+			id: "05618F88BCCE798E"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: 0.5d
+		}
+	]
 	order_index: 4
 	quest_enhance_chapter_quest_prerequisites: [4915186275933243418L]
 	quest_enhance_decorative_lines: [ ]
@@ -195,46 +251,6 @@
 			]
 			x: 0.0d
 			y: -4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "7B354559781A0101"
-			tasks: [{
-				id: "4CAA50207744C087"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: -3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "008CEF65E0896550"
-			tasks: [{
-				id: "467AF8568BC99285"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: -2.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "4E17D11EA6925C30"
-			tasks: [{
-				id: "74BF3625323E4F47"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: -4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "7F8153BDB50DB383"
-			tasks: [{
-				id: "55FDD5A2DA470316"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -431,16 +447,6 @@
 			]
 			x: 1.0d
 			y: -4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "1F642C0D981CF6D0"
-			tasks: [{
-				id: "2351A0E10F6A53BE"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f

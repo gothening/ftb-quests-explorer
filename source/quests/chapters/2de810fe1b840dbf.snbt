@@ -248,26 +248,6 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "421472ADA85B501E"
-			rewards: [{
-				id: "03E00332017EB407"
-				item: {
-					count: 1
-					id: "mekanism:basic_energy_cube"
-				}
-				type: "item"
-			}]
-			size: 2.0d
-			tasks: [{
-				id: "3D2C4DE19B366B5A"
-				item: { count: 1, id: "oritech:basic_generator_block" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: -6.0d
-		}
-		{
-			entity_vis_size: 1.0f
 			id: "6505B2B49E04CB64"
 			size: 2.0d
 			tasks: [{
@@ -322,8 +302,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -3.0d
+			x: 8.0d
+			y: -6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -335,18 +315,6 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: -3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "60198557314C807A"
-			size: 2.0d
-			tasks: [{
-				id: "017D6C25CC4439D1"
-				item: { count: 1, id: "oritech:big_solar_panel_block" }
-				type: "item"
-			}]
-			x: 6.0d
 			y: -3.0d
 		}
 		{
@@ -570,7 +538,7 @@
 				id: "71DBE765FFC8DB06"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -599,7 +567,7 @@
 				id: "67EC1C13ADD1F360"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -628,7 +596,7 @@
 				id: "3064D54B3668EE11"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -658,7 +626,7 @@
 				id: "568C5A410905FA45"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -688,7 +656,7 @@
 				id: "0E3E56B0D9B122A9"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -718,7 +686,7 @@
 				id: "1CDFF7BC6AFCC31B"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -748,7 +716,7 @@
 				id: "3D326249281AC56F"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -779,7 +747,7 @@
 				id: "0A9F8CB662D0F0B6"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -804,14 +772,24 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: false
 			id: "7FA6698FA7E0C59E"
-			rewards: [{
-				id: "218A0D432E8B16B9"
-				item: {
-					count: 1
-					id: "primogemcraft:jijiuchanzhiyuan"
+			rewards: [
+				{
+					id: "2773559DD4AB360F"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_pass"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1AA6A0B58CBFA5A8"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_special_pass"
+					}
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "71365E6897B8B6A5"
@@ -837,7 +815,7 @@
 				id: "64866735FF01CD5E"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -1011,6 +989,18 @@
 			}]
 			x: 6.0d
 			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47C2D8C9DCA64292"
+			size: 2.0d
+			tasks: [{
+				id: "1302D2B9BCE2BA14"
+				item: { count: 1, id: "excessive_utilities:heated_redstone_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
 		}
 	]
 }

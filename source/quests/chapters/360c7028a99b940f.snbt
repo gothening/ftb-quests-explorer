@@ -11,27 +11,12 @@
 	}
 	id: "360C7028A99B940F"
 	images: [ ]
-	order_index: 2
+	order_index: 3
 	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "ad_astra:zip_gun"
-			}
-			id: "0CF233E734392B56"
-			tasks: [{
-				consume_items: false
-				id: "4531248B14E8D982"
-				item: { count: 1, id: "ad_astra:zip_gun" }
-				type: "item"
-			}]
-			x: 27.0d
-			y: 3.0d
-		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
@@ -44,23 +29,8 @@
 				item: { count: 1, id: "ae2:matter_cannon" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 29.0d
 			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "ae2lt:electromagnetic_railgun"
-			}
-			id: "7CD3C8F70D54D7D6"
-			tasks: [{
-				consume_items: false
-				id: "532DC72BE0AABAFB"
-				item: { count: 1, id: "ae2lt:electromagnetic_railgun" }
-				type: "item"
-			}]
-			x: 30.0d
-			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -74,10 +44,11 @@
 				item: { count: 1, id: "allthemodium:allthemodium_axe" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 1.0d
+			x: 11.0d
+			y: 0.0d
 		}
 		{
+			dependencies: ["622DA567CEE9F330"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:allthemodium_mace"
@@ -93,6 +64,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["2DD3490F3B931067"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:allthemodium_sword"
@@ -104,10 +76,11 @@
 				item: { count: 1, id: "allthemodium:allthemodium_sword" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 2.0d
+			x: 16.5d
+			y: 0.0d
 		}
 		{
+			dependencies: ["73E864890A7F491C"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:unobtainium_axe"
@@ -119,10 +92,11 @@
 				item: { count: 1, id: "allthemodium:unobtainium_axe" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 1.0d
+			x: 13.0d
+			y: 0.0d
 		}
 		{
+			dependencies: ["16D55AF64C97546F"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:unobtainium_mace"
@@ -138,6 +112,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["11027C313C6AF5E3"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:unobtainium_sword"
@@ -149,10 +124,11 @@
 				item: { count: 1, id: "allthemodium:unobtainium_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 2.0d
+			x: 18.5d
+			y: 0.0d
 		}
 		{
+			dependencies: ["471C045D71B00290"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:vibranium_axe"
@@ -164,10 +140,11 @@
 				item: { count: 1, id: "allthemodium:vibranium_axe" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 1.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
+			dependencies: ["3217DB92DA9CF4B1"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:vibranium_mace"
@@ -183,6 +160,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["0E3FA93672CCA0F6"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "allthemodium:vibranium_sword"
@@ -194,8 +172,8 @@
 				item: { count: 1, id: "allthemodium:vibranium_sword" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 2.0d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -209,8 +187,8 @@
 				item: { count: 1, id: "avaritia:blaze_axe" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 8.0d
+			x: 11.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -225,7 +203,7 @@
 				type: "item"
 			}]
 			x: 22.0d
-			y: 7.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -240,7 +218,7 @@
 				type: "item"
 			}]
 			x: 14.5d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -254,8 +232,8 @@
 				item: { count: 1, id: "avaritia:crystal_axe" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 8.0d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -270,7 +248,7 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 7.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -285,7 +263,7 @@
 				type: "item"
 			}]
 			x: 15.5d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -299,8 +277,8 @@
 				item: { count: 1, id: "avaritia:infinity_axe" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 8.0d
+			x: 13.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -315,7 +293,7 @@
 				type: "item"
 			}]
 			x: 24.0d
-			y: 7.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -330,7 +308,7 @@
 				type: "item"
 			}]
 			x: 25.0d
-			y: 7.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -360,7 +338,7 @@
 				type: "item"
 			}]
 			x: 16.5d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -389,8 +367,8 @@
 				item: { count: 1, id: "create:cardboard_sword" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 9.0d
+			x: 16.5d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -404,27 +382,23 @@
 				item: { count: 1, id: "create:potato_cannon" }
 				type: "item"
 			}]
-			x: 31.0d
+			x: 30.0d
 			y: 3.0d
 		}
 		{
+			dependencies: ["774045AD3A44C926"]
 			entity_vis_size: 1.0f
 			icon: {
-				id: "draconicevolution:chaotic_axe"
-			}
-			id: "0701CE5D55337677"
-			tasks: [{
-				consume_items: false
-				id: "6F39503DDD5E507B"
-				item: { count: 1, id: "draconicevolution:chaotic_axe" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 7.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						252405201
+						1509902058
+						-1505046944
+						1071605734
+					]
+				}
 				id: "draconicevolution:chaotic_bow"
 			}
 			id: "2292402B50BF2AAD"
@@ -435,7 +409,7 @@
 				type: "item"
 			}]
 			x: 24.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -453,8 +427,19 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["14E87EF7B8117D0C"]
 			entity_vis_size: 1.0f
 			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-1132800265
+						1533955054
+						-2023841750
+						-1396743374
+					]
+				}
 				id: "draconicevolution:chaotic_sword"
 			}
 			id: "209C989660E5713A"
@@ -464,27 +449,23 @@
 				item: { count: 1, id: "draconicevolution:chaotic_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 3.0d
+			x: 17.5d
+			y: -1.0d
 		}
 		{
+			dependencies: ["29AD2E0E6DBD35BF"]
 			entity_vis_size: 1.0f
 			icon: {
-				id: "draconicevolution:draconic_axe"
-			}
-			id: "4BFB63A99F146D08"
-			tasks: [{
-				consume_items: false
-				id: "3FF8700B15CD69F2"
-				item: { count: 1, id: "draconicevolution:draconic_axe" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 7.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-2097904343
+						1074480726
+						-1257068442
+						-2027894242
+					]
+				}
 				id: "draconicevolution:draconic_bow"
 			}
 			id: "774045AD3A44C926"
@@ -495,7 +476,7 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -513,8 +494,19 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["42AD1B71C43A8345"]
 			entity_vis_size: 1.0f
 			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-1198051392
+						1063210198
+						-1473433646
+						727292645
+					]
+				}
 				id: "draconicevolution:draconic_sword"
 			}
 			id: "14E87EF7B8117D0C"
@@ -524,23 +516,8 @@
 				item: { count: 1, id: "draconicevolution:draconic_sword" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "draconicevolution:wyvern_axe"
-			}
-			id: "4E3C40E0DDA77CB4"
-			tasks: [{
-				consume_items: false
-				id: "7D4986CB49B59437"
-				item: { count: 1, id: "draconicevolution:wyvern_axe" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 7.0d
+			x: 16.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -555,11 +532,22 @@
 				type: "item"
 			}]
 			x: 22.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
+			dependencies: ["0988F415B8AF2435"]
 			entity_vis_size: 1.0f
 			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-396071423
+						1074218344
+						-1495402714
+						-313452858
+					]
+				}
 				id: "draconicevolution:wyvern_sword"
 			}
 			id: "42AD1B71C43A8345"
@@ -569,8 +557,8 @@
 				item: { count: 1, id: "draconicevolution:wyvern_sword" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 3.0d
+			x: 15.5d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -585,7 +573,7 @@
 				type: "item"
 			}]
 			x: 19.5d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -614,8 +602,8 @@
 				item: { count: 1, id: "excessive_utilities:compound_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 0.0d
+			x: 23.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -629,8 +617,8 @@
 				item: { count: 1, id: "excessive_utilities:etheric_sword" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 3.0d
+			x: 18.5d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -644,8 +632,8 @@
 				item: { count: 1, id: "excessive_utilities:healing_axe" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 7.0d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -678,21 +666,7 @@
 			y: 1.0d
 		}
 		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "kaleidoscope_nether:primitive_machete"
-			}
-			id: "5904E5427D32C87A"
-			tasks: [{
-				consume_items: false
-				id: "252E7497C0D195DD"
-				item: { count: 1, id: "kaleidoscope_nether:primitive_machete" }
-				type: "item"
-			}]
-			x: 14.5d
-			y: 7.0d
-		}
-		{
+			dependencies: ["6EF3D04FCAC16956"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:eagle_bow"
@@ -705,9 +679,10 @@
 				type: "item"
 			}]
 			x: 24.0d
-			y: 4.0d
+			y: -2.5d
 		}
 		{
+			dependencies: ["4C5ABBAF8CEA6CD9"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:earth_bow"
@@ -720,9 +695,10 @@
 				type: "item"
 			}]
 			x: 25.0d
-			y: 4.0d
+			y: -4.5d
 		}
 		{
+			dependencies: ["50317B5DC43E7BF3"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:ender_aim_bow"
@@ -734,10 +710,11 @@
 				item: { count: 1, id: "l2archery:ender_aim_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 1.0d
+			x: 24.0d
+			y: -1.5d
 		}
 		{
+			dependencies: ["718EEB540E4F41FE"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:explosion_bow"
@@ -749,10 +726,11 @@
 				item: { count: 1, id: "l2archery:explosion_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 1.0d
+			x: 25.0d
+			y: -6.5d
 		}
 		{
+			dependencies: ["5A5CDDBDCFE66507"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:flame_bow"
@@ -764,10 +742,11 @@
 				item: { count: 1, id: "l2archery:flame_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 2.0d
+			x: 24.0d
+			y: -6.5d
 		}
 		{
+			dependencies: ["5A5CDDBDCFE66507"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:froze_bow"
@@ -779,10 +758,11 @@
 				item: { count: 1, id: "l2archery:froze_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 3.0d
+			x: 24.0d
+			y: -7.5d
 		}
 		{
+			dependencies: ["7E3D7C52D795A175"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:gaia_bow"
@@ -794,10 +774,11 @@
 				item: { count: 1, id: "l2archery:gaia_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 4.0d
+			x: 26.0d
+			y: -4.5d
 		}
 		{
+			dependencies: ["4C7D72260C06A513"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:glow_aim_bow"
@@ -810,9 +791,10 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 5.0d
+			y: -1.0d
 		}
 		{
+			dependencies: ["4C7D72260C06A513"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:iron_bow"
@@ -825,9 +807,10 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 6.0d
+			y: -3.0d
 		}
 		{
+			dependencies: ["50317B5DC43E7BF3"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:magnify_bow"
@@ -839,10 +822,11 @@
 				item: { count: 1, id: "l2archery:magnify_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 5.0d
+			x: 24.0d
+			y: -0.5d
 		}
 		{
+			dependencies: ["4C7D72260C06A513"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:master_bow"
@@ -854,10 +838,11 @@
 				item: { count: 1, id: "l2archery:master_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 6.0d
+			x: 23.0d
+			y: -6.0d
 		}
 		{
+			dependencies: ["5A5CDDBDCFE66507"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:slow_bow"
@@ -869,10 +854,11 @@
 				item: { count: 1, id: "l2archery:slow_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 1.0d
+			x: 24.0d
+			y: -4.5d
 		}
 		{
+			dependencies: ["15D872DA563F4705"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:starter_bow"
@@ -885,9 +871,10 @@
 				type: "item"
 			}]
 			x: 22.0d
-			y: 2.0d
+			y: -3.0d
 		}
 		{
+			dependencies: ["5A5CDDBDCFE66507"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:storm_bow"
@@ -899,10 +886,11 @@
 				item: { count: 1, id: "l2archery:storm_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 3.0d
+			x: 24.0d
+			y: -5.5d
 		}
 		{
+			dependencies: ["6EF3D04FCAC16956"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:turtle_bow"
@@ -914,25 +902,11 @@
 				item: { count: 1, id: "l2archery:turtle_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 5.0d
+			x: 24.0d
+			y: -3.5d
 		}
 		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "l2archery:void_bow"
-			}
-			id: "748CB3D33349B440"
-			tasks: [{
-				consume_items: false
-				id: "7C0AEEEFF6D727A6"
-				item: { count: 1, id: "l2archery:void_bow" }
-				type: "item"
-			}]
-			x: 22.0d
-			y: 6.0d
-		}
-		{
+			dependencies: ["24262FD6A2212FD6"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:wind_bow"
@@ -945,9 +919,10 @@
 				type: "item"
 			}]
 			x: 25.0d
-			y: 6.0d
+			y: -5.5d
 		}
 		{
+			dependencies: ["5C88B77E782CB27E"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:winter_bow"
@@ -959,38 +934,8 @@
 				item: { count: 1, id: "l2archery:winter_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "l2complements:diffusion_wand"
-			}
-			id: "1DA4DB5D281A3582"
-			tasks: [{
-				consume_items: false
-				id: "426ED8B5403C07CC"
-				item: { count: 1, id: "l2complements:diffusion_wand" }
-				type: "item"
-			}]
-			x: 31.0d
-			y: 2.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "l2complements:eternium_axe"
-			}
-			id: "4451946489E48E26"
-			tasks: [{
-				consume_items: false
-				id: "03373A4582DF18EF"
-				item: { count: 1, id: "l2complements:eternium_axe" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 2.0d
+			x: 25.0d
+			y: -7.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1004,8 +949,8 @@
 				item: { count: 1, id: "l2complements:eternium_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 5.0d
+			x: 15.5d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1025,21 +970,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "l2complements:poseidite_axe"
-			}
-			id: "4BCE4623A86EFE33"
-			tasks: [{
-				consume_items: false
-				id: "5BDA42AAE79E9A69"
-				item: { count: 1, id: "l2complements:poseidite_axe" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 2.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "l2complements:poseidite_sword"
 			}
 			id: "03810EB637E6019E"
@@ -1049,8 +979,8 @@
 				item: { count: 1, id: "l2complements:poseidite_sword" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 5.0d
+			x: 16.5d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1085,21 +1015,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "l2complements:sculkium_axe"
-			}
-			id: "4571F96A9A819F7C"
-			tasks: [{
-				consume_items: false
-				id: "7BF9417288AA7195"
-				item: { count: 1, id: "l2complements:sculkium_axe" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 2.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "l2complements:sculkium_sword"
 			}
 			id: "47E5DE8D5FCEB414"
@@ -1109,23 +1024,8 @@
 				item: { count: 1, id: "l2complements:sculkium_sword" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "l2complements:shulkerate_axe"
-			}
-			id: "67CFFBAC81F1A506"
-			tasks: [{
-				consume_items: false
-				id: "7AA52D5DCEF3C529"
-				item: { count: 1, id: "l2complements:shulkerate_axe" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 2.0d
+			x: 14.5d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1139,8 +1039,8 @@
 				item: { count: 1, id: "l2complements:shulkerate_sword" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 4.0d
+			x: 19.5d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1154,22 +1054,7 @@
 				item: { count: 1, id: "l2complements:sonic_shooter" }
 				type: "item"
 			}]
-			x: 28.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "l2complements:totemic_gold_axe"
-			}
-			id: "619831003D68AA9D"
-			tasks: [{
-				consume_items: false
-				id: "137EDBE668A0F589"
-				item: { count: 1, id: "l2complements:totemic_gold_axe" }
-				type: "item"
-			}]
-			x: 9.0d
+			x: 27.0d
 			y: 3.0d
 		}
 		{
@@ -1185,7 +1070,7 @@
 				type: "item"
 			}]
 			x: 19.5d
-			y: 4.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1215,7 +1100,7 @@
 				type: "item"
 			}]
 			x: 25.0d
-			y: 3.0d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1229,7 +1114,7 @@
 				item: { count: 1, id: "mekanism:flamethrower" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 28.0d
 			y: 3.0d
 		}
 		{
@@ -1244,8 +1129,8 @@
 				item: { count: 1, id: "minecraft:bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 0.0d
+			x: 21.0d
+			y: -3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1259,8 +1144,8 @@
 				item: { count: 1, id: "minecraft:crossbow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 0.0d
+			x: 22.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1274,7 +1159,7 @@
 				item: { count: 1, id: "minecraft:diamond_axe" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 9.0d
 			y: 0.0d
 		}
 		{
@@ -1289,53 +1174,8 @@
 				item: { count: 1, id: "minecraft:diamond_sword" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:golden_axe"
-			}
-			id: "0E42636E94C9D1B5"
-			tasks: [{
-				consume_items: false
-				id: "46EC801FBB0910D6"
-				item: { count: 1, id: "minecraft:golden_axe" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:golden_sword"
-			}
-			id: "64845A0B92200EBB"
-			tasks: [{
-				consume_items: false
-				id: "0BACBABAF4FE337C"
-				item: { count: 1, id: "minecraft:golden_sword" }
-				type: "item"
-			}]
-			x: 17.5d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:iron_sword"
-			}
-			id: "548A9B9D3398FF2E"
-			tasks: [{
-				consume_items: false
-				id: "0C6EBEBDE1A98C16"
-				item: { count: 1, id: "minecraft:iron_sword" }
-				type: "item"
-			}]
-			x: 16.5d
-			y: 0.0d
+			x: 14.5d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1353,6 +1193,10 @@
 			y: 0.0d
 		}
 		{
+			dependencies: [
+				"471C045D71B00290"
+				"7C24DAFDD7EB5E5C"
+			]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:netherite_axe"
@@ -1364,10 +1208,11 @@
 				item: { count: 1, id: "minecraft:netherite_axe" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
+			dependencies: ["0988F415B8AF2435"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:netherite_sword"
@@ -1377,21 +1222,6 @@
 				consume_items: false
 				id: "1DDA84D87CBBA787"
 				item: { count: 1, id: "minecraft:netherite_sword" }
-				type: "item"
-			}]
-			x: 19.5d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:stone_sword"
-			}
-			id: "44502C70208A1284"
-			tasks: [{
-				consume_items: false
-				id: "2986E82A5568B838"
-				item: { count: 1, id: "minecraft:stone_sword" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -1415,36 +1245,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "minecraft:wooden_sword"
-			}
-			id: "5EFA7119E9759885"
-			tasks: [{
-				consume_items: false
-				id: "28B46AF85E49820F"
-				item: { count: 1, id: "minecraft:wooden_sword" }
-				type: "item"
-			}]
-			x: 14.5d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "oneiricconcept:adeptus_gun"
-			}
-			id: "1EB2E1CA6682A6B5"
-			tasks: [{
-				consume_items: false
-				id: "3D268C90B099A4EB"
-				item: { count: 1, id: "oneiricconcept:adeptus_gun" }
-				type: "item"
-			}]
-			x: 27.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "oneiricconcept:aureliae_axe"
 			}
 			id: "0A8AE06B3A12EB04"
@@ -1454,8 +1254,8 @@
 				item: { count: 1, id: "oneiricconcept:aureliae_axe" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 10.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1469,8 +1269,8 @@
 				item: { count: 1, id: "oneiricconcept:aureliae_sword" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 6.0d
+			x: 17.5d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1484,7 +1284,7 @@
 				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 27.0d
 			y: 4.0d
 		}
 		{
@@ -1499,10 +1299,11 @@
 				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun_plus" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 28.0d
 			y: 4.0d
 		}
 		{
+			dependencies: ["0BB9FB50581F61CD"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "oneiricconcept:d_xuanyuan"
@@ -1514,7 +1315,7 @@
 				item: { count: 1, id: "oneiricconcept:d_xuanyuan" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.5d
 			y: 7.0d
 		}
 		{
@@ -1530,7 +1331,7 @@
 				type: "item"
 			}]
 			x: 25.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1544,10 +1345,11 @@
 				item: { count: 1, id: "oneiricconcept:spirtbranchof_ture_law" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 7.0d
+			x: 17.5d
+			y: 6.0d
 		}
 		{
+			dependencies: ["62885B320C81A110"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "oneiricconcept:sword_of_brilliant_valor"
@@ -1559,10 +1361,11 @@
 				item: { count: 1, id: "oneiricconcept:sword_of_brilliant_valor" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 18.5d
 			y: 6.0d
 		}
 		{
+			dependencies: ["62885B320C81A110"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "oneiricconcept:xuanyuan_sword"
@@ -1574,7 +1377,7 @@
 				item: { count: 1, id: "oneiricconcept:xuanyuan_sword" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 18.5d
 			y: 7.0d
 		}
 		{
@@ -1619,7 +1422,7 @@
 				item: { count: 1, id: "oritech:portable_laser" }
 				type: "item"
 			}]
-			x: 31.0d
+			x: 29.0d
 			y: 4.0d
 		}
 		{
@@ -1634,8 +1437,8 @@
 				item: { count: 1, id: "oritech:promethium_axe" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 6.0d
+			x: 13.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1649,7 +1452,7 @@
 				item: { count: 1, id: "prefab:item_swift_blade_diamond" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 16.5d
 			y: 1.0d
 		}
 		{
@@ -1664,7 +1467,7 @@
 				item: { count: 1, id: "prefab:item_swift_blade_gold" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 15.5d
 			y: 1.0d
 		}
 		{
@@ -1679,7 +1482,7 @@
 				item: { count: 1, id: "prefab:item_swift_blade_netherite" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 17.5d
 			y: 1.0d
 		}
 		{
@@ -1702,139 +1505,109 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_stone"
-			}
-			id: "58961FA1B0F8B07E"
-			tasks: [{
-				consume_items: false
-				id: "2730B7747A3FD253"
-				item: { count: 1, id: "prefab:item_swift_blade_stone" }
-				type: "item"
-			}]
-			x: 15.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_wood"
-			}
-			id: "7D609BCF27C7965D"
-			tasks: [{
-				consume_items: false
-				id: "5F6C9E678AF1C066"
-				item: { count: 1, id: "prefab:item_swift_blade_wood" }
-				type: "item"
-			}]
 			x: 14.5d
 			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:axf"
+				id: "primogemcraft:shivada_jade_axe"
 			}
 			id: "7E8EF0B6374C630D"
 			tasks: [{
 				consume_items: false
 				id: "6300A03F9D1A0109"
-				item: { count: 1, id: "primogemcraft:axf" }
+				item: { count: 1, id: "primogemcraft:shivada_jade_axe" }
 				type: "item"
 			}]
 			x: 10.0d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:dijian"
+				id: "primogemcraft:the_flute"
 			}
 			id: "0B60B735D7A3BBBE"
 			tasks: [{
 				consume_items: false
 				id: "4C991C264CB8B652"
-				item: { count: 1, id: "primogemcraft:dijian" }
+				item: { count: 1, id: "primogemcraft:the_flute" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 6.0d
+			x: 14.5d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:djf"
+				id: "primogemcraft:varunada_lazurite_axe"
 			}
 			id: "0F7A2990380E2669"
 			tasks: [{
 				consume_items: false
 				id: "14981B53C1BFF40E"
-				item: { count: 1, id: "primogemcraft:djf" }
+				item: { count: 1, id: "primogemcraft:varunada_lazurite_axe" }
 				type: "item"
 			}]
 			x: 9.0d
-			y: 4.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:ffanrongdezhexue"
+				id: "primogemcraft:philosophies_of_prosperity"
 			}
 			id: "4D13A8868BD0FD23"
 			tasks: [{
 				consume_items: false
 				id: "6F4E3FBDA99BF5C2"
-				item: { count: 1, id: "primogemcraft:ffanrongdezhexue" }
+				item: { count: 1, id: "primogemcraft:philosophies_of_prosperity" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 6.0d
+			x: 18.5d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:ftyj"
+				id: "primogemcraft:skyrider_sword"
 			}
 			id: "24BB6EF36168E4D9"
 			tasks: [{
 				consume_items: false
 				id: "55B4EB4F46B3E624"
-				item: { count: 1, id: "primogemcraft:ftyj" }
+				item: { count: 1, id: "primogemcraft:skyrider_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 6.0d
+			x: 15.5d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:heijian"
+				id: "primogemcraft:the_black_sword"
 			}
 			id: "61C52A30BBF2728D"
 			tasks: [{
 				consume_items: false
 				id: "5AFAD676AE110EA2"
-				item: { count: 1, id: "primogemcraft:heijian" }
+				item: { count: 1, id: "primogemcraft:the_black_sword" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 6.0d
+			x: 16.5d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:heiyinq"
+				id: "primogemcraft:black_tassel"
 			}
 			id: "5268F603A3495336"
 			tasks: [{
 				consume_items: false
 				id: "41DEE8C386708F77"
-				item: { count: 1, id: "primogemcraft:heiyinq" }
+				item: { count: 1, id: "primogemcraft:black_tassel" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1843,13 +1616,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hmzz"
+				id: "primogemcraft:staff_of_homa"
 			}
 			id: "30BD64AA6497D41C"
 			tasks: [{
 				consume_items: false
 				id: "122682DB855436A6"
-				item: { count: 1, id: "primogemcraft:hmzz" }
+				item: { count: 1, id: "primogemcraft:staff_of_homa" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1858,13 +1631,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hpy"
+				id: "primogemcraft:primordial_jade_winged_spear"
 			}
 			id: "5D07ADAD03340063"
 			tasks: [{
 				consume_items: false
 				id: "7DA8C8CA7C5E759D"
-				item: { count: 1, id: "primogemcraft:hpy" }
+				item: { count: 1, id: "primogemcraft:primordial_jade_winged_spear" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1873,13 +1646,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jdzq"
+				id: "primogemcraft:deathmatch"
 			}
 			id: "32AA7C8F33660231"
 			tasks: [{
 				consume_items: false
 				id: "66492B78C184E2E6"
-				item: { count: 1, id: "primogemcraft:jdzq" }
+				item: { count: 1, id: "primogemcraft:deathmatch" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1888,163 +1661,88 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jlf"
-			}
-			id: "2E0E98F71DF7B160"
-			tasks: [{
-				consume_items: false
-				id: "6F4FFCCE0077C208"
-				item: { count: 1, id: "primogemcraft:jlf" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:lmsj"
+				id: "primogemcraft:harbinger_of_dawn"
 			}
 			id: "2B4AB2E4421E4BDD"
 			tasks: [{
 				consume_items: false
 				id: "59B25BE91D1714F9"
-				item: { count: 1, id: "primogemcraft:lmsj" }
+				item: { count: 1, id: "primogemcraft:harbinger_of_dawn" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 5.0d
+			x: 16.5d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:mmolafu"
-			}
-			id: "4586772DE1AE0136"
-			tasks: [{
-				consume_items: false
-				id: "69EED8EF4504F71C"
-				item: { count: 1, id: "primogemcraft:mmolafu" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:mmolajian"
+				id: "primogemcraft:mora_sword"
 			}
 			id: "6F17D459F206B1EE"
 			tasks: [{
 				consume_items: false
 				id: "694B856937DD3CB3"
-				item: { count: 1, id: "primogemcraft:mmolajian" }
+				item: { count: 1, id: "primogemcraft:mora_sword" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 7.0d
+			x: 18.5d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qgdysj"
+				id: "primogemcraft:strange_primogem_sword"
 			}
 			id: "4CFCB86A3DD6413D"
 			tasks: [{
 				consume_items: false
 				id: "2623B3D426CF10A0"
-				item: { count: 1, id: "primogemcraft:qgdysj" }
+				item: { count: 1, id: "primogemcraft:strange_primogem_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 7.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:ryf"
-			}
-			id: "5FFB01155030F049"
-			tasks: [{
-				consume_items: false
-				id: "6AFB7E1C0CA31979"
-				item: { count: 1, id: "primogemcraft:ryf" }
-				type: "item"
-			}]
-			x: 11.0d
+			x: 19.5d
 			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:szf"
-			}
-			id: "30CDC4241E594795"
-			tasks: [{
-				consume_items: false
-				id: "54694065E91E8417"
-				item: { count: 1, id: "primogemcraft:szf" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:tiaoguozhang"
-			}
-			id: "6ACE579A8FAE8210"
-			tasks: [{
-				consume_items: false
-				id: "7CD4A0E3B8EA294D"
-				item: { count: 1, id: "primogemcraft:tiaoguozhang" }
-				type: "item"
-			}]
-			x: 28.0d
-			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:tkzr"
+				id: "primogemcraft:skyward_blade"
 			}
 			id: "4398E5EA3D49BB57"
 			tasks: [{
 				consume_items: false
 				id: "5BE6A03C179C34F5"
-				item: { count: 1, id: "primogemcraft:tkzr" }
+				item: { count: 1, id: "primogemcraft:skyward_blade" }
 				type: "item"
 			}]
 			x: 15.5d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:wufengjian"
+				id: "primogemcraft:dull_blade"
 			}
 			id: "62885B320C81A110"
 			tasks: [{
 				consume_items: false
 				id: "76385B5B790ADD9B"
-				item: { count: 1, id: "primogemcraft:wufengjian" }
+				item: { count: 1, id: "primogemcraft:dull_blade" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 5.0d
+			x: 17.5d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xfcq"
+				id: "primogemcraft:favonius_lance"
 			}
 			id: "080ED9771E79B815"
 			tasks: [{
 				consume_items: false
 				id: "69B0DED2214076C0"
-				item: { count: 1, id: "primogemcraft:xfcq" }
+				item: { count: 1, id: "primogemcraft:favonius_lance" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -2053,13 +1751,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xinshoucq"
+				id: "primogemcraft:beginners_protector"
 			}
 			id: "2FD7ED506ACDC409"
 			tasks: [{
 				consume_items: false
 				id: "4A2CB4D37A8B6E90"
-				item: { count: 1, id: "primogemcraft:xinshoucq" }
+				item: { count: 1, id: "primogemcraft:beginners_protector" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -2068,92 +1766,63 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xldj"
+				id: "primogemcraft:waster_greatsword"
 			}
 			id: "5C88A6CEA7361785"
 			tasks: [{
 				consume_items: false
 				id: "196FCF5973E9E232"
-				item: { count: 1, id: "primogemcraft:xldj" }
+				item: { count: 1, id: "primogemcraft:waster_greatsword" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 5.0d
+			x: 17.5d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:yuanshifu"
-			}
-			id: "5B6A71F61DF8CDAD"
-			tasks: [{
-				consume_items: false
-				id: "2F527DA34C4141BB"
-				item: { count: 1, id: "primogemcraft:yuanshifu" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:yuanshijian"
+				id: "primogemcraft:primogem_sword"
 			}
 			id: "4ECB1E5EBAF7B566"
 			tasks: [{
 				consume_items: false
 				id: "568219523B9CE61A"
-				item: { count: 1, id: "primogemcraft:yuanshijian" }
+				item: { count: 1, id: "primogemcraft:primogem_sword" }
 				type: "item"
 			}]
 			x: 14.5d
-			y: 8.0d
+			y: 9.0d
 		}
 		{
+			dependencies: ["4ECB1E5EBAF7B566"]
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:zfzr"
+				id: "primogemcraft:hewn_edge_blade"
 			}
 			id: "187BBEE45D8BC236"
 			tasks: [{
 				consume_items: false
 				id: "0109914EF6B93166"
-				item: { count: 1, id: "primogemcraft:zfzr" }
+				item: { count: 1, id: "primogemcraft:hewn_edge_blade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 8.0d
+			x: 15.5d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:zizaifu"
-			}
-			id: "26B840C604125293"
-			tasks: [{
-				consume_items: false
-				id: "46D120702BC4BF7E"
-				item: { count: 1, id: "primogemcraft:zizaifu" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:zsf"
+				id: "primogemcraft:vajrada_amethyst_axe"
 			}
 			id: "4FE75A5063072828"
 			tasks: [{
 				consume_items: false
 				id: "3F2B78DB75BAD369"
-				item: { count: 1, id: "primogemcraft:zsf" }
+				item: { count: 1, id: "primogemcraft:vajrada_amethyst_axe" }
 				type: "item"
 			}]
 			x: 11.0d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2167,10 +1836,11 @@
 				item: { count: 1, id: "projecte:dm_sword" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 8.0d
+			x: 18.5d
+			y: 5.0d
 		}
 		{
+			dependencies: ["7157458C6B423674"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "projecte:rm_katar"
@@ -2182,8 +1852,8 @@
 				item: { count: 1, id: "projecte:rm_katar" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 8.0d
+			x: 19.5d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2243,7 +1913,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2272,8 +1942,8 @@
 				item: { count: 1, id: "twilightforest:fiery_sword" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 4.0d
+			x: 18.5d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2302,8 +1972,8 @@
 				item: { count: 1, id: "twilightforest:giant_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 4.0d
+			x: 17.5d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2318,7 +1988,7 @@
 				type: "item"
 			}]
 			x: 17.5d
-			y: 3.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2333,7 +2003,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2347,8 +2017,8 @@
 				item: { count: 1, id: "twilightforest:ice_bomb" }
 				type: "item"
 			}]
-			x: 31.0d
-			y: 1.0d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2362,8 +2032,8 @@
 				item: { count: 1, id: "twilightforest:ice_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 3.0d
+			x: 22.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2377,23 +2047,8 @@
 				item: { count: 1, id: "twilightforest:ice_sword" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 14.5d
 			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "twilightforest:ironwood_axe"
-			}
-			id: "1B395CE0AB614A17"
-			tasks: [{
-				consume_items: false
-				id: "71A824BEC5AE113C"
-				item: { count: 1, id: "twilightforest:ironwood_axe" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2408,7 +2063,7 @@
 				type: "item"
 			}]
 			x: 14.5d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2423,7 +2078,7 @@
 				type: "item"
 			}]
 			x: 12.0d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2438,7 +2093,7 @@
 				type: "item"
 			}]
 			x: 15.5d
-			y: 4.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2473,21 +2128,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "twilightforest:steeleaf_axe"
-			}
-			id: "71B8B3CE011E7B6E"
-			tasks: [{
-				consume_items: false
-				id: "6A390B5D0EF01825"
-				item: { count: 1, id: "twilightforest:steeleaf_axe" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "twilightforest:steeleaf_sword"
 			}
 			id: "49CA69DC239C9535"
@@ -2497,7 +2137,7 @@
 				item: { count: 1, id: "twilightforest:steeleaf_sword" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 15.5d
 			y: 2.0d
 		}
 		{
@@ -2548,21 +2188,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "ultramarine:blue_and_white_porcelain_axe"
-			}
-			id: "2917FCBB6630F3CD"
-			tasks: [{
-				consume_items: false
-				id: "5C08D55DBD5F19AA"
-				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_axe" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "ultramarine:blue_and_white_porcelain_sword"
 			}
 			id: "555061B5B55B6B0B"
@@ -2572,10 +2197,11 @@
 				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_sword" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 16.5d
 			y: 2.0d
 		}
 		{
+			dependencies: ["574095E8A33B6B57"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "l2archery:sun_bow"
@@ -2587,8 +2213,8 @@
 				item: { count: 1, id: "l2archery:sun_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 4.0d
+			x: 26.0d
+			y: -6.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2598,8 +2224,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:cowpea" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 9.0d
+			x: 14.5d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2609,8 +2235,56 @@
 				item: { count: 1, id: "twilightforest:stale_bread" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 14.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "2BB0793374576AA2"
+			tasks: [{
+				id: "69C24348A7722EAA"
+				item: { count: 1, id: "primogemcraft:primordial_jade_cutter" }
+				type: "item"
+			}]
+			x: 15.5d
 			y: 8.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "3FEA1FEC39895B76"
+			tasks: [{
+				id: "3C09E4F24533041D"
+				item: { count: 1, id: "primogemcraft:mistsplitter_reforged" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "7A619D47C968FFA5"
+			tasks: [{
+				id: "4A415BAE5989094E"
+				item: { count: 1, id: "primogemcraft:splendor_of_tranquil_waters" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["038987890D6880E2"]
+			entity_vis_size: 1.0f
+			id: "42D11F1610D1285E"
+			tasks: [{
+				id: "6E429D05DBD3A8C5"
+				item: { count: 1, id: "settlements:ballista" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 1.0d
 		}
 	]
 }

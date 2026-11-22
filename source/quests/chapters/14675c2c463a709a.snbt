@@ -4,14 +4,11 @@
 	filename: "14675c2c463a709a"
 	group: "7E18D2B281281CE2"
 	icon: {
-		components: {
-			"ftbquests:icon": "primogemcraft:textures/011.png"
-		}
-		id: "ftbquests:custom_icon"
+		id: "primogemcraft:shining_trapezohedron_die"
 	}
 	id: "14675C2C463A709A"
 	images: [ ]
-	order_index: 4
+	order_index: 5
 	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -80,13 +77,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:cebuzhunxia"
+				id: "primogemcraft:casket_of_inaccuracy"
 			}
 			id: "1A0DE94BEC8ED7AB"
 			tasks: [{
 				consume_items: false
 				id: "725ED4E05CE48A24"
-				item: { count: 1, id: "primogemcraft:cebuzhunxia" }
+				item: { count: 1, id: "primogemcraft:casket_of_inaccuracy" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -95,13 +92,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:chunmeizhipao"
+				id: "primogemcraft:robe_of_the_beauty"
 			}
 			id: "5D62421588915586"
 			tasks: [{
 				consume_items: false
 				id: "5ACB307970501562"
-				item: { count: 1, id: "primogemcraft:chunmeizhipao" }
+				item: { count: 1, id: "primogemcraft:robe_of_the_beauty" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -110,13 +107,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:diamondlottery"
+				id: "primogemcraft:diamond_lottery"
 			}
 			id: "617DE01F5E9753EE"
 			tasks: [{
 				consume_items: false
 				id: "7B6AED0C21081851"
-				item: { count: 1, id: "primogemcraft:diamondlottery" }
+				item: { count: 1, id: "primogemcraft:diamond_lottery" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -125,13 +122,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:fenliejinbi"
+				id: "primogemcraft:gold_coin_of_discord"
 			}
 			id: "0C9E12B2CD6C4963"
 			tasks: [{
 				consume_items: false
 				id: "4796FEEA66E1220D"
-				item: { count: 1, id: "primogemcraft:fenliejinbi" }
+				item: { count: 1, id: "primogemcraft:gold_coin_of_discord" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -140,13 +137,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:fulinjiao"
+				id: "primogemcraft:fortune_glue"
 			}
 			id: "2F394B75A5EF9AB9"
 			tasks: [{
 				consume_items: false
 				id: "6537004649CC9365"
-				item: { count: 1, id: "primogemcraft:fulinjiao" }
+				item: { count: 1, id: "primogemcraft:fortune_glue" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -155,13 +152,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:gongsideguguzhong"
+				id: "primogemcraft:corporate_cuckoo_clock"
 			}
 			id: "1CFB17491EE1779B"
 			tasks: [{
 				consume_items: false
 				id: "294F724DE80B023D"
-				item: { count: 1, id: "primogemcraft:gongsideguguzhong" }
+				item: { count: 1, id: "primogemcraft:corporate_cuckoo_clock" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -170,13 +167,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqbing"
+				id: "primogemcraft:compassion_wax_seal"
 			}
 			id: "7C9AD57D895AE5E3"
 			tasks: [{
 				consume_items: false
 				id: "42D1CDF03E07D403"
-				item: { count: 1, id: "primogemcraft:hqbing" }
+				item: { count: 1, id: "primogemcraft:compassion_wax_seal" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -185,13 +182,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqcao"
+				id: "primogemcraft:wisdom_wax_seal"
 			}
 			id: "65E8C8C983A58C93"
 			tasks: [{
 				consume_items: false
 				id: "51DB0F2D2867A7FE"
-				item: { count: 1, id: "primogemcraft:hqcao" }
+				item: { count: 1, id: "primogemcraft:wisdom_wax_seal" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -200,13 +197,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqfeng"
+				id: "primogemcraft:freedom_wax_seal"
 			}
 			id: "7C2C7E4114DC3A09"
 			tasks: [{
 				consume_items: false
 				id: "4526335D17F0FADF"
-				item: { count: 1, id: "primogemcraft:hqfeng" }
+				item: { count: 1, id: "primogemcraft:freedom_wax_seal" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -215,13 +212,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqhuo"
+				id: "primogemcraft:war_wax_seal"
 			}
 			id: "199A7FC2766C65FB"
 			tasks: [{
 				consume_items: false
 				id: "7BF25E4BE2E75BA7"
-				item: { count: 1, id: "primogemcraft:hqhuo" }
+				item: { count: 1, id: "primogemcraft:war_wax_seal" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -230,13 +227,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqlei"
+				id: "primogemcraft:eternal_wax_seal"
 			}
 			id: "15C07B1C22A3445F"
 			tasks: [{
 				consume_items: false
 				id: "032BCEBA37E39D5D"
-				item: { count: 1, id: "primogemcraft:hqlei" }
+				item: { count: 1, id: "primogemcraft:eternal_wax_seal" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -245,13 +242,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqshui"
+				id: "primogemcraft:justice_wax_seal"
 			}
 			id: "51258436F7A3D195"
 			tasks: [{
 				consume_items: false
 				id: "0B39D70B0E284C62"
-				item: { count: 1, id: "primogemcraft:hqshui" }
+				item: { count: 1, id: "primogemcraft:justice_wax_seal" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -260,13 +257,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:hqyan"
+				id: "primogemcraft:contract_wax_seal"
 			}
 			id: "2959D89BD6507C1C"
 			tasks: [{
 				consume_items: false
 				id: "791B496186239CB6"
-				item: { count: 1, id: "primogemcraft:hqyan" }
+				item: { count: 1, id: "primogemcraft:contract_wax_seal" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -275,13 +272,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jdsbcf_0"
+				id: "primogemcraft:absolute_failure_prescription_zero"
 			}
 			id: "40D444537AC32E40"
 			tasks: [{
 				consume_items: false
 				id: "62CC84E1ED2454F4"
-				item: { count: 1, id: "primogemcraft:jdsbcf_0" }
+				item: { count: 1, id: "primogemcraft:absolute_failure_prescription_zero" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -290,13 +287,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jdsbcf_1"
+				id: "primogemcraft:absolute_failure_prescription_one"
 			}
 			id: "1279A2D7AD4D62D1"
 			tasks: [{
 				consume_items: false
 				id: "3ACE675D8A66637C"
-				item: { count: 1, id: "primogemcraft:jdsbcf_1" }
+				item: { count: 1, id: "primogemcraft:absolute_failure_prescription_one" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -305,13 +302,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jdsbcf_2"
+				id: "primogemcraft:absolute_failure_prescription_two"
 			}
 			id: "36C5AED7F592EDE0"
 			tasks: [{
 				consume_items: false
 				id: "72D0A309816D9523"
-				item: { count: 1, id: "primogemcraft:jdsbcf_2" }
+				item: { count: 1, id: "primogemcraft:absolute_failure_prescription_two" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -320,13 +317,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jingqueyouyadaima"
+				id: "primogemcraft:precise_elegant_code"
 			}
 			id: "7C5D68357DEC631C"
 			tasks: [{
 				consume_items: false
 				id: "27F877720481EA7E"
-				item: { count: 1, id: "primogemcraft:jingqueyouyadaima" }
+				item: { count: 1, id: "primogemcraft:precise_elegant_code" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -335,13 +332,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:jlbj"
+				id: "primogemcraft:society_ticket"
 			}
 			id: "6F1D52F5B8414D81"
 			tasks: [{
 				consume_items: false
 				id: "779E42CCB3DAC991"
-				item: { count: 1, id: "primogemcraft:jlbj" }
+				item: { count: 1, id: "primogemcraft:society_ticket" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -350,13 +347,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:luanqibazaodedaima"
+				id: "primogemcraft:messy_code"
 			}
 			id: "67E538E2AA040BEE"
 			tasks: [{
 				consume_items: false
 				id: "62164330AA1D0105"
-				item: { count: 1, id: "primogemcraft:luanqibazaodedaima" }
+				item: { count: 1, id: "primogemcraft:messy_code" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -365,13 +362,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:meiyouzhushidaima"
+				id: "primogemcraft:uncommented_code"
 			}
 			id: "6C91779164882751"
 			tasks: [{
 				consume_items: false
 				id: "087DFBA051D0E34B"
-				item: { count: 1, id: "primogemcraft:meiyouzhushidaima" }
+				item: { count: 1, id: "primogemcraft:uncommented_code" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -380,13 +377,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:mysterylottery"
+				id: "primogemcraft:mystery_lottery"
 			}
 			id: "4853BDDCCD8F31ED"
 			tasks: [{
 				consume_items: false
 				id: "1386244D4BC25558"
-				item: { count: 1, id: "primogemcraft:mysterylottery" }
+				item: { count: 1, id: "primogemcraft:mystery_lottery" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -395,13 +392,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:pengkeluodejingshen"
+				id: "primogemcraft:punklorde_mentality"
 			}
 			id: "1235B5219A85CFC5"
 			tasks: [{
 				consume_items: false
 				id: "4D964C9CA760B03D"
-				item: { count: 1, id: "primogemcraft:pengkeluodejingshen" }
+				item: { count: 1, id: "primogemcraft:punklorde_mentality" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -410,13 +407,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qiwuchongwang"
+				id: "primogemcraft:bug_net"
 			}
 			id: "4FDF097CC1C02FE2"
 			tasks: [{
 				consume_items: false
 				id: "7FC4DA2751D42BBA"
-				item: { count: 1, id: "primogemcraft:qiwuchongwang" }
+				item: { count: 1, id: "primogemcraft:bug_net" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -425,13 +422,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qiwuheisenlinggz"
+				id: "primogemcraft:black_forest_cuckoo_clock"
 			}
 			id: "2CD33841A99252A9"
 			tasks: [{
 				consume_items: false
 				id: "34FF26AD76165338"
-				item: { count: 1, id: "primogemcraft:qiwuheisenlinggz" }
+				item: { count: 1, id: "primogemcraft:black_forest_cuckoo_clock" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -440,13 +437,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:quxgjibing"
+				id: "primogemcraft:fictional_mech"
 			}
 			id: "57218760570479D7"
 			tasks: [{
 				consume_items: false
 				id: "244B1148E8847F1D"
-				item: { count: 1, id: "primogemcraft:quxgjibing" }
+				item: { count: 1, id: "primogemcraft:fictional_mech" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -455,13 +452,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwcbzg"
+				id: "primogemcraft:fruit_of_inaccuracy"
 			}
 			id: "5AA24FD9AC477BE2"
 			tasks: [{
 				consume_items: false
 				id: "5082024122922146"
-				item: { count: 1, id: "primogemcraft:qwcbzg" }
+				item: { count: 1, id: "primogemcraft:fruit_of_inaccuracy" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -470,13 +467,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwclgs"
+				id: "primogemcraft:magnetic_fruit"
 			}
 			id: "273F88559BEF2541"
 			tasks: [{
 				consume_items: false
 				id: "31BE1A6316BB7AE5"
-				item: { count: 1, id: "primogemcraft:qwclgs" }
+				item: { count: 1, id: "primogemcraft:magnetic_fruit" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -485,13 +482,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwclhy"
+				id: "primogemcraft:magnetic_flame"
 			}
 			id: "056D604EC74C6C9F"
 			tasks: [{
 				consume_items: false
 				id: "27CD35A58CC628D0"
-				item: { count: 1, id: "primogemcraft:qwclhy" }
+				item: { count: 1, id: "primogemcraft:magnetic_flame" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -500,13 +497,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwflb"
+				id: "primogemcraft:split_split_crack_crack_coin_coin"
 			}
 			id: "46EA5F21FC7F0B8A"
 			tasks: [{
 				consume_items: false
 				id: "28380CB486CCE393"
-				item: { count: 1, id: "primogemcraft:qwflb" }
+				item: { count: 1, id: "primogemcraft:split_split_crack_crack_coin_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -515,13 +512,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwfldyhdlb"
+				id: "primogemcraft:splintered_galactic_mega_coin"
 			}
 			id: "6C8FD6990BAF3CFB"
 			tasks: [{
 				consume_items: false
 				id: "466B6028BF8CF549"
-				item: { count: 1, id: "primogemcraft:qwfldyhdlb" }
+				item: { count: 1, id: "primogemcraft:splintered_galactic_mega_coin" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -530,13 +527,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwflyb"
+				id: "primogemcraft:silver_coin_of_discord"
 			}
 			id: "4B97CD8A9E95A40B"
 			tasks: [{
 				consume_items: false
 				id: "1A2063F2D998F28A"
-				item: { count: 1, id: "primogemcraft:qwflyb" }
+				item: { count: 1, id: "primogemcraft:silver_coin_of_discord" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -545,13 +542,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwggzfenlie_a"
+				id: "primogemcraft:fission_cuckoo_clock"
 			}
 			id: "326030E654DA091D"
 			tasks: [{
 				consume_items: false
 				id: "33E9741ED4088B27"
-				item: { count: 1, id: "primogemcraft:qwggzfenlie_a" }
+				item: { count: 1, id: "primogemcraft:fission_cuckoo_clock" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -560,13 +557,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwggzfenlie_b"
+				id: "primogemcraft:fission_cuckoo_clock_i"
 			}
 			id: "1D9A1005A2975DE9"
 			tasks: [{
 				consume_items: false
 				id: "3F6E9E071B18BCFA"
-				item: { count: 1, id: "primogemcraft:qwggzfenlie_b" }
+				item: { count: 1, id: "primogemcraft:fission_cuckoo_clock_i" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -575,13 +572,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwhdlz"
+				id: "primogemcraft:chaos_reishi"
 			}
 			id: "1DF60632BDDF6173"
 			tasks: [{
 				consume_items: false
 				id: "6E9A17BCC8E375E0"
-				item: { count: 1, id: "primogemcraft:qwhdlz" }
+				item: { count: 1, id: "primogemcraft:chaos_reishi" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -590,13 +587,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwhydlt"
+				id: "primogemcraft:joy_big_lotto"
 			}
 			id: "3CBCA727F22ADD63"
 			tasks: [{
 				consume_items: false
 				id: "2FA8BE766A42D380"
-				item: { count: 1, id: "primogemcraft:qwhydlt" }
+				item: { count: 1, id: "primogemcraft:joy_big_lotto" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -605,13 +602,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwhygzq"
+				id: "primogemcraft:jubilant_drum_roll_device"
 			}
 			id: "5BDF2109382485DA"
 			tasks: [{
 				consume_items: false
 				id: "4AB62AE85D7F8CD0"
-				item: { count: 1, id: "primogemcraft:qwhygzq" }
+				item: { count: 1, id: "primogemcraft:jubilant_drum_roll_device" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -620,13 +617,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwjcdm"
+				id: "primogemcraft:integrated_code"
 			}
 			id: "6DBA8C4629B7FF14"
 			tasks: [{
 				consume_items: false
 				id: "0BC8ABBCFF115A1D"
-				item: { count: 1, id: "primogemcraft:qwjcdm" }
+				item: { count: 1, id: "primogemcraft:integrated_code" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -635,13 +632,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwjlbhy"
+				id: "primogemcraft:club_flame"
 			}
 			id: "6278A5A282E57AE2"
 			tasks: [{
 				consume_items: false
 				id: "268AB7BBC83EE7C2"
-				item: { count: 1, id: "primogemcraft:qwjlbhy" }
+				item: { count: 1, id: "primogemcraft:club_flame" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -650,13 +647,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwjlbxyq"
+				id: "primogemcraft:club_faith_voucher"
 			}
 			id: "54A0438171C7DE4F"
 			tasks: [{
 				consume_items: false
 				id: "4BD278B39A55AC31"
-				item: { count: 1, id: "primogemcraft:qwjlbxyq" }
+				item: { count: 1, id: "primogemcraft:club_faith_voucher" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -665,13 +662,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwjzyj"
+				id: "primogemcraft:family_ties"
 			}
 			id: "4A3E149F8054C672"
 			tasks: [{
 				consume_items: false
 				id: "5A54894648D3F149"
-				item: { count: 1, id: "primogemcraft:qwjzyj" }
+				item: { count: 1, id: "primogemcraft:family_ties" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -680,13 +677,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkwgl"
+				id: "primogemcraft:void_cheese"
 			}
 			id: "146B70E595C02EB5"
 			tasks: [{
 				consume_items: false
 				id: "43D257A8DE825C4A"
-				item: { count: 1, id: "primogemcraft:qwkwgl" }
+				item: { count: 1, id: "primogemcraft:void_cheese" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -695,13 +692,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkwzg"
+				id: "primogemcraft:void_candle_fruit"
 			}
 			id: "7FCC86CB40CBC745"
 			tasks: [{
 				consume_items: false
 				id: "2187B6B96D05DB9D"
-				item: { count: 1, id: "primogemcraft:qwkwzg" }
+				item: { count: 1, id: "primogemcraft:void_candle_fruit" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -710,13 +707,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkwzj"
+				id: "primogemcraft:void_wick_trimmer"
 			}
 			id: "4DCAD10982DE0B8D"
 			tasks: [{
 				consume_items: false
 				id: "693778E54D274063"
-				item: { count: 1, id: "primogemcraft:qwkwzj" }
+				item: { count: 1, id: "primogemcraft:void_wick_trimmer" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -725,13 +722,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkwzt"
+				id: "primogemcraft:void_candle_die"
 			}
 			id: "11450E653D478DD6"
 			tasks: [{
 				consume_items: false
 				id: "6A44D622269C290B"
-				item: { count: 1, id: "primogemcraft:qwkwzt" }
+				item: { count: 1, id: "primogemcraft:void_candle_die" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -740,13 +737,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkwzw"
+				id: "primogemcraft:void_wick_net"
 			}
 			id: "56DF6FDA4F326508"
 			tasks: [{
 				consume_items: false
 				id: "2E4C7DD3C7F10CD3"
-				item: { count: 1, id: "primogemcraft:qwkwzw" }
+				item: { count: 1, id: "primogemcraft:void_wick_net" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -755,13 +752,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwkzhy"
+				id: "primogemcraft:empty_candle_flame"
 			}
 			id: "5A6B87179DD7CB50"
 			tasks: [{
 				consume_items: false
 				id: "283FC1B66B7F5797"
-				item: { count: 1, id: "primogemcraft:qwkzhy" }
+				item: { count: 1, id: "primogemcraft:empty_candle_flame" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -770,13 +767,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwlbtdgcl"
+				id: "primogemcraft:rupert_empire_mechanical_gear"
 			}
 			id: "282EC83144444C59"
 			tasks: [{
 				consume_items: false
 				id: "10D469D5E97BB3D8"
-				item: { count: 1, id: "primogemcraft:qwlbtdgcl" }
+				item: { count: 1, id: "primogemcraft:rupert_empire_mechanical_gear" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -785,13 +782,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwlzdlt"
+				id: "primogemcraft:quantum_big_lotto"
 			}
 			id: "7C3F58498C99CA52"
 			tasks: [{
 				consume_items: false
 				id: "3168A5D8A34BB361"
-				item: { count: 1, id: "primogemcraft:qwlzdlt" }
+				item: { count: 1, id: "primogemcraft:quantum_big_lotto" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -800,13 +797,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwmhs"
+				id: "primogemcraft:comic_book"
 			}
 			id: "73678C23C27FE1FC"
 			tasks: [{
 				consume_items: false
 				id: "2BD49191BD0611D7"
-				item: { count: 1, id: "primogemcraft:qwmhs" }
+				item: { count: 1, id: "primogemcraft:comic_book" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -815,13 +812,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwqcxxmx"
+				id: "primogemcraft:cavity_system_model"
 			}
 			id: "6B981580ECAC72BF"
 			tasks: [{
 				consume_items: false
 				id: "48605D5E70A4747E"
-				item: { count: 1, id: "primogemcraft:qwqcxxmx" }
+				item: { count: 1, id: "primogemcraft:cavity_system_model" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -830,13 +827,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwqskxjxt"
+				id: "primogemcraft:whimsical_fancies_machinery_crew"
 			}
 			id: "14ACC641E0B4B6A5"
 			tasks: [{
 				consume_items: false
 				id: "23B9A4CF76AC780C"
-				item: { count: 1, id: "primogemcraft:qwqskxjxt" }
+				item: { count: 1, id: "primogemcraft:whimsical_fancies_machinery_crew" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -845,13 +842,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsbmb"
+				id: "primogemcraft:radiant_gold_coin_of_discord"
 			}
 			id: "0D9D19EBCF27BE8E"
 			tasks: [{
 				consume_items: false
 				id: "04D3A3CDB503A10E"
-				item: { count: 1, id: "primogemcraft:qwsbmb" }
+				item: { count: 1, id: "primogemcraft:radiant_gold_coin_of_discord" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -860,13 +857,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsjgzq"
+				id: "primogemcraft:triangular_drum_roll_device"
 			}
 			id: "64656C41F4BA0827"
 			tasks: [{
 				consume_items: false
 				id: "21604E3D3FF6098B"
-				item: { count: 1, id: "primogemcraft:qwsjgzq" }
+				item: { count: 1, id: "primogemcraft:triangular_drum_roll_device" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -875,13 +872,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsklj"
+				id: "primogemcraft:space_time_prism"
 			}
 			id: "176F54558F4B64F1"
 			tasks: [{
 				consume_items: false
 				id: "627AE9D06151DB74"
-				item: { count: 1, id: "primogemcraft:qwsklj" }
+				item: { count: 1, id: "primogemcraft:space_time_prism" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -890,13 +887,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsksj"
+				id: "primogemcraft:space_time_triangle"
 			}
 			id: "69CB3310FD1B88BA"
 			tasks: [{
 				consume_items: false
 				id: "795D5C4304739E30"
-				item: { count: 1, id: "primogemcraft:qwsksj" }
+				item: { count: 1, id: "primogemcraft:space_time_triangle" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -905,13 +902,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsmcd"
+				id: "primogemcraft:enigmata_magnet_bag"
 			}
 			id: "2303213096163441"
 			tasks: [{
 				consume_items: false
 				id: "6D0EE8D34283E137"
-				item: { count: 1, id: "primogemcraft:qwsmcd" }
+				item: { count: 1, id: "primogemcraft:enigmata_magnet_bag" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -920,13 +917,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsmcl"
+				id: "primogemcraft:enigmata_magnetism"
 			}
 			id: "1D8500C12B96115E"
 			tasks: [{
 				consume_items: false
 				id: "19E0EA4402DA6A8D"
-				item: { count: 1, id: "primogemcraft:qwsmcl" }
+				item: { count: 1, id: "primogemcraft:enigmata_magnetism" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -935,13 +932,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwsss"
+				id: "primogemcraft:written_in_water"
 			}
 			id: "6F602B677644EC64"
 			tasks: [{
 				consume_items: false
 				id: "118A67B05C09D14A"
-				item: { count: 1, id: "primogemcraft:qwsss" }
+				item: { count: 1, id: "primogemcraft:written_in_water" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -950,13 +947,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwtcjlbptbg"
+				id: "primogemcraft:typical_genius_society_gossip"
 			}
 			id: "180FF056D23C9C70"
 			tasks: [{
 				consume_items: false
 				id: "79EA5AA6119DF653"
-				item: { count: 1, id: "primogemcraft:qwtcjlbptbg" }
+				item: { count: 1, id: "primogemcraft:typical_genius_society_gossip" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -965,13 +962,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwthhj"
+				id: "primogemcraft:celesticomet_alloy"
 			}
 			id: "0A88BD1B02E443F2"
 			tasks: [{
 				consume_items: false
 				id: "1A674D620FAE5BE3"
-				item: { count: 1, id: "primogemcraft:qwthhj" }
+				item: { count: 1, id: "primogemcraft:celesticomet_alloy" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -980,13 +977,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwthhjiii"
+				id: "primogemcraft:celesticomet_alloy_type_iii"
 			}
 			id: "17DC1B6297624CB2"
 			tasks: [{
 				consume_items: false
 				id: "0FAAC68AA61765DD"
-				item: { count: 1, id: "primogemcraft:qwthhjiii" }
+				item: { count: 1, id: "primogemcraft:celesticomet_alloy_type_iii" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -995,13 +992,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwtldgs"
+				id: "primogemcraft:thalan_toxi_fruit"
 			}
 			id: "327CC9D8C3E4C63B"
 			tasks: [{
 				consume_items: false
 				id: "670D31F87CC304A5"
-				item: { count: 1, id: "primogemcraft:qwtldgs" }
+				item: { count: 1, id: "primogemcraft:thalan_toxi_fruit" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1010,13 +1007,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwtldhy"
+				id: "primogemcraft:thalan_toxi_flame"
 			}
 			id: "7E1ECB51708FA348"
 			tasks: [{
 				consume_items: false
 				id: "5EA5EB45340CA37A"
-				item: { count: 1, id: "primogemcraft:qwtldhy" }
+				item: { count: 1, id: "primogemcraft:thalan_toxi_flame" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1025,13 +1022,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwtxzp"
+				id: "primogemcraft:robe_of_harmony"
 			}
 			id: "78D50D38DBF442CA"
 			tasks: [{
 				consume_items: false
 				id: "6D883128572F30BC"
-				item: { count: 1, id: "primogemcraft:qwtxzp" }
+				item: { count: 1, id: "primogemcraft:robe_of_harmony" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1040,13 +1037,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwcn"
+				id: "primogemcraft:cocoon_of_ten_thousand_worms"
 			}
 			id: "1D0E69C9B37AE9CF"
 			tasks: [{
 				consume_items: false
 				id: "2EFFBF9D75C2F75A"
-				item: { count: 1, id: "primogemcraft:qwwcn" }
+				item: { count: 1, id: "primogemcraft:cocoon_of_ten_thousand_worms" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1055,13 +1052,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwsg"
+				id: "primogemcraft:omniscient_fruit"
 			}
 			id: "1F3310E414FB1B7C"
 			tasks: [{
 				consume_items: false
 				id: "3FA6DD1BEC6BAF9A"
-				item: { count: 1, id: "primogemcraft:qwwsg" }
+				item: { count: 1, id: "primogemcraft:omniscient_fruit" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1070,13 +1067,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwsgl"
+				id: "primogemcraft:omniscient_cheese"
 			}
 			id: "18CFDEE15CFED475"
 			tasks: [{
 				consume_items: false
 				id: "4BA2809C99F4472A"
-				item: { count: 1, id: "primogemcraft:qwwsgl" }
+				item: { count: 1, id: "primogemcraft:omniscient_cheese" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1085,13 +1082,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwshy"
+				id: "primogemcraft:flame_of_omniscience"
 			}
 			id: "5571B4BCA31888E3"
 			tasks: [{
 				consume_items: false
 				id: "025DCC1DC1508C24"
-				item: { count: 1, id: "primogemcraft:qwwshy" }
+				item: { count: 1, id: "primogemcraft:flame_of_omniscience" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1100,13 +1097,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwswct"
+				id: "primogemcraft:omniscient_entropic_die"
 			}
 			id: "4551D08D4E7E71BF"
 			tasks: [{
 				consume_items: false
 				id: "078EF5408CB3BD51"
-				item: { count: 1, id: "primogemcraft:qwwswct" }
+				item: { count: 1, id: "primogemcraft:omniscient_entropic_die" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1115,13 +1112,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwsx"
+				id: "primogemcraft:omniscient_box"
 			}
 			id: "5BFAF32703645BBC"
 			tasks: [{
 				consume_items: false
 				id: "259F3E2FCE026565"
-				item: { count: 1, id: "primogemcraft:qwwsx" }
+				item: { count: 1, id: "primogemcraft:omniscient_box" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1130,13 +1127,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwszj"
+				id: "primogemcraft:omniscient_wick_trimmer"
 			}
 			id: "2D0DFCCA7021A9C5"
 			tasks: [{
 				consume_items: false
 				id: "4D9075E015A929E2"
-				item: { count: 1, id: "primogemcraft:qwwszj" }
+				item: { count: 1, id: "primogemcraft:omniscient_wick_trimmer" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1145,13 +1142,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwxntdmj"
+				id: "primogemcraft:invalid_thought_code_machine"
 			}
 			id: "0184F9B0103A447D"
 			tasks: [{
 				consume_items: false
 				id: "354A39121ADA0340"
-				item: { count: 1, id: "primogemcraft:qwwxntdmj" }
+				item: { count: 1, id: "primogemcraft:invalid_thought_code_machine" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1160,13 +1157,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwxwcx"
+				id: "primogemcraft:casket_of_myriad_impermanence"
 			}
 			id: "7BF95F74A94A2930"
 			tasks: [{
 				consume_items: false
 				id: "2B2B5A77D05529F1"
-				item: { count: 1, id: "primogemcraft:qwwxwcx" }
+				item: { count: 1, id: "primogemcraft:casket_of_myriad_impermanence" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1175,13 +1172,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwwzsw"
+				id: "primogemcraft:unknown_lost_property"
 			}
 			id: "3F0A59E6A69BED19"
 			tasks: [{
 				consume_items: false
 				id: "305CCAC217B4ACB7"
-				item: { count: 1, id: "primogemcraft:qwwzsw" }
+				item: { count: 1, id: "primogemcraft:unknown_lost_property" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1190,13 +1187,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxbzsq"
+				id: "primogemcraft:beacon_coloring_paste"
 			}
 			id: "4E74BCB537020B59"
 			tasks: [{
 				consume_items: false
 				id: "1A9063A9AA47A99C"
-				item: { count: 1, id: "primogemcraft:qwxbzsq" }
+				item: { count: 1, id: "primogemcraft:beacon_coloring_paste" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1205,13 +1202,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxgdbmt"
+				id: "primogemcraft:fictional_three_eight_die"
 			}
 			id: "5217CD13536E532F"
 			tasks: [{
 				consume_items: false
 				id: "4BA0C54531666D33"
-				item: { count: 1, id: "primogemcraft:qwxgdbmt" }
+				item: { count: 1, id: "primogemcraft:fictional_three_eight_die" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1220,13 +1217,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxgjb"
+				id: "primogemcraft:fictional_gold_coin"
 			}
 			id: "38D6956194D1E142"
 			tasks: [{
 				consume_items: false
 				id: "4311946FBAC8D4B7"
-				item: { count: 1, id: "primogemcraft:qwxgjb" }
+				item: { count: 1, id: "primogemcraft:fictional_gold_coin" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1235,13 +1232,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxxgg"
+				id: "primogemcraft:scented_dried_fruit"
 			}
 			id: "2F6E33DD6DC9B396"
 			tasks: [{
 				consume_items: false
 				id: "4BE4BFC4EE0BEC20"
-				item: { count: 1, id: "primogemcraft:qwxxgg" }
+				item: { count: 1, id: "primogemcraft:scented_dried_fruit" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1250,13 +1247,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxydd"
+				id: "primogemcraft:charmony_festival"
 			}
 			id: "484C9E4D9DE8E5A9"
 			tasks: [{
 				consume_items: false
 				id: "218C723FDA7E6797"
-				item: { count: 1, id: "primogemcraft:qwxydd" }
+				item: { count: 1, id: "primogemcraft:charmony_festival" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1265,13 +1262,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxydlt"
+				id: "primogemcraft:charmony_big_lotto"
 			}
 			id: "7A97C6409B252DBF"
 			tasks: [{
 				consume_items: false
 				id: "2C259B99DF858809"
-				item: { count: 1, id: "primogemcraft:qwxydlt" }
+				item: { count: 1, id: "primogemcraft:charmony_big_lotto" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1280,13 +1277,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxydsw"
+				id: "primogemcraft:charmony_lost_property"
 			}
 			id: "5716D964A9508CCA"
 			tasks: [{
 				consume_items: false
 				id: "122C15D2EC72BC67"
-				item: { count: 1, id: "primogemcraft:qwxydsw" }
+				item: { count: 1, id: "primogemcraft:charmony_lost_property" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1295,13 +1292,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwxyzq"
+				id: "primogemcraft:faith_bond"
 			}
 			id: "72D3ACEA88099A94"
 			tasks: [{
 				consume_items: false
 				id: "10C8A7EDAEDD4E29"
-				item: { count: 1, id: "primogemcraft:qwxyzq" }
+				item: { count: 1, id: "primogemcraft:faith_bond" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1310,13 +1307,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwybtzdypj"
+				id: "primogemcraft:the_parchment_that_always_eats"
 			}
 			id: "7C42B7B2FDDE377D"
 			tasks: [{
 				consume_items: false
 				id: "5E4C951EF6A218F1"
-				item: { count: 1, id: "primogemcraft:qwybtzdypj" }
+				item: { count: 1, id: "primogemcraft:the_parchment_that_always_eats" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1325,13 +1322,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwyhjb"
+				id: "primogemcraft:fictional_mega_lotto"
 			}
 			id: "0A2694E8C987E035"
 			tasks: [{
 				consume_items: false
 				id: "37F92FD69ECB3ED3"
-				item: { count: 1, id: "primogemcraft:qwyhjb" }
+				item: { count: 1, id: "primogemcraft:fictional_mega_lotto" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1340,13 +1337,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwyhnj"
+				id: "primogemcraft:galaxy_gel"
 			}
 			id: "3402FE1A57D4CB7E"
 			tasks: [{
 				consume_items: false
 				id: "2D5D39A366CA07BF"
-				item: { count: 1, id: "primogemcraft:qwyhnj" }
+				item: { count: 1, id: "primogemcraft:galaxy_gel" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1355,13 +1352,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwymwct"
+				id: "primogemcraft:abundance_fruit_die"
 			}
 			id: "47F03D447759274C"
 			tasks: [{
 				consume_items: false
 				id: "21A0039892FD5880"
-				item: { count: 1, id: "primogemcraft:qwymwct" }
+				item: { count: 1, id: "primogemcraft:abundance_fruit_die" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1370,13 +1367,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwymzj"
+				id: "primogemcraft:obliteration_wick_trimmer"
 			}
 			id: "6A0DF868BA1420AA"
 			tasks: [{
 				consume_items: false
 				id: "073E701C016487FC"
-				item: { count: 1, id: "primogemcraft:qwymzj" }
+				item: { count: 1, id: "primogemcraft:obliteration_wick_trimmer" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1385,13 +1382,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwypzgs"
+				id: "primogemcraft:evil_fruit_of_the_alien_tree"
 			}
 			id: "125E93F5DF50204E"
 			tasks: [{
 				consume_items: false
 				id: "6DC7894FD28CB49B"
-				item: { count: 1, id: "primogemcraft:qwypzgs" }
+				item: { count: 1, id: "primogemcraft:evil_fruit_of_the_alien_tree" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1400,13 +1397,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwyznj"
+				id: "primogemcraft:fools_gel"
 			}
 			id: "4BA7ACB412AE7137"
 			tasks: [{
 				consume_items: false
 				id: "29E25FC9DE5E1134"
-				item: { count: 1, id: "primogemcraft:qwyznj" }
+				item: { count: 1, id: "primogemcraft:fools_gel" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1415,13 +1412,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwyzzm"
+				id: "primogemcraft:fools_mask"
 			}
 			id: "573C06E025035605"
 			tasks: [{
 				consume_items: false
 				id: "1AA8E79B4C9E257D"
-				item: { count: 1, id: "primogemcraft:qwyzzm" }
+				item: { count: 1, id: "primogemcraft:fools_mask" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1430,13 +1427,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwzcgl"
+				id: "primogemcraft:worm_infested_cheese"
 			}
 			id: "1518FF45C008C6CA"
 			tasks: [{
 				consume_items: false
 				id: "03A91CA87730D3A9"
-				item: { count: 1, id: "primogemcraft:qwzcgl" }
+				item: { count: 1, id: "primogemcraft:worm_infested_cheese" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1445,13 +1442,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwzcgs"
+				id: "primogemcraft:insect_fruit"
 			}
 			id: "461E264E315B9BEF"
 			tasks: [{
 				consume_items: false
 				id: "6F6E395E26750165"
-				item: { count: 1, id: "primogemcraft:qwzcgs" }
+				item: { count: 1, id: "primogemcraft:insect_fruit" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1460,13 +1457,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwzjxxmx"
+				id: "primogemcraft:wick_trimmer_system_model"
 			}
 			id: "10BD5A605CD0EB9A"
 			tasks: [{
 				consume_items: false
 				id: "4617489B62EE5548"
-				item: { count: 1, id: "primogemcraft:qwzjxxmx" }
+				item: { count: 1, id: "primogemcraft:wick_trimmer_system_model" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1475,13 +1472,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:shcbzx"
+				id: "primogemcraft:casket_of_inaccuracy"
 			}
 			id: "5E8539D7382922D0"
 			tasks: [{
 				consume_items: false
 				id: "4B8ECC26C06B1FCA"
-				item: { count: 1, id: "primogemcraft:shcbzx" }
+				item: { count: 1, id: "primogemcraft:casket_of_inaccuracy" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1490,13 +1487,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:shenmilihe"
+				id: "primogemcraft:enigmata_gift_box"
 			}
 			id: "127C9478467BC7D7"
 			tasks: [{
 				consume_items: false
 				id: "412909E5432EC353"
-				item: { count: 1, id: "primogemcraft:shenmilihe" }
+				item: { count: 1, id: "primogemcraft:enigmata_gift_box" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -1505,13 +1502,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:shqwfnj"
+				id: "primogemcraft:fortune_glue"
 			}
 			id: "470947A93383F17F"
 			tasks: [{
 				consume_items: false
 				id: "5684A26BF92C0E80"
-				item: { count: 1, id: "primogemcraft:shqwfnj" }
+				item: { count: 1, id: "primogemcraft:fortune_glue" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1520,13 +1517,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:skjinb"
+				id: "primogemcraft:space_time_coin"
 			}
 			id: "6ABDFC7826F62A19"
 			tasks: [{
 				consume_items: false
 				id: "3DFF4FA6C436B68F"
-				item: { count: 1, id: "primogemcraft:skjinb" }
+				item: { count: 1, id: "primogemcraft:space_time_coin" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1535,13 +1532,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:ssanbamiantou"
+				id: "primogemcraft:shining_trapezohedron_die"
 			}
 			id: "03E080C4EAF088A2"
 			tasks: [{
 				consume_items: false
 				id: "18C6485E2ABBE887"
-				item: { count: 1, id: "primogemcraft:ssanbamiantou" }
+				item: { count: 1, id: "primogemcraft:shining_trapezohedron_die" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1550,13 +1547,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:wanshinang"
+				id: "primogemcraft:omniscient_capsule"
 			}
 			id: "14F6FD56E1583D92"
 			tasks: [{
 				consume_items: false
 				id: "4ECCED236FDFCC61"
-				item: { count: 1, id: "primogemcraft:wanshinang" }
+				item: { count: 1, id: "primogemcraft:omniscient_capsule" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1565,13 +1562,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:wawanxiangwuchangtou"
+				id: "primogemcraft:entropic_die"
 			}
 			id: "4205995E614596A9"
 			tasks: [{
 				consume_items: false
 				id: "732C04DC60BA0DDB"
-				item: { count: 1, id: "primogemcraft:wawanxiangwuchangtou" }
+				item: { count: 1, id: "primogemcraft:entropic_die" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1580,13 +1577,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:wuxiandiguidedaima"
+				id: "primogemcraft:infinitely_recursive_code"
 			}
 			id: "4C74931C05AD5533"
 			tasks: [{
 				consume_items: false
 				id: "40C0F44AC1B348A7"
-				item: { count: 1, id: "primogemcraft:wuxiandiguidedaima" }
+				item: { count: 1, id: "primogemcraft:infinitely_recursive_code" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1595,13 +1592,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xiangdanganlao"
+				id: "primogemcraft:ambergris_cheese"
 			}
 			id: "696D18E14A8A621B"
 			tasks: [{
 				consume_items: false
 				id: "0137513DA2A8EC80"
-				item: { count: 1, id: "primogemcraft:xiangdanganlao" }
+				item: { count: 1, id: "primogemcraft:ambergris_cheese" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1610,13 +1607,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xingjidaletou"
+				id: "primogemcraft:interastral_big_lotto"
 			}
 			id: "5CA0FF7576F5987C"
 			tasks: [{
 				consume_items: false
 				id: "38C8A0695DD46560"
-				item: { count: 1, id: "primogemcraft:xingjidaletou" }
+				item: { count: 1, id: "primogemcraft:interastral_big_lotto" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1625,13 +1622,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xyzp"
+				id: "primogemcraft:lucky_special_ticket"
 			}
 			id: "19995A6934ADB731"
 			tasks: [{
 				consume_items: false
 				id: "01842B157C55C622"
-				item: { count: 1, id: "primogemcraft:xyzp" }
+				item: { count: 1, id: "primogemcraft:lucky_special_ticket" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -1640,13 +1637,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:ydggz"
+				id: "primogemcraft:perpetual_cuckoo_clock"
 			}
 			id: "724E2445D57677D9"
 			tasks: [{
 				consume_items: false
 				id: "5A1CBCA75FE0BE68"
-				item: { count: 1, id: "primogemcraft:ydggz" }
+				item: { count: 1, id: "primogemcraft:perpetual_cuckoo_clock" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1655,13 +1652,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:yiyimuguoshi"
+				id: "primogemcraft:fruit_of_the_alien_tree"
 			}
 			id: "755F50ED6AC5F0C4"
 			tasks: [{
 				consume_items: false
 				id: "458F40E18FCEE77B"
-				item: { count: 1, id: "primogemcraft:yiyimuguoshi" }
+				item: { count: 1, id: "primogemcraft:fruit_of_the_alien_tree" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1670,13 +1667,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:yiyinhedaletou"
+				id: "primogemcraft:cosmic_big_lotto"
 			}
 			id: "7F72B9C6D99DD2F8"
 			tasks: [{
 				consume_items: false
 				id: "30369F9B0D1E46D2"
-				item: { count: 1, id: "primogemcraft:yiyinhedaletou" }
+				item: { count: 1, id: "primogemcraft:cosmic_big_lotto" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1685,13 +1682,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:youdianqiqiaodedaima"
+				id: "primogemcraft:slightly_odd_code"
 			}
 			id: "659ED92C38FCDE94"
 			tasks: [{
 				consume_items: false
 				id: "5A77C3A19921BD99"
-				item: { count: 1, id: "primogemcraft:youdianqiqiaodedaima" }
+				item: { count: 1, id: "primogemcraft:slightly_odd_code" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1700,13 +1697,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:ysrz_0"
+				id: "primogemcraft:elemental_molten_bead"
 			}
 			id: "22CA21F5DFFE1C43"
 			tasks: [{
 				consume_items: false
 				id: "3A521D4AF215B9CD"
-				item: { count: 1, id: "primogemcraft:ysrz_0" }
+				item: { count: 1, id: "primogemcraft:elemental_molten_bead" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1715,13 +1712,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:zhongguizhongjudedaima"
+				id: "primogemcraft:conventional_code"
 			}
 			id: "472EEDC45866E70E"
 			tasks: [{
 				consume_items: false
 				id: "117CB855E4EEBF1D"
-				item: { count: 1, id: "primogemcraft:zhongguizhongjudedaima" }
+				item: { count: 1, id: "primogemcraft:conventional_code" }
 				type: "item"
 			}]
 			x: 4.0d

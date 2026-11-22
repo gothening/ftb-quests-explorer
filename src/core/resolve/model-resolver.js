@@ -189,6 +189,12 @@ function directTexture(assetResolver, namespace, itemPath) {
     const asset = assetResolver.resolveAsset(namespace, candidate);
     if (asset) return { path: candidate, asset };
   }
+  for (const stem of [...new Set(stems)]) {
+    const indexed = assetResolver.findTextureByStem?.(namespace, stem);
+    if (!indexed) continue;
+    const asset = assetResolver.resolveAsset(namespace, indexed.path);
+    if (asset) return { path: indexed.path, asset };
+  }
   return null;
 }
 

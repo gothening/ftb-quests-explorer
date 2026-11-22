@@ -22,18 +22,11 @@
 				id: "avaritia:infinity_catalyst"
 			}
 			id: "74002A4704E264C4"
-			tasks: [
-				{
-					id: "3C13555B961D7A28"
-					item: { count: 1, id: "avaritia:infinity_catalyst" }
-					type: "item"
-				}
-				{
-					id: "08679EAB4FCD3417"
-					item: { count: 1, id: "avaritia_integration:enriched_infinity" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3C13555B961D7A28"
+				item: { count: 1, id: "avaritia:infinity_catalyst" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -118,8 +111,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 3.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["207FC3F3CC4ED6EB"]
@@ -130,8 +123,8 @@
 				item: { count: 1, id: "oritech:creative_storage_block" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["207FC3F3CC4ED6EB"]
@@ -146,25 +139,12 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["207FC3F3CC4ED6EB"]
-			entity_vis_size: 1.0f
-			id: "35CD07DF4B0D603C"
-			tasks: [{
-				id: "54CD5FCCCB4815FE"
-				item: { count: 1, id: "avaritia_integration:infinity_me_storage_component" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 3.0d
-		}
-		{
 			dependencies: [
 				"66AF887412C0C619"
 				"22EA1AF11985D68C"
 				"3C9FDED59913F25C"
 				"56BEE168F0CE0C9D"
 				"34E1EFB66C153BEA"
-				"35CD07DF4B0D603C"
 			]
 			entity_vis_size: 1.0f
 			id: "28D95D4EC24C0CF2"
@@ -174,19 +154,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["28D95D4EC24C0CF2"]
-			entity_vis_size: 1.0f
-			id: "47F91964676D5D8E"
-			tasks: [{
-				id: "32613F6D998E6412"
-				item: { count: 1, id: "ae2:creative_storage_cell" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 5.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["74002A4704E264C4"]

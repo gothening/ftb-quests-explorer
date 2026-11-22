@@ -32,170 +32,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.0d
+			x: -1.0d
 			y: 1.0d
-		}
-		{
-			dependencies: ["3C626E598CBB7E05"]
-			entity_vis_size: 1.0f
-			id: "197DE26F7C31AA7E"
-			rewards: [{
-				count: 5
-				id: "3B3213E75F1961C9"
-				item: {
-					count: 1
-					id: "primogemcraft:xingqiong"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "59DE9454988A8282"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:element_powder)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "4A82E05839F83C08"
-					item: { count: 1, id: "primogemcraft:ysjsj" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "2545872C3D5B0D49"
-					item: { count: 1, id: "primogemcraft:baitiekuang" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -3.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["197DE26F7C31AA7E"]
-			entity_vis_size: 1.0f
-			id: "279612CD311A2C1A"
-			rewards: [{
-				count: 5
-				id: "0F8C7F1D46978DF7"
-				item: {
-					count: 1
-					id: "primogemcraft:xingqiong"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "47BE5610AB925335"
-					item: { count: 1, id: "minecraft:lapis_lazuli" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "6BE0CE8F7FF5B43E"
-					item: { count: 1, id: "minecraft:redstone" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "55B4FE75AE152126"
-					item: { count: 1, id: "minecraft:quartz" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "0427B5C1DC049EB1"
-					item: { count: 1, id: "minecraft:glowstone_dust" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "0E258E0B062FA5F4"
-					item: { count: 1, id: "minecraft:emerald" }
-					type: "item"
-				}
-			]
-			x: -2.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["197DE26F7C31AA7E"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:mmola_01"
-			}
-			id: "552CEE81C1632104"
-			rewards: [
-				{
-					id: "04ECAB00FF1659EB"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 5
-					id: "0B12D73C346CBA94"
-					item: {
-						count: 1
-						id: "primogemcraft:xingqiong"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "3390FB8BBEDE8A24"
-					item: { count: 1, id: "primogemcraft:mmola_01" }
-					type: "item"
-				}
-				{
-					id: "04FAD4A77C324E35"
-					item: { count: 1, id: "minecraft:stonecutter" }
-					type: "item"
-				}
-			]
-			x: -4.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["552CEE81C1632104"]
-			entity_vis_size: 1.0f
-			id: "39FE3F84E6E33F75"
-			rewards: [{
-				count: 5
-				id: "460FC158DD727B2D"
-				item: {
-					count: 1
-					id: "primogemcraft:xingqiong"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "4D2713247B728365"
-					item: { count: 1, id: "primogemcraft:mllp" }
-					type: "item"
-				}
-				{
-					id: "5C70F6960241675A"
-					item: { count: 1, id: "primogemcraft:mllpzs" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "19A9915B4AB816EC"
-					item: { count: 1, id: "primogemcraft:mllphj" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "3F52CEB65B0DAACC"
-					item: { count: 1, id: "primogemcraft:mllpwz" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -4.5d
-			y: 4.0d
 		}
 		{
 			dependencies: ["3C626E598CBB7E05"]
@@ -206,7 +44,7 @@
 				id: "0EA10CEF82B40DF4"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -239,7 +77,7 @@
 				id: "3B96A3E84DCF2CAB"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -262,7 +100,7 @@
 				id: "1C786EA5562BCB1D"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -354,44 +192,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["3C626E598CBB7E05"]
-			entity_vis_size: 1.0f
-			id: "7AE51D1D68BA7A85"
-			rewards: [{
-				id: "1E060DD339AA6748"
-				item: {
-					count: 1
-					id: "twilightforest:magic_map_focus"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				dimension: "twilightforest:twilight_forest"
-				id: "66AC41344D0904B3"
-				type: "dimension"
-			}]
-			x: -2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7AE51D1D68BA7A85"]
-			entity_vis_size: 1.0f
-			id: "0ACA15C580ED7727"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "721ECFC67B255591"
-				table_id: 2766003341087500217L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "02475B7A4BB1E93B"
-				item: { count: 1, id: "twilightforest:magic_map" }
-				type: "item"
-			}]
-			x: -2.0d
-			y: -1.0d
-		}
-		{
 			dependencies: ["756B119D5990ABC6"]
 			entity_vis_size: 1.0f
 			id: "0D9C34A7FA4BE5B9"
@@ -400,13 +200,26 @@
 				id: "6C2860BAA445098A"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				advancement: "minecraft:adventure/trade_at_world_height"
 				criterion: ""
+				ftbquestsentityvis_icon: {
+					enabled: 1b
+					entity: "trailblazer:star_merchant"
+					idle_mode: "USE_GLOBAL"
+					offset_x: 0.0f
+					offset_y: 0.0f
+					rotation: 0.0f
+					silhouette_mode: "NONE"
+					size: 1.0f
+					spin_mode: "USE_GLOBAL"
+					use_as_quest_icon: 0b
+					walk_mode: "USE_GLOBAL"
+				}
 				id: "4D4B1A89688D5E25"
 				type: "advancement"
 			}]
@@ -422,7 +235,7 @@
 				id: "48A1CBCCCCBE162B"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
@@ -440,50 +253,6 @@
 			]
 			x: -2.0d
 			y: 4.0d
-		}
-		{
-			dependencies: ["197DE26F7C31AA7E"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:hualiduanzao"
-			}
-			id: "0330982B7FC0891B"
-			rewards: [{
-				count: 5
-				id: "1EE0B9AB35C89C40"
-				item: {
-					count: 1
-					id: "primogemcraft:xingqiong"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "68B9810B4244650F"
-					item: { count: 1, id: "primogemcraft:hualiduanzao" }
-					type: "item"
-				}
-				{
-					id: "028EC12F39B43257"
-					item: { count: 1, id: "primogemcraft:jlza" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "3836462F89165F98"
-					item: { count: 1, id: "primogemcraft:jlliang" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "1C9D50AECB4518F5"
-					item: { count: 1, id: "primogemcraft:jlmo" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -3.5d
-			y: 3.0d
 		}
 	]
 }

@@ -229,35 +229,51 @@ export function buildViewerModel(book, validation, options = {}) {
     : detectInstanceMetadata(book.metadata.root);
   const chapterMap = new Map(book.chapters.map((chapter) => [normalizeId(chapter.id), chapter]));
 
-  const chapters = book.chapters.map((chapter) => ({
-    id: chapter.id,
-    filename: chapter.filename,
-    groupId: chapter.groupId,
-    order: chapter.order,
-    icon: itemToJson(chapter.icon ?? chapterFallbackIcon(chapter), itemResolver),
-    iconSource: chapter.icon ? "explicit" : (chapterFallbackIcon(chapter) ? "first-quest" : null),
-    title: textToJson(chapter.title),
-    subtitle: textToJson(chapter.subtitle),
-    sourceFile: chapter.sourceFile,
-    settings: chapter.settings,
-    unknownFields: [...chapter.unknownFields.keys()],
-    questCount: chapter.quests.length,
-    questIds: chapter.quests.map((quest) => quest.id),
-    imageIds: chapter.images.map((image) => image.id),
-    questLinkIds: chapter.questLinks.map((link) => link.id)
-  }));
+  const chapters = book.chapters.map((chapter) => {
+    const fallbackIcon = chapterFallbackIcon(chapter);
+    const explicitIcon = itemToJson(chapter.icon ?? fallbackIcon, itemResolver);
+    // A custom icon whose texture was removed with its mod would leave the
+    // chapter blank in the sidebar, so fall back to the first quest icon.
+    const useFallback = Boolean(itemResolver && fallbackIcon)
+      && explicitIcon?.resolution?.status !== "resolved";
+    return {
+      id: chapter.id,
+      filename: chapter.filename,
+      groupId: chapter.groupId,
+      order: chapter.order,
+      icon: useFallback ? itemToJson(fallbackIcon, itemResolver) : explicitIcon,
+      iconSource: chapter.icon
+        ? (useFallback ? "first-quest" : "explicit")
+        : (fallbackIcon ? "first-quest" : null),
+      title: textToJson(chapter.title),
+      subtitle: textToJson(chapter.subtitle),
+      sourceFile: chapter.sourceFile,
+      settings: chapter.settings,
+      unknownFields: [...chapter.unknownFields.keys()],
+      questCount: chapter.quests.length,
+      questIds: chapter.quests.map((quest) => quest.id),
+      imageIds: chapter.images.map((image) => image.id),
+      questLinkIds: chapter.questLinks.map((link) => link.id)
+    };
+  });
 
+  // FTBQ orders chapters by order_index inside a group and shows the default
+  // (ungrouped) group first; both are invisible unless mirrored here.
+  const orderedChapterIds = (list) => [...list]
+    .sort((left, right) => (left.order - right.order)
+      || String(left.filename ?? "").localeCompare(String(right.filename ?? "")))
+    .map((chapter) => chapter.id);
   const groups = book.chapterGroups.map((group) => ({
     id: group.id,
     title: textToJson(group.title),
-    chapterIds: group.chapters.map((chapter) => chapter.id)
+    chapterIds: orderedChapterIds(group.chapters)
   }));
   const groupedChapterIds = new Set(groups.flatMap((group) => group.chapterIds));
-  const ungroupedChapterIds = chapters
-    .filter((chapter) => !groupedChapterIds.has(chapter.id))
-    .map((chapter) => chapter.id);
+  const ungroupedChapterIds = orderedChapterIds(
+    chapters.filter((chapter) => !groupedChapterIds.has(chapter.id))
+  );
   if (ungroupedChapterIds.length > 0) {
-    groups.push({
+    groups.unshift({
       id: "",
       title: null,
       ungrouped: true,

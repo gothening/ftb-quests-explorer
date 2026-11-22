@@ -10,8 +10,64 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "03B6561B441FD251"
-	images: [ ]
-	order_index: 3
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font头饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "3FD309A4B36F1693"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font项链"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "61152E87429CA57D"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font手饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "5868C645700C0D9B"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font腰带"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "65CD606543058456"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font脚饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "48DFDB6A7844C7AE"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 8.0d
+		}
+	]
+	order_index: 4
 	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -698,65 +754,15 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "3A6FC4AB18CEE87B"
-			tasks: [{
-				id: "57CBDD470DFEF67A"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "626F569C5BD70EC5"
-			tasks: [{
-				id: "482C463973C661EA"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "254D804F8C4B49DC"
-			tasks: [{
-				id: "73F7A4C04B8A6421"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 6.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "3514B02159F85006"
-			tasks: [{
-				id: "1274040747253317"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 7.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "6184032A24E125E5"
-			tasks: [{
-				id: "34443CAA6C774580"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 8.0d
-		}
-		{
-			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:qwfjjwl"
+				id: "primogemcraft:curio_synthesis_reagent"
 			}
 			id: "3F69006D3356F4E1"
 			rewards: [{
 				id: "56F7BE7AA7C110AA"
 				item: {
 					count: 1
-					id: "primogemcraft:qwfjjwl"
+					id: "primogemcraft:curio_synthesis_reagent"
 				}
 				type: "item"
 			}]

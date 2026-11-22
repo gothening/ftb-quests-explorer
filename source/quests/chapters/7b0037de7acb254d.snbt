@@ -7,23 +7,94 @@
 		id: "minecraft:cake"
 	}
 	id: "7B0037DE7ACB254D"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font早餐"
+			height: 0.4583333333333333d
+			id: "780067E97F778A05"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -7.5d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font饭"
+			height: 0.4583333333333333d
+			id: "761EF432D25903FD"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font面/粉"
+			height: 0.4583333333333333d
+			id: "601E87279B47A396"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font汤"
+			height: 0.4583333333333333d
+			id: "69707054F0385403"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 15.0d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font凉菜"
+			height: 0.4583333333333333d
+			id: "3792FFE3CB7F4A60"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font主菜"
+			height: 0.4583333333333333d
+			id: "3846228E8B8041FB"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font肉"
+			height: 0.4583333333333333d
+			id: "0DD6B415C34268FD"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -7.5d
+			y: 9.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font小吃"
+			height: 0.4583333333333333d
+			id: "7C187DE1524413F6"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 3.5d
+			y: 9.0d
+		}
+	]
 	order_index: 2
 	quest_enhance_chapter_quest_prerequisites: [7697154345445960041L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
-		{
-			entity_vis_size: 1.0f
-			id: "4F340A6990D2D7DC"
-			tasks: [{
-				id: "7FAB39120D6BFBFA"
-				type: "checkmark"
-			}]
-			x: -7.0d
-			y: -1.0d
-		}
 		{
 			entity_vis_size: 1.0f
 			id: "4A9A3274C9142F88"
@@ -457,8 +528,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:wonton" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 1.5d
+			x: 1.0d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -476,8 +547,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:tangyuan" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 1.5d
+			x: 1.0d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -495,8 +566,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:shumai" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 0.5d
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -590,8 +661,8 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:steamed_rice_rolls" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.5d
+			x: 1.0d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -647,8 +718,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:cookedvermicelli_0" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 1.5d
+			x: 1.0d
+			y: -1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -704,18 +775,8 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:red_rice_roll" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.0d
 			y: 0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "581CA655D2CB5E1C"
-			tasks: [{
-				id: "031E3120ACAFC715"
-				type: "checkmark"
-			}]
-			x: 3.5d
-			y: -1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -733,7 +794,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:buckwheatrice" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: -3.5d
 		}
 		{
@@ -752,7 +813,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:kaoliangrice" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: -3.5d
 		}
 		{
@@ -771,7 +832,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:millietrice" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: -3.5d
 		}
 		{
@@ -790,7 +851,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:oakrice" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 8.0d
 			y: -3.5d
 		}
 		{
@@ -809,7 +870,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:rice" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: -2.5d
 		}
 		{
@@ -828,7 +889,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:twice_cooked_pork_rice" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: -2.5d
 		}
 		{
@@ -847,7 +908,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_yellow_beef_rice" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: 0.5d
 		}
 		{
@@ -866,7 +927,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:beef_with_scrambled_eggs_rice" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: -1.5d
 		}
 		{
@@ -885,7 +946,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables_rice" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: -2.5d
 		}
 		{
@@ -904,7 +965,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:yangzhou_fried_rice" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 8.0d
 			y: -2.5d
 		}
 		{
@@ -923,65 +984,8 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:lamb_pilaf" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 8.0d
 			y: -1.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "5F4512C8C15F00F3"
-			rewards: [{
-				id: "4E2D7B92E29D6C5B"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "0FA8E9E60AC9EE24"
-				item: { count: 1, id: "kaleidoscope_nether:spicy_pot_rice" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: -0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "6BD8A43918A32881"
-			rewards: [{
-				id: "250DD48135AA558D"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "65C73BD8B951FC78"
-				item: { count: 1, id: "kaleidoscope_nether:mapo_tofu_rice" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: -0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "30FD50170A867AB9"
-			rewards: [{
-				id: "688078CD321AB7F1"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7D71D6A846C1131B"
-				item: { count: 1, id: "kaleidoscope_nether:braised_pork_rice" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: 1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -999,8 +1003,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:bamboo_tube_rice" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.5d
+			x: 5.0d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1018,7 +1022,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:egg_fried_rice" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: -1.5d
 		}
 		{
@@ -1037,7 +1041,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:scramble_egg_with_tomatoes_rice_bowl" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: -1.5d
 		}
 		{
@@ -1056,7 +1060,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:braised_beef_rice_bowl" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: 0.5d
 		}
 		{
@@ -1075,7 +1079,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: 0.5d
 		}
 		{
@@ -1094,7 +1098,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: -0.5d
 		}
 		{
@@ -1113,18 +1117,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:fish_flavored_shredded_pork_rice_bowl" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 8.0d
 			y: -0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "63B32088652CC7BC"
-			tasks: [{
-				id: "6C39DB9EC6F842E7"
-				type: "checkmark"
-			}]
-			x: 9.0d
-			y: -1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1142,7 +1136,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:wonton_noodles" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: -0.5d
 		}
 		{
@@ -1161,7 +1155,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:sauerkraut_beef_noodles" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: -0.5d
 		}
 		{
@@ -1180,7 +1174,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:big_plate_chicken_noodles" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 11.5d
 			y: -2.5d
 		}
 		{
@@ -1199,7 +1193,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:tomato_egg_noodles" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 12.5d
 			y: -2.5d
 		}
 		{
@@ -1218,46 +1212,8 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:pork_chili_noodles" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.5d
 			y: -2.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "0E81FC82620FFBAC"
-			rewards: [{
-				id: "23BEFAAC5D863F70"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1EBFE8E0C1598357"
-				item: { count: 1, id: "kaleidoscope_nether:chongqing_noodles" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "1607413B0BB829CE"
-			rewards: [{
-				id: "6BF2AE9A7A318288"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "706EA48388AEB986"
-				item: { count: 1, id: "kaleidoscope_nether:spicy_hoglin_ramen" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1275,7 +1231,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:beef_noodle" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 11.5d
 			y: -1.5d
 		}
 		{
@@ -1294,7 +1250,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:hui_noodle" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 12.5d
 			y: -1.5d
 		}
 		{
@@ -1313,7 +1269,7 @@
 				item: { count: 1, id: "kaleidoscope_cookery:udon_noodle" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.5d
 			y: -1.5d
 		}
 		{
@@ -1332,38 +1288,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:hot_dry_noodles" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: 0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "778B43591FDEBF15"
-			tasks: [{
-				id: "457B13050A6D8EE5"
-				type: "checkmark"
-			}]
-			x: -7.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "6FED726BF710C85A"
-			tasks: [{
-				id: "667C5731EA67A376"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "4F13929014BABE7C"
-			tasks: [{
-				id: "530C7A6DD4E38955"
-				type: "checkmark"
-			}]
-			x: 15.0d
-			y: -1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1514,64 +1440,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:yellow_croaker_soup" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 1.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "47E1D0BBDAB89E5B"
-			rewards: [{
-				id: "575DF36353D9FF6E"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "740E307394E0DD3E"
-				item: { count: 1, id: "kaleidoscope_nether:corn_carrot_pork_rib_soup" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: -1.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "5ECA27B53E4F339F"
-			rewards: [{
-				id: "7434414628C79BC0"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2B0A860318898909"
-				item: { count: 1, id: "kaleidoscope_nether:pepper_pork_belly_chicken_soup" }
-				type: "item"
-			}]
 			x: 17.0d
-			y: -1.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "532860F2064C2AD2"
-			rewards: [{
-				id: "741BBB98B2846358"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "670617F3A7FA614F"
-				item: { count: 1, id: "kaleidoscope_cookery:lamb_and_radish_soup" }
-				type: "item"
-			}]
-			x: 18.0d
 			y: -1.5d
 		}
 		{
@@ -1590,8 +1459,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:wild_mushroom_rabbit_soup" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 1.5d
+			x: 16.0d
+			y: -1.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1666,8 +1535,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:four_joy_meatball_soup" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 1.5d
+			x: 19.0d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1962,8 +1831,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:dark_cuisine" }
 				type: "item"
 			}]
-			x: -9.0d
-			y: 5.0d
+			x: -10.0d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2468,25 +2337,6 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "65B6EC74158477C0"
-			rewards: [{
-				id: "117BE0B1C54523A3"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "270C99DC3FDD0FB4"
-				item: { count: 1, id: "flavor_immersed_daily:sauteed_potato_green_pepper_eggplant" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
 			id: "040F16CE34738E75"
 			rewards: [{
 				id: "62B55DD889581C34"
@@ -2672,7 +2522,7 @@
 				item: { count: 1, id: "flavor_immersed_daily:beanwithsesamesauce" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 1.0d
 			y: 5.0d
 		}
 		{
@@ -2691,122 +2541,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:spicytofu" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "656E586CA2571E56"
-			rewards: [{
-				id: "71DE2DCAEF958AF2"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1872F9F3BFEAE522"
-				item: { count: 1, id: "kaleidoscope_nether:spicy_pot" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "36EBAD751726622B"
-			rewards: [{
-				id: "5DA3835D80A97CE0"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "30756438FF725201"
-				item: { count: 1, id: "kaleidoscope_nether:luosifen" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: -3.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "7F11DDC9FB1F2937"
-			rewards: [{
-				id: "79FD548CC7F3350B"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "3D6D01F809D06654"
-				item: { count: 1, id: "kaleidoscope_nether:sauerkraut_fish" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "68534D8D0BCF4742"
-			rewards: [{
-				id: "7C0DBF152651952B"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "357C199788E906BA"
-				item: { count: 1, id: "kaleidoscope_nether:braised_lion_head" }
-				type: "item"
-			}]
-			x: 19.0d
-			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "6960726138C13B15"
-			rewards: [{
-				id: "7231BC434885B801"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "0A91A330F105DBE8"
-				item: { count: 1, id: "kaleidoscope_nether:garlic_oysters" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 4.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "1A9E69864A0AC10D"
-			rewards: [{
-				id: "6CD8A5D396A5F611"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "06362E0B305E78A4"
-				item: { count: 1, id: "kaleidoscope_nether:couples_lung_slice" }
-				type: "item"
-			}]
-			x: -6.0d
-			y: 4.0d
+			x: 13.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2843,8 +2579,8 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:sichuan_boiled_pork_slices" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: 14.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2862,8 +2598,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:braisedbeansproutswithvermicelli" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 1.5d
+			x: 13.5d
+			y: -3.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2883,44 +2619,6 @@
 			}]
 			x: 16.0d
 			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "6354CAA2FE955381"
-			rewards: [{
-				id: "432F7E381FC24089"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "14E6E32F6AF1B271"
-				item: { count: 1, id: "kaleidoscope_nether:sauerkraut_fish" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 3.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "35B53D4FC0210980"
-			rewards: [{
-				id: "1882D78B5CC76CCA"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "34C5F623D80D7A1A"
-				item: { count: 1, id: "kaleidoscope_nether:garlic_oysters" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2957,7 +2655,7 @@
 				item: { count: 1, id: "kaleidoscope_chinesefood:yangrou_paomo" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 11.5d
 			y: -3.5d
 		}
 		{
@@ -2976,8 +2674,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:cantonesericerolls" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 1.5d
+			x: 0.0d
+			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2995,8 +2693,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:hotandsourricenoodles" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.5d
+			x: 13.5d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -3014,8 +2712,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:sa" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.5d
+			x: 12.5d
+			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -3071,8 +2769,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:scrambledeggwithtomato" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 5.0d
+			x: 14.0d
+			y: 3.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -3285,25 +2983,6 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "55793E215816B9A4"
-			rewards: [{
-				id: "5BC51E94BA5693F2"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6F6404CF4CEADE64"
-				item: { count: 1, id: "kaleidoscope_nether:roujiamo" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: -0.5d
-		}
-		{
-			entity_vis_size: 1.0f
 			id: "2D45F55705ADC370"
 			rewards: [{
 				id: "35E8D58819285667"
@@ -3339,16 +3018,6 @@
 			}]
 			x: -5.0d
 			y: 6.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "2A31D1C18A0897BE"
-			tasks: [{
-				id: "03FF9BD586EFC43C"
-				type: "checkmark"
-			}]
-			x: 4.5d
-			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4128,8 +3797,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:crispypistolleg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 7.5d
+			x: -1.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4231,7 +3900,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 7.5d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4249,8 +3918,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:cookedcrispypork" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 7.5d
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4309,7 +3978,7 @@
 			id: "0F8F1F7F048DD173"
 			tasks: [{
 				id: "10BFCC4CCA78A457"
-				item: { count: 1, id: "primogemcraft:dangaoliyue" }
+				item: { count: 1, id: "primogemcraft:a_cake_for_you" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -4395,7 +4064,7 @@
 			id: "2E2FD9D176A8F2E8"
 			tasks: [{
 				id: "23268608C2FEE404"
-				item: { count: 1, id: "primogemcraft:shiwutsslm" }
+				item: { count: 1, id: "primogemcraft:frosted_slime" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -4414,18 +4083,18 @@
 			}]
 			tasks: [{
 				id: "751F772FACE6B9DF"
-				item: { count: 1, id: "primogemcraft:xiantiaoqiang" }
+				item: { count: 1, id: "primogemcraft:adeptus_temptation" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 6.0d
+			x: 15.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			id: "4FE3234607D9BCD0"
 			tasks: [{
 				id: "3F20650B875C83A4"
-				item: { count: 1, id: "primogemcraft:xiangdanganlao" }
+				item: { count: 1, id: "primogemcraft:ambergris_cheese" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -4466,8 +4135,8 @@
 				item: { components: { "minecraft:custom_data": { FailedSkewerSource: "kaleidoscope_grilling:raw_beef_skewer" } }, count: 1, id: "kaleidoscope_grilling:dark_grilling" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 8.5d
+			x: 0.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4510,8 +4179,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:pepper_honey" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 5.0d
+			x: -6.0d
+			y: 4.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4529,8 +4198,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:braised_chicken_wings" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 6.0d
+			x: 16.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4548,8 +4217,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:potato_beef_stew" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 17.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4559,7 +4228,7 @@
 				item: { count: 1, id: "kaleidoscope_grilling:sour_spicy_noodles" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 12.5d
 			y: -3.5d
 		}
 		{
@@ -4570,8 +4239,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:red_sweet_potato_porridge" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 1.5d
+			x: 6.0d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4589,8 +4258,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:houttuynia_stir_fried_pork" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 6.0d
+			x: 18.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4608,8 +4277,8 @@
 				item: { count: 1, id: "kaleidoscope_grilling:green_pepper_squid_tentacles" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 6.0d
+			x: 19.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4644,16 +4313,16 @@
 			tasks: [
 				{
 					id: "1187EFA9DF0A90D6"
-					item: { count: 1, id: "minecraft:rabbit" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:raw_meats/rabbit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "267106CBE12CFE7E"
-					item: { count: 1, id: "minecraft:cooked_rabbit" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:cooked_meats/rabbit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: -2.0d
 			y: 7.5d
 		}
 		{
@@ -4705,60 +4374,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 8.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "325A7F13BF03994F"
-			rewards: [{
-				id: "38C91C0532EB80E6"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "684BB40E90FC4F3E"
-					item: { count: 1, id: "kaleidoscope_nether:raw_piglin_meat" }
-					type: "item"
-				}
-				{
-					id: "62379BF05A653553"
-					item: { count: 1, id: "kaleidoscope_nether:cooked_piglin_meat" }
-					type: "item"
-				}
-			]
 			x: -3.0d
-			y: 9.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "4DBCCEDFF14E7EF0"
-			rewards: [{
-				id: "435732B24B034B89"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "1E394639C0E8AB2C"
-					item: { count: 1, id: "kaleidoscope_nether:raw_strider_meat" }
-					type: "item"
-				}
-				{
-					id: "019AACC5A9129C79"
-					item: { count: 1, id: "kaleidoscope_nether:cooked_strider_meat" }
-					type: "item"
-				}
-			]
-			x: -2.0d
-			y: 9.5d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4788,8 +4405,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 9.5d
+			x: -2.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4824,32 +4441,6 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "24627E891A7E751D"
-			rewards: [{
-				id: "403F78CB3682D8A3"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "19834559A47BF3B1"
-					item: { count: 1, id: "kaleidoscope_nether:ghast_tentacle" }
-					type: "item"
-				}
-				{
-					id: "14F7E2244D2EC89B"
-					item: { count: 1, id: "kaleidoscope_nether:roasted_ghast_tentacle" }
-					type: "item"
-				}
-			]
-			x: -1.0d
-			y: 9.5d
-		}
-		{
-			entity_vis_size: 1.0f
 			id: "64E0AD4921A7C7E3"
 			rewards: [{
 				id: "239A9BFBFCCE61A8"
@@ -4871,8 +4462,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 7.5d
+			x: -1.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4895,25 +4486,15 @@
 		}
 		{
 			entity_vis_size: 1.0f
-			id: "5B9213459C5CA3BB"
+			id: "672AB1B85DADE954"
 			rewards: [{
-				id: "23AE3EA26A448905"
+				id: "08B167319526461F"
 				item: {
 					count: 1
 					id: "trailblazer:chefs_certificate"
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "6C14473EE369813F"
-				type: "checkmark"
-			}]
-			x: -7.0d
-			y: 8.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "672AB1B85DADE954"
 			tasks: [
 				{
 					id: "67444523DC9D6B3C"
@@ -4958,6 +4539,14 @@
 		{
 			entity_vis_size: 1.0f
 			id: "06F346FDABC9A697"
+			rewards: [{
+				id: "3DA20321904F4FB9"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "4D31126000DA2C2A"
@@ -4982,7 +4571,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -4993,7 +4582,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5004,7 +4593,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5023,7 +4612,7 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: 1.5d
+			y: -0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5137,7 +4726,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 18.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5156,7 +4745,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 18.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5175,7 +4764,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 18.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5194,7 +4783,7 @@
 				type: "item"
 			}]
 			x: -3.0d
-			y: 18.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5213,7 +4802,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: 18.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5232,7 +4821,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5250,8 +4839,8 @@
 				item: { count: 1, id: "kaleidoscope_cookery:pan_seared_knight_steak" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 16.0d
+			x: -5.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5270,7 +4859,7 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5289,7 +4878,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5308,7 +4897,7 @@
 				type: "item"
 			}]
 			x: -3.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5327,7 +4916,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 14.5d
+			y: 13.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5345,8 +4934,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:redbeaneggtart" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 16.0d
+			x: -2.0d
+			y: 14.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5364,8 +4953,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:eggtart" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 16.0d
+			x: -3.0d
+			y: 14.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5383,8 +4972,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:hamburgerbread" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 16.0d
+			x: -5.0d
+			y: 14.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5402,8 +4991,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:roasteddicedfish" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 18.0d
+			x: -2.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5421,8 +5010,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:orleanleg" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 16.0d
+			x: -3.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5440,27 +5029,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:orleanwing" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 16.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "7539F08E54EC2827"
-			rewards: [{
-				id: "6CAA8C9AD479D060"
-				item: {
-					count: 1
-					id: "trailblazer:chefs_certificate"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6EC5EB7B727A2EDE"
-				item: { count: 1, id: "minecraft:cake" }
-				type: "item"
-			}]
-			x: -6.0d
-			y: 14.5d
+			x: 1.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5470,7 +5040,7 @@
 				type: "checkmark"
 			}]
 			x: -7.0d
-			y: 13.5d
+			y: 12.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5479,8 +5049,8 @@
 				id: "5F9A2F2A837AB52E"
 				type: "checkmark"
 			}]
-			x: -7.0d
-			y: 16.0d
+			x: -6.0d
+			y: 14.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -5490,8 +5060,2917 @@
 				item: { count: 1, id: "flavor_immersed_daily:frenchfries" }
 				type: "item"
 			}]
+			x: -4.0d
+			y: 14.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65B6EC74158477C0"
+			rewards: [{
+				id: "117BE0B1C54523A3"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "270C99DC3FDD0FB4"
+				item: { count: 1, id: "flavor_immersed_daily:sauteed_potato_green_pepper_eggplant" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "532860F2064C2AD2"
+			rewards: [{
+				id: "741BBB98B2846358"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "670617F3A7FA614F"
+				item: { count: 1, id: "kaleidoscope_cookery:lamb_and_radish_soup" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "423F9BF69BA8BEFF"
+			rewards: [{
+				id: "59B22FB6B0435FA4"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "25D3242603B12F4B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:raw_meats/goose)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "6D5199E1549F8A39"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:cooked_meats/goose)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32F2884438F315D6"
+			tasks: [
+				{
+					id: "275B5F30215E4E1B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_quail" }
+					type: "item"
+				}
+				{
+					id: "0CC58ED9836DD5A3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:boiled_quail_egg" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "10CCB80E36AFAA58"
+			rewards: [{
+				id: "002B30FADB28FDDC"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "046ADD0B5909B37E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_pigeon" }
+					type: "item"
+				}
+				{
+					id: "02B81696E098B02A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:boiled_pigeon_egg" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4E1CA5DBB83BB7EA"
+			rewards: [{
+				id: "173A0DC87745308F"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "25EE366911C0E9B8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_donkey_meat" }
+					type: "item"
+				}
+				{
+					id: "6702ECA2C23936DC"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_donkey_meat" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "34D9E2A15F6FD1A4"
+			tasks: [{
+				id: "0534AF1FBF604859"
+				item: { count: 1, id: "flavor_immersed_daily_argo:roast_dog_meat" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7BD59A776C67188A"
+			rewards: [{
+				count: 5
+				id: "59B49B0C85F1BF90"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "55FE5A82006AFE3F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:roast_llama_meat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "119DE679F8344377"
+			rewards: [{
+				id: "3F2FED004716BF04"
+				item: {
+					count: 1
+					id: "trailblazer:chefs_certificate"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0890A2099D75B25F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_camel_meat" }
+					type: "item"
+				}
+				{
+					id: "2CBA8B1276D2EB9E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_camel_meat" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:cooked_venison"
+			}
+			id: "549A5F0AFC91B40E"
+			rewards: [{
+				count: 5
+				id: "0B5BA64EAA6E9BC3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4E076301A14782E4"
+					item: { count: 1, id: "nomansland:raw_venison" }
+					type: "item"
+				}
+				{
+					id: "0BB9BBCC5E943C5F"
+					item: { count: 1, id: "nomansland:cooked_venison" }
+					type: "item"
+				}
+				{
+					id: "627D573188D20343"
+					item: { components: { "ftbquests:missing_item": "nomansland:seared_venison" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0D07FDCFC518ABC1"
+					item: { count: 1, id: "nomansland:raw_horse" }
+					type: "item"
+				}
+				{
+					id: "63059A4097115847"
+					item: { count: 1, id: "nomansland:horse_steak" }
+					type: "item"
+				}
+				{
+					id: "271E7D60F2757DC1"
+					item: { components: { "ftbquests:missing_item": "nomansland:stallion_strip" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0D120C62B0D76282"
+					item: { count: 1, id: "nomansland:frog_leg" }
+					type: "item"
+				}
+				{
+					id: "08CE5B72AB45F51A"
+					item: { count: 1, id: "nomansland:cooked_frog_leg" }
+					type: "item"
+				}
+				{
+					id: "0ADD1C8405CE28CD"
+					item: { count: 1, id: "nomansland:billhook_bass" }
+					type: "item"
+				}
+				{
+					id: "2F332C312BF83F41"
+					item: { count: 1, id: "nomansland:cooked_billhook_bass" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:maple_syrup_bottle"
+			}
+			id: "582F181B351F788C"
+			rewards: [{
+				count: 5
+				id: "4601DF3220BA2973"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1F8D66E75F93F34B"
+					item: { count: 1, id: "nomansland:maple_syrup_bottle" }
+					type: "item"
+				}
+				{
+					id: "02CFDAE375886803"
+					item: { count: 1, id: "nomansland:maple_tart" }
+					type: "item"
+				}
+				{
+					id: "2552340141BFD332"
+					item: { count: 1, id: "nomansland:honeyed_apple" }
+					type: "item"
+				}
+				{
+					id: "5E7DF9E31097D1B6"
+					item: { count: 1, id: "nomansland:pear" }
+					type: "item"
+				}
+				{
+					id: "4B85521CAAA7BA22"
+					item: { count: 1, id: "nomansland:syruped_pear" }
+					type: "item"
+				}
+				{
+					id: "442958B16E5E18CA"
+					item: { components: { "ftbquests:missing_item": "nomansland:pear_juice" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "5E942E79E597C8A6"
+					item: { components: { "ftbquests:missing_item": "nomansland:pear_cobbler_slice" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "7FCC59111E23339A"
+					item: { components: { "ftbquests:missing_item": "nomansland:fruit_cake_slice" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "548D94AE30CC9D08"
+					item: { count: 1, id: "nomansland:sweet_tart" }
+					type: "item"
+				}
+				{
+					id: "71815C4EC624BA07"
+					item: { count: 1, id: "nomansland:walnuts" }
+					type: "item"
+				}
+				{
+					id: "05B657FF07245F36"
+					item: { count: 1, id: "nomansland:pine_nuts" }
+					type: "item"
+				}
+				{
+					id: "7EB036FA87269F83"
+					item: { count: 1, id: "nomansland:trail_mix" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 16.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:pancake"
+			}
+			id: "097DA3C56A7DECFF"
+			rewards: [{
+				count: 5
+				id: "5CEA249E9961418C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5BCD61911C5AC557"
+					item: { count: 1, id: "nomansland:pancake" }
+					type: "item"
+				}
+				{
+					id: "32F83C91CD36E4AB"
+					item: { count: 1, id: "nomansland:hardtack" }
+					type: "item"
+				}
+				{
+					id: "5F899CBCE083AF2A"
+					item: { count: 1, id: "nomansland:grilled_mushrooms" }
+					type: "item"
+				}
+				{
+					id: "1A60441DA8F6F7C9"
+					item: { count: 1, id: "nomansland:mashed_potatoes_with_mushrooms" }
+					type: "item"
+				}
+				{
+					id: "721E2A0BD9796E7F"
+					item: { count: 1, id: "nomansland:awkward_residue" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:tuna_chunk"
+			}
+			id: "5A8692B560069BFA"
+			rewards: [{
+				id: "168D2243FAAECEC2"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_special_pass"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1386D10CDFA50183"
+					item: { count: 1, id: "spawn:angler_fish" }
+					type: "item"
+				}
+				{
+					id: "2C4EFAB628FDCBD9"
+					item: { count: 1, id: "spawn:tuna_chunk" }
+					type: "item"
+				}
+				{
+					id: "38B07D4DBE63EC7A"
+					item: { count: 1, id: "spawn:tuna_slice" }
+					type: "item"
+				}
+				{
+					id: "35FFFD42BA0D9B9E"
+					item: { count: 1, id: "spawn:cooked_tuna_chunk" }
+					type: "item"
+				}
+				{
+					id: "303CAD9321671390"
+					item: { count: 1, id: "spawn:cooked_tuna_slice" }
+					type: "item"
+				}
+				{
+					id: "668463EA9EC96CBA"
+					item: { count: 1, id: "spawn:herring" }
+					type: "item"
+				}
+				{
+					id: "56DBD0D0011B019B"
+					item: { count: 1, id: "spawn:herring_slice" }
+					type: "item"
+				}
+				{
+					id: "08EA3BBFBD772394"
+					item: { count: 1, id: "spawn:cooked_herring" }
+					type: "item"
+				}
+				{
+					id: "01B3C9C9CC681CE4"
+					item: { count: 1, id: "spawn:cooked_herring_slice" }
+					type: "item"
+				}
+				{
+					id: "72BEB13DDE92B63F"
+					item: { count: 1, id: "spawn:bluefish" }
+					type: "item"
+				}
+				{
+					id: "0C96EACAED659ABB"
+					item: { count: 1, id: "spawn:bluefish_slice" }
+					type: "item"
+				}
+				{
+					id: "65D1B6EB9E443B3C"
+					item: { count: 1, id: "spawn:cooked_bluefish" }
+					type: "item"
+				}
+				{
+					id: "408D87C64F04888F"
+					item: { count: 1, id: "spawn:cooked_bluefish_slice" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:clam_chowder"
+			}
+			id: "4DF33FA67A002CE8"
+			rewards: [{
+				count: 5
+				id: "5BCAEF011FA14097"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "19497EFCD091429E"
+					item: { count: 1, id: "spawn:tuna_roll" }
+					type: "item"
+				}
+				{
+					id: "4611D569710C3C69"
+					item: { count: 1, id: "spawn:tuna_sandwich" }
+					type: "item"
+				}
+				{
+					id: "1B7F6DBA546792DC"
+					item: { count: 1, id: "spawn:herring_roll" }
+					type: "item"
+				}
+				{
+					id: "27F185F537DC598F"
+					item: { count: 1, id: "spawn:bluefish_roll" }
+					type: "item"
+				}
+				{
+					id: "2B78BAC4377FA3D0"
+					item: { count: 1, id: "spawn:canned_herring" }
+					type: "item"
+				}
+				{
+					id: "016AEF3E7DBEB942"
+					item: { count: 1, id: "spawn:escargot" }
+					type: "item"
+				}
+				{
+					id: "3422B3CF60B1F4FC"
+					item: { count: 1, id: "spawn:crab_boil" }
+					type: "item"
+				}
+				{
+					id: "6E1B71DF36C70C57"
+					item: { count: 1, id: "spawn:clam_chowder" }
+					type: "item"
+				}
+				{
+					id: "6E7A1A70141FA225"
+					item: { count: 1, id: "spawn:steamed_clams" }
+					type: "item"
+				}
+				{
+					id: "4AD93CF7945F0D5E"
+					item: { count: 1, id: "spawn:cooked_clam" }
+					type: "item"
+				}
+				{
+					id: "44998DB70118617E"
+					item: { count: 1, id: "spawn:roasted_sunflower_seeds" }
+					type: "item"
+				}
+				{
+					id: "5940AB385E6CB482"
+					item: { count: 1, id: "spawn:dates" }
+					type: "item"
+				}
+				{
+					id: "251C1EF61FDCD424"
+					item: { count: 1, id: "spawn:date_cookie" }
+					type: "item"
+				}
+				{
+					id: "1229E44D8FA7D8FF"
+					item: { count: 1, id: "spawn:dodo" }
+					type: "item"
+				}
+				{
+					id: "6E4DE4706FD22176"
+					item: { count: 1, id: "spawn:cooked_dodo" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_bass"
+			}
+			id: "052210D800B495BF"
+			rewards: [{
+				count: 5
+				id: "08F69D189F78A31A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5B612F478E5A2216"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_bass" }
+					type: "item"
+				}
+				{
+					id: "1009547A777A72E9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_bighead_carp" }
+					type: "item"
+				}
+				{
+					id: "1E2ABF9DE8070D65"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_black_carp" }
+					type: "item"
+				}
+				{
+					id: "0547FCE14610B319"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_black_fish" }
+					type: "item"
+				}
+				{
+					id: "5B2A35008F4C30A3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_catfish" }
+					type: "item"
+				}
+				{
+					id: "40AFD49397D1E057"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_chinese_carp" }
+					type: "item"
+				}
+				{
+					id: "3C7D5B89D82D32BB"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_crucian_carp" }
+					type: "item"
+				}
+				{
+					id: "0B8C2E7FF07EE071"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_grass_carp" }
+					type: "item"
+				}
+				{
+					id: "3D1FC1F825EB6F22"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_silver_carp" }
+					type: "item"
+				}
+				{
+					id: "38D8D2669143CA2D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_loach" }
+					type: "item"
+				}
+				{
+					id: "09CE509468A590B2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_goby" }
+					type: "item"
+				}
+				{
+					id: "3A466956B7B68B4E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_tench" }
+					type: "item"
+				}
+				{
+					id: "3EAA851E75273111"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_mandarin_fish" }
+					type: "item"
+				}
+				{
+					id: "1D473351BBBCBFAF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_redfin" }
+					type: "item"
+				}
+				{
+					id: "598C634306A180B4"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_pleco" }
+					type: "item"
+				}
+				{
+					id: "2DF195BD7763BAD7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_tilapia" }
+					type: "item"
+				}
+				{
+					id: "5539BABC40D4F5D9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_rectum" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["052210D800B495BF"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_tuna"
+			}
+			id: "0587D95A97F28AE9"
+			rewards: [{
+				count: 5
+				id: "06A9331E404B4F30"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "08C49E1C4CA71F4B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_chinese_mackerel" }
+					type: "item"
+				}
+				{
+					id: "0BC2AD7BD3A52E53"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairtail" }
+					type: "item"
+				}
+				{
+					id: "135AE99245113CC7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_tuna" }
+					type: "item"
+				}
+				{
+					id: "55185A1A3DBC27C8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_tuna_meat" }
+					type: "item"
+				}
+				{
+					id: "5CACA00BAF981429"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_eel" }
+					type: "item"
+				}
+				{
+					id: "643A3AAEBC924758"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_anglerfish" }
+					type: "item"
+				}
+				{
+					id: "5EB3F05D78DAF8B6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_swordfish" }
+					type: "item"
+				}
+				{
+					id: "5AD49C29C9934E1E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_swordfish_meat" }
+					type: "item"
+				}
+				{
+					id: "2297338DF20FB424"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_sardine" }
+					type: "item"
+				}
+				{
+					id: "21F56FB513B387F9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_silvery_pomfret" }
+					type: "item"
+				}
+				{
+					id: "1522F9AF9AE675A0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_grouper" }
+					type: "item"
+				}
+				{
+					id: "7B274D665A076AB3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_japanese_halfbeak" }
+					type: "item"
+				}
+				{
+					id: "2C1750360C5F4084"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_pacific_saury" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["0587D95A97F28AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_king_crab"
+			}
+			id: "6B921F27DF8E09F3"
+			rewards: [{
+				count: 5
+				id: "5DB6F222AA0DDB4E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7FF1DEEBF4090921"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_crayfish" }
+					type: "item"
+				}
+				{
+					id: "70B9E9C76375E59E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_prawn" }
+					type: "item"
+				}
+				{
+					id: "190A4CE9AB442AFB"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_akiami_shrimp" }
+					type: "item"
+				}
+				{
+					id: "51FE91E165A148BA"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_mantis_shrimp" }
+					type: "item"
+				}
+				{
+					id: "2CD2FB06ED4BF4DF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_mud_shrimp" }
+					type: "item"
+				}
+				{
+					id: "3E4FC0F00208C63C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_lobster" }
+					type: "item"
+				}
+				{
+					id: "070E11149DCCC7B9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_brown_crab" }
+					type: "item"
+				}
+				{
+					id: "06B84C034C700B58"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_king_crab" }
+					type: "item"
+				}
+				{
+					id: "70A0409749DC7C9C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairy_crab" }
+					type: "item"
+				}
+				{
+					id: "1D6F53F0081911E6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_mud_crab" }
+					type: "item"
+				}
+				{
+					id: "4087DED7FF87EF3E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_swimming_crab" }
+					type: "item"
+				}
+				{
+					id: "73ABAEFB6E4A9A30"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_clam" }
+					type: "item"
+				}
+				{
+					id: "683CCE49109C34D6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_oyster" }
+					type: "item"
+				}
+				{
+					id: "55686B95B26637FD"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_scallop" }
+					type: "item"
+				}
+				{
+					id: "37BABCDACCB43BD2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_razor_clam" }
+					type: "item"
+				}
+				{
+					id: "2BA4F3BD2AB04566"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_river_snail" }
+					type: "item"
+				}
+				{
+					id: "14BDDAE6922E162B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_snail" }
+					type: "item"
+				}
+				{
+					id: "235587E011D44231"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_abalone" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["6B921F27DF8E09F3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_sea_urchin"
+			}
+			id: "6E671E59D031995F"
+			rewards: [{
+				count: 5
+				id: "5922B51DE62266A0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "67C33C00DAA8294A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid" }
+					type: "item"
+				}
+				{
+					id: "56373B4C24E358AC"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid_meat" }
+					type: "item"
+				}
+				{
+					id: "30ABD5ACC7734111"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid_tentacle" }
+					type: "item"
+				}
+				{
+					id: "49FFC2760326A40C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_jellyfish" }
+					type: "item"
+				}
+				{
+					id: "6B092612728D2D8E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_cucumber" }
+					type: "item"
+				}
+				{
+					id: "2423827E06562A7D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_urchin" }
+					type: "item"
+				}
+				{
+					id: "00677984F88AF78B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_spoon_worm" }
+					type: "item"
+				}
+				{
+					id: "01204FDC08DEF291"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_anglerfish_liver" }
+					type: "item"
+				}
+				{
+					id: "584ED139542266F9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_head" }
+					type: "item"
+				}
+				{
+					id: "73C763357496D288"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_liver" }
+					type: "item"
+				}
+				{
+					id: "70CC3188910423A9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_roe" }
+					type: "item"
+				}
+				{
+					id: "1F705435790680A4"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_skin" }
+					type: "item"
+				}
+				{
+					id: "4463E077AC20E517"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_swim_bladder" }
+					type: "item"
+				}
+				{
+					id: "7731E62A74F837E0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_eel_segment" }
+					type: "item"
+				}
+				{
+					id: "0515241B81436B06"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairtail_segment" }
+					type: "item"
+				}
+				{
+					id: "5E041F958132BC67"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_mackerel_meat" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["6E671E59D031995F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_duck_meat"
+			}
+			id: "166770D8E809046B"
+			rewards: [{
+				count: 5
+				id: "406922952D30C8DC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "605CF56F88E97A0F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:bled_duck" }
+					type: "item"
+				}
+				{
+					id: "5131FD106E2260E6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_dressed_duck" }
+					type: "item"
+				}
+				{
+					id: "078A092F88F2660D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_blood" }
+					type: "item"
+				}
+				{
+					id: "35167715278D218A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_gizzard" }
+					type: "item"
+				}
+				{
+					id: "649C11CBF701A751"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_head" }
+					type: "item"
+				}
+				{
+					id: "5F5762B678C06969"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_heart" }
+					type: "item"
+				}
+				{
+					id: "525FC0BFC523F396"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_intestine" }
+					type: "item"
+				}
+				{
+					id: "747EDB8E20B1E9D0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_leg" }
+					type: "item"
+				}
+				{
+					id: "5E40F2E67DDDBA10"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_liver" }
+					type: "item"
+				}
+				{
+					id: "5402C66045A29F08"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_meat" }
+					type: "item"
+				}
+				{
+					id: "7E8F0E47CC8C9492"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_neck" }
+					type: "item"
+				}
+				{
+					id: "7F9217178C8C30E3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_rump" }
+					type: "item"
+				}
+				{
+					id: "5144E30756C98D2D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_thigh" }
+					type: "item"
+				}
+				{
+					id: "230A5E98F22290DA"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_tongue" }
+					type: "item"
+				}
+				{
+					id: "0655C56A2DE7B87C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_web" }
+					type: "item"
+				}
+				{
+					id: "6E4B42FD835CC826"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_wing" }
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:raw_camel_meat"
+			}
+			id: "3D519325C52CD8B3"
+			rewards: [{
+				count: 5
+				id: "1FB51B2FA3278928"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4CC0B119AB0D0B5D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_camel_hump" }
+					type: "item"
+				}
+				{
+					id: "6BF85322F95E74FC"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_camel_meat" }
+					type: "item"
+				}
+				{
+					id: "04B2BB82D3A739EE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_dog_meat" }
+					type: "item"
+				}
+				{
+					id: "7A4503F5F779F499"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_donkey_meat" }
+					type: "item"
+				}
+				{
+					id: "74AD4C552F3C66D0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_llama_meat" }
+					type: "item"
+				}
+				{
+					id: "4E2BB61EB5E21A81"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_blood" }
+					type: "item"
+				}
+				{
+					id: "625556A4F1A4C1AE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_heart" }
+					type: "item"
+				}
+				{
+					id: "5B7EABE72D11F531"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_intestine" }
+					type: "item"
+				}
+				{
+					id: "4AF4076DDCC73715"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_liver" }
+					type: "item"
+				}
+				{
+					id: "3AEFDB774BF7C13D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_lung" }
+					type: "item"
+				}
+				{
+					id: "55FA0AB258304314"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_stomach" }
+					type: "item"
+				}
+				{
+					id: "34D888BD83F8D28A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_rabbit_head" }
+					type: "item"
+				}
+				{
+					id: "10C38F59D24FA10F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_turtle" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3D519325C52CD8B3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:roast_bass"
+			}
+			id: "5D9CEFCF7D00EBB1"
+			rewards: [{
+				count: 5
+				id: "0FCAAD6D6D4E45C7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "239BC8F92F71A414"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_bass" }
+					type: "item"
+				}
+				{
+					id: "1C48CFABB429E9C7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_bighead_carp" }
+					type: "item"
+				}
+				{
+					id: "78C29BE5C10845C3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_black_carp" }
+					type: "item"
+				}
+				{
+					id: "5E597C037C13F6FF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_black_fish" }
+					type: "item"
+				}
+				{
+					id: "30F1B503E65C835F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_catfish" }
+					type: "item"
+				}
+				{
+					id: "6608B174059424E2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_chinese_carp" }
+					type: "item"
+				}
+				{
+					id: "36437456A36C043E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_crucian_carp" }
+					type: "item"
+				}
+				{
+					id: "1ED8FF8B3A2AAEB9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_grass_carp" }
+					type: "item"
+				}
+				{
+					id: "3429530D818C3B67"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_silver_carp" }
+					type: "item"
+				}
+				{
+					id: "1C537F2338C6FF5F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_loach" }
+					type: "item"
+				}
+				{
+					id: "20B4DA16C740E8B1"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_goby" }
+					type: "item"
+				}
+				{
+					id: "79B7CB45FF68D07C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_tench" }
+					type: "item"
+				}
+				{
+					id: "024AE7F969C559F7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_mandarin_fish" }
+					type: "item"
+				}
+				{
+					id: "48BDA1B9EC82B83A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_redfin" }
+					type: "item"
+				}
+				{
+					id: "35A30272EED48768"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_pleco" }
+					type: "item"
+				}
+				{
+					id: "7A7041FC5856054F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_tilapia" }
+					type: "item"
+				}
+				{
+					id: "3D1C095FF6400E0C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_rectum" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 16.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:roast_oyster"
+			}
+			id: "65A36DBB70F5134D"
+			rewards: [{
+				count: 5
+				id: "3EF581A843573394"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4CE65340720C2E04"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_clam" }
+					type: "item"
+				}
+				{
+					id: "4B96FA1DA9AA710E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_crayfish" }
+					type: "item"
+				}
+				{
+					id: "518C175CB5D229BE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_hairy_crab" }
+					type: "item"
+				}
+				{
+					id: "59B88B71045D8B38"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_mud_crab" }
+					type: "item"
+				}
+				{
+					id: "3F5A30AA444778E9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_swimming_crab" }
+					type: "item"
+				}
+				{
+					id: "7DE653C2E0716069"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_oyster" }
+					type: "item"
+				}
+				{
+					id: "36C9CC07ED8A3969"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_scallop" }
+					type: "item"
+				}
+				{
+					id: "5E3642FC41CE0387"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_razor_clam" }
+					type: "item"
+				}
+				{
+					id: "28C28AFB5202EA37"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_river_snail" }
+					type: "item"
+				}
+				{
+					id: "1FAAFE4EBDA2FF4E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_sea_snail" }
+					type: "item"
+				}
+				{
+					id: "2AFD3561C17C512D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_abalone" }
+					type: "item"
+				}
+				{
+					id: "4BDE230AFFFA8E5A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_mantis_shrimp" }
+					type: "item"
+				}
+				{
+					id: "123D5F96C97E756B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_mud_shrimp" }
+					type: "item"
+				}
+				{
+					id: "1E0300BCF83956EA"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_jellyfish" }
+					type: "item"
+				}
+				{
+					id: "7B10F3C40443B7FB"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_sea_cucumber" }
+					type: "item"
+				}
+				{
+					id: "3DDBF4B979968A69"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_sea_urchin" }
+					type: "item"
+				}
+				{
+					id: "1D1AB2EA0A150D21"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_spoon_worm" }
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: 16.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:roast_duck"
+			}
+			id: "16EA881BF84AF555"
+			rewards: [{
+				count: 5
+				id: "6B9AD245FC86259F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4575B3319E84F58C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck" }
+					type: "item"
+				}
+				{
+					id: "0AAC11D97F021BA3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_blood_cake" }
+					type: "item"
+				}
+				{
+					id: "358E261DECE38D32"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_gizzard" }
+					type: "item"
+				}
+				{
+					id: "209E92BBA5B9EB99"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_head" }
+					type: "item"
+				}
+				{
+					id: "3FFBE5EC50075F63"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_heart" }
+					type: "item"
+				}
+				{
+					id: "1FC4A41076AC8A4B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_intestine" }
+					type: "item"
+				}
+				{
+					id: "38AAC2E8A8C6D53C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_leg" }
+					type: "item"
+				}
+				{
+					id: "43D1098011A392CC"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_liver" }
+					type: "item"
+				}
+				{
+					id: "5B71D61A3EF96AEE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_meat" }
+					type: "item"
+				}
+				{
+					id: "03A88777E12318C1"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_neck" }
+					type: "item"
+				}
+				{
+					id: "649446A01F41F6FD"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_rump" }
+					type: "item"
+				}
+				{
+					id: "764A292D925237E0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_thigh" }
+					type: "item"
+				}
+				{
+					id: "0CB24EFEFCBB5E68"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_tongue" }
+					type: "item"
+				}
+				{
+					id: "2543797C1BFBFC2B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_web" }
+					type: "item"
+				}
+				{
+					id: "783873DF84E150E9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_duck_wing" }
+					type: "item"
+				}
+				{
+					id: "1C129EDCB4732B4F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_goose_intestine" }
+					type: "item"
+				}
+				{
+					id: "795B6F57462812EE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_goose_leg" }
+					type: "item"
+				}
+				{
+					id: "00B6E5B7EBBD8A83"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_goose_liver" }
+					type: "item"
+				}
+				{
+					id: "5438D04DE703A45D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_goose_meat" }
+					type: "item"
+				}
+				{
+					id: "15E259E1A7FACB16"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_pigeon" }
+					type: "item"
+				}
+				{
+					id: "44364E619752515B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_quail" }
+					type: "item"
+				}
+				{
+					id: "0BDCE1DFDC3A5D88"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_turkey" }
+					type: "item"
+				}
+				{
+					id: "22C3A9BDE730F039"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_rabbit_head" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["16EA881BF84AF555"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:roast_camel_meat"
+			}
+			id: "00C4195D779F08FE"
+			rewards: [{
+				count: 5
+				id: "2BA2DFD2A6970FCA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2F8317F62637B26F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_camel_hump" }
+					type: "item"
+				}
+				{
+					id: "68B143BAB430AE90"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_camel_meat" }
+					type: "item"
+				}
+				{
+					id: "2C13C6967003A677"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_dog_meat" }
+					type: "item"
+				}
+				{
+					id: "08877399F018F578"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_donkey_meat" }
+					type: "item"
+				}
+				{
+					id: "164F1515BCF4CE90"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_llama_meat" }
+					type: "item"
+				}
+				{
+					id: "14AD09A519352A6C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_blood_cake" }
+					type: "item"
+				}
+				{
+					id: "4D0E8EC9EFF08936"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_heart" }
+					type: "item"
+				}
+				{
+					id: "3C598958F3871F08"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_intestine" }
+					type: "item"
+				}
+				{
+					id: "117DE6BEA8FF72AF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_liver" }
+					type: "item"
+				}
+				{
+					id: "387F6EC2686B6AF5"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_lung" }
+					type: "item"
+				}
+				{
+					id: "41869649B1A756B7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_animal_stomach" }
+					type: "item"
+				}
+				{
+					id: "0BFDD7D3BC8EE001"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_cicada" }
+					type: "item"
+				}
+				{
+					id: "7F1ACB7E375E05FE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_locust" }
+					type: "item"
+				}
+				{
+					id: "45C2FA95767D5A36"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roast_silkworm_chrysalis" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:braised_duck_platter"
+			}
+			id: "0429C638BB9483F9"
+			rewards: [{
+				count: 5
+				id: "67FC2975DA0E824E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1C7AF2C1B91D1E4D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_abalone" }
+					type: "item"
+				}
+				{
+					id: "3FDE96B6111A1AB6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_camel_meat" }
+					type: "item"
+				}
+				{
+					id: "7E4721FF574DD125"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_donkey_meat" }
+					type: "item"
+				}
+				{
+					id: "4A3E2458127240AD"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_gizzard" }
+					type: "item"
+				}
+				{
+					id: "296D1635418A2B1A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_head" }
+					type: "item"
+				}
+				{
+					id: "7127E4C8543976C3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_intestine" }
+					type: "item"
+				}
+				{
+					id: "1198D62A64CE7755"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_leg" }
+					type: "item"
+				}
+				{
+					id: "7538B649FEB14922"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_neck" }
+					type: "item"
+				}
+				{
+					id: "7776344F5375786C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_platter" }
+					type: "item"
+				}
+				{
+					id: "3BC9430835B31217"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_tongue" }
+					type: "item"
+				}
+				{
+					id: "6E9029435FD9FE44"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_duck_web" }
+					type: "item"
+				}
+				{
+					id: "33CF74ADECA1ADD7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_fish_roe" }
+					type: "item"
+				}
+				{
+					id: "507CBECD21E787D9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_hairtail" }
+					type: "item"
+				}
+				{
+					id: "7D507509BD2E6DA9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_prawns" }
+					type: "item"
+				}
+				{
+					id: "0A1C10C6DB1F619C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:braised_quail_egg" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0429C638BB9483F9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:steamed_king_crab"
+			}
+			id: "01AB8B8A77E583B7"
+			rewards: [{
+				count: 5
+				id: "3E14FDA63C77293F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7255074A713B0112"
+					item: { count: 1, id: "flavor_immersed_daily_argo:boiled_prawn" }
+					type: "item"
+				}
+				{
+					id: "6B1836F550698E1B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:scalded_prawns" }
+					type: "item"
+				}
+				{
+					id: "32CA3E57E891348B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_brown_crab" }
+					type: "item"
+				}
+				{
+					id: "3195EFFA602FFBC8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_grouper" }
+					type: "item"
+				}
+				{
+					id: "56A914E199D1E0D0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_hairy_crab" }
+					type: "item"
+				}
+				{
+					id: "4F9ECF86E7164BAD"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_king_crab" }
+					type: "item"
+				}
+				{
+					id: "6657700AFFDF2995"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_lobster" }
+					type: "item"
+				}
+				{
+					id: "7EE7D065150E472D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_mud_crab" }
+					type: "item"
+				}
+				{
+					id: "145023FA7A7E164C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steamed_swimming_crab" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp"
+			}
+			id: "62D4E85630B5430F"
+			rewards: [{
+				count: 5
+				id: "38153E6D08BC5672"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5E3C5AD6EA051D08"
+					item: { count: 1, id: "flavor_immersed_daily_argo:stir_fried_clams" }
+					type: "item"
+				}
+				{
+					id: "77A2B1C679469B45"
+					item: { count: 1, id: "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp" }
+					type: "item"
+				}
+				{
+					id: "042360EADF532F87"
+					item: { count: 1, id: "flavor_immersed_daily_argo:spicy_crayfish" }
+					type: "item"
+				}
+				{
+					id: "73168AD541AAE5CA"
+					item: { count: 1, id: "flavor_immersed_daily_argo:spicy_rabbit_head" }
+					type: "item"
+				}
+				{
+					id: "7F6C287789D2DE30"
+					item: { count: 1, id: "flavor_immersed_daily_argo:spicy_river_snail" }
+					type: "item"
+				}
+				{
+					id: "4C2192318786BC7D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:spicy_mackerel_crumble" }
+					type: "item"
+				}
+				{
+					id: "2D8AC182A17CEB46"
+					item: { count: 1, id: "flavor_immersed_daily_argo:chili_fried_mackerel_crumble" }
+					type: "item"
+				}
+				{
+					id: "7819D2883FED8D14"
+					item: { count: 1, id: "flavor_immersed_daily_argo:garlic_vermicelli_oyster" }
+					type: "item"
+				}
+				{
+					id: "2F3F3D7DF17F0D8E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:garlic_vermicelli_scallop" }
+					type: "item"
+				}
+				{
+					id: "215259A98DA43D76"
+					item: { count: 1, id: "flavor_immersed_daily_argo:razor_clam_scrambled_eggs" }
+					type: "item"
+				}
+				{
+					id: "00504B359FB3B109"
+					item: { count: 1, id: "flavor_immersed_daily_argo:typhoon_shelter_prawn" }
+					type: "item"
+				}
+				{
+					id: "1E0CAAFE55B99BE9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:oil_soaked_snail_slices" }
+					type: "item"
+				}
+				{
+					id: "64500ADCEC593315"
+					item: { count: 1, id: "flavor_immersed_daily_argo:scallion_sea_cucumber" }
+					type: "item"
+				}
+				{
+					id: "1CE20A012C2088C2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:vinegar_jellyfish_head" }
+					type: "item"
+				}
+				{
+					id: "08098B0A088D4A65"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cold_fish_skin" }
+					type: "item"
+				}
+				{
+					id: "5190394AE909C55F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:pickled_swordfish" }
+					type: "item"
+				}
+				{
+					id: "66CE8F4DA1422F11"
+					item: { count: 1, id: "flavor_immersed_daily_argo:stinky_swordfish" }
+					type: "item"
+				}
+				{
+					id: "2C548443793B0F8D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:shrimp_meat" }
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: 14.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:cooked_king_crab_leg"
+			}
+			id: "59F0B9A80E76BF0C"
+			rewards: [{
+				id: "0E1E1F329B0DB47F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7E89E30A85468818"
+					item: { count: 1, id: "flavor_immersed_daily_argo:oozing_salted_duck_egg" }
+					type: "item"
+				}
+				{
+					id: "5514320C32F95D33"
+					item: { count: 1, id: "flavor_immersed_daily_argo:dried_shrimp" }
+					type: "item"
+				}
+				{
+					id: "0BA0E8DEC3E5527A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cooked_brown_crab_meat" }
+					type: "item"
+				}
+				{
+					id: "483401209E03121E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cooked_king_crab_leg" }
+					type: "item"
+				}
+				{
+					id: "5C167F29CEF75356"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cooked_lobster_meat" }
+					type: "item"
+				}
+				{
+					id: "52E8C2C2C945BBBF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cooked_squid_meat" }
+					type: "item"
+				}
+				{
+					id: "4B367EFF0865CAFE"
+					item: { count: 1, id: "flavor_immersed_daily_argo:cooked_squid_tentacle" }
+					type: "item"
+				}
+				{
+					id: "19CD3AD40FD60093"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fried_hairtail_segment" }
+					type: "item"
+				}
+				{
+					id: "5950DCBAD699AFC1"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fried_cicada" }
+					type: "item"
+				}
+				{
+					id: "2525A51B08601E88"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fried_locust" }
+					type: "item"
+				}
+				{
+					id: "305EE040CDBB2C9E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fried_silkworm_chrysalis" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 12.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:eel_rice"
+			}
+			id: "637A56E2C7CC995C"
+			rewards: [{
+				count: 5
+				id: "6CF85FAAACEFF5BC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "058EF707B2000DD0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:eel_rice" }
+					type: "item"
+				}
+				{
+					id: "72D5A9100FA3323C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:spoon_worm_rice" }
+					type: "item"
+				}
+				{
+					id: "0B714C57C8D3D0E1"
+					item: { count: 1, id: "flavor_immersed_daily_argo:tuna_sushi" }
+					type: "item"
+				}
+				{
+					id: "1AD67A98EB6B5A1E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:duck_blood_vermicelli_soup" }
+					type: "item"
+				}
+				{
+					id: "3ADFF9A526E9E5D7"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fish_maw_tofu_soup" }
+					type: "item"
+				}
+				{
+					id: "3EDB12D6DE994B61"
+					item: { count: 1, id: "flavor_immersed_daily_argo:pigeon_soup" }
+					type: "item"
+				}
+				{
+					id: "4F8A29A2D630503B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:turtle_pigeon_soup" }
+					type: "item"
+				}
+				{
+					id: "379609AF5D367965"
+					item: { count: 1, id: "flavor_immersed_daily_argo:sea_urchin_luffa_soup" }
+					type: "item"
+				}
+				{
+					id: "71B53AEBD0BEDEE2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:clam_chive_dough_drop_soup" }
+					type: "item"
+				}
+				{
+					id: "72F358AD53AD9B77"
+					item: { count: 1, id: "flavor_immersed_daily_argo:sea_urchin_steamed_egg" }
+					type: "item"
+				}
+				{
+					id: "607A00211F6B6183"
+					item: { count: 1, id: "flavor_immersed_daily_argo:mackerel_pancake_roll" }
+					type: "item"
+				}
+				{
+					id: "5137335A2F886BA3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:donkey_meat_burger" }
+					type: "item"
+				}
+				{
+					id: "173FD3287011A198"
+					item: { count: 1, id: "flavor_immersed_daily_argo:chestnut_dough" }
+					type: "item"
+				}
+				{
+					id: "29A7D22E06A5D46D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:chestnut_cake" }
+					type: "item"
+				}
+				{
+					id: "57125AEAD1868416"
+					item: { count: 1, id: "flavor_immersed_daily_argo:peking_roast_duck" }
+					type: "item"
+				}
+				{
+					id: "66FC881B57B22658"
+					item: { count: 1, id: "flavor_immersed_daily_argo:foie_gras" }
+					type: "item"
+				}
+				{
+					id: "5B10F8CE873D9615"
+					item: { count: 1, id: "flavor_immersed_daily_argo:pot_stew_goose" }
+					type: "item"
+				}
+				{
+					id: "1656D0FAE758EBF9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roasted_goose" }
+					type: "item"
+				}
+				{
+					id: "3B9AE965D1ED12E1"
+					item: { count: 1, id: "flavor_immersed_daily_argo:peixian_dog_meat" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 12.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flavor_immersed_daily_argo:sugar_roasted_chestnut"
+			}
+			id: "4420DF4D03774850"
+			rewards: [{
+				id: "3FEC225EB6DC4C2F"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_special_pass"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7B09D56BDC17D7BA"
+					item: { count: 1, id: "flavor_immersed_daily_argo:chestnut" }
+					type: "item"
+				}
+				{
+					id: "11BC5909732D6599"
+					item: { count: 1, id: "flavor_immersed_daily_argo:roasted_chestnut" }
+					type: "item"
+				}
+				{
+					id: "5ED8E8EA9296AF92"
+					item: { count: 1, id: "flavor_immersed_daily_argo:sugar_roasted_chestnut" }
+					type: "item"
+				}
+				{
+					id: "26BDB2BE0A77EE0F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:shepherds_purse" }
+					type: "item"
+				}
+				{
+					id: "051F5B5E8B594A1D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:raw_silkworm_chrysalis" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 12.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "603360A27D114AF0"
+			tasks: [{
+				id: "701BE75651166E96"
+				item: { count: 1, id: "trailblazer:clockie_pizza_whole" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47499A87608D68AA"
+			tasks: [{
+				id: "2155C4AF304062D0"
+				item: { count: 1, id: "trailblazer:cosmic_fried_rice" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "786F847BED16D306"
+			tasks: [{
+				id: "58A3EFBBAA8F901A"
+				item: { count: 1, id: "trailblazer:deep_fried_flying_sea_anemone" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13CB6066241C2DEF"
+			tasks: [{
+				id: "03647BC3D8255AAD"
+				item: { count: 1, id: "trailblazer:deep_fried_honey_curd" }
+				type: "item"
+			}]
 			x: -3.0d
-			y: 16.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F5146AE09D36E82"
+			tasks: [{
+				id: "64B2061582529427"
+				item: { count: 1, id: "trailblazer:deep_fried_rock_crab" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5A3E2C36BF4EE872"
+			tasks: [{
+				id: "5915A8207B48B090"
+				item: { count: 1, id: "trailblazer:diet_fried_rice" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "713CD5BFBC8D25A3"
+			tasks: [{
+				id: "1BE12C2BE8707F6B"
+				item: { count: 1, id: "trailblazer:dromas_steak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47576990A9C9F229"
+			tasks: [{
+				id: "128F4C4C76EBC1D5"
+				item: { count: 1, id: "trailblazer:floatdisc_burger" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1FB3BA8235395C78"
+			tasks: [{
+				id: "34C83068F271E6DF"
+				item: { count: 1, id: "trailblazer:fruitwood_grilled_shantak_moa_drumettes" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "299242CC88DFE149"
+			tasks: [{
+				id: "7FA66DB323DC57EA"
+				item: { count: 1, id: "trailblazer:halovian_winged_burger" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5AEA2D7F0F3BA25A"
+			tasks: [{
+				id: "6B1716945CA72803"
+				item: { count: 1, id: "trailblazer:interstellar_braised_beast" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "327EF23888397DC0"
+			tasks: [{
+				id: "626DC2F8D0E73922"
+				item: { count: 1, id: "trailblazer:invincible_steak" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4AE73B944195739C"
+			tasks: [{
+				id: "3DB592387534EB20"
+				item: { count: 1, id: "trailblazer:mung_bean_soda_sukiyaki" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6D836A7DD6E9A792"
+			tasks: [{
+				id: "5A3C4C0EF54509ED"
+				item: { count: 1, id: "trailblazer:origami_family_bucket" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64BD91D47C560C8B"
+			tasks: [{
+				id: "141FFD12F82FB048"
+				item: { count: 1, id: "trailblazer:pom_poms_fried_fowl" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6BD2198682B96B8F"
+			tasks: [{
+				id: "2BF7250CBAA1AC3A"
+				item: { count: 1, id: "trailblazer:signature_chili_oil_beef_offal_stew" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "661BF965AF0C58A1"
+			tasks: [{
+				id: "48E7533A0581387F"
+				item: { count: 1, id: "trailblazer:snow_plains_combo_stew" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2303213D628460E6"
+			tasks: [{
+				id: "7E6F71335EEB9EDF"
+				item: { count: 1, id: "trailblazer:stone_grilled_olm" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32015574BD1966B6"
+			tasks: [{
+				id: "1692FF15FC7B961C"
+				item: { count: 1, id: "trailblazer:stone_roasted_meat_skewer" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7339758128364CD4"
+			tasks: [{
+				id: "5EC41F555C565AB1"
+				item: { count: 1, id: "trailblazer:sugarball_fried_viscorpi" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "280DD21BEAA692BE"
+			tasks: [{
+				id: "42556366FE6206D2"
+				item: { count: 1, id: "trailblazer:thundering_appetites" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13E595652714747E"
+			tasks: [{
+				id: "7381C5AE3AED9030"
+				item: { count: 1, id: "trailblazer:yucky_fried_rice" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13EC65B34CBE3C8A"
+			tasks: [{
+				id: "2C7DD2C734BE4621"
+				item: { count: 1, id: "trailblazer:alfalfa_salad" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40B4B66CAF9FF6F7"
+			tasks: [{
+				id: "53BF669D9A71BD88"
+				item: { count: 1, id: "trailblazer:berrypheasant_skewers" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2CA208DA7D5DD34F"
+			tasks: [{
+				id: "2E0EE9D965E3BA18"
+				item: { count: 1, id: "trailblazer:clockie_pizza_single_slice" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1778455D4CB4D52D"
+			tasks: [{
+				id: "05F52156E824F14E"
+				item: { count: 1, id: "trailblazer:dazzling_ninja_provisions" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7C01E5F28A0DFE29"
+			tasks: [{
+				id: "3AA59E85C4BD313F"
+				item: { count: 1, id: "trailblazer:delicious_shumai" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4DB4B0CF92B3FEBA"
+			tasks: [{
+				id: "720D5FFE8791848A"
+				item: { count: 1, id: "trailblazer:dried_bread" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55CC1E7C1044E6DE"
+			tasks: [{
+				id: "046CE903B31E6D54"
+				item: { count: 1, id: "trailblazer:extra_sodium_sausage" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35CF574B8822F2B4"
+			tasks: [{
+				id: "79706EEAAFE75A74"
+				item: { count: 1, id: "trailblazer:frostweave_salmon_bread" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6DCF8D48654D2F65"
+			tasks: [{
+				id: "606A88752AC29ABA"
+				item: { count: 1, id: "trailblazer:immortals_delight" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1201DD939ECACAD1"
+			tasks: [{
+				id: "403D15B82143A35F"
+				item: { count: 1, id: "trailblazer:mineshroom" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "02CCFDDB4AAA1E91"
+			tasks: [{
+				id: "40DE8B29D49D9930"
+				item: { count: 1, id: "trailblazer:snapper_jam_appetizer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "73FBA2DD248B2DCC"
+			tasks: [{
+				id: "451291C5236C13E7"
+				item: { count: 1, id: "trailblazer:tuskpir_wrap" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3C3053877BB18117"
+			tasks: [{
+				id: "642EF278C6B25002"
+				item: { count: 1, id: "trailblazer:wild_herb_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "038542C9CE1C0196"
+			tasks: [{
+				id: "2996BC512A1442EC"
+				item: { count: 1, id: "trailblazer:wrench_drenched_salad" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "176B040ED8BD590A"
+			tasks: [{
+				id: "68D33264247232F0"
+				item: { count: 1, id: "trailblazer:delicious_bean_cake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2B01F7B64C84DF84"
+			tasks: [{
+				id: "61B7195D0EE2E7E0"
+				item: { count: 1, id: "trailblazer:dreamlight_mixed_sweets" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4FB19439F7D9E068"
+			tasks: [{
+				id: "58F9D3F6DB2936C4"
+				item: { count: 1, id: "trailblazer:dreamy_cone_three_flavors" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "533676E3EB01EBA9"
+			tasks: [{
+				id: "0A918A655609A4D4"
+				item: { count: 1, id: "trailblazer:dried_sagelore_fruit" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3E2F65A2F69572C3"
+			tasks: [{
+				id: "70007A686F193AF4"
+				item: { count: 1, id: "trailblazer:golden_honeycake" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "261F17DE32957366"
+			tasks: [{
+				id: "6A31549B98A74733"
+				item: { count: 1, id: "trailblazer:hundred_layer_sundae_zero_calories" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6DB5E902DE945ED4"
+			tasks: [{
+				id: "7F05F05BA3E6048C"
+				item: { count: 1, id: "trailblazer:mr_herrings_lemon_tart" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2537151633E6E205"
+			tasks: [{
+				id: "579A45AABBF023A2"
+				item: { count: 1, id: "trailblazer:nickname_bananapie" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35052E72305B3D80"
+			tasks: [{
+				id: "6AEDF403846AF54E"
+				item: { count: 1, id: "trailblazer:oak_cake_rolls" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43F45EA53717C844"
+			tasks: [{
+				id: "25FC2662ABAE87CF"
+				item: { count: 1, id: "trailblazer:oceanic_tri_flavored_ice_cream" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B6DB053E65AE224"
+			tasks: [{
+				id: "73FB0EB6413EA1EC"
+				item: { count: 1, id: "trailblazer:odd_gummy_candy" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "77CE9C3A8F593506"
+			tasks: [{
+				id: "1BF0D7600921AC4E"
+				item: { count: 1, id: "trailblazer:origami_cake" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72D827D2F4A3EC53"
+			tasks: [{
+				id: "456477C8A23DBBA8"
+				item: { count: 1, id: "trailblazer:potato_fries_sundae" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2BCD685E927298A7"
+			tasks: [{
+				id: "4E35E465DB27A26B"
+				item: { count: 1, id: "trailblazer:sliced_cake_stargazer" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "20FCAA3313C873B8"
+			tasks: [{
+				id: "6A5FF6AA39610E77"
+				item: { count: 1, id: "trailblazer:songlotus_cake" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68B6DC3E4DE9DCBF"
+			tasks: [{
+				id: "7CB8C69F9C4EF076"
+				item: { count: 1, id: "trailblazer:sour_dreams_soft_candy" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 22.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "18F4F79388878E96"
+			tasks: [{
+				id: "456F2149C6095408"
+				item: { count: 1, id: "trailblazer:suncake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "540619F95B1D28C1"
+			tasks: [{
+				id: "715A14EF601FA934"
+				item: { count: 1, id: "trailblazer:tasty_field_nutrient_bar" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2C16E48C9194411C"
+			tasks: [{
+				id: "75069C058055A321"
+				item: { count: 1, id: "trailblazer:trick_snack" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E0A8880E78FA0C4"
+			tasks: [{
+				id: "5F649FE87781E61C"
+				item: { count: 1, id: "trailblazer:zagreus_premium_bread_crisps" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3BCA4D0F682DDE1F"
+			tasks: [{
+				id: "63313E1E51439B1B"
+				item: { count: 1, id: "trailblazer:zagreus_premium_honey_curd" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "39C29DBA56FBC332"
+			tasks: [{
+				id: "55093ADAD492CD54"
+				item: { count: 1, id: "trailblazer:amber_huadiao_wine" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "36961B45D1C24876"
+			tasks: [{
+				id: "3D5BFB737FD8B3C0"
+				item: { count: 1, id: "trailblazer:authentic_sousa_juice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0B3A537A7BC4FC44"
+			tasks: [{
+				id: "2DAB53378B7CBCCB"
+				item: { count: 1, id: "trailblazer:bottled_soda" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "56A05D3693FA23A6"
+			tasks: [{
+				id: "4B291883696C4444"
+				item: { count: 1, id: "trailblazer:classic_soulglad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4366ED4413BD94FE"
+			tasks: [{
+				id: "144A97B5F0534F47"
+				item: { count: 1, id: "trailblazer:dream_syrup" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0EA5D32B3942FDD6"
+			tasks: [{
+				id: "7E27C3FEF7DD1080"
+				item: { count: 1, id: "trailblazer:express_special_blend_rustic_infusion" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "549B33128B2E981E"
+			tasks: [{
+				id: "545728136BB182EA"
+				item: { count: 1, id: "trailblazer:five_grain_jade_elixir" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E2CF7DABC62E007"
+			tasks: [{
+				id: "7712C16E4B98C7EB"
+				item: { count: 1, id: "trailblazer:flaming_potent_tea" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61E51E7B8763E21D"
+			tasks: [{
+				id: "36B864B5EE4BA663"
+				item: { count: 1, id: "trailblazer:jim_roger_bread_soda" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13F4062CAFF41E36"
+			tasks: [{
+				id: "5A37176C37675635"
+				item: { count: 1, id: "trailblazer:pika_white_grape_soda" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "79E175EB29CDC0B6"
+			tasks: [{
+				id: "133384D1A6BFF7CC"
+				item: { count: 1, id: "trailblazer:rough_brew_ambrosia" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "502BE1A564DC22A3"
+			tasks: [{
+				id: "4A0E20B983C05E95"
+				item: { count: 1, id: "trailblazer:rye_bread_soda_iceberg" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "22F106A80CE7CE41"
+			tasks: [{
+				id: "63F1FE41044850BA"
+				item: { count: 1, id: "trailblazer:scalegorge_spring_water" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F880FA70B1266F1"
+			tasks: [{
+				id: "5E35E35B9B19100B"
+				item: { count: 1, id: "trailblazer:startaro_bubble" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0BA5CDD458C46366"
+			tasks: [{
+				id: "7968F95458AFC7DC"
+				item: { count: 1, id: "trailblazer:steamed_puffergoat_milk" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1A2FDD45FB86CB4E"
+			tasks: [{
+				id: "27605F584B734CAC"
+				item: { count: 1, id: "trailblazer:sweet_dreams_soda" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "545662F58E82F333"
+			tasks: [{
+				id: "48494764F2501A28"
+				item: { count: 1, id: "trailblazer:trash_sparkling_water" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 23.0d
 		}
 	]
 }

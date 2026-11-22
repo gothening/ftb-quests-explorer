@@ -11,7 +11,7 @@
 	}
 	id: "3F55C241AAB4F414"
 	images: [ ]
-	order_index: 1
+	order_index: 2
 	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -359,7 +359,7 @@
 				item: { count: 1, id: "draconicevolution:wyvern_chestpiece" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 12.5d
 			y: 10.0d
 		}
 		{
@@ -1205,13 +1205,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:kkuijiaceshi_boots"
+				id: "primogemcraft:mora_boots"
 			}
 			id: "7575081F0D4E1A88"
 			tasks: [{
 				consume_items: false
 				id: "57F5C4134522ECE4"
-				item: { count: 1, id: "primogemcraft:kkuijiaceshi_boots" }
+				item: { count: 1, id: "primogemcraft:mora_boots" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -1220,13 +1220,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:kkuijiaceshi_chestplate"
+				id: "primogemcraft:mora_chestplate"
 			}
 			id: "5677F39184BE1254"
 			tasks: [{
 				consume_items: false
 				id: "488A371B9BE01FA1"
-				item: { count: 1, id: "primogemcraft:kkuijiaceshi_chestplate" }
+				item: { count: 1, id: "primogemcraft:mora_chestplate" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -1235,13 +1235,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:kkuijiaceshi_helmet"
+				id: "primogemcraft:mora_helmet"
 			}
 			id: "331510908707FCC9"
 			tasks: [{
 				consume_items: false
 				id: "2D07D789C703A1C7"
-				item: { count: 1, id: "primogemcraft:kkuijiaceshi_helmet" }
+				item: { count: 1, id: "primogemcraft:mora_helmet" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -2000,13 +2000,13 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:kkuijiaceshi_leggings"
+				id: "primogemcraft:mora_leggings"
 			}
 			id: "379F2A198ED68408"
 			tasks: [{
 				consume_items: false
 				id: "73985E4FB73B8404"
-				item: { count: 1, id: "primogemcraft:kkuijiaceshi_leggings" }
+				item: { count: 1, id: "primogemcraft:mora_leggings" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -2090,19 +2090,15 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				components: {
-					"ftbquests:missing_item": "enderscape:drift_leggings"
-				}
-				id: "ftbquests:missing_item"
+				id: "enderscape:drift_leggings"
 			}
 			id: "504AAEE15F90D0EB"
 			tasks: [{
-				consume_items: false
-				id: "032CDE2570BE98EE"
-				item: { components: { "ftbquests:missing_item": "enderscape:drift_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				id: "207956C0222A4BB2"
+				item: { count: 1, id: "enderscape:drift_leggings" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 13.5d
 			y: 10.0d
 		}
 		{
@@ -2144,17 +2140,6 @@
 			}]
 			x: 18.5d
 			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "2999F6393EDBF952"
-			tasks: [{
-				id: "65B3BCF59DBB021D"
-				item: { count: 1, id: "ae2lt:pigmee_fumo" }
-				type: "item"
-			}]
-			x: 20.5d
-			y: 1.0d
 		}
 	]
 }

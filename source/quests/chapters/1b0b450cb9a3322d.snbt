@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "none"
 	filename: "1b0b450cb9a3322d"
 	group: "64455473278BA5BB"
 	icon: {
@@ -9,6 +9,7 @@
 	id: "1B0B450CB9A3322D"
 	images: [ ]
 	order_index: 0
+	quest_enhance_chapter_quest_prerequisites: [2518064101940497705L]
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -16,11 +17,14 @@
 		{
 			dependencies: ["22F1F5F59DD38D29"]
 			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_lock_icon: true
 			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:wooden_hoe"
 			}
 			id: "6AD1C9188DA92969"
+			shape: "none"
 			tasks: [
 				{
 					advancement: "minecraft:story/root"
@@ -34,7 +38,7 @@
 				}
 			]
 			x: -6.5d
-			y: -1.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -51,20 +55,15 @@
 				}
 				type: "item"
 			}]
-			tasks: [
-				{
-					id: "497C985CC678D2BE"
-					item: { count: 1, id: "fidworkblock:choppingboard" }
-					type: "item"
-				}
-				{
-					id: "5C0B0475A2313B05"
-					item: { components: { "ftbquests:missing_item": "cuttingdelight:cutting_board" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: -7.5d
-			y: -1.0d
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "497C985CC678D2BE"
+				item: { count: 1, id: "fidworkblock:choppingboard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -78,10 +77,12 @@
 				id: "354EABC1D34CE52D"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [
 				{
 					id: "6969629517E4634F"
@@ -101,8 +102,8 @@
 					type: "item"
 				}
 			]
-			x: -7.5d
-			y: 4.0d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -120,12 +121,15 @@
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [{
-				id: "1B6FE80F6AE612BF"
-				type: "checkmark"
+				id: "6642A1AC02E08416"
+				item: { count: 1, id: "minecraft:lead" }
+				type: "item"
 			}]
-			x: -7.5d
-			y: -7.0d
+			x: -4.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2442F382B50B4571"]
@@ -134,12 +138,23 @@
 				id: "minecraft:farmland"
 			}
 			id: "5BF4000473ECB84F"
-			tasks: [{
-				id: "4DF6EDFA96D908F4"
-				type: "checkmark"
+			rewards: [{
+				count: 5
+				id: "5464E38BF65A3895"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
 			}]
-			x: -8.5d
-			y: -5.0d
+			shape: "none"
+			tasks: [{
+				id: "228FA7260F2F7174"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:hoes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["601B49CF7CF3B85A"]
@@ -154,10 +169,11 @@
 				id: "6492F361FC1EABF8"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "193157AC39C586F0"
@@ -180,8 +196,8 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: -2.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -192,17 +208,19 @@
 				id: "37729103F9ED747E"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [{
 				id: "5050F5A0141A3B2B"
 				item: { count: 1, id: "more_than_decoration:homestead_wand" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -4.0d
+			x: -4.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["458FA20937056886"]
@@ -213,17 +231,18 @@
 				id: "62A45F64CF715938"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "1BAE32C097C0399B"
 				item: { count: 1, id: "more_than_decoration:decoratium" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -4.0d
+			x: -3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["77771F8A4D28D955"]
@@ -234,17 +253,18 @@
 				id: "624B2B8C46828E0F"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "7582B7153DECD96B"
 				item: { count: 1, id: "more_than_decoration:decor_core" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -4.0d
+			x: -2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["78D44652A420ACC9"]
@@ -284,11 +304,12 @@
 					id: "655143DEBA3547D6"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
 			]
+			shape: "none"
 			tasks: [
 				{
 					id: "3ADBBE356957894C"
@@ -371,22 +392,27 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -3.5d
+			x: -1.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:saddle"
+			}
 			id: "23195CC25B930AFA"
 			rewards: [{
 				count: 5
 				id: "3BE9B5F40EB8CD3D"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
+			size: 1.5d
 			tasks: [
 				{
 					id: "23BA62575ACE88D7"
@@ -400,8 +426,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -7.0d
+			x: -0.5d
+			y: -11.5d
 		}
 		{
 			dependencies: ["23195CC25B930AFA"]
@@ -416,6 +442,7 @@
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "4FBC0BE3B2C1545D"
@@ -429,8 +456,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: -7.5d
+			x: 0.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["23195CC25B930AFA"]
@@ -444,84 +471,46 @@
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "06C31014EB400B59"
 				item: { count: 1, id: "minecraft:diamond_horse_armor" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -6.5d
+			x: 0.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
 			entity_vis_size: 1.0f
 			id: "648436B48BE1C372"
-			rewards: [{
-				id: "20F10101C6BC8BF4"
-				item: {
-					components: {
-						"minecraft:custom_name": "\"钓鱼佬之梦\""
-						"minecraft:enchantments": {
-							levels: {
-								"minecraft:luck_of_the_sea": 3
-								"minecraft:lure": 5
-							}
-						}
-						"minecraft:unbreakable": { }
+			rewards: [
+				{
+					count: 5
+					id: "44292590A95FF37C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
 					}
-					count: 1
-					id: "minecraft:fishing_rod"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5B76D3ECD5873D4D"
-				item: { count: 1, id: "minecraft:fishing_rod" }
-				type: "item"
-			}]
-			x: -5.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["648436B48BE1C372"]
-			entity_vis_size: 1.0f
-			id: "24B76D397BE02B1E"
-			rewards: [{
-				count: 20
-				id: "3533201416C3A4F9"
-				item: {
-					count: 1
-					id: "primogemcraft:xingqiong"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					count: 64L
-					id: "41A12E2FB811F791"
-					item: { count: 1, id: "minecraft:cod" }
 					type: "item"
 				}
 				{
-					count: 64L
-					id: "602DBE8E2935359B"
-					item: { count: 1, id: "minecraft:salmon" }
-					type: "item"
-				}
-				{
-					count: 32L
-					id: "2B5AF62CAECB3F1C"
-					item: { count: 1, id: "minecraft:tropical_fish" }
-					type: "item"
-				}
-				{
-					count: 10L
-					id: "7FC7A2121BCA1569"
-					item: { count: 1, id: "minecraft:pufferfish" }
+					id: "4DF41129068D94E4"
+					item: {
+						count: 1
+						id: "flavor_immersed_daily_argo:fishing_handbook"
+					}
 					type: "item"
 				}
 			]
-			x: -4.0d
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "726AF9D0EF0D2DF9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:fishing_rod" }
+				type: "item"
+			}]
+			x: -4.5d
 			y: -5.5d
 		}
 		{
@@ -533,17 +522,19 @@
 				id: "49751E282FF932EE"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [{
 				id: "5A8481546C8919CB"
 				item: { count: 1, id: "chisel:iron_chisel" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.5d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["15038EFF53A21A78"]
@@ -554,10 +545,11 @@
 				id: "15D192404BC994BB"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					count: 8L
@@ -574,8 +566,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: -3.0d
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -589,10 +581,12 @@
 				id: "6FF629A6A79F28DA"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [
 				{
 					id: "55D6562A0A653C2D"
@@ -605,8 +599,8 @@
 					type: "item"
 				}
 			]
-			x: -7.5d
-			y: -5.0d
+			x: 2.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["78D44652A420ACC9"]
@@ -618,18 +612,19 @@
 				id: "07A853824330A643"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "1B1FF4A06CDCB139"
 				item: { count: 1, id: "excessive_utilities:chandelier" }
 				optional_task: true
 				type: "item"
 			}]
-			x: -2.0d
-			y: -4.5d
+			x: -1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5BF4000473ECB84F"]
@@ -643,10 +638,11 @@
 				id: "3A38836A8D818D74"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "5FA3164E7DF8081E"
@@ -659,8 +655,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: -4.5d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -674,10 +670,12 @@
 				id: "286598855F4ACE62"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [
 				{
 					id: "085A7FEB087AC01E"
@@ -696,8 +694,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 0.0d
+			x: -4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["776D09DAB6F122E0"]
@@ -718,11 +716,12 @@
 					id: "74EDD917F8B8EDB3"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
 			]
+			shape: "none"
 			tasks: [
 				{
 					id: "1C1148D56E8B0EAE"
@@ -735,8 +734,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 0.0d
+			x: -3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["15038EFF53A21A78"]
@@ -747,10 +746,11 @@
 				id: "1A5D2CCC2FF37231"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					count: 8L
@@ -765,8 +765,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: -2.0d
+			x: 3.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -777,17 +777,18 @@
 				id: "17E8F4AC1AEBBC39"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "7F322566DAFC910D"
 				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_vase" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -1.5d
+			x: -2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -798,17 +799,18 @@
 				id: "5025588269EF3A00"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "039442DAA353702A"
 				item: { count: 1, id: "ultramarine:large_blue_and_white_porcelain_vase" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -0.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -819,17 +821,18 @@
 				id: "43581BD499E3038D"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "5AFC25C59CFA3AC8"
 				item: { count: 1, id: "ultramarine:short_blue_and_white_porcelain_pot" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 0.5d
+			x: -2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -840,17 +843,18 @@
 				id: "4DBD7DFA983D703A"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "2D3450109D79B6DF"
 				item: { count: 1, id: "ultramarine:tall_blue_and_white_porcelain_pot" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.5d
+			x: -2.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -861,17 +865,18 @@
 				id: "29D9A6EC577661DB"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "42E1AC2218AE2DB3"
 				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_bowl" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -1.0d
+			x: -1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -882,17 +887,18 @@
 				id: "05E47D197CA27F46"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "6899CE737C79AE52"
 				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_flowerpot" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: -1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["34AB4303D4295B44"]
@@ -903,17 +909,18 @@
 				id: "2D101A714A5BE232"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "52AA857B1F6FBFE4"
 				item: { count: 1, id: "ultramarine:tall_blue_and_white_porcelain_bonsai" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 1.0d
+			x: -1.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["73C4EAD7FC743883"]
@@ -929,7 +936,7 @@
 					id: "47A0DF635F7688E5"
 					item: {
 						count: 1
-						id: "primogemcraft:xingqiong"
+						id: "primogemcraft:stellar_jade"
 					}
 					type: "item"
 				}
@@ -943,6 +950,7 @@
 					type: "item"
 				}
 			]
+			shape: "none"
 			tasks: [
 				{
 					id: "149B837EB36A3C38"
@@ -956,8 +964,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: -3.0d
+			x: 4.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["601B49CF7CF3B85A"]
@@ -968,17 +976,18 @@
 				id: "46CC9093B0584C41"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "1CA4D7D6EA5F4289"
 				item: { count: 1, id: "fidworkblock:dryer" }
 				type: "item"
 			}]
-			x: -8.5d
-			y: 1.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["601B49CF7CF3B85A"]
@@ -989,17 +998,18 @@
 				id: "36121BE1BEC51263"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "2CB885ECA6FEA399"
 				item: { count: 1, id: "fidworkblock:squeezingmachine" }
 				type: "item"
 			}]
-			x: -8.5d
-			y: 2.5d
+			x: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0ED564ECCC5481C7"]
@@ -1013,24 +1023,25 @@
 				id: "3E18E31703F1229E"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
-				{
-					id: "1B9A012D566B5916"
-					item: { count: 1, id: "flavor_immersed_daily:bran" }
-					type: "item"
-				}
 				{
 					id: "2ECDF8E1CF29E200"
 					item: { count: 1, id: "flavor_immersed_daily:cookingoil" }
 					type: "item"
 				}
+				{
+					id: "1B9A012D566B5916"
+					item: { count: 1, id: "flavor_immersed_daily:bran" }
+					type: "item"
+				}
 			]
-			x: -9.5d
-			y: 2.5d
+			x: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -1047,10 +1058,11 @@
 				id: "6966839C072C02B4"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "10A45B7FB35079A3"
@@ -1063,8 +1075,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: 1.5d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["023157A1D158FDBF"]
@@ -1078,10 +1090,11 @@
 				id: "1198F02FFE21040D"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "23B92E277DF7B488"
@@ -1099,8 +1112,8 @@
 					type: "item"
 				}
 			]
-			x: -10.5d
-			y: -3.5d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["73C4EAD7FC743883"]
@@ -1109,6 +1122,7 @@
 				id: "flavor_immersed_daily:eggbreakingmachine"
 			}
 			id: "5DE1FACAA93DA1AE"
+			shape: "none"
 			tasks: [
 				{
 					id: "681450CF661CE2DC"
@@ -1121,8 +1135,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: -1.0d
+			x: 4.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5DE1FACAA93DA1AE"]
@@ -1136,10 +1150,11 @@
 				id: "0C39A6C383FC1D65"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "49404D3CA618EC5B"
@@ -1152,8 +1167,8 @@
 					type: "item"
 				}
 			]
-			x: -10.5d
-			y: -1.5d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5DE1FACAA93DA1AE"]
@@ -1162,6 +1177,7 @@
 				id: "flavor_immersed_daily:mallet"
 			}
 			id: "4691186778A2FFF9"
+			shape: "none"
 			tasks: [
 				{
 					id: "2BF81AE9BE063D9C"
@@ -1174,8 +1190,8 @@
 					type: "item"
 				}
 			]
-			x: -10.5d
-			y: -0.5d
+			x: 5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["73C4EAD7FC743883"]
@@ -1189,10 +1205,11 @@
 				id: "3A80B16CA31C4E26"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "4C73347CD7C44FE6"
@@ -1205,8 +1222,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: -2.0d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3A63B558557F4843"]
@@ -1220,10 +1237,11 @@
 				id: "63B88D8E2A095AB4"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "42A3232FACD78A05"
@@ -1236,8 +1254,8 @@
 					type: "item"
 				}
 			]
-			x: -10.5d
-			y: -6.5d
+			x: -1.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3A6323F4921B1F09"]
@@ -1251,10 +1269,11 @@
 				id: "060F03507836F0A8"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "61BE7FC738C9E752"
@@ -1267,8 +1286,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: 0.5d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["023157A1D158FDBF"]
@@ -1282,10 +1301,11 @@
 				id: "3F8DDCB59A128F8F"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "7F767AEFDBAFF1C2"
@@ -1298,8 +1318,8 @@
 					type: "item"
 				}
 			]
-			x: -10.5d
-			y: -2.5d
+			x: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["15164F73E6B331EF"]
@@ -1313,10 +1333,11 @@
 				id: "067BA93C5BDFA8C9"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "78EFAB58AB8682FF"
@@ -1348,8 +1369,8 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: -7.0d
+			x: -3.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3A63B558557F4843"]
@@ -1363,17 +1384,18 @@
 				id: "62ABCABBC8733F85"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "78BE2426A403E2A3"
 				item: { count: 1, id: "flavor_immersed_daily:fridge" }
 				type: "item"
 			}]
-			x: -10.5d
-			y: -7.5d
+			x: -1.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["4691186778A2FFF9"]
@@ -1387,10 +1409,11 @@
 				id: "2EB4EAC0C7087758"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "42724387A2B5D4A1"
@@ -1403,8 +1426,8 @@
 					type: "item"
 				}
 			]
-			x: -11.5d
-			y: -0.5d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1B4073C386BFDCB5"]
@@ -1415,10 +1438,11 @@
 				id: "1459CD820862C196"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "4BA2CA252AA0A5BD"
@@ -1441,8 +1465,8 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
-			y: -7.0d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["7B88FBF973BFC09B"]
@@ -1456,10 +1480,11 @@
 				id: "58D6EB3B268D8A2A"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "1FA699DB82BBA8B6"
@@ -1472,8 +1497,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 4.0d
+			x: -3.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -1487,10 +1512,12 @@
 				id: "2522019238461AE7"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "rsquare"
+			size: 2.0d
 			tasks: [
 				{
 					id: "621DFEAB84B46834"
@@ -1503,8 +1530,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 4.0d
+			x: -4.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["25753FE21E12E0C5"]
@@ -1518,10 +1545,11 @@
 				id: "194AB2ACBFAE21E2"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "7273CDBF0AAB60DB"
@@ -1534,20 +1562,21 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 4.5d
+			x: -2.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["25753FE21E12E0C5"]
 			entity_vis_size: 1.0f
 			id: "34E9A4A33C3C9275"
+			shape: "none"
 			tasks: [{
 				id: "1DDC37770909166C"
 				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_tavern:vinegar" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 3.5d
+			x: -2.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7A2BD3CDB2491C81"]
@@ -1561,10 +1590,11 @@
 				id: "3814693878A44619"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "238C4700A78559F0"
@@ -1577,8 +1607,8 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: 3.5d
+			x: 3.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7A2BD3CDB2491C81"]
@@ -1592,10 +1622,11 @@
 				id: "3C2C72D05455DC62"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [
 				{
 					id: "659E9862E757EBA3"
@@ -1608,8 +1639,8 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: 4.5d
+			x: 3.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -1623,17 +1654,18 @@
 				id: "36679D56F28C1048"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "10D4DF37AC856716"
 				item: { components: { "minecraft:custom_data": { Cooked: 1b, CookedIngredientStacks: [ { count: 1, id: "minecraft:apple" }, { count: 1, id: "kaleidoscope_grilling:beef_chunks" }, { count: 1, id: "minecraft:brown_mushroom" } ], CreativeSkewerPreview: 1b, HotUntil: 811100L, SeasoningIngredients: [ "kaleidoscope_grilling:green_chili_powder", "kaleidoscope_grilling:sichuan_pepper", "kaleidoscope_grilling:onion_powder" ], SkewerIngredients: [ "minecraft:apple", "kaleidoscope_grilling:beef_chunks", "minecraft:brown_mushroom" ], SkewerModelVariants: [I; 4, 8, 6 ] } }, count: 1, id: "kaleidoscope_grilling:secret_skewer" }
 				type: "item"
 			}]
-			x: -9.5d
-			y: 4.0d
+			x: 4.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["185ECFEA156481DD"]
@@ -1644,17 +1676,18 @@
 				id: "7BA538A3994367E0"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "6338C56AA0618EF7"
 				item: { count: 1, id: "flavor_immersed_daily:vinegar" }
 				type: "item"
 			}]
-			x: -11.5d
-			y: -3.0d
+			x: 6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2D3254A0A309548C"]
@@ -1665,49 +1698,1439 @@
 				id: "24A6901CFE4ED533"
 				item: {
 					count: 1
-					id: "primogemcraft:xingqiong"
+					id: "primogemcraft:stellar_jade"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "39D2048CED1858C5"
 				item: { count: 1, id: "flavor_immersed_daily:icedblacktea" }
 				type: "item"
 			}]
-			x: -10.5d
-			y: 0.5d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["601B49CF7CF3B85A"]
 			entity_vis_size: 1.0f
 			id: "4BA28CB8425D7D79"
+			shape: "none"
 			tasks: [{
 				id: "0FABF3FCC0CF478B"
 				item: { count: 1, id: "kaleidoscope_cookery:millstone" }
 				type: "item"
 			}]
-			x: -8.5d
-			y: -0.5d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["5BF4000473ECB84F"]
+			dependencies: ["36CD662C58D10DD0"]
 			entity_vis_size: 1.0f
 			id: "5AB07642D822B24B"
 			rewards: [{
-				id: "3E8B25E2ED624F0F"
+				id: "1BA2FF55BAE7B9D1"
 				item: {
 					count: 1
-					id: "primogemcraft:jijiuchanzhiyuan"
+					id: "trailblazer:star_rail_special_pass"
 				}
 				type: "item"
 			}]
+			shape: "none"
 			tasks: [{
 				id: "72E0688918BC093F"
 				item: { count: 1, id: "avaritia:soul_farmland" }
 				type: "item"
 			}]
-			x: -9.5d
+			x: 0.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5BF4000473ECB84F"]
+			entity_vis_size: 1.0f
+			id: "005777DE44247E6C"
+			rewards: [{
+				count: 5
+				id: "1486230C7469B2EF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "63914A8C3DB987F5"
+				item: { count: 1, id: "flavor_immersed_daily_argo:harrow" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2442F382B50B4571"]
+			entity_vis_size: 1.0f
+			id: "7D60E2D661968804"
+			rewards: [{
+				count: 5
+				id: "4EB90F690F9C9DFD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "554701D651A03148"
+				item: { count: 1, id: "minecraft:composter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["15164F73E6B331EF"]
+			entity_vis_size: 1.0f
+			id: "51E68527342FA13B"
+			rewards: [{
+				count: 5
+				id: "5DC7BC4531711607"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "243A55B97391BC4A"
+				item: { count: 1, id: "flavor_immersed_daily_argo:poop" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["51E68527342FA13B"]
+			entity_vis_size: 1.0f
+			id: "46512C85547A5BC2"
+			rewards: [{
+				count: 5
+				id: "5F068046A23FBEBE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "1DF1114DBE5CEB91"
+					item: { count: 1, id: "flavor_immersed_daily_argo:septic_tank" }
+					type: "item"
+				}
+				{
+					id: "59B1E4BF9BFB5551"
+					item: { count: 1, id: "flavor_immersed_daily_argo:organic_fertilizer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5D2A8245BDE840FF"
+					item: { count: 1, id: "flavor_immersed_daily_argo:high_protein_substance" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["46512C85547A5BC2"]
+			entity_vis_size: 1.0f
+			id: "3A2ADE0199A18821"
+			rewards: [{
+				count: 5
+				id: "00A6A6EAF90E9466"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "31A91AF61DB29CB0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:jinkela" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3A2ADE0199A18821"]
+			entity_vis_size: 1.0f
+			id: "36CD662C58D10DD0"
+			rewards: [{
+				count: 10
+				id: "66221C3BB2394BA9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "70EC9420F6242618"
+				item: { count: 1, id: "flavor_immersed_daily_argo:fertile_farmland" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5BF4000473ECB84F"]
+			entity_vis_size: 1.0f
+			id: "5F05F8D28C2533CA"
+			rewards: [{
+				count: 5
+				id: "17CB6A130378F67E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "5506E67C2F0C6E37"
+				item: { count: 1, id: "flavor_immersed_daily_argo:waterwheel" }
+				type: "item"
+			}]
+			x: 4.0d
 			y: -5.5d
+		}
+		{
+			dependencies: ["5F05F8D28C2533CA"]
+			entity_vis_size: 1.0f
+			id: "7E26766B35CFC5B7"
+			rewards: [{
+				count: 5
+				id: "2F3F4047F5AE2D91"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "0D2DD2C8AA37B07F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:water_pump" }
+					type: "item"
+				}
+				{
+					id: "301367357E40BA5F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:water_pipe" }
+					type: "item"
+				}
+				{
+					id: "1E91C1BEC6220437"
+					item: { count: 1, id: "flavor_immersed_daily_argo:sector_water_pipe" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77E62415DAC7B319"
+					item: { count: 1, id: "flavor_immersed_daily_argo:rotating_water_pipe" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5F05F8D28C2533CA"]
+			entity_vis_size: 1.0f
+			id: "213D4A5FCF4ABFBA"
+			rewards: [{
+				count: 5
+				id: "41CDFE352777DA51"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "6C7075537FD8B636"
+				item: { count: 1, id: "flavor_immersed_daily_argo:watering_can" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7E26766B35CFC5B7"]
+			entity_vis_size: 1.0f
+			id: "03995EB23B05B3C5"
+			rewards: [{
+				count: 5
+				id: "28AE6596B66DADDD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "0EE7F2997B0B99FC"
+				item: { count: 1, id: "flavor_immersed_daily_argo:dosing_tube" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["15164F73E6B331EF"]
+			entity_vis_size: 1.0f
+			id: "3250779FE65666EA"
+			rewards: [{
+				count: 5
+				id: "72B17BE9336FEF2E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "70BF3872F2A67526"
+					item: { count: 1, id: "flavor_immersed_daily_argo:handcart" }
+					type: "item"
+				}
+				{
+					id: "12307D8F35F2E1DD"
+					item: { count: 1, id: "flavor_immersed_daily_argo:poultry_catching_net" }
+					type: "item"
+				}
+				{
+					id: "1AF38A76934497E0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:stock_whip" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3531DE584AFB83F0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:whistle" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["005777DE44247E6C"]
+			entity_vis_size: 1.0f
+			id: "6E7AA0573D125AB3"
+			shape: "none"
+			tasks: [{
+				id: "6C251E1B38127773"
+				item: { count: 1, id: "flavor_immersed_daily_argo:straw_hat" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7F45452BE31995D5"]
+			entity_vis_size: 1.0f
+			id: "00AD7CDE5D4B03DB"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "538AA9BBCF68C712"
+				item: { count: 1, id: "flavor_immersed_daily_argo:poison_bait_station" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5E85952034B5748B"]
+			entity_vis_size: 1.0f
+			id: "7F45452BE31995D5"
+			shape: "none"
+			tasks: [{
+				id: "7EA979190EE6FF63"
+				item: { count: 1, id: "flavor_immersed_daily_argo:scarecrow" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E7AA0573D125AB3"]
+			entity_vis_size: 1.0f
+			id: "6BE0924E3B205DFB"
+			rewards: [{
+				count: 5
+				id: "5C1F4A4858ACC0CB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "5E778A2BE8AAB629"
+				item: { count: 1, id: "flavor_immersed_daily_argo:harvester_spawn_egg" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2442F382B50B4571"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: {
+				id: "flavor_immersed_daily_argo:uav"
+			}
+			id: "1F059C3FFB1B82AC"
+			rewards: [{
+				count: 5
+				id: "569D37D2789DDDBE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "627428C11A9DC907"
+					item: { count: 1, id: "flavor_immersed_daily_argo:uav" }
+					type: "item"
+				}
+				{
+					id: "1F68F08D9AB37F00"
+					item: { components: { "flavor_immersed_daily_argo:uav_bound_drone": "976d2aa2-fabf-4c9e-86a6-0caae26b2fe5" }, count: 1, id: "flavor_immersed_daily_argo:uav_controller" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1F059C3FFB1B82AC"]
+			entity_vis_size: 1.0f
+			id: "7ED955C85775980E"
+			rewards: [{
+				count: 5
+				id: "78C170971FC842F7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "1C40062E2041B0C5"
+				item: { count: 1, id: "flavor_immersed_daily_argo:uav_module_care" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1F059C3FFB1B82AC"]
+			entity_vis_size: 1.0f
+			id: "5F149BC26396455B"
+			rewards: [{
+				count: 5
+				id: "6AD8DD17FF601FD8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "1F5B50CC0DD58BCF"
+				item: { count: 1, id: "flavor_immersed_daily_argo:uav_module_combat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1F059C3FFB1B82AC"]
+			entity_vis_size: 1.0f
+			id: "784602BA5839F8AA"
+			rewards: [{
+				count: 5
+				id: "2259EE0C4682ACB3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "18AE269A980D7B09"
+				item: { count: 1, id: "flavor_immersed_daily_argo:uav_module_harvest" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1F059C3FFB1B82AC"]
+			entity_vis_size: 1.0f
+			id: "3795B24164343523"
+			rewards: [{
+				count: 5
+				id: "2C8150E5B73A5D0B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "3F73E67693B56C6B"
+				item: { count: 1, id: "flavor_immersed_daily_argo:uav_module_transport" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1F059C3FFB1B82AC"]
+			entity_vis_size: 1.0f
+			id: "0926019BC902658C"
+			rewards: [{
+				count: 5
+				id: "00ADC8A5C4945AF6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "1D39D04D703629C8"
+				item: { count: 1, id: "flavor_immersed_daily_argo:uav_module_highlight" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1147807A61947003"]
+			entity_vis_size: 1.0f
+			id: "3C2C874458EE779B"
+			rewards: [{
+				count: 5
+				id: "0AAFCEC6BC2012C0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "14C080246EF719B3"
+				item: { count: 1, id: "flavor_immersed_daily_argo:garlic_mince" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ordertocook:order_machine"
+			}
+			id: "277C82642F7855C5"
+			rewards: [{
+				count: 5
+				id: "4BDA3C283D84D128"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5091370FB5375E2C"
+					item: { count: 1, id: "ordertocook:order_machine" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "391DA66DF5F0B423"
+					item: { count: 1, id: "ordertocook:chair" }
+					type: "item"
+				}
+				{
+					id: "58334A6CF8BF1E22"
+					item: { count: 1, id: "ordertocook:countertop" }
+					type: "item"
+				}
+				{
+					id: "3AA43FB4ABD84CEC"
+					item: { count: 1, id: "kaleidoscope_tavern:table" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["648436B48BE1C372"]
+			entity_vis_size: 1.0f
+			id: "6FCBC9F63662CDD8"
+			rewards: [
+				{
+					count: 120
+					id: "3D9D0DC2A146B3E6"
+					item: {
+						count: 1
+						id: "flavor_immersed_daily_argo:fish_net"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "44F812131C060E8C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [
+				{
+					id: "415733297984A98F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fish_net" }
+					type: "item"
+				}
+				{
+					id: "7343611AAAA56DF2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fishing_floating_platform" }
+					type: "item"
+				}
+				{
+					id: "23CD965025CBEF33"
+					item: { count: 1, id: "flavor_immersed_daily_argo:rod_pod" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["15164F73E6B331EF"]
+			entity_vis_size: 1.0f
+			id: "086DEA04F528C18F"
+			rewards: [{
+				count: 10
+				id: "2CDA2DF79FE91174"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "16AA781E66871DD6"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feed_grass" }
+					type: "item"
+				}
+				{
+					id: "398B2BE53A6E8A9C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feed_seed" }
+					type: "item"
+				}
+				{
+					id: "3476C01639A53A82"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feed_aquatic" }
+					type: "item"
+				}
+				{
+					id: "0CFC80374F56224D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feed_meat" }
+					type: "item"
+				}
+				{
+					id: "22A44C9362C81A8D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:syringe" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["086DEA04F528C18F"]
+			entity_vis_size: 1.0f
+			id: "2F87D53F15213AF4"
+			rewards: [{
+				count: 10
+				id: "49AC5E5DC0600EE1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "4CE60950946A2E27"
+					item: { count: 1, id: "flavor_immersed_daily_argo:milker" }
+					type: "item"
+				}
+				{
+					id: "53E376BF9D5B082E"
+					item: { count: 1, id: "flavor_immersed_daily_argo:livestock_brush" }
+					type: "item"
+				}
+				{
+					id: "3EAD9A4C4813EA93"
+					item: { count: 1, id: "flavor_immersed_daily_argo:flea_treatment" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3250779FE65666EA"]
+			entity_vis_size: 1.0f
+			id: "1AFC14437591F589"
+			rewards: [{
+				count: 5
+				id: "23AC71459A51928A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "5AEF976BD6111E00"
+					item: { count: 1, id: "flavor_immersed_daily_argo:chicken_coop" }
+					type: "item"
+				}
+				{
+					id: "0A769ECECA72C0A0"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feeding_trough" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["46512C85547A5BC2"]
+			entity_vis_size: 1.0f
+			id: "6885E214FB225DDE"
+			rewards: [{
+				count: 5
+				id: "4D1114C04A73F2B4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "044F5E94820369C3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:methane_tank" }
+					type: "item"
+				}
+				{
+					id: "20557F8A73966DC8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:flea_treatment" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["23195CC25B930AFA"]
+			entity_vis_size: 1.0f
+			id: "43C10026A232E1EF"
+			rewards: [{
+				count: 5
+				id: "12C7D668C082BE9E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "512A200756FDB7F4"
+					item: { count: 1, id: "flavor_immersed_daily_argo:pet_nest" }
+					type: "item"
+				}
+				{
+					id: "232D09739DDA5BA8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:whistle" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["648436B48BE1C372"]
+			entity_vis_size: 1.0f
+			id: "3C076A32878C875C"
+			rewards: [{
+				count: 5
+				id: "7AD4D6ECDED030EE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "4E8416D524D8F550"
+					item: { count: 1, id: "flavor_immersed_daily_argo:river_silt" }
+					type: "item"
+				}
+				{
+					id: "28CE390A7F1F687A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:feed_aquatic" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["648436B48BE1C372"]
+			entity_vis_size: 1.0f
+			id: "1312C75E374EBC94"
+			rewards: [{
+				count: 10
+				id: "6330C55449FA96B2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "5C4951910CFB1F56"
+					item: { count: 1, id: "flavor_immersed_daily_argo:bait_grass" }
+					type: "item"
+				}
+				{
+					id: "1513B992F84C408F"
+					item: { count: 1, id: "flavor_immersed_daily_argo:bait_meat" }
+					type: "item"
+				}
+				{
+					id: "78530BE72F4025CB"
+					item: { count: 1, id: "flavor_immersed_daily_argo:bait_rot" }
+					type: "item"
+				}
+				{
+					id: "67D26C0DEB937836"
+					item: { count: 1, id: "flavor_immersed_daily_argo:earthworm" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1312C75E374EBC94"]
+			entity_vis_size: 1.0f
+			id: "1F1844A5E176F8FD"
+			rewards: [{
+				count: 10
+				id: "62D4F257F5F76B38"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "29E66621011A6E3B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fishing_net" }
+					type: "item"
+				}
+				{
+					id: "026F9B780DDAC58D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fish_protection" }
+					type: "item"
+				}
+				{
+					id: "177F021ACC87280A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fishing_box" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1F1844A5E176F8FD"]
+			entity_vis_size: 1.0f
+			id: "49F4754EA4D0B2F1"
+			rewards: [{
+				count: 10
+				id: "1B36D856F3E5D4B2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "26965FB1EDA7974A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:steelyard" }
+					type: "item"
+				}
+				{
+					id: "41E62FEE6EF4EA44"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fish_display_board" }
+					type: "item"
+				}
+				{
+					id: "58082F6044FE0339"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fish_bowl" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["648436B48BE1C372"]
+			entity_vis_size: 1.0f
+			id: "23EE507A4EB1B4FC"
+			rewards: [{
+				count: 5
+				id: "13597E5784328ABB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "6ECE74ECA9331504"
+				item: { count: 1, id: "flavor_immersed_daily_argo:salt_pan" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6AD1C9188DA92969"]
+			entity_vis_size: 1.0f
+			id: "55F6C1B532BBF94B"
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "3CB7B4684A55A122"
+				item: { count: 1, id: "flavor_immersed_daily_argo:ranger_clipboard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["55F6C1B532BBF94B"]
+			entity_vis_size: 1.0f
+			id: "0CC0F33006E091E4"
+			rewards: [{
+				count: 10
+				id: "697EB26140414662"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "05CA19EC5711241A"
+					item: { count: 1, id: "flavor_immersed_daily_argo:fire_extinguisher" }
+					type: "item"
+				}
+				{
+					id: "72FF44E44C16190D"
+					item: { count: 1, id: "flavor_immersed_daily_argo:tree_paint" }
+					type: "item"
+				}
+				{
+					id: "5181C49DED05BE73"
+					item: { count: 1, id: "flavor_immersed_daily_argo:herbicide" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["55F6C1B532BBF94B"]
+			entity_vis_size: 1.0f
+			id: "0775E0E38E08B61A"
+			rewards: [{
+				count: 5
+				id: "5C334F83504A1595"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0691892B7DE381C9"
+					item: { count: 1, id: "flavor_immersed_daily_argo:weather_instrument" }
+					type: "item"
+				}
+				{
+					id: "78F633C86CABAF9C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:water_quality_detector" }
+					type: "item"
+				}
+				{
+					id: "3293F51146E572C4"
+					item: { count: 1, id: "flavor_immersed_daily_argo:ranging_rope" }
+					type: "item"
+				}
+				{
+					id: "15D3CCB0F7E7B2B2"
+					item: { count: 1, id: "flavor_immersed_daily_argo:water_level_gauge" }
+					type: "item"
+				}
+				{
+					id: "307962BDC8346059"
+					item: { count: 1, id: "flavor_immersed_daily_argo:activated_carbon_particles" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["55F6C1B532BBF94B"]
+			entity_vis_size: 1.0f
+			id: "6C04EE9972ECBEDA"
+			rewards: [{
+				count: 5
+				id: "0DC048DEFBE5EB2F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "16E02924DE709863"
+					item: { count: 1, id: "flavor_immersed_daily_argo:insect_net" }
+					type: "item"
+				}
+				{
+					id: "5F6D644B978E60B8"
+					item: { count: 1, id: "flavor_immersed_daily_argo:insect_incubator" }
+					type: "item"
+				}
+				{
+					id: "3B1DA8E7470C386C"
+					item: { count: 1, id: "flavor_immersed_daily_argo:high_protein_substance" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["6C04EE9972ECBEDA"]
+			entity_vis_size: 1.0f
+			id: "225FAC031F04A42A"
+			rewards: [{
+				count: 5
+				id: "4527B8167EDB5E0A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3EB1322DB39BADB3"
+					item: { count: 1, id: "flavor_immersed_daily_argo:silkworm_cocoon" }
+					type: "item"
+				}
+				{
+					id: "6786DB697C6ABB20"
+					item: { count: 1, id: "flavor_immersed_daily_argo:silk" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["225FAC031F04A42A"]
+			entity_vis_size: 1.0f
+			id: "3584084C4DBCB3DA"
+			rewards: [{
+				count: 10
+				id: "53CA6FE4B14BA96E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "30082401FC8A778E"
+					item: { components: { "minecraft:custom_data": { SolsItemRarity: "COMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATTACK_SPEED", MainStatValue: 3.0d, RerollCount: 0, Seed: -8276774561504397718L, SubStats: [ ], XP: 0 } } }, count: 1, id: "flavor_immersed_daily_argo:blank_silk_hat" }
+					type: "item"
+				}
+				{
+					id: "1F518A4AA6E31DDF"
+					item: { components: { "minecraft:custom_data": { SolsItemRarity: "LEGENDARY", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "DEF_PERCENT", MainStatValue: 8.7d, RerollCount: 0, Seed: -6510921825088756197L, SubStats: [ { Type: "DEF_FLAT", Upgrades: 0, Value: 1.0d }, { Type: "HP_FLAT", Upgrades: 0, Value: 4.0d }, { Type: "ATTACK_SPEED", Upgrades: 0, Value: 2.0d }, { Type: "ATK_FLAT", Upgrades: 0, Value: 1.1d } ], XP: 0 } } }, count: 1, id: "flavor_immersed_daily_argo:blank_silk_tunic" }
+					type: "item"
+				}
+				{
+					id: "58DC2C409B0CCBCE"
+					item: { components: { "minecraft:custom_data": { SolsItemRarity: "EPIC", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATK_FLAT", MainStatValue: 1.0d, RerollCount: 0, Seed: 163396411999804261L, SubStats: [ { Type: "JUMP_SPEED", Upgrades: 0, Value: 3.0d }, { Type: "ATK_PERCENT", Upgrades: 0, Value: 4.1d } ], XP: 0 } } }, count: 1, id: "flavor_immersed_daily_argo:blank_silk_leggings" }
+					type: "item"
+				}
+				{
+					id: "3A2C23D28F419475"
+					item: { components: { "minecraft:custom_data": { SolsItemRarity: "UNCOMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "HP_FLAT", MainStatValue: 3.0d, RerollCount: 0, Seed: 1715534734577442404L, SubStats: [{ Type: "DEF_FLAT", Upgrades: 0, Value: 0.5d }], XP: 0 } } }, count: 1, id: "flavor_immersed_daily_argo:blank_silk_boots" }
+					type: "item"
+				}
+				{
+					id: "6E23F5F46866A75B"
+					item: { count: 1, id: "flavor_immersed_daily_argo:sewing_machine" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "16FCF82B943CCEA1"
+			rewards: [{
+				count: 5
+				id: "5A15D834EAAB37E2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "63CE251C4019D065"
+				item: { count: 1, id: "ordertocook:board" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "54D9EFB1BF907254"
+			rewards: [{
+				count: 5
+				id: "22207DB21FAB4B0D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "50E1E1C623B6C6D8"
+					item: { count: 1, id: "ordertocook:shelf" }
+					type: "item"
+				}
+				{
+					id: "680AB67B4272DCB3"
+					item: { count: 1, id: "ordertocook:plate_shelf" }
+					type: "item"
+				}
+				{
+					id: "3105A88BDDF00E61"
+					item: { count: 1, id: "ordertocook:clean_plate" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["54D9EFB1BF907254"]
+			entity_vis_size: 1.0f
+			id: "7325EE3355A93AEE"
+			rewards: [{
+				count: 5
+				id: "06D339FAA6E301BA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5853950BEB5767F1"
+					item: { count: 1, id: "ordertocook:dirty_plate" }
+					type: "item"
+				}
+				{
+					id: "45CD957B52F28E76"
+					item: { count: 1, id: "ordertocook:washingtable" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "06DA9C0CAE94A940"
+			rewards: [{
+				count: 5
+				id: "32CCB0B5289DCE53"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FF55AB61382465C"
+				item: { count: 1, id: "flavor_immersed_daily_argo:money_1" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["16FCF82B943CCEA1"]
+			entity_vis_size: 1.0f
+			id: "35495BF76CB1F92F"
+			rewards: [{
+				count: 10
+				id: "749C4C02DA34F4DE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2FC44582FF121B25"
+				item: { count: 1, id: "flavor_immersed_daily_argo:receipt_printer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "43BE8A7E0ACE3BC8"
+			rewards: [{
+				count: 10
+				id: "27BC67DAD68E81D9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7DDC39DB7C135994"
+				item: { components: { "flavor_immersed_daily_argo:phone_open": 0b }, count: 1, id: "flavor_immersed_daily_argo:phone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "4E5D4C1CD0CA3F90"
+			rewards: [{
+				count: 10
+				id: "4F56DFCC0BCF7764"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1849BDF7BB936DF8"
+				item: { count: 1, id: "flavor_immersed_daily_argo:shopping_computer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["277C82642F7855C5"]
+			entity_vis_size: 1.0f
+			id: "380ADD436AD93143"
+			rewards: [{
+				count: 5
+				id: "723DF7CAA3775005"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "66D7B319F644CFB0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:purchasing_box" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["06DA9C0CAE94A940"]
+			entity_vis_size: 1.0f
+			id: "19B06AF3F0DCD5DA"
+			tasks: [
+				{
+					id: "06A4BD89B4C36660"
+					item: { count: 1, id: "flavor_immersed_daily_argo:credit_card" }
+					type: "item"
+				}
+				{
+					id: "4A614DBF15354016"
+					item: { count: 1, id: "flavor_immersed_daily_argo:atm" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["43BE8A7E0ACE3BC8"]
+			entity_vis_size: 1.0f
+			id: "3440A764FED0FF24"
+			rewards: [{
+				count: 20
+				id: "630007F581CD1F65"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0AE3C8A4BB0769DE"
+				item: { count: 1, id: "ordertocook:motorcycle" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["06DA9C0CAE94A940"]
+			entity_vis_size: 1.0f
+			id: "5288A5A15D98860D"
+			rewards: [{
+				count: 5
+				id: "56F2CCD2BA16CAF0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "05D9E64CC702FB8E"
+					item: { count: 1, id: "ordertocook:refrigerator" }
+					type: "item"
+				}
+				{
+					id: "43BBD527B6B643F7"
+					item: { count: 1, id: "ordertocook:dishwasher" }
+					type: "item"
+				}
+				{
+					id: "7CF46C60309ED782"
+					item: { count: 1, id: "ordertocook:stove" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -15.5d
 		}
 	]
 }

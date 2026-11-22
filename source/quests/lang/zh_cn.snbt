@@ -1,32 +1,36 @@
 {
 	chapter.03B6561B441FD251.title: "饰品"
 	chapter.0563469A3E2CBBC1.title: "星轨同行（待补充）"
-	chapter.082571B231B62DC5.title: "再创世"
+	chapter.082571B231B62DC5.title: "智识的投影"
 	chapter.0B07EB66101F01B1.title: "元素周期表"
+	chapter.11E8274851B3960C.title: "生物"
 	chapter.14675C2C463A709A.title: "奇物(未整理）"
 	chapter.1B0B450CB9A3322D.title: "三月七的生活建议（待补充）"
 	chapter.1F80769A0DAA75F3.title: "忘却之庭(待补充）"
 	chapter.25EEEA014EE59464.title: "机械加工"
 	chapter.2DE810FE1B840DBF.title: "能源与资源生产"
-	chapter.32774C8BD3A4C086.title: "资源存储与自动合成（未整理）"
+	chapter.32774C8BD3A4C086.title: "资源存储与自动合成（待整理）"
 	chapter.350ACE64F32FB2C9.title: "悬赏板"
 	chapter.360C7028A99B940F.title: "武器"
 	chapter.368C4CE56E4F20BC.title: "&6欢迎游玩整合包！"
 	chapter.3BDFA3F494F23874.title: "姬子的生存建议(待补充）"
 	chapter.3CCCE39BE0E7DE70.title: "作物"
 	chapter.3F55C241AAB4F414.title: "装备"
-	chapter.4145788E27675B06.title: "饮品（未整理）"
+	chapter.4145788E27675B06.title: "饮品"
 	chapter.444EBDC4D1EF627C.title: "丹恒的勘察建议（待补充）"
 	chapter.4A8D4426BF9C8151.title: "科技发展建议"
 	chapter.50224701AA76BF20.title: "实用物品（待补充）"
-	chapter.51D361EE9EB8D4D4.chapter_subtitle: ["Hello, Minecraft!"]
+	chapter.51D361EE9EB8D4D4.chapter_subtitle: [
+		"Hello, Minecraft!"
+		"完成节点任务解锁四条支线！"
+	]
 	chapter.51D361EE9EB8D4D4.title: "初识世界"
+	chapter.54D1657B880AC92E.title: "结构"
 	chapter.60DE233B6CFD5604.title: "物流传输"
 	chapter.61406BA5173A19A4.title: "以太编辑"
+	chapter.630F5E84C837D76B.title: "星穹物产"
 	chapter.67D40010185DAEB6.title: "好玩的（待补充）"
-	chapter.67D5783CC3627A67.title: "Boss（待补充）"
-	chapter.75B48BD668774AA7.title: "生物辞典"
-	chapter.77FAC2D0C77305C1.title: "主世界"
+	chapter.77FAC2D0C77305C1.title: "群系"
 	chapter.7B0037DE7ACB254D.title: "美食（待补充）"
 	chapter.7E4CAF1258C723F9.title: "暮色森林"
 	chapter_group.374F9CF3808ED22B.title: "开拓之路"
@@ -35,13 +39,31 @@
 	chapter_group.64455473278BA5BB.title: "三月七的收藏册"
 	chapter_group.7E18D2B281281CE2.title: "姬子的生存手册"
 	quest.000E84DFDFA923F1.quest_desc: ["&6自动种植植物&r的高级机器。现有的&6营养糊剂&r只能&6种植蘑菇&r。通过&b化学溶解室&r则可以将&6营养糊剂&r转化为&b营养液&r，从而种植更多作物，包括&b鸡饲料&r。"]
+	quest.001318922897A70A.title: "瘟疫避难所"
 	quest.001A7DAF7ED6D321.quest_desc: [""]
 	quest.001A7DAF7ED6D321.quest_subtitle: "溶解部分&6唱片&r获得"
-	quest.008CEF65E0896550.title: "流体"
+	quest.00574DBACEFF1FC1.quest_desc: ["&b雪枫叶林&r是枫叶林的寒冷变种，红叶上压着雪，颜色对比很强烈。&b北极熊&r会在这里出没，狐狸和兔子也换了冬毛。地势起伏不大，但积雪会拖慢脚步，赶路前先确认方向。雪地里偶尔能看到动物留下的脚印，顺着走常能找到它们。"]
+	quest.00574DBACEFF1FC1.title: "雪枫叶林"
+	quest.005777DE44247E6C.quest_desc: ["对着土地&b右键&r一次就能翻好周围&6 3×3的耕地 &r,地势&6高低差一格&r也能带到,一并&6清除杂草&r"]
+	quest.00AD7CDE5D4B03DB.quest_subtitle: "默认不生成老鼠"
+	quest.0117120B04424BA4.quest_desc: [
+		"&b末影龙&r是&6末地的守卫&r，击败它才能&b解放末地&r。周围的高塔上还存在若干&b末地水晶&r，&6每 1 颗水晶&r为龙&6提供8%减伤&r （上限 40%）。部分水晶为&b守护水晶&r，在&6柱底发光圆环&r战立&6 3 秒后破盾&r。"
+		""
+		"&6末影龙&r分为&6三个阶段&r：&670% 血&r时陷入&b狂怒&r状态、&630% 血&r时陷入&b绝境&r状态，伤害和攻击方式都有所改变"
+		""
+		"&61% 血时&r进入&b终局之战&r，龙升空后&6倒计时&r，&6召唤水晶持续回血&r。若&6限时拆光&r则龙&b破防&r、撤销回血，补刀即杀；超时龙&6恢复力量&r，重来不限次。"
+		""
+		"传送门四角放&b末地水晶&r重生。每次击杀给予&6相同奖励&r，包括&b龙蛋&r。但难度会提升1级，每级&6 +25% 血、+10% 伤害&r，最多5级；"
+	]
+	quest.01A62CB556F2E38F.quest_desc: ["伤害强力的武器"]
 	quest.01BF317DD3169148.quest_desc: ["迷宫隐藏房间探索获得。"]
 	quest.01BF317DD3169148.quest_subtitle: "我的神镐？"
 	quest.01EA328E0CFEB38D.quest_desc: ["&b量子缠绕态奇点&r用于在两个&b量子网络桥&r之间建立连接，将一对&6量子缠绕态奇点&r中的各一个分别放入两端的&6量子网络桥&r的&bME量子链接仓&r中即可建立远程连接。"]
 	quest.01EA5B5316B060D4.quest_desc: ["&6烤&r着吃还挺香的"]
+	quest.022A24E571DC81F7.quest_desc: ["四十八格宽的采石场被挖成阶梯状，矿车轨道还铺着，往下走能看到作业面。"]
+	quest.022A24E571DC81F7.title: "采石场"
+	quest.022B9A93AF1098EB.quest_desc: ["满载战利品的护卫舰，炮门全开。"]
+	quest.022B9A93AF1098EB.title: "胜利护卫舰"
 	quest.023157A1D158FDBF.quest_desc: [""]
 	quest.023157A1D158FDBF.quest_subtitle: "烹饪用的水要干净，河边打的水怎么能行。"
 	quest.029ED8FA12828245.quest_desc: [""]
@@ -51,9 +73,10 @@
 		""
 		"&b螺丝咕姆&r说，有一副古老的画作记载了&b凋灵&r的召唤方法：将4块&6灵魂沙&r摆成&6T字形&r，并在上方摆放3枚&6凋灵骷髅头颅&r，&6凋灵&r便会逐渐出现。"
 		""
-		"&6凋灵&r很不好对付，&6整顿好装备&r再战斗吧，最好准备一把&6弓&r"
+		"&6凋灵&r很不好对付，&6整顿好装备&r再战斗吧，最好准备一把&6远程武器&r"
 		"{image:minecraft:textures/painting/wither.png width:100 height:100 align:center}"
 	]
+	quest.02CD8D2648254A4D.quest_subtitle: "建议在三叉戟试炼神殿后挑战"
 	quest.0330982B7FC0891B.quest_desc: [
 		"使用 &b华丽锻造台&r 可以&e强化&r（不是&6精炼&r哦）武器，不同等级需要的材料也不同："
 		""
@@ -66,6 +89,10 @@
 	quest.0330982B7FC0891B.quest_subtitle: "球棒也想要升级！"
 	quest.0369711A0E8C19C6.quest_desc: [""]
 	quest.0369711A0E8C19C6.quest_subtitle: "溶解&6紫珀块&r获得"
+	quest.03995EB23B05B3C5.quest_desc: ["&6化肥&r可以通过&b加料阀&r在&6灌溉&r时一同使用"]
+	quest.03BB4DCBB8E27646.title: "灾厄风车"
+	quest.03E8264BAFFF785F.quest_desc: ["埋在地下的腐朽神庙，尺寸和地上那座一样，但一点光都透不进来。"]
+	quest.03E8264BAFFF785F.title: "地下腐朽神庙"
 	quest.040D80D6B76746B5.quest_desc: [
 		"&b输入总线&r会从相邻的容器中&6抽取物品和流体、化学品&r等,并将其输送至&6网络存储&r。"
 		""
@@ -77,6 +104,12 @@
 	]
 	quest.04298E46AA40D5FF.quest_desc: ["&e家人们发现宝藏好物了&r，这东西右键可以&6升级&r我的大多数机器，&6提高并行数量&r"]
 	quest.04298E46AA40D5FF.title: "工厂"
+	quest.0429C638BB9483F9.quest_desc: ["&b三月七&r：卤鸭全套、卤鹌鹑蛋、酱驴肉、红烧鲍鱼，一锅卤水什么都能进去。"]
+	quest.0429C638BB9483F9.title: "一锅卤水"
+	quest.04B11F84A5B277F1.quest_desc: ["向四周铺开四十八格的丛林聚落，竹楼连着竹楼，爬上最高的那座就能看清全貌。"]
+	quest.04B11F84A5B277F1.title: "丛林聚落"
+	quest.052210D800B495BF.quest_desc: ["&b三月七&r：鲈、鲢、鲤、鲫、鳜、鲶、泥鳅……河塘里能捞的都在这一网。"]
+	quest.052210D800B495BF.title: "河塘鲜味"
 	quest.0570A8D0AB556324.quest_desc: [
 		"用于将&6钻石装备&r升级成&b下界合金装备&r，能在&4下界&r的&6猪灵堡垒&r等结构中找到。"
 		""
@@ -85,6 +118,8 @@
 		"&b锻造模板&r可以让盔甲更好看，&6探索获得&r。而&b锻造台&r是&6装备下一步升级&r的重要道具"
 	]
 	quest.0570A8D0AB556324.title: "下界合金升级"
+	quest.0587D95A97F28AE9.quest_desc: ["&b三月七&r：带鱼、鳗鱼、鲅鱼、秋刀鱼，还有一条完整的金枪鱼。"]
+	quest.0587D95A97F28AE9.title: "深海鱼获"
 	quest.0587FFAE2694DE1B.quest_desc: [
 		"用于&6无线访问网络&r，绑定&b无线终端&r后手持&6无线终端&r即可在一定范围内访问网络。"
 		""
@@ -106,6 +141,8 @@
 		""
 		"而精炼的副产物&6硫酸&r还可以通过&6气液转换器&r蒸发为&6化学品硫酸&r用于&6矿物处理&r，可谓一举两得"
 	]
+	quest.06DA9C0CAE94A940.quest_desc: ["这个世界并不使用&6信用点&r作为货币，看来总要打工赚钱"]
+	quest.06DA9C0CAE94A940.title: "第一桶金"
 	quest.06EA0AD704735C09.quest_desc: [""]
 	quest.06EA0AD704735C09.quest_subtitle: "&6锑&r与&6中子素尘埃&r对撞获得"
 	quest.06EA48FC479DD1C0.quest_desc: [
@@ -181,7 +218,7 @@
 		"若替换为&b氨&r则最大&e655.35MFE/t"
 	]
 	quest.07514FE381654822.title: "卤肉"
-	quest.078FB2E3A9CDEF28.title: "&e每月相遇之缘兑换"
+	quest.0775E0E38E08B61A.title: "网点管理工具"
 	quest.079C97936C407C34.quest_desc: [""]
 	quest.079C97936C407C34.quest_subtitle: "&6氰化钾&r溶解&6砂岩、凝灰岩&r获得"
 	quest.079C97936C407C34.title: "硼"
@@ -193,8 +230,7 @@
 	quest.079E04420F7DF2ED.title: "&6姬子的建议&r"
 	quest.07E16257F85933D6.quest_desc: [""]
 	quest.07E16257F85933D6.quest_subtitle: "溶解&6下界岩&r获得"
-	quest.0838AD30463E5FDC.quest_desc: ["&b银狼&r：真搞不懂网络频道有什么好限制的"]
-	quest.0838AD30463E5FDC.title: "为什么要用频道限制？"
+	quest.081699E000992924.title: "丛林树屋"
 	quest.083D1432F8108494.quest_desc: ["&b溶洞&r是一种充满&b滴水石块&r和&b滴水石锥&r的地下洞穴生物群系，四处分布着其组成的钟乳石、石笋或石柱。"]
 	quest.083D1432F8108494.title: "溶洞"
 	quest.085B565B7C5B8F9C.quest_desc: [""]
@@ -203,11 +239,32 @@
 		"通过&6吸附分离&r空气中的&b氮&r，我就可以制取&b氨&r了。&6氨&r在&6燃气发电机&r中效果拔群，&6发电效率&r远超&6乙烯&r。"
 		"而&b海水泵&r则可以在&6海洋群系&r泵取&b海水&r，通过&6热力锅炉&r提取&6氯化钾&r"
 	]
+	quest.086DEA04F528C18F.quest_desc: [
+		"不同饲料对应不同食性的动物。"
+		""
+		"&b草谷饲料&r:&6猪、牛、绵羊、山羊、马、驴、兔子、骆驼、羊驼、竹鼠、牛蛙。&r"
+		"&b稻谷饲料&r:&6鸡、鸭、鹅、鹌鹑、鸽子、火鸡&r。"
+		"&b鲜肉饲料&r:驯服的&6猫、狗&r。"
+		"&b水产饲料&r：水池边&6右键播撒&r"
+		""
+		"拿在手里对着动物&b右键&r就能喂，两只动物都&6经过喂养&r后会进入&b繁殖&r状态，也可以使用针管繁殖"
+	]
+	quest.086DEA04F528C18F.title: "饲养动物"
 	quest.0887ABF6A6B4647A.quest_desc: [""]
 	quest.0887ABF6A6B4647A.quest_subtitle: "&b人造太阳&r聚变&6氢&r获得"
+	quest.08AC2FF6DC82BB97.quest_desc: ["找到&6空附魔书&r可以兑换为其他&6附魔书&r"]
+	quest.08AC2FF6DC82BB97.title: "随机附魔书"
 	quest.08B0497D8B90E972.quest_desc: [""]
 	quest.08B0497D8B90E972.quest_subtitle: "非常实用"
+	quest.08E08DE9A858B68F.quest_desc: ["勇士也可以直接合成&b末地传送门框架&r"]
+	quest.090785BABE36EAEC.quest_desc: [
+		"&b热带岛屿&r是暖海中央的绿色小岛，沙滩外侧就是珊瑚浅滩。"
+		""
+		"&b鬣蜥&r趴在岩石上吸收阳光，能把晒到的热量用来&6烤熟食物&r；水下有&b棘骸&r巡游，落水要当心。"
+	]
+	quest.090785BABE36EAEC.title: "热带岛屿"
 	quest.0975818E7FAC3C54.quest_desc: ["运用&b酿液桶&r可以实现多种液体间的转化，而其中&b营养精华液&r是最重要的材料之一。可以在&b流体储罐&r中将&6木棍&r转化为&b营养精华棒&r，制作&b橡木鸡&r"]
+	quest.09D6C6011F123BC9.title: "灾厄营地"
 	quest.09DB423467B073BE.quest_desc: [""]
 	quest.09DB423467B073BE.quest_subtitle: "离心&6海晶石&r获得，可用于炼钢"
 	quest.09F04ECE875FED3D.quest_desc: ["路边的巨石可能&6内藏宝箱&r，也可能掉落&b大石头块&r。&6大石头块&r&e放置后挖掘&r方可&6掉落大量粗矿&r"]
@@ -215,6 +272,15 @@
 	quest.0A0ACC7815C2A339.quest_subtitle: "素胚勾勒"
 	quest.0A35255F1D2ABE78.quest_desc: ["前往&b终焉城堡&r的最后障碍，遍布的荆棘让人难以行进。"]
 	quest.0A35255F1D2ABE78.title: "荆棘之地"
+	quest.0A541E8DC7AD5A66.quest_desc: ["花岗岩砌的老房子，二十格宽，家具还摆在原位。"]
+	quest.0A541E8DC7AD5A66.title: "老旧民居"
+	quest.0A6D1F38D9325825.title: "刻律涅牝鹿的尸骨"
+	quest.0A83DDA9F45B5D64.quest_desc: [
+		"&b杂石平原&r是无人之境里开阔的&6草甸&r，草浪一路铺到天边，其间散落着&b鹅卵石巨石&r与成片的&6燕麦草丛&r。"
+		""
+		"&b马、驴、牛与羊&r在草原上成群游荡，视野极好，适合作为长途跋涉的中转站。"
+	]
+	quest.0A83DDA9F45B5D64.title: "杂石平原"
 	quest.0A91639C2E12C47A.quest_desc: [""]
 	quest.0A91639C2E12C47A.quest_subtitle: "见科技发展建议"
 	quest.0ACA15C580ED7727.quest_desc: [
@@ -246,19 +312,18 @@
 		"{image:twilightforest:textures/map/decorations/large_hollow_hill.png width:40 height:40 align:center click_action:none:}"
 		"这是不同大小的&b空心矿山"
 	]
+	quest.0ACA641DB4364A61.quest_desc: ["&b覆沙岛屿&r是深海中的沙质小岛，四周全是浅滩和珊瑚，岛中央长着稀疏的植被。白天很安全，夜里会刷出&b溺尸&r和&b骷髅&r。岛上没淡水，来之前带够，或者自己搭个蒸馏装置。岛边的珊瑚礁里鱼很多，沙子上偶尔能看到海龟爬过的痕迹。"]
+	quest.0ACA641DB4364A61.title: "覆沙岛屿"
 	quest.0ACD8DD0071C6057.quest_desc: ["合成材料"]
-	quest.0AEA96A0DA6FE3E3.quest_desc: ["将一块&bME破坏面板&r接入&6ME网络&r并附魔&b精准采集&r。当&b潜影贝弹&r撞到这块破坏面板时会向&6ME网络&r中输入1个&d漂浮物质&r。"]
+	quest.0AE7D50B5DB78301.title: "红树林沼泽"
 	quest.0AF7C2E473E4AEF0.quest_desc: [""]
 	quest.0AF7C2E473E4AEF0.quest_subtitle: "电解熔融&6氯化钠&r获得。"
 	quest.0AF7C2E473E4AEF0.title: "钠"
+	quest.0B07E3051E7C0DF5.quest_desc: ["安山岩砌的工业建筑，管道从屋顶穿出来，里面还能听见蒸汽的余响。"]
+	quest.0B07E3051E7C0DF5.title: "蒸汽屋"
 	quest.0B1B032DB043242C.quest_desc: [""]
 	quest.0B5E83FAEE750D97.quest_desc: ["用于存储&6其他物品形式&r的元件，对于流体，&61字节为8桶&r(8000mB)"]
-	quest.0B71FB255882B75A.quest_desc: [
-		"&d苍穹粉&r大多加工步骤都依赖&d苍穹转换核心&r。该方块无法合成,仅存在于漂浮在&b末地外岛&r上空的&d苍穹星舰&r之中。"
-		""
-		"核心坚不可推,&6无法挖取或移动&r,也只在星舰结构内运转。"
-	]
-	quest.0B71FB255882B75A.title: "苍穹转换核心"
+	quest.0B73C4A7EF4D959E.quest_subtitle: "富硅岩燃料与甲烷化合而得"
 	quest.0B7B74680B49BB88.quest_desc: ["资源&6深加工&r的机器，可以进行一些&6更复杂的配方&r，通常需要&6流体和化学品&r共同作用。如&6岩浆和氧气&r会将&b粗硅&r转化为&b赛特斯石英水晶&r"]
 	quest.0B9D997C56C0FA82.quest_desc: [
 		"负责&6管理合成请求&r、&6存储合成中间材料&r，一定程度上&6影响任务完成的速度&r。"
@@ -274,10 +339,11 @@
 		"&b合成监控器&r显示当前正在处理的任务。"
 	]
 	quest.0BBB61EC166BC9A5.quest_desc: ["凝聚&6恒星之力&r的合金，拿起来居然不感觉沉？"]
+	quest.0BC209294913119F.title: "天际挑战者"
+	quest.0BFD7FDCA419884E.title: "修道院"
 	quest.0C210DF6087F1510.quest_subtitle: "附魔书、教程书、任务书都收"
 	quest.0C210DF6087F1510.title: "书籍回收"
 	quest.0C6DFD71FC16B381.quest_subtitle: "溶解&6氟石矿石&r获得"
-	quest.0C74B3818C82915B.quest_desc: ["便携的无限终端，在姬子的&6生存手册&r中介绍。"]
 	quest.0C996DB9573146C2.quest_desc: [
 		"&b存储元件&r是&bAE2&r的&6主要存储方式&r之一，放入&bME驱动器&r中以供应&6网络存储&r。"
 		""
@@ -296,9 +362,9 @@
 		""
 		"&0黑色&r &6无电力&r或&6驱动器未分配频道&r"
 	]
-	quest.0CF26E789AD4563A.quest_desc: ["东西好多啊，该找个地方放了。"]
-	quest.0CF26E789AD4563A.title: "基本存储"
+	quest.0CC0F33006E091E4.quest_desc: ["每天清晨,每处网点有&635%&r的概率出事,从&6森林火灾&r、&6蚜虫侵蚀&r、&6杂草丛生&r、&6洪水&r、&6干涸&r中抽一种。处理掉才能加分。"]
 	quest.0CFB67C16E9021CA.quest_desc: ["我那么大只蟹怎么只剩腿了"]
+	quest.0D1914903CD68696.title: "灾厄要塞"
 	quest.0D1CB69BC153E87E.quest_desc: [
 		"&b原子分解机&r是一个&6电驱动、多合一&r的通用机器采集工具，默认通过&b N&r 键切换模式。"
 		""
@@ -310,11 +376,19 @@
 		""
 		"在&6任何模式&r下作为武器时，其攻击力为 20点（所以其实还结合了剑的功能）"
 	]
-	quest.0D9C34A7FA4BE5B9.quest_desc: ["在&6y=319&r的位置和&6村民或者流浪商人&r交易"]
+	quest.0D9C34A7FA4BE5B9.quest_desc: [
+		"在&6y=319&r的位置和&6村民或者流浪商人&r交易会获得&b【星际商人】&r进度。"
+		""
+		"但其实，&6y=319&r的&6平坦地面&r会刷出真正的&b星际商人&r，它们售卖着&b其他星球&r的&6畅销商品&r..."
+	]
 	quest.0D9C34A7FA4BE5B9.quest_subtitle: "高人一等"
+	quest.0D9C34A7FA4BE5B9.title: "星际商人"
+	quest.0DA69869C1117437.quest_desc: ["&b泥岸&r是&6海滩&r的泥质变种，潮水退去后留下一片&6黏糊糊的泥地&r，走上去会陷脚。&b青蛙&r在泥坑边叫，夜里会刷出&b沼骸&r。&6泥巴&r可以挖回去做&b泥砖&r，岸边偶尔也能捡到&b海龟蛋&r，退潮时还能捡到&b贝壳&r。"]
+	quest.0DA69869C1117437.title: "泥岸"
 	quest.0DDB670CE0F10816.quest_desc: ["怎么感觉念起来有口音。"]
 	quest.0DFCE38C783B8266.quest_desc: ["&b终焉城堡&r坐落之地。地下深处有着&b巨魔洞穴&r以及苍穹之上的&b云上小屋&r。"]
 	quest.0DFCE38C783B8266.title: "暮色高地"
+	quest.0E0FE2E8B311FF30.quest_desc: ["在&6堡垒遗迹&r罕见地会出现&b可疑的灵魂沙&r，可以刷扫出&b振金锻造模板&r"]
 	quest.0E2F2F48D2F81BC3.quest_subtitle: ".&e6*9=54格&r"
 	quest.0E3AF7591EC928B3.quest_desc: ["好了，加点&6咖啡粉&r进去，&6咖啡&r就酿好了。"]
 	quest.0E3AF7591EC928B3.quest_subtitle: "手冲和酿造能一样吗！"
@@ -343,13 +417,14 @@
 	quest.0FA273BA457E35AC.quest_desc: [""]
 	quest.0FA273BA457E35AC.quest_subtitle: "烧矿获得"
 	quest.0FA273BA457E35AC.title: "铝"
+	quest.0FAB15E9E7C29569.quest_desc: ["&b幻霞&r不是能走进去的地方，而是无人之境在&6梦境&r里铺开的一片空场：天空、雾气与水面全被压成&6纯黑&r。"]
+	quest.0FAB15E9E7C29569.title: "幻霞"
 	quest.0FAFDAE4C2F409EC.quest_desc: ["更强大的&6合成CPU&r，几乎&6无限制地运行合成&r任务，可用于构成&b量子计算机&r。"]
 	quest.102895F691B654EC.title: "基础装备补充"
 	quest.1033D0A5C7681D82.quest_desc: [""]
 	quest.1033D0A5C7681D82.quest_subtitle: "均为&e64FE/t,&r 燃烧&6熔岩&r/&6生物质&r的发电机，不推荐"
-	quest.104D907C47BF39EB.quest_desc: ["用于将部分合成配方所需的&d超高压&r转为&d高压&r"]
-	quest.105098DBE12BAC2A.quest_desc: ["&b监守者&r是&6深暗之域&r的强大敌对生物，双目失明，靠&6振动与气味&r追踪玩家，能发出&6穿墙音波&r，近战也极为凶猛、生命值高达&6500点&r。"]
-	quest.1072C080F0DACB98.quest_desc: ["&m&d某科学的超电磁炮&r&r"]
+	quest.105098DBE12BAC2A.quest_desc: ["&b监守者&r是&6深暗之域&r的强大敌对生物，生命值高达&6500点&r。它靠&6振动与气味&r追踪玩家，能发出&6穿墙音波&r，攻击&6无视附魔&r；&b近战&r更为凶猛、几乎没有装备能抵抗其&6近战伤害&r，因此要尽可能不在它的&6近战攻击范围&r内。"]
+	quest.105098DBE12BAC2A.quest_subtitle: "建议在凋灵后挑战"
 	quest.109A8B00E223BF4A.quest_desc: ["进入&b试炼大厅&r后，&b试炼刷怪笼&r会刷新固定数量的敌人，全部击败后，&6试炼刷怪笼&r上方会弹出奖励，其中可能包含&b试炼钥匙&r，可用于开启&b宝库&r"]
 	quest.109C05FD57BE482C.quest_desc: [
 		"电解&6盐水&r能得到&b氢氧化钠&r和&b氯气&r。"
@@ -360,10 +435,12 @@
 		""
 		"电解&6熔融氯化钠(NaCl)&r则可以得到&b钠(Na)&r和&r氯(Cl)&r。前者适合作为&6裂变反应堆&r的&6冷却剂&r"
 	]
+	quest.10CCB80E36AFAA58.title: "鸽子"
+	quest.10E79D2402EE022E.quest_desc: ["&b沙漠水道&r是穿过沙漠的河流，水面窄、流得急，两岸是沙子和裸露的砂岩。这里是沙漠里少见的取水点，&b骆驼&r和&b兔子&r会来喝水，夜里则换成&b尸壳&r。沿河走能找到绿洲和沙漠遗迹。河岸的砂岩可以挖来盖房子，别在正午赶路。"]
+	quest.10E79D2402EE022E.title: "沙漠水道"
 	quest.1120E296270BF021.quest_desc: ["&6极光宫殿&r探索获得。能与射中生物交换位置。"]
+	quest.1135AA4D4E4779DC.title: "提丰遗骸"
 	quest.1147807A61947003.quest_desc: ["年年糕"]
-	quest.114B5E1F75ADEDE7.quest_desc: ["末地的守护者。"]
-	quest.114B5E1F75ADEDE7.quest_subtitle: ".&6 1000♥"
 	quest.11756A5EE1E3A2AF.title: "骷髅回收"
 	quest.1176EB1CDC2AA33C.quest_desc: [
 		"收集到&6下界之星&r就可以制作信标了。&b右键&r信标&6查看UI&r，将它放在由部分&6矿物方块&r（比如&6铜块&r）构成的类似&6金字塔结构&r的基座上（最小&63*3&r）后，&6交付矿石激活&r信标"
@@ -374,7 +451,11 @@
 		""
 		"&6信标&r的光束&6直贯云霄&r，可用作&6基地地标&r，不知道&b姬子&r它们收到没有。"
 	]
+	quest.117734DE2D4D7CE4.quest_desc: ["泥砖砌的小要塞，只有一座塔"]
+	quest.117734DE2D4D7CE4.title: "小要塞"
 	quest.1178EABF99DE151C.quest_desc: ["用于&6搬运空间&r的机器，来日或许有用。"]
+	quest.117B2DD45F5B8620.quest_desc: ["搁浅在岸边的海盗船，甲板上堆着掠夺者的战利品。"]
+	quest.117B2DD45F5B8620.title: "掠夺者海盗船"
 	quest.11CB96507D16CF66.quest_desc: [
 		"两只&6资源鸡&r在&b培育仓&r中是可以繁殖的，甚至&6杂交&r可能得到&b新的物种&r。如&6燧石鸡&r和&6骨头鸡&r繁殖会得到&b铁鸡&r"
 		""
@@ -383,6 +464,8 @@
 		"在&6精华提取机&r中放入对应等级的鸡则可&6提取鸡的精华&r，用于制作不同等级的&b鸡饲料&r。"
 	]
 	quest.11CB96507D16CF66.title: "养鸡进阶"
+	quest.11ED7F2CD7FA34B8.quest_desc: ["二十格见方、四十一格高的石堡，楼梯一直通到塔顶，能俯瞰整片地形。"]
+	quest.11ED7F2CD7FA34B8.title: "卡斯蒂略城堡"
 	quest.1278FDA91F176613.quest_desc: [
 		"通过&6线缆&r将&6终端&r与&6能源元件&r连接起来，当&6终端&r显示&e【设备在线】&r，&6驱动器&r中有&6存储元件&r且未存满时，&6终端&r可即作为一个大型的&6存储容器&r。"
 		""
@@ -393,16 +476,25 @@
 		""
 		"&b样板管理终端&r用于查看&6已编写的样板&r"
 	]
+	quest.12A5D0FC4053C711.quest_desc: ["在水中提升&650%攻击伤害&r和&620%攻击速度&r，并且对&6水生生物&r和&6怕水生物&r额外&6提升100%伤害&r（乘算）"]
 	quest.12F2731509402725.quest_desc: ["用&6刷子&r刷&b可疑的粘土&r获得，后者只在&6古城&r生成。"]
+	quest.1312C75E374EBC94.quest_desc: ["&6食草鱼&r用&b草饵&r、&6食肉鱼&r用&b肉饵&r、&6食腐鱼&r用&b腐饵&r、&6活体鱼&r用&b蚯蚓&r、&6杂食鱼&r不挑饵，这些都可以在&6钓鱼手册&r中查到"]
 	quest.132568775026EC7B.quest_desc: [""]
 	quest.132568775026EC7B.quest_subtitle: "分离&6海水&r获得"
 	quest.13735B631C4743B0.quest_desc: [""]
 	quest.13735B631C4743B0.quest_subtitle: "溶解&6龙息&r获得"
 	quest.13779C2D3C5DF886.quest_desc: ["&6冰雪女王&r概率掉落，用如其名。"]
 	quest.13AE4992B06175AC.quest_desc: ["&6炼狱工作台&r可以制作&b焚林斧&r，用&6焚林斧&r砍树得到的&b精炼煤炭&r燃烧效率非常高，也是重要的合成材料"]
+	quest.13BA5DC0352954E9.quest_desc: ["回廊、塔楼与庭院层层嵌套的城堡。"]
+	quest.13BA5DC0352954E9.title: "加泰罗尼亚城堡"
+	quest.13D1F7FCCFCF4BDF.quest_desc: ["&b黑洞&r会吞噬周围的一切。不过范围嘛，我看跟杨叔的比起来也不过如此"]
+	quest.13ED40A6833EE7C3.quest_desc: ["灾厄村民的农庄，院子围了栅栏，圈里养着劫掠兽。"]
+	quest.13ED40A6833EE7C3.title: "灾厄农庄"
 	quest.140C6B5E6EF7B77D.quest_desc: [""]
 	quest.140C6B5E6EF7B77D.quest_subtitle: "烧矿获得"
-	quest.14AA7E8A0E399E06.quest_desc: [""]
+	quest.143498B42BFB35AF.quest_desc: ["为敌方施加火焰圆环，造成高额&6火焰伤害&r"]
+	quest.14AA7E8A0E399E06.quest_desc: ["可以通过EMC转化和黑洞对撞两种方式制取暗物质，进一步加工为红物质"]
+	quest.14B3ACFC8795A6E1.quest_desc: ["每次击杀&6末影龙&r的掉落物，无法挖掘，需要用&6活塞&r推动掉落。"]
 	quest.14B976A7B483BB57.quest_desc: [
 		"一个多高山的生物群系。"
 		""
@@ -422,15 +514,21 @@
 	quest.14DA3BE7543A2A87.quest_desc: ["发展终局科技后才能制作，但那时我还需要箱子吗？"]
 	quest.14DA3BE7543A2A87.quest_subtitle: ".&e理论无限格"
 	quest.14FE441C50E8C23E.quest_desc: ["&6附魔&r一件物品，解锁&6更强力的效果&r！而&b铁砧&r可以将&6附魔书&r的效果附到&6对应物品&r上。"]
+	quest.15038EFF53A21A78.title: "雕凿"
 	quest.15164F73E6B331EF.quest_desc: [
 		"想建一个自己的&6牧场&r，需要&6捉&r一些动物，再把它们放进我做好的&6牧场&r里。"
 		""
 		"按住&bshift&r后&b右键&r任何动物，就可以把它们&6抱在怀里&r，想带去哪就去哪"
 	]
-	quest.15164F73E6B331EF.title: "建造牧场"
+	quest.15164F73E6B331EF.title: "畜牧业"
 	quest.1567725CFF15C562.quest_desc: ["如果准备好了12颗&6末影之眼&r，便可用指南针寻找&b要塞&r结构。&6要塞&r内存在通往&b末路之地&r的&6传送门&r。准备好了就向前吧"]
 	quest.156BD89AB35CCE80.quest_desc: ["&b银狼&r：有没有芝麻酥？"]
 	quest.156BD89AB35CCE80.title: "宠物店"
+	quest.158D52EBABC803AA.title: "奇迹圣所（基赛吉圣所）"
+	quest.15C412E234453F4C.quest_desc: ["纪念碑被幽匿覆盖，越靠近越安静，尖啸声随时会响。"]
+	quest.15C412E234453F4C.title: "监守者纪念碑"
+	quest.15CF7B63D08A0B9E.quest_desc: ["中式帆装的海盗船，船舱里塞满了抢来的货。"]
+	quest.15CF7B63D08A0B9E.title: "海盗戎克船"
 	quest.1602F4A30543683E.quest_desc: ["神秘料理"]
 	quest.1603966B172C8EEB.quest_desc: [
 		"&6电解分离器&r产生的&b氢气&r可以借助&b燃气发电机&r用来&6发电&r。如果能稳定生产&b乙烯&r则用于发电效率更高。"
@@ -445,11 +543,20 @@
 	]
 	quest.1631AD10D929D98E.quest_subtitle: "指南针搜索【远古城市】"
 	quest.1631AD10D929D98E.title: "远古城市"
+	quest.166770D8E809046B.quest_desc: ["&b三月七&r：从整鸭到鸭头鸭脖鸭掌鸭舌，一只鸭子能拆出一整桌。"]
+	quest.166770D8E809046B.title: "一鸭多吃"
 	quest.16689EF35758E854.quest_desc: [""]
 	quest.16689EF35758E854.quest_subtitle: "电解&6水&r获得"
 	quest.16689EF35758E854.title: "氢"
-	quest.166FF86FEFFEEE42.quest_desc: ["&b5倍矿产线&r的全部材料，只需要在&6化学压射器&r前添加&b溶解、清洗、结晶&r工序并引入&6硫处理&r产线即可"]
+	quest.166FF86FEFFEEE42.quest_desc: [
+		"通过&b化学溶解室&r，&6营养糊剂&r可以转化为&b营养液&r，从而让&6种植站&r能种植更多物品。"
+		""
+		"在&b5倍矿产线&r处理中，只需要在&6化学压射器&r前添加&b溶解、清洗、结晶&r工序并引入&6硫处理&r产线即可"
+	]
 	quest.16E99FBC1C199E44.title: "机械管道"
+	quest.16EA881BF84AF555.quest_desc: ["&b三月七&r：烤鸭从鸭头到鸭屁股一件不落，再加上烤鹅烤鸽子烤鹌鹑。"]
+	quest.16EA881BF84AF555.title: "烤禽拼盘"
+	quest.16FCF82B943CCEA1.quest_desc: ["&b立牌&r可以修改&6菜单&r，还是卖自己的拿手菜最好，&6菜单&r日渐丰富后可以&6升级店铺&r以获取&6更多更好的订单&r。"]
 	quest.1754C5BD8ECA7C81.quest_desc: [""]
 	quest.1754C5BD8ECA7C81.quest_subtitle: "&6核废料&r转化获得"
 	quest.1758A5773C014ADE.quest_desc: ["通过&6溶解与化合&r再造万物的机器，造价不菲，但功能强悍，尤其是可以用&6骨粉&r再造&b骷髅头颅&r。"]
@@ -470,11 +577,14 @@
 		"值得注意的是，在开拓时还会遇到&b流浪商人&r，它们会售卖一些&6稀有的玩意儿&r，有的倒也&6值得一看&r。"
 	]
 	quest.17E47CF1DC3748B4.title: "村民的职业"
+	quest.181ED1D5396BC7AA.quest_desc: ["四十七格高的黑石堡垒，空气里飘着灵魂沙的气味。"]
+	quest.181ED1D5396BC7AA.title: "凋灵要塞"
 	quest.1827B120ABED45FD.quest_desc: [
 		"&6水碰到岩浆&r就会变成&b石头&r，可以利用这一点&6无限获取石头&r，包括&6岩石类矿物&r。"
 		""
 		"只要&6把水和岩浆&r放在这个装置两边，装置就会产生&b圆石&r，&6在上面放置容器&r就可以存储了，&6更高级的材料&r可以制作&6更高级的刷石机&r。"
 	]
+	quest.1831BC331F6F98EF.title: "蘑菇矿山"
 	quest.186D1F43F6B772E3.quest_desc: [
 		"&b雪原&r放眼望去几乎只能看到雪。"
 		""
@@ -489,25 +599,36 @@
 		""
 		"&6充能赛特斯石英水晶&r和&6部分矿物粉末&r一起丢入水中会发生反应并生成&62份的矿物&r。如果能加以利用也不失为一种&6资源获取手段&r。"
 	]
-	quest.18940A55C1B6AE47.quest_desc: [""]
-	quest.18D204B99C850153.quest_desc: ["&b粉碎机&r除了也可以&6将圆石粉碎为沙砾&r外，能进行许多更精细的粉碎加工。其中&b生物燃料&r是&6粉碎植物&r的结果，可以作为&l&e发电机燃料&r&r，也还有很多的用途."]
+	quest.18940A55C1B6AE47.quest_desc: ["充满神秘的异界，只能在&6下界&r借助&b传送垫&r前往"]
+	quest.18D204B99C850153.quest_desc: [
+		"&b粉碎机&r除了也可以&6将圆石粉碎为沙砾&r外，能进行许多更精细的粉碎加工。其中&b生物燃料&r是&6粉碎植物&r的结果，可以作为&l&e发电机燃料&r&r，也还有很多的用途."
+		""
+		"&6植物&r（&b粉碎机&r）→&6生物燃料&r（&6灌注黏土&r）→&6黏液球&r"
+		"&6燧石&r（&b粉碎机&r）→&6火药&r"
+	]
 	quest.18D204B99C850153.title: "粉碎机"
 	quest.1950641C3564CD8A.quest_desc: ["驯服一匹马之后，可以为其穿上&6马铠&r来增加其防御力"]
-	quest.197DE26F7C31AA7E.quest_desc: [
-		"&b丹恒&r：看起来，这个世界并非和我们所在的宇宙全无联系。这些宝石或许&6能打造一些趁手的兵器&r。"
-		""
-		"它们在地下与矿物无异，要&6注意分辨&r"
-	]
-	quest.197DE26F7C31AA7E.quest_subtitle: "异世界的力量"
+	quest.1981228ABCEE154A.title: "热带高原"
 	quest.1984AF45011F278F.quest_desc: [""]
 	quest.1984AF45011F278F.quest_subtitle: "&6花岗岩&r的成分之一"
+	quest.19884960CB335CF6.quest_desc: [
+		"&6金字塔顶&r的箱子可能开出&b振金粒&r，合成&b振金锭&r后可以进一步强化&6atm装备"
+		"&r"
+	]
+	quest.199FC060D33DF31B.quest_desc: [
+		"&b深暗之域&r藏在&6深邃洞穴的最底部&r，四周是幽蓝色的&b幽匿方块&r，踩上去会发出细响。"
+		""
+		"这里的&6远古城市&r是全图最危险的遗迹，&b监守者&r循声而来；没有&b羊毛&r铺路，最好别乱走。"
+	]
+	quest.199FC060D33DF31B.title: "深暗之域"
 	quest.19A1243D173C9C97.quest_desc: [""]
 	quest.19A1243D173C9C97.quest_subtitle: "&e24FE/t&r，高级&e120FE/t, &r白天工作的免费能源"
+	quest.19B06AF3F0DCD5DA.quest_desc: ["通过&b银行卡&r和&b自助取款机&r，持有的&6实体货币&r可以转为&6卡面金额&r存取"]
+	quest.19B06AF3F0DCD5DA.title: "电子账户"
 	quest.19B257F7C229CACF.quest_desc: ["&b回收机&r可以回收多余的&6基片&r生成&6废料&r，&b废料盒&r还可以&6跳过反应堆提炼核废料&r"]
 	quest.19B33C9F36CD9593.title: "现在是，冒险时间！"
 	quest.19CA2B442138045D.quest_desc: [""]
 	quest.19CA2B442138045D.quest_subtitle: "&6硒&r与&6中子素尘埃&r对撞获得"
-	quest.19F0710DE755860F.quest_desc: ["运用&d闪电简化合成&r的机器"]
 	quest.19F9F500BC87D696.quest_desc: [
 		"&6量子计算机&r多方块结构需要满足以下条件:"
 		""
@@ -521,6 +642,8 @@
 		"&b纠缠器&r允许物品&6跨维度储存&r并极大&6提升存储容量&r(乘以6）"
 		"&b加速器&r可以为&6量子计算机&r增加12个&6并行处理线程&r"
 	]
+	quest.1A233E12EB8B00A7.quest_desc: ["四十二格宽的林地要塞，石墙被树根顶开几道缝，哨塔还完整。"]
+	quest.1A233E12EB8B00A7.title: "林地要塞"
 	quest.1A24800D47E14786.quest_desc: [
 		"&b冶金灌注机&r是&6最初始的加工机器&r之一，用来制作各种冶金材料，"
 		""
@@ -534,16 +657,32 @@
 	]
 	quest.1A4920F3C2C718D3.quest_desc: [""]
 	quest.1A4920F3C2C718D3.quest_subtitle: "&6铟&r与&6中子素尘埃&r对撞获得"
+	quest.1A8651D4BAB1F11E.quest_desc: ["占地四十八格的庄园，主楼、侧厅、花园连成一片，房间多到记不住路。"]
+	quest.1A8651D4BAB1F11E.title: "庄园"
+	quest.1AFC14437591F589.quest_desc: [
+		"&b鸡窝&r：禽类在里面&6下蛋&r。蛋会收进&6鸡窝&r里; 把蛋挪进&b孵化&r格,便能自行孵化。"
+		"&b牧场食槽&r：放&6对应饲料&r或&6清水&r，把&6禽畜&r安顿在栏里,记得常来添食添水。"
+	]
+	quest.1AFC14437591F589.title: "圈养动物"
+	quest.1B0A78D30C4303A2.title: "不祥试炼钥匙"
+	quest.1B3A62F5BD840B1C.quest_desc: ["进入&b要塞&r，找到&6末地传送门，&r到达冒险的最后一站：末地"]
+	quest.1B3A62F5BD840B1C.quest_subtitle: "指南针搜索【要塞】可得"
 	quest.1B4073C386BFDCB5.quest_desc: ["&b斩骨刀&r可以获取&6动物尸体&r用于屠宰。"]
 	quest.1B4073C386BFDCB5.quest_subtitle: "杀鸡也能用牛刀"
+	quest.1B4073C386BFDCB5.title: "宰杀动物"
 	quest.1B40CAA270D50528.quest_desc: ["用&6中子源球&r实现更便捷的&6中子活化&r机器。"]
 	quest.1BE9A5200C7E02B3.quest_subtitle: "深海的加赠"
 	quest.1BF88E02DFB41F27.quest_desc: [""]
 	quest.1BF88E02DFB41F27.quest_subtitle: "&6石砖&r的成分之一"
 	quest.1C5CB85494AA3F1F.quest_desc: [""]
 	quest.1C5CB85494AA3F1F.quest_subtitle: "溶解&6淡蓝色染料&r获得"
+	quest.1C921AAE189F8996.quest_desc: ["四十五格高的云杉木前哨被植物吞了大半，箭塔还立着，木梯已经朽了。"]
+	quest.1C921AAE189F8996.title: "荒芜前哨"
 	quest.1CC93F88708C72A7.quest_desc: [""]
 	quest.1CC93F88708C72A7.title: "物流管道"
+	quest.1CF60EC8070A321D.quest_desc: ["高阶合成材料"]
+	quest.1D5C46E237651F38.quest_desc: ["护卫舰停在浅水里，炮口朝外，船身破了个洞。"]
+	quest.1D5C46E237651F38.title: "海盗护卫舰"
 	quest.1D75E121B7C819F4.title: "蜘蛛回收"
 	quest.1D7E5E1669A58232.quest_desc: [""]
 	quest.1D7E5E1669A58232.quest_subtitle: "烧矿获得"
@@ -577,9 +716,12 @@
 		""
 		"实际上能造出来就不可能缺这些材料（）"
 	]
-	quest.1E05BA3C1ECBF3CD.quest_desc: ["监守者掉落物制作的强力装备"]
+	quest.1E05BA3C1ECBF3CD.quest_desc: [
+		"装备效果：&b沉默&r（穿着4件带有沉默效果的装备时，玩家发出的任何震动都会被抵消）"
+		""
+		"装备其中一件时，免疫：&6失明，黑暗，挖掘疲劳，反胃，缓慢，虚弱&r。"
+	]
 	quest.1E1F83DDCEB714B5.quest_desc: ["在银狼提供的&6房子&r里找到&6基本生存物资&r。同时，旁边有一个&6人工矿道&r，沿&6梯子&r下去，能在底下的箱子里翻到矿道挖出来的不少&6好东西&r！"]
-	quest.1E5697C62E16F5D2.quest_desc: ["&b大气电离仪&r是一台&6天气控制设备&r。它通过消耗&6天气凝核&r与&6AE能量&r,强制将世界天气切换为指定状态,从而配合&6闪电收集器&r获得稳定的自然雷击。"]
 	quest.1E6953351FA9CAA1.quest_desc: ["禁忌的&6附魔台&r，可以消耗经验享受一切附魔。"]
 	quest.1EC698295A379285.quest_desc: [""]
 	quest.1EC698295A379285.quest_subtitle: "烧矿获得"
@@ -589,32 +731,36 @@
 		"从外貌上看，这巨大的巢穴曾是一座&6大型空心矿山&r，现在表面有不少被毁坏，成为了强大的&6九头蛇&r栖息的巢穴。"
 	]
 	quest.1ED7A9A05846632E.title: "九头蛇巢穴"
+	quest.1F059C3FFB1B82AC.quest_desc: ["&6现代化农业&r的标志，具有多种功能的&b无人机&r"]
+	quest.1F059C3FFB1B82AC.quest_subtitle: "第一人称操作默认X退出"
+	quest.1F1844A5E176F8FD.quest_desc: ["钓上来的鱼都可以&6钓起、抄起、放养与陈列&r。"]
 	quest.1F26C04006F3A3D0.quest_subtitle: "&6蚀刻获得"
 	quest.1F3414BD8C65AEBF.quest_desc: [
 		"为了应对这个世界的&6危险&r，我需要一些&6防具和武器&r。就目前来看，&6铁制装备&r最为合适。"
 		""
 		"其中，将&6盾牌&r放在&6副手&r，&b右键格挡&r时可以有效抵挡住僵尸的攻击，也可以&6防住骷髅射手的弓箭&r"
 	]
-	quest.1F3414BD8C65AEBF.title: "制作装备"
+	quest.1F3414BD8C65AEBF.title: "生存"
 	quest.1F3CF774C3263412.quest_desc: ["离心&6幽匿块&r可以获得&b经验汁&r，转化出&b自在松石矿&r和&b附魔之瓶&r，加工&6幽匿块&r得到的&6生物乙醇&r也可以用于&b生物能发电机&r发电"]
 	quest.1F46C5BE06A5C706.title: "炸物"
 	quest.1F583CDC78737812.quest_desc: ["为&6权杖&r的效果带来增益"]
 	quest.1FA881EB5126CB98.quest_subtitle: "在&6冶金灌注机&r中用煤炭灌注铁"
-	quest.1FF70223AEF1398F.quest_desc: [
-		"&b银狼&r：科技嘛，玩的就是&e自动化的过程&r，你要是愿意，当然可以&6不浪费时间在挂机&r上。"
-		""
-		"只是别滥用了，不然玩的太爽也没意思。"
-	]
-	quest.1FF70223AEF1398F.title: "&e讨厌挂机！"
+	quest.1FE91CFD79D103D6.quest_desc: ["古老的&6深海&r中埋藏这样一座&6神殿&r...击败盘踞其中的&b远古守卫者&r, 打开顶端的&b宝库&r，获得传说中的&b三叉戟&r"]
+	quest.1FE91CFD79D103D6.title: "三叉戟试炼神殿"
 	quest.200E3BAC591A288B.quest_desc: [""]
 	quest.200E3BAC591A288B.quest_subtitle: "&6锕系元素&r除了&6铀、钚、镅、锔、锎&r基本可以通过粒子对撞获得"
 	quest.200E3BAC591A288B.title: "锕系"
 	quest.203E3ADBF9C22E23.quest_desc: ["&b升级卡&r可以&6改变设备和机器的行为&r,例如&6提高它们的速度&r、&6增加过滤器容量&r、&6启用红石控制&r等。"]
 	quest.203E3ADBF9C22E23.title: "升级卡"
-	quest.205C16D88044F9DB.title: "茶"
 	quest.206EFB413D836500.quest_desc: [""]
 	quest.20764EF962711C23.quest_desc: ["制作&6更&r&6高级扩展网络&r的必备材料"]
 	quest.2098180D531D9ECA.title: "流体储罐"
+	quest.20B06FD86E7D0767.quest_desc: ["荒原上孤零零立着的堡垒，四周没有别的建筑，守军早就撤了。"]
+	quest.20B06FD86E7D0767.title: "孤堡"
+	quest.212FCF8EE3211B5E.quest_desc: ["二十格见方的神庙，屋顶塌了大半，苔藓爬满石柱。"]
+	quest.212FCF8EE3211B5E.title: "腐朽神庙"
+	quest.213D4A5FCF4ABFBA.quest_desc: [""]
+	quest.213D4A5FCF4ABFBA.quest_subtitle: "装水之后右键农作物三秒后成熟"
 	quest.2142CC80423B1288.quest_desc: [
 		"&b丹恒&r：除了村民之外，这个世界还存在一支&6与普通村民分道扬镳、形成敌对势力&r的族群，即&b灾厄村民&r。"
 		""
@@ -636,10 +782,11 @@
 		"以&6每秒1块&r的速度采集。&b银狼&r说她嫌原来太慢改过数值。"
 		""
 		"&b精准采集&r选项能获得&6原矿石&r，会更耗电，但处理时也会得到&6比粗矿更多的产出&r。"
-		""
-		"话又说回来，我觉得&b原子分解机&r手挖也挺快的，就是我懒。"
 	]
+	quest.225FAC031F04A42A.quest_desc: ["&b缫丝&r必须用&6装水的木盆&r:先手持&6纯净水&r右键&6木盆&r,把水装满。然后手持&b蚕茧&r右键这只装着水的木盆,每摞&6蚕茧&r会得到等量的&b丝绸&r与&b生蚕蛹&r。"]
 	quest.22F1F5F59DD38D29.quest_desc: [
+		"进食会&e直接回复血量&r，因此要多备一些食物："
+		""
 		"&b种子&r可以通过&6破坏草&r来获得"
 		""
 		"&b生肉&r可以通过&6猎杀动物&r来获得，在&6熔炉&r中烤制可获得&b熟肉&r"
@@ -650,7 +797,7 @@
 		""
 		"&b鱼类&r通过&6捕杀水里的鱼&r获得"
 	]
-	quest.22F1F5F59DD38D29.title: "先吃饭吧"
+	quest.22F1F5F59DD38D29.title: "农牧"
 	quest.2306303673878355.title: "休闲"
 	quest.23195CC25B930AFA.quest_desc: [
 		"有些动物可以&6成为你的伙伴&r，有些则是&6可靠的坐骑&r。&6骨头&r可以将&b野狼&r驯服成&b狗&r；&6生鱼&r则可以驯服&b豹猫&r为&b家猫&r"
@@ -660,6 +807,7 @@
 		"&6右键任何的鸡&r可以将其&6顶在头上&r获得&6缓降效果&r&m成为滑翔鸡&r"
 	]
 	quest.23195CC25B930AFA.title: "驯服生物"
+	quest.2378409BEAFE442E.quest_desc: ["&b深海&r覆盖&6深海、冷水深海、温水深海与冰冻深海&r四种深水群系。&6海底神殿&r只在这种深海生成，守卫者与远古守卫者守着殿内的&b金块与海绵&r，&b守卫者&r会攻击靠近的玩家；下潜前带上&6水肺药水&r与夜视。"]
 	quest.2397677C570579A2.quest_desc: [
 		"&b任务&r是完成某个任务所需的事项。&b奖励&r是你完成所有&b任务&r后获得的物品，点击即可领取。"
 		""
@@ -691,6 +839,8 @@
 	]
 	quest.2397677C570579A2.quest_subtitle: "不知道干什么先看任务书！"
 	quest.2397677C570579A2.title: "任务书使用指南！"
+	quest.23D1C609427B440B.quest_desc: ["&6旅行者指南针&r或许能找到埋藏其中的&6下界合金块&r哦"]
+	quest.23D1C609427B440B.title: "创世神殿"
 	quest.23D3F79D42794625.quest_desc: ["携带&b不祥之兆效果&r走进&6试炼大厅&r后，&6不祥之兆效果&r会转为&b试炼之兆&r，之后的&615分钟&r，敌人难度会得到很大提高，但同时也会掉落&b不详试炼钥匙&r开启奖励更丰厚的宝库！"]
 	quest.2413E32ABE8CE689.quest_subtitle: "多人联机时用"
 	quest.2413E32ABE8CE689.title: "开启死亡榜"
@@ -701,11 +851,10 @@
 		""
 		"不同&6植物&r可能掉落不同的&6野生作物堆&r哦"
 	]
+	quest.2442F382B50B4571.title: "种植业"
+	quest.2451A58236739D49.title: "灾厄桨帆船"
 	quest.245C0AE1AFDC2BB2.title: " 牛肉"
-	quest.24627E891A7E751D.quest_desc: ["能吃就行"]
 	quest.248B8F29DD9E6AFA.title: "点心"
-	quest.24B76D397BE02B1E.quest_subtitle: "算不算捕获鱼人众"
-	quest.24B76D397BE02B1E.title: "鱼的呼唤"
 	quest.24BA60D8DF628699.quest_desc: [
 		"&b扳手&r的作用倒是不言而喻，而&b工程师护目镜&r可以用来查看机械动力元件的各项数据："
 		""
@@ -718,9 +867,13 @@
 		"查看流体元件中&6流体&r的具体信息。"
 	]
 	quest.24BA60D8DF628699.title: "扳手与护目镜"
+	quest.24BB6EF36168E4D9.quest_subtitle: "任务获取"
 	quest.24DF5AA75857ED55.quest_desc: ["在&6空心矿山&r内的宝箱中获得。可以&6吸引被方块阻挡的矿石&r"]
 	quest.24F3388F2B272D72.quest_desc: [
 		"&b鼓风机&r是一种借助&6触媒&r或对应&6介质&r&b熔炼、烟熏、洗涤、缠魂&r的元件"
+		""
+		"&6沙子&r（&b洗涤&r）→&6黏土&r"
+		"&6青金石 （&b缠魂&r）→&6海晶砂粒&r"
 		""
 		"&6每16个物品&r一起加工比较快"
 		""
@@ -730,7 +883,6 @@
 	]
 	quest.24F3388F2B272D72.title: "基础动力加工"
 	quest.253502740373D5CC.title: "彩虹"
-	quest.254D804F8C4B49DC.title: "手饰"
 	quest.255E7093D9EB22C0.quest_desc: [
 		"&b炒锅&r可以完成一些&6家常菜制作&r，先学个&6摊煎饼&r吧"
 		""
@@ -739,10 +891,24 @@
 	quest.255E7093D9EB22C0.title: "炒锅"
 	quest.25753FE21E12E0C5.quest_desc: ["未成年能喝酒吗？不管了反正列车上没人知道"]
 	quest.25753FE21E12E0C5.quest_subtitle: "可思索"
+	quest.259BB0A9936F9AE4.quest_desc: ["把角羊引到能触发掉角的方块旁边，让它撞上去，就会掉出带有对应乐器数据的羊角笛。"]
 	quest.25B3F9BB92274A60.quest_desc: ["是不是混进去了什么奇怪的配方（？"]
 	quest.25B3F9BB92274A60.quest_subtitle: "嬗变&6氙&r或&6摩拉&r与&6中子素尘埃&r对撞获得"
+	quest.26298DC4D0CFDC68.quest_desc: ["女巫的乡间别墅，地下室摆满坩埚与药瓶。"]
+	quest.26298DC4D0CFDC68.title: "女巫别墅"
+	quest.26450384D63851CD.quest_desc: [
+		"除了有些武器可以在&6华丽锻造&r台晋升等级外，所有&6武器和装备&r都有不同的级别："
+		""
+		"普通，&a优秀&r，&b稀有&r，&9史诗&r，&6传说&r、&4神话&r、&z至尊&r"
+		""
+		"&6不同级别的物品&r可以享受不同&b词条&r加成，其&6最大等级上限&r也不同，但都可以通过放入&b星穹核心&r进行锻造来&6提升词条&r。&b星穹核心&r能通过&6探险&r找到或击杀&6怪物&r获得。"
+	]
 	quest.26D2D6AC3D3E3BD1.quest_desc: ["&6最重要的工业基础设备之一&r"]
 	quest.26D2D6AC3D3E3BD1.quest_subtitle: "从此在科技线上就离不开它了"
+	quest.26D8BCA65A743164.quest_desc: ["朴实无华的&6神剑&r，&b右键蓄力&r释放&6剑气&r，可以瞬秒&6监守者&r"]
+	quest.26F34282E00CE950.quest_desc: ["一个小小的&6试炼场&r，可以检验我的&6战斗实力&r"]
+	quest.26F34282E00CE950.quest_subtitle: "指南针搜索【一级战斗神殿】即可"
+	quest.26F34282E00CE950.title: "一级战斗神殿"
 	quest.2721F47A5B4EF134.quest_desc: [
 		"在主世界散布着大大小小的&b陨石&r，&b陨石&r正中间有一个各种物品的&6陨石箱子&r，箱子中有四种&b压印模版&r"
 		"（&6工程、硅、运算、逻辑压印模板&r）"
@@ -750,27 +916,30 @@
 		"&b无暇的赛特斯石英母岩&r会随时间长出&b赛特斯石英水晶簇&r，用于自动化生产&6赛特斯石英水晶&r。"
 	]
 	quest.2721F47A5B4EF134.title: "发现陨石"
-	quest.272CD7E4582BCCAF.title: "经验兑换"
 	quest.27531F74F38CD0CD.quest_desc: [""]
 	quest.27531F74F38CD0CD.quest_subtitle: "烧矿获得"
-	quest.279612CD311A2C1A.quest_desc: [
-		"这些似乎是这些世界&6原生的矿石&r，开采到就记录下来吧。"
+	quest.277C82642F7855C5.quest_desc: ["有了&b打单机&r、&b桌椅&r和&b操作台&r就可以开店营业，每隔一定时间，&6打单机&r会输出&b订单&r，&6寰宇好友&r可能以&bSteve&r和&6Alex&r的形象出现，就像我一样。将订单放入&6操作台&r后，准备好&6餐品&r就可以&b打包&r或&b装盘&r了"]
+	quest.277C82642F7855C5.title: "商业"
+	quest.27944A2C30296440.quest_desc: ["更高级的合成台"]
+	quest.279C9FD4251BC4C0.quest_desc: [
+		"&b温水海洋&r介于冷暖之间，海底有零星珊瑚与成片海草，&b海豚&r常贴着水面跃出。"
 		""
-		"&b青金石&r是一种可以用来&b附魔&r的物品。而&b附魔&r则是&6消耗经验和材料&r，为&6装备&r或&6工具&r赋予特殊效果的一种仪式。"
-		""
-		"&b红石&r可以传递&6红石信号&r，也可以制作&6电路原件&r。"
-		""
-		"&b下界石英&r广泛用于&6建筑&r。"
-		""
-		"&b荧石粉&r则主要用于&6照明&r。"
-		""
-		"&b绿宝石&r是&6交易的重要货币&r。"
+		"这里是少数能同时见到&b河豚与热带鱼&r的浅海；再往深处走一层，就变成了&6温水深海&r。"
 	]
-	quest.279612CD311A2C1A.title: "原生矿石"
+	quest.279C9FD4251BC4C0.title: "温水海洋"
+	quest.27B1EA1EC6EC1647.title: "疆盗村落"
 	quest.27D15B2932119998.title: "镤"
 	quest.27DCCFB74AC5ED2D.quest_desc: [""]
 	quest.27DCCFB74AC5ED2D.quest_subtitle: "&6矿石&r获得，也有多种&6转化&r获取方式"
+	quest.27E2BA637F6D914D.quest_desc: [
+		"&b冰封山峰&r是覆着&6冰层与浮雪&r的高峰，山顶白得刺眼。"
+		""
+		"&b山羊&r在陡壁上跳来跳去，山体里偶尔露出&b煤炭与铁&r；往上爬要盯着脚下，滑一次就是十几格。"
+	]
+	quest.27E2BA637F6D914D.title: "冰封山峰"
 	quest.27F135CAF313B574.quest_desc: ["2个&b粉碎轮&r&6转向相反&r时可用于磨碎物品。"]
+	quest.28045A9591CC7612.quest_desc: ["深色橡木搭的道场，室内铺着榻榻米，兵器架靠墙摆着。"]
+	quest.28045A9591CC7612.title: "道场"
 	quest.2812302F6B9BA002.quest_desc: [
 		"&6丛林深处的庙宇&r，可能是王储陵寝，&6内部机关重重&r，但也有不少的战利品。"
 		"{image:trailblazer:textures/quests/junglepyramid.png width:100 height:100 align:center}"
@@ -779,6 +948,8 @@
 	quest.287E08BAD1B43917.title: "感应元件"
 	quest.2898A3DBD2FE8E24.quest_desc: [""]
 	quest.2898A3DBD2FE8E24.quest_subtitle: "溶解&6凋灵骷髅头颅&r获得"
+	quest.28EA7EB21AA7842A.quest_desc: ["&b原始森林&r是无人之境里最古老的森林，树干粗到几个人合抱，树冠高得看不到顶，林下终年昏暗。&b狼&r、&b狐狸&r和&b兔子&r在树根间穿行，苔藓和蘑菇铺满地面。木材产量极高，但很容易迷路。树干之间几乎没有路，建议沿水流走。"]
+	quest.28EA7EB21AA7842A.title: "原始森林"
 	quest.28F69D96AC59988E.quest_desc: [""]
 	quest.28F69D96AC59988E.quest_subtitle: "&e24-192FE/t&r,高效的可再生能源，&6发电效率随放置高度和等级而提升&r"
 	quest.29086B11CED05F74.quest_desc: [
@@ -794,7 +965,8 @@
 	quest.299F704B60D21747.quest_desc: [""]
 	quest.299F704B60D21747.quest_subtitle: "&6深板岩&r成分之一"
 	quest.2A22E8DDACDB45EA.title: "枇杷"
-	quest.2A31D1C18A0897BE.title: "零食小吃"
+	quest.2AC7711519498E6B.quest_desc: ["用&6永恒锭&r制作的装备和武器有&6极高的耐久&r"]
+	quest.2AEDE615A9E4AC7F.title: "天际征服者"
 	quest.2AEF7DB8D485EDE6.quest_desc: [
 		"&b沼泽&r的整体色调很暗淡，暗绿色的水面上有&6许多睡莲&r漂浮，在水底能找到&6粘土、沙子和泥土&r。"
 		""
@@ -814,6 +986,14 @@
 		"同时，&6氨&r可以制取&b硝酸&r，与&6氯化氢&r混合为&b王水&r溶解下界合金，制取&b下界合金酸&r溶解&6特殊矿物&r，也可以溶解&6玄武岩&r制取&b钛&r"
 	]
 	quest.2B281CD3C318AC76.quest_desc: ["生吃一般，做菜绝了"]
+	quest.2B2B1A8297A89736.quest_desc: [
+		"&b寒林&r是无人之境的寒温带森林，&6针叶与阔叶混生&r，地表铺着&6灰化土、沙砾与黏土&r，林间散落着&b森林巨石&r。"
+		""
+		"&b狼、狐狸与兔子&r在树下出没，气温偏低，但降雪并不多。"
+	]
+	quest.2B2B1A8297A89736.title: "寒林"
+	quest.2BA298CEACF63281.title: "尖峭山峰"
+	quest.2BAEDD8714D6EDD0.quest_desc: ["朴实无华的&6神装&r，单件提供&6大量属性&r，包括&6生命上限&r"]
 	quest.2BE1C16414A1DEA8.quest_desc: ["&6核工业&r的核心材料，用途非常广泛，但在传输时要小心&2辐射&r"]
 	quest.2BF07D80085A0A5B.quest_desc: [
 		"&b繁茂洞穴&r上方的地表会&6在空间充足的情况&r下自然生成&b杜鹃树&r，树下堆积着一层&6直至繁茂洞穴洞顶&r的&b缠根泥土&r，下方正对着的洞顶悬挂着&b垂根&r。"
@@ -826,6 +1006,7 @@
 	]
 	quest.2BF07D80085A0A5B.title: "繁茂洞穴"
 	quest.2C2EDB22780A71D8.title: "骷髅征服者"
+	quest.2C495BB1B1DE7EE0.title: "繁花之宫"
 	quest.2C656D672A334669.title: "羊肉"
 	quest.2CE857CE27F265C7.quest_desc: ["可以做装备呢"]
 	quest.2D3254A0A309548C.quest_desc: [""]
@@ -835,7 +1016,6 @@
 	quest.2D4D04931B36118D.title: "钙"
 	quest.2D5A76F836F0E74B.quest_desc: ["可以抽取流体的机器，加入&6过滤升级&r后可从水中提取&6重水&r。"]
 	quest.2D70700941479AD4.quest_subtitle: "这就是人工智能吗"
-	quest.2D86748866393B88.title: "三叉戟纪念试炼碑"
 	quest.2D90808CB71A7044.quest_desc: [
 		"&l&e指令：&r&r"
 		"&6/sethome&r 设置家"
@@ -875,24 +1055,25 @@
 		""
 		"线缆的中段可以使用&b配置工具&r&6改变颜色&r，不同颜色不相连。在连接容器的一段标上颜色可用&b物流整理机&r指定颜色分类放置"
 	]
-	quest.2E06DAA800111563.quest_desc: ["召唤仪式，获取&d过载水晶&r！"]
-	quest.2E06DAA800111563.title: "&d闪电科技，宝贝！"
-	quest.2E1C7686ADC73715.title: "饮品"
 	quest.2E324D90DC6126CC.quest_desc: [
 		"&b流体通用动力工厂&r将一系列流体操作，如&b动力搅拌、注液、压射&r工厂化处理，其本身在内置&6动力合成器&r时也能执行&6自动合成操作&r。"
 		""
 		"运用&b流体通用动力工厂&r，可以更便捷地将&6充能赛特斯石英水晶&r转化为&b福鲁伊克斯水晶&r"
 	]
-	quest.2E68044384E72EE3.quest_desc: ["&d特斯拉线圈&r是可控、稳定量产&d闪电&r的核心设备。不依赖天气，通过消耗&bFE能量&r与&6材料&r主动产出&d闪电&r。"]
 	quest.2E731052D133D215.quest_desc: [""]
 	quest.2E731052D133D215.quest_subtitle: "&6硫酸&r溶解&6绿宝石矿&r获得，用于制作&b中子源球&r。"
 	quest.2E9B5F2814B902C4.quest_desc: [""]
 	quest.2E9B5F2814B902C4.quest_subtitle: "富集&6煤或木炭&r获得"
 	quest.2E9B5F2814B902C4.title: "碳"
+	quest.2EB05DEDF3FE5EE1.quest_desc: ["如果你发出足够大的声响，&b监守者&r会在它附近出现。"]
 	quest.2ED9F98C64891212.quest_desc: [
 		"怎么做出来的呢，我也不知道。"
 		""
 		"几百多道菜偏偏做出来了这个，我真厉害！"
+	]
+	quest.2F09205BFB12367C.quest_desc: [
+		"&b能量收集器&r：虚空获取EMC能量"
+		"&b反物质继电器&r：传输EMC能量到附近容器"
 	]
 	quest.2F12C8728480D3F0.quest_desc: [
 		"&b瓦尔特&r：没想到你一个人也能建立这么&6大型的自动化生产线&r。有了足够的工业材料，发展&b化学工业&r也事不宜迟了。"
@@ -900,14 +1081,13 @@
 		"&b螺丝咕姆&r：主世界存在&b陨石&r结构，内部保留了&6高级文明的遗迹&r，利用好它们可以搭建强大的&6存储与合成终端&r。建议阁下在&a资源存储章节&r单独记录这一部分的日志。"
 	]
 	quest.2F12C8728480D3F0.title: "瓦尔特通讯2"
-	quest.2F3FEC077CCD03E7.quest_desc: [
-		"&d失活灵核&r出现在&b末地城&r的宝藏箱中。将其投入&d苍穹转换核心&r加工即可激活，一次性分离出四种灵核各一"
-		"枚。"
+	quest.2F218643FFDC35A2.quest_desc: [
+		"&b寒冷岛屿&r是冷海里的一座孤岛，四周水深浪急，岛面被海风刮得干冷。"
 		""
-		"&d苍穹灵核&r是&d苍穹织雷护甲&r的核心。"
+		"&b蜘蛛蟹&r在礁石间跳跃爬行、喷出冰冻气泡，浅滩里还有&b溺尸&r游荡，登岛前先把落脚点清干净。"
 	]
+	quest.2F218643FFDC35A2.title: "寒冷岛屿"
 	quest.2F4C065822985C41.title: "工业装备"
-	quest.2F54C4507D40E63A.quest_desc: ["水晶催化器用于直接从&d水晶块&r中生产&d水晶&r。"]
 	quest.2F5ED1BEC685BA99.quest_desc: [
 		"先用三块&6玻璃&r制作&6玻璃瓶&r，再装点水就有&b水瓶&r了。"
 		""
@@ -915,6 +1095,8 @@
 		""
 		" PS：&6粉碎轮&r粉碎&6海晶砂粒&r也可以，后者只要&6鼓风机&r缠魂&6青金石&r就可以了。"
 	]
+	quest.2F87D53F15213AF4.quest_desc: ["饲喂后，右键&6家畜家禽&r能看到状态:&b饱食度&r、&b口渴度&r、&b清洁度&r与&b心情值&r,它们都写在动物头顶的状态面板上。动物&6清洁度&r低时会染上&b蝇虫叮咬&r,用&b体外驱虫药&r可洗去。"]
+	quest.2F87D53F15213AF4.title: "照料动物"
 	quest.2F9A0A0D6C673C26.quest_desc: [
 		"在&6巫妖怪塔&r和&6中型空心矿山&r的宝箱中有几率获得。"
 		""
@@ -932,12 +1114,6 @@
 	]
 	quest.2FBD9AA411E30E00.quest_subtitle: "狂野！奔腾！草原！"
 	quest.2FBD9AA411E30E00.title: "热带草原"
-	quest.2FCD5445E6220DBE.quest_desc: ["&d过载水晶&r是&b闪电科技&r中最基础也最重要的材料。"]
-	quest.306F9C52DEB84BE8.quest_desc: [
-		"&6矿沙&r再经过&b冲筛&r可以得到&6铁、金、青金石、铀、铜、锡、铅&r，从而省去了挖矿的麻烦。"
-		""
-		"&6深层矿沙&r则额外可以冲筛出&6锇、钻石、绿宝石、红石&r"
-	]
 	quest.31300DB0CF8B0E0F.quest_desc: ["将&b分散网&r安装在&6鼓风机&r前，可以将&6鼓风机&r的气流向四面八方分散，吸引或吹散所有方向上的实体。"]
 	quest.31320B9CE61A7177.quest_desc: [
 		"地下埋藏着大量&b矿石&r，&e尤其是铁矿石&r。将它们挖下来放在&6熔炉&r（小屋里有）里烧制即可得到&b铁锭&r"
@@ -946,11 +1122,11 @@
 		""
 		"后记：有些&6遗迹建筑的战利品箱&r里也有现成的铁锭，早知道不挖了"
 	]
-	quest.31320B9CE61A7177.quest_subtitle: "来硬的"
 	quest.31320B9CE61A7177.title: "获得铁锭"
 	quest.3182CB57006A5EFB.quest_desc: ["喝下它，前赴九头蛇之巢穴吧"]
-	quest.323ABABE7DE8E315.quest_desc: ["非常坚硬的方块，只有&6钻石级别&r以上的镐才能开采，可以用&6铁块&r和&6下界岩&r合成"]
-	quest.325A7F13BF03994F.quest_desc: ["猪成精了肉还是一个味儿"]
+	quest.323ABABE7DE8E315.quest_desc: ["非常坚硬的方块，只有&6钻石级别&r以上的镐才能开采，可以用&6铁块&r和&6下界岩&r合成，当&b石头&r被闪电劈中后，就会转化为&b下界岩&r。"]
+	quest.3250779FE65666EA.quest_desc: ["&6运输动物&r的工具"]
+	quest.3250779FE65666EA.title: "运输动物"
 	quest.326FCE9A8054EECB.quest_desc: ["不错的装饰品，就是别误触了"]
 	quest.326FCE9A8054EECB.quest_subtitle: "打上花火"
 	quest.32821A437FDFC64C.quest_desc: [
@@ -961,14 +1137,19 @@
 	quest.329D690A0998B159.quest_desc: [""]
 	quest.329D690A0998B159.quest_subtitle: "所有或一无所有"
 	quest.329D690A0998B159.title: "猪灵赌场"
+	quest.32C1DC1F93A68EDC.title: "蘑菇小屋"
 	quest.32D51242FB016A32.quest_desc: [
 		"&b堡垒遗迹&r会生成大量&6猪灵&r和&6蛮兵&r；无视我是否携带&6金制装备&r，但它们和&b远古守卫者&r一样，击败之后不会再次生成。"
 		"战利品箱中可能会找到&6远古残骸&r、&6下界合金碎片&r、&6金苹果&r、&6附魔钻石装备&r，&b藏宝室&r则有可能刷新&6下界合金锻造模板&r。"
 	]
+	quest.32D51242FB016A32.title: "猪灵堡垒"
 	quest.32E31818D1EF2D96.quest_desc: ["值得一提的是，勾选流浪商人&6交易界面&r最下方的“&6不感兴趣&r”后，流浪商人（和他的羊驼）会&6自行走开并消失&r"]
 	quest.32E31818D1EF2D96.quest_subtitle: "流浪商人：我也上悬赏了？"
 	quest.32E31818D1EF2D96.title: "编外悬赏人员"
+	quest.32F2884438F315D6.title: "鹌鹑"
 	quest.32F8C299F5C73793.title: "击杀：5x恶魂"
+	quest.334799257C1C2BE2.quest_desc: ["四十二格宽的部落搭在浮冰上，圆顶冰屋连成一片，中间生着火。"]
+	quest.334799257C1C2BE2.title: "冰原部落"
 	quest.3361D2FE00FB87DA.quest_desc: ["&6更高级的机器元件&r，是时候该对我的机器们做一次&6全面升级&r了。"]
 	quest.338F3D3FCC1C1E84.quest_desc: [""]
 	quest.338F3D3FCC1C1E84.quest_subtitle: "&6深板岩&r的成分之一"
@@ -983,6 +1164,8 @@
 		"{image:trailblazer:textures/quests/mekanism_process/fusion_reactor.png width:99 height:98 align:center}"
 	]
 	quest.33F2D27033313BF5.title: "聚变反应堆"
+	quest.3440A764FED0FF24.quest_desc: ["&6长途配送&r最适合的交通工具"]
+	quest.344774099813037B.title: "末地城"
 	quest.3463F2AD31C2B2BA.quest_desc: [
 		"&b沙漠&r中的大部分是由沙子构成的&6平原和丘陵&r，上面点缀着一些&6仙人掌和枯萎的灌木&r，很难见到&6河流和湖泊&r。"
 		""
@@ -992,6 +1175,7 @@
 	]
 	quest.3463F2AD31C2B2BA.quest_subtitle: "好热，我不用喝水的吗"
 	quest.3463F2AD31C2B2BA.title: "沙漠"
+	quest.347642C862C974BA.quest_desc: ["异界特有的&6熔岩&r，扔入&6煤炭&r可能直接转化为&b钻石&r，扔入&6圆石&r可转化为&b末地石&r。"]
 	quest.34857A474205468B.quest_desc: [
 		"由&61台传送机与9个传送框架&r构成。&6传送机&r放在底部,&6传送框架&r围出一个中间&6空出两个方块&r的门形。"
 		""
@@ -1005,6 +1189,12 @@
 	]
 	quest.34E9A4A33C3C9275.quest_subtitle: "酿酒失败的产物"
 	quest.34E9A4A33C3C9275.title: "老陈醋"
+	quest.34EB94A2991B0599.quest_desc: [
+		"深藏于地底的&6大型结构&r，内含&6丰富的战利品&r，但在探索中极易引起&b监守者&r的注意，需要倍加小心。"
+		""
+		"{image:trailblazer:textures/quests/minecraft_ancient_city.png width:180 height:120 align:center click_action:none:}"
+	]
+	quest.34EB94A2991B0599.title: "远古城市"
 	quest.34F1BC8478F12914.quest_desc: [
 		"1.&b帧数较低&r,按&6ESC&r在视频设置里面调整&6渲染距离&r，默认配置需求比较高"
 		""
@@ -1022,9 +1212,20 @@
 	]
 	quest.34F1BC8478F12914.title: "流畅/优化及常见问题"
 	quest.34FE233F5AEFCBB2.quest_desc: ["更更高级的合成台，能执行更更大的配方"]
-	quest.3514B02159F85006.title: "腰带"
+	quest.35495BF76CB1F92F.quest_desc: ["在&6食材充沛&r，事业兴旺后，可以尝试用&b小票打印机&r承接厂家订单，招&6募外卖小哥&r帮忙配送，唯一的问题就是食材（）"]
+	quest.35495BF76CB1F92F.title: "餐饮一定要做大"
 	quest.356F8B3657EEB396.quest_desc: ["我去，流星锤？！"]
+	quest.3584084C4DBCB3DA.quest_desc: [
+		"&b缝纫机&r放置后手持&6空白丝绸装备&r右键,把它放上台面;再&b右键&r打开界面,就能开始裁制。"
+		""
+		"此时把&6另一件装备&r放入&6护甲槽&r并&b着装&r,它的&6附魔、属性与耐久&r都会转移到丝绸上,随时可以拆卸取回。"
+		""
+		"&6耐久见底&r时丝绸不会报废,只把着装数据清空,变回一块&6空画布&r。"
+	]
+	quest.35F60D4FE154671C.quest_desc: ["&b深层洞穴&r在洞穴的下层，空间更大、更暗，石壁从石头过渡到&b深板岩&r。这里的矿脉比上层丰富，但刷怪也更凶。往下走之前记得带够火把和方块，掉进岩浆或者被围住都不好收场。深处的空气是热的，靠近岩浆要小心。"]
+	quest.35F60D4FE154671C.title: "深层洞穴"
 	quest.35FFEFFC0B0487FF.quest_desc: ["野味儿，好吃"]
+	quest.35FFEFFC0B0487FF.title: "兔肉"
 	quest.3639341FB297C6CE.quest_desc: [
 		"坐落于&6黑森林&r深处的巨大建筑，似乎是&b灾厄村民&r隐秘的据点。"
 		""
@@ -1032,18 +1233,14 @@
 		"{image:trailblazer:textures/quests/mansion.png width:100 height:100 align:center click_action:none:}"
 	]
 	quest.3639341FB297C6CE.title: "林地府邸"
+	quest.36509636EC683F81.quest_desc: ["更更高级的工作台"]
 	quest.36656551C026A8D3.quest_desc: [
 		"完成&b谜题羊&r的任务获得。"
 		""
 		"使用后会发出号角声，然后不断发出羊叫声，并转化一些方块，建筑方块主要为转化为对应裂纹方块。"
 	]
-	quest.36B6BE60426E3785.quest_desc: [
-		"通过&b化学溶解室&r，&6营养糊剂&r可以转化为&b营养液&r，从而让&6种植站&r能种植更多物品。"
-		""
-		"在保证&b营养液&r供给的情况下，&b种植站&r可以持续产出&62级鸡种子&r，从而得到源源不断的&6铁、镍和煤、荧石、火药、熔岩&r等资源"
-		""
-		"在高级矿物处理中，&6化学溶解室&r也是不可或缺的一环。"
-	]
+	quest.3703579EFEC31E8F.quest_desc: ["&b冻洋&r的海面漂着&6大片浮冰&r，水色深蓝发黑，&b北极熊&r会在冰面上踱步。"]
+	quest.3703579EFEC31E8F.title: "冻洋"
 	quest.3738284FAE49B20F.quest_desc: ["暮色任务奖励获得"]
 	quest.3744B3FE930C72C2.quest_desc: [""]
 	quest.3744B3FE930C72C2.quest_subtitle: "&6铌粉&r与&6中子素尘埃&r对撞而得"
@@ -1056,25 +1253,40 @@
 		"{image:trailblazer:textures/quests/mekanism_process/sps_supercritical.png width:99 height:103 align:center click_action:none:}"
 	]
 	quest.37B33842C627ED8C.quest_desc: ["有了&b稳定刷怪笼&r和&b怪物磨床&r后，&6刷怪体系&r也更趋于完整了。"]
-	quest.37C4F62AA79D508B.quest_desc: ["通过制作&6附魔书&r为工具附魔，可以提供&b工具的性能&r，甚至赋予&6新的功能&r"]
+	quest.37BD859DCDE33D97.quest_desc: ["外墙被反复加固过的神庙，四十八格见方，箭孔开在石砖之间，一看就是打过仗的地方。"]
+	quest.37BD859DCDE33D97.title: "加固神庙"
+	quest.37C4F62AA79D508B.quest_desc: ["一个优秀的矿工总是会将&6矿物整个采掘&r，经过&6精加工实现增产&r。如果只挖掘破碎的&b粗矿&r，加工产量就会有所&6减少&r。通过制作&6附魔书&r为工具附魔，可以提供&b工具的性能&r，甚至赋予&6新的功能&r"]
 	quest.37C4F62AA79D508B.quest_subtitle: "磨刀不误砍柴工"
+	quest.37D36965FB3DDB7C.quest_desc: ["两层酒馆，吧台、客房、地窖一应俱全，桌上还留着没喝完的酒。"]
+	quest.37D36965FB3DDB7C.title: "酒馆"
+	quest.3801FE15D01A9D48.quest_desc: ["&b枫叶林&r是温带的枫树林，叶子从金黄到深红，秋天最好看。林下长着蕨类和蘑菇，&b狐狸&r、&b狼&r和&b兔子&r在林间活动。木材颜色偏暖，盖房子很好看，走的时候记得多带几组。枫木颜色偏红，做家具和地板都好看。林子不大，但很密。"]
+	quest.3801FE15D01A9D48.title: "枫叶林"
 	quest.380294EAE850A34F.title: "末地要塞"
+	quest.380ADD436AD93143.quest_desc: ["有少数作物实际上是&b经济作物&r，可以通过&b收购箱&r回收并获得相应金额纸币"]
+	quest.383267E179306873.quest_desc: ["拿着花盆右键茶杯猪，就能把它装进盆里。这是模组自带的生物盆栽交互，不是工作台配方。"]
 	quest.38433B71A9BCE246.title: "能量立方"
+	quest.3847DEBD15C8BE5B.quest_desc: ["红树板搭的地精小屋，烟囱比屋子还高，里面堆满捡来的东西。"]
+	quest.3847DEBD15C8BE5B.title: "地精小屋"
 	quest.384C821A6206C01D.quest_subtitle: "椒椒椒，椒椒椒椒！"
 	quest.384E4EBB45E7F923.quest_desc: ["有的&6扩展设备&r过于复杂，需要使用&b水晶装配器&r来制作。"]
 	quest.38CF41D10424E8AB.quest_subtitle: "英雄啊，再创村庄的荣光"
 	quest.38CF41D10424E8AB.title: "村庄浩劫"
-	quest.38CF662EFBBAF017.quest_subtitle: ".&680♥"
 	quest.38D923049DE70BC5.quest_desc: [""]
 	quest.38D923049DE70BC5.quest_subtitle: "&6铯粉&r与&6中子素尘埃&r对撞而得"
 	quest.391111956A947CD2.quest_desc: ["反而呢，需求量很大"]
 	quest.391111956A947CD2.quest_subtitle: "&6高级加工材料&r"
+	quest.39476F997A458582.quest_desc: ["&b深色橡木沼泽&r是沼泽的暗色变种：深色橡木长得又高又密，树冠几乎遮住天空，水面上浮着睡莲。&b青蛙&r、&b兔子&r和&b狼&r在岸边活动，夜里会刷出&b沼骸&r。光线很暗，进来前最好带足火把。深色橡木是最好的木材之一，值得多砍。"]
+	quest.39476F997A458582.title: "深色橡木沼泽"
 	quest.396E2E6903CAA7F0.quest_desc: ["更强大且配置的自动合成器，但与&b样板供应器&r有些不协调"]
-	quest.39FE3F84E6E33F75.quest_desc: [
-		"&6不同等级&r的&b摩拉罗盘&r具有&6不同程度&r的&6搜寻能力&r。"
+	quest.397077F0FC1D6D4A.quest_desc: ["箱子里有很多红石元件"]
+	quest.397077F0FC1D6D4A.title: "小气艇"
+	quest.39A100F24E8A913D.quest_desc: [
+		"&b雪林&r是山间的&6雪地云杉林&r，树冠压着雪，地上铺着雪块与苔石。"
 		""
-		"摩拉等级的&b锻造模板&r需要通过&6探索&r获取。"
+		"&b狼、狐狸与兔子&r在林间活动，雪地上常有一串脚印；这里比雪原避风，适合在雪山脚下扎营。"
 	]
+	quest.39A100F24E8A913D.title: "雪林"
+	quest.39C10C50CD727A89.quest_desc: ["&6末路之地&r的神秘材料，可制作&6异常强力&r的装备"]
 	quest.39FFADD0017ACD06.quest_desc: ["能&6兼容所有机械动力加工&r的工厂"]
 	quest.3A12AA3BE3746C63.quest_desc: [
 		"&b酿造台&r是用于&6酿造药水&r的装置。还需要&6烈焰粉&r作为触媒。"
@@ -1083,18 +1295,25 @@
 	]
 	quest.3A348AE6B906786B.title: "电容库"
 	quest.3A5022176FAE7181.title: "探索与冒险"
+	quest.3A52F97DFD8B62F9.quest_desc: ["在&6下界&r放置&6床&r后&b右键睡觉&r会导致&6剧烈爆炸&r，如果能&6存活&r下来，便会得到&b破灭残片&r，用于制作&6高阶武器&r和&6装备&r"]
+	quest.3A52F97DFD8B62F9.quest_subtitle: "一套好装备的试金石"
 	quest.3A6323F4921B1F09.quest_desc: ["同时具备&b烘干模式&r和&b烤箱模式&r的&6现代烤炉&r，&6自带电源&r。"]
 	quest.3A63B558557F4843.quest_desc: ["&b大挂钩&r挂动物，&b宽刀刃&r往&b木盆&r放血，&b切割刀&r切肉。"]
 	quest.3A63B558557F4843.title: "屠宰"
-	quest.3A6FC4AB18CEE87B.title: "头饰"
+	quest.3A95267887FCE37F.quest_desc: ["树木和植物在暗处&6泛着微光&r。&b石精灵&r在这里出没，挖石头时会突然冒出来。夜里发光最明显，白天反而不起眼，树下的蘑菇也能采。"]
+	quest.3A95267887FCE37F.title: "微光荒野"
 	quest.3A971015CC1CA376.quest_desc: ["&6只要喂饲料就能产出资源的鸡&r，将&6鸡&r放进&b鸡窝&r，输入&6同阶或更高阶&r的&6鸡饲料&r就会产出对应资源了。而&6鸡窝&r可以命名便于管理。"]
 	quest.3A971015CC1CA376.quest_subtitle: "怎么感觉呆呆的"
 	quest.3A971015CC1CA376.title: "养鸡基础"
+	quest.3AB9452856E91985.quest_desc: ["四十八格见方的高墙要塞，据说是那位“白眼睛”的居所，墙上留着看不懂的刻痕。"]
+	quest.3AB9452856E91985.title: "神秘人要塞"
 	quest.3B3A677BE49F4C1C.quest_desc: ["&6酿造&r的&6基础材料&r，大多都长在&6下界要塞&r里，只能种植在&6灵魂沙上&r"]
 	quest.3B45A7547111E552.title: "豆腐脑"
 	quest.3B544F698188DB2C.quest_desc: ["使用后提供经验"]
+	quest.3B7A3294AB45B7C8.quest_desc: ["沙岩垒的前哨，四十八格见方，围墙高得挡住风沙，塔楼上的视线能望出很远。"]
+	quest.3B7A3294AB45B7C8.title: "沙漠前哨"
 	quest.3B7C61FDB1F14F6C.quest_desc: [
-		"拿到&6凋灵&r掉落的&6下界之星&r后，可以制作&b不稳定时空碎片&r，在&6背包放置一个小时&r后转化为&b稳态时空碎片&r，结合&6下界合金&r制作&b维度网络发生器&r，&b按O键&r打开&b维度网络&r"
+		"拿到&6下界之星&r后，可以制作&b不稳定时空碎片&r，在&6背包放置一个小时&r后转化为&b稳态时空碎片&r，结合&6下界合金&r制作&b维度网络发生器&r，&b按O键&r打开&b维度网络&r"
 		""
 		"维度存储物品无&6数量、种类上限&r，&6物品、FE能量、流体、化学品、经验&r都支持存储。内置&6合成栏&r。"
 	]
@@ -1107,6 +1326,10 @@
 	]
 	quest.3BA20A7ECE89C2C1.title: "矿物加工"
 	quest.3BADBF1CBFEF6D54.quest_desc: ["哇，好亮眼的合金！"]
+	quest.3BD8012CAD0AF67B.title: "二级战斗神殿"
+	quest.3C076A32878C875C.quest_desc: [""]
+	quest.3C076A32878C875C.quest_subtitle: "介绍已经够详细了吧"
+	quest.3C0E7E4569F7C777.quest_subtitle: "其实没什么用，所以也不要装背上了"
 	quest.3C626E598CBB7E05.quest_desc: [
 		"&b丹恒&r：这个世界还有很多的未知。比如："
 		""
@@ -1116,48 +1339,36 @@
 		"期待你的勘察"
 	]
 	quest.3C626E598CBB7E05.title: "&6丹恒的建议&r"
-	quest.3C8D872C11310B24.title: "摩拉兑换"
+	quest.3C8F32AE21061160.quest_desc: ["更方便的&6挖掘设备&r，同时具备一定&6作战能力&r"]
 	quest.3CABC863176C0CDC.quest_desc: ["使用&6电力烧炼物品&r的熔炉。想烧多快取决于&6速度升级&r有多少。"]
 	quest.3CBD5F9D4A311237.quest_desc: ["&b精炼厂&r是&6石油工业&r的标志性机器，主世界存在大量&b石油&r，是时候通过&b电动泵&r提取了。&6石油&r不仅是工业原料，也是&6发电&r的好耗材"]
 	quest.3CDD75FFD7246D47.quest_desc: ["&6做饭炖汤&r都需要它"]
-	quest.3CF195FB988E33B3.quest_desc: [
-		"经过产线设计，这几种资源也可以通过动力机器实现转化："
-		""
-		"&6沙子&r（&b洗涤&r）→&6黏土&r"
-		""
-		"&6植物&r（&b粉碎机&r）→&6生物燃料&r（&6灌注黏土&r）→&6黏液球&r"
-		""
-		"&6黏液球&r（&b烧制&r）→&6岩浆膏&r（&b粉碎&r）→&6烈焰粉&r"
-		""
-		"&6燧石&r（&b粉碎机&r）→&6火药&r"
-		""
-		"&6青金石 （&b缠魂&r）→&6海晶砂粒&r（&b粉碎&r）→&6荧石粉"
-	]
-	quest.3CF195FB988E33B3.title: "自动化产线二"
 	quest.3D12DAE8EBCFE594.quest_desc: [""]
 	quest.3D12DAE8EBCFE594.quest_subtitle: "烧矿获得"
-	quest.3D39ACA718005CFE.quest_desc: ["将&b压印器&r兼容&6机械加工&r的机器"]
-	quest.3D5F0AB9AD93615E.quest_desc: [
-		"深海之下的&6大型建筑&r，主要由独特的&b海晶石、暗海晶石、海晶石砖和海晶灯&r构成，由&b守卫者&r所镇守。"
+	quest.3D1F28956D5790B5.quest_desc: [
+		"一个多高山的生物群系。"
 		""
-		"&6神殿中心&r埋藏着由&68个暗海晶石包围的金块&r，但可能挖掘过程中会受到&b远古守卫者&r的阻挠。"
+		"在这里，&6悬崖、山峰、山谷、瀑布、岩突、浮岛、洞穴&r，以及其他许多的结构一起构成了一幅美丽的画卷。"
 		""
-		"后者是一只更大的&6守卫者&r，会施加&6挖掘疲劳效果&r让我难以采掘金块，因此需要随身带&6牛奶&r解毒并及时击杀&6远古守卫者&r。"
-		"{image:trailblazer:textures/quests/oceanmonument.png width:120 height:100 align:center}"
-		"海底神殿"
+		"这里是少数能生成&b羊驼&r的生物群系，&6地下洞穴系统&r也比其他任何生物群系都多。"
 		""
-		"{@pagebreak}"
-		"守卫者和远古守卫者"
-		"{entity:minecraft:guardian ent_size:0.4 off_x:0.0 off_y:0.3 rot:0.0 spin:USE_GLOBAL idle:USE_GLOBAL walk:USE_GLOBAL width:100 height:50 align:center}"
-		"{entity:minecraft:elder_guardian ent_size:0.5 off_x:0.0 off_y:0.2 rot:0.0 spin:USE_GLOBAL idle:USE_GLOBAL walk:USE_GLOBAL width:100 height:60 align:center}"
+		"山崖间有时能发现&b绿宝石矿石&r。"
 	]
-	quest.3D5F0AB9AD93615E.title: "海底神殿"
+	quest.3D1F28956D5790B5.title: "风袭丘陵"
+	quest.3D2F9BCBD1E9F042.quest_desc: ["&b哈肯典姆弓&r只能使用&b哈肯典姆箭&r，攻击可达上百点"]
+	quest.3D2F9BCBD1E9F042.quest_subtitle: "一箭穿云"
+	quest.3D39ACA718005CFE.quest_desc: ["将&b压印器&r兼容&6机械加工&r的机器"]
+	quest.3D4046C3B5F09437.title: "焦黑矿井"
+	quest.3D519325C52CD8B3.quest_desc: ["&b三月七&r：骆驼、驴、狗、羊驼、兔子、鳖，加上一副完整的动物下水。"]
+	quest.3D519325C52CD8B3.title: "山野肉食"
 	quest.3D97C1121B08DED3.quest_desc: ["&6高级材料&r，原需颇为复杂的加工，但有&6流体通用动力工厂&r，加工并不算难事。"]
 	quest.3DF8D983371C2295.title: "Greenhand！"
 	quest.3E07FA0DA532032A.quest_desc: ["通过接收大量能量使&b硅岩黑体辐射腔&r中的&6硅岩铀燃料&r发生&6重核聚变反应&r，产出巨量&6能量、热量&r和&b含钋蒸汽&r的&6硅岩反应堆&r。建造起来比&6聚变反应堆&r大了一圈"]
+	quest.3E0AA9E5219F3F3D.quest_desc: ["末地存在着这样两种矿石，把它们和&6星穹核心&r融合在一起，便可以得到&b难得素&r。同时&b末影高地&r也会少量生成&b难得素矿石&r"]
 	quest.3E250753A6D2984E.quest_desc: [""]
 	quest.3E250753A6D2984E.title: "第一次学习机械加工"
 	quest.3E32163B4E7B63E6.quest_desc: ["&b空晶体&r可以加工为&6UU物质&r，在远古时代可以用于复制物品，但现在成了&b人造太阳&r的原料。"]
+	quest.3E3F8004C9C5540C.quest_desc: ["&b嬗变机&r可以实现&6反科学的物质转化&r，包括...&b混沌碎片&r。不然，听杨叔说，就要挑战&6末路之地&r的&b混沌守卫&r"]
 	quest.3E4661EE95CCBE36.quest_desc: ["&b炸锅&r必须放在&6变温烤箱&r上，加入&6对应食物&r后就可以开始&6油炸&r了。"]
 	quest.3E4661EE95CCBE36.quest_subtitle: "要是也能去码头整点就好了..."
 	quest.3E4661EE95CCBE36.title: "炸个薯条"
@@ -1166,16 +1377,10 @@
 	quest.3E92598B6A96DC93.quest_desc: ["可以让机器&6运转的更快&r，但会消耗&6更多的能量&r，需要和&b能量升级&r搭配使用。"]
 	quest.3EA3076B087BCF82.quest_subtitle: "奖励抢夺10的附魔书"
 	quest.3EA3076B087BCF82.title: "现在谁才是掠夺者？"
-	quest.3EACF2950EA484EC.quest_desc: [
-		"&b瓦尔特&r：看起来你已经发展的很不错了，但&6铁、金、铜&r等战略资源需要合理利用，或许可以通过&6合理的矿物加工方式&r&b提高产量&r，并在一定程度上实现&b稳定生产&r。"
-		""
-		"（&e注意，&r&6FE能量&r需通过放置&l&e任务屏幕&r&r，选择对应任务，并&6将能量导入任务屏幕&r完成）"
-		""
-		"[ { \"text\": \"没有任务屏幕看这里\", \"color\": \"green\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2397677C570579A2\" } } ]"
-	]
-	quest.3EACF2950EA484EC.title: "瓦尔特通讯1"
 	quest.3EC1C3A084EF0C68.quest_desc: [""]
 	quest.3EC1C3A084EF0C68.quest_subtitle: "&6核废料&r转化，或&6粒子加速器&r转化&6铀&r获得"
+	quest.3EE44A2048BCB2FE.quest_desc: ["地下随处可见的&b洞穴&r，穴壁布满了各类&6矿石&r，也埋藏着各种&6失落的建筑&r"]
+	quest.3EE44A2048BCB2FE.title: "洞穴"
 	quest.3F30CB4330C6E176.quest_desc: [
 		"&b样板供应器&r自动合成时材料只能&6单面进单面出&r，而&b高级样板供应器&r能够指定&b输入面进行输入&r"
 		""
@@ -1184,8 +1389,11 @@
 	quest.3F69006D3356F4E1.title: "饰品出售"
 	quest.3FA2448C3BB800A3.quest_desc: [""]
 	quest.3FA2448C3BB800A3.quest_subtitle: "烧矿获得"
+	quest.4000FF191F3925FA.quest_desc: ["&batm装备&r有着更高的防御力"]
 	quest.40145321D5869A1B.quest_desc: ["神秘的工作台，能&6执行一些普通工作台无法执行的配方&r，比如合成&b哭泣的黑曜石&r"]
 	quest.401CA85C0C08377E.quest_desc: ["这里提供了一个自行搭建末地门的方式"]
+	quest.407D0616FDEAC2D6.quest_desc: ["九九成稀罕物，一共可以&6穿三件&r"]
+	quest.407D0616FDEAC2D6.title: "货币战争饰品"
 	quest.407EC5D14140DEF9.quest_desc: ["(小&z彩蛋&r，只有编辑模式下可见，说真的，你不可能死三千万次吧）"]
 	quest.407EC5D14140DEF9.quest_subtitle: "&9我，便是救世主！"
 	quest.407EC5D14140DEF9.title: "&6他们说，若苦难终有尽头"
@@ -1197,21 +1405,37 @@
 		"可以用&6三个火炬浆果&r来充能。"
 	]
 	quest.40BC12E1F269F631.title: "僵尸回收"
-	quest.420DC9F8A555959E.quest_desc: [
-		"&b银狼&r：准备了一些&b创造马达&r，防止你搞不明白&6应力和转速&r，只要把&6创造马达&r放机器旁边，想让机器转多快转多快。"
+	quest.40D4B1778DD62C79.quest_desc: [
+		"&b风袭沙砾丘陵&r的地表几乎全是&6沙砾与裸岩&r，草木稀疏，山坡被雨水冲出深沟。"
 		""
-		"不过这&6思索界面&r展示的是啥啊"
+		"视野极好却没什么资源，&b羊驼&r在坡上漫步；沙砾可以筛出&b燧石&r，做箭正合适。"
 	]
-	quest.420DC9F8A555959E.title: "无限应力"
-	quest.421472ADA85B501E.quest_desc: [""]
-	quest.421472ADA85B501E.quest_subtitle: ".&e32FE/t&r, 燃煤发电机"
+	quest.40D4B1778DD62C79.title: "风袭沙砾丘陵"
+	quest.40F65725684D98EA.quest_desc: ["半沉在水中的神庙，退潮时才露出全貌。"]
+	quest.40F65725684D98EA.title: "沉没神庙"
+	quest.420A96A0D96A9057.quest_subtitle: "试炼刷怪笼不是必出钥匙，建议多打几个"
 	quest.422AB4FBE0B639F5.quest_desc: ["有了&b塑料片&r就可以装配&b处理器&r，进一步制作&b磁通门&r了，后者是中期重要的工业配件，需要不少。"]
+	quest.422B497EF8113F8C.quest_desc: ["四十八格宽的城堡塌了一半，剩下的塔楼还立在风里。"]
+	quest.422B497EF8113F8C.title: "废弃城堡"
+	quest.42361FDFD7710EA1.quest_desc: [
+		"&b海草床&r是浅海里成片长着&6高海草&r的水域，水色清亮，光能一直照到海床。"
+		""
+		"&b海牛&r在这里啃食海草、背上也长着海草，&b海马&r缠绕在草叶间，海龟与海豚不时游过。"
+	]
+	quest.42361FDFD7710EA1.title: "海草床"
+	quest.423F9BF69BA8BEFF.title: "鹅肉"
 	quest.424F451BA91AB6CC.quest_subtitle: "活化&6六氟化铀&r获得"
 	quest.4291EEBAD9CA6A52.title: "化学品储罐"
 	quest.42C3EB3A6171163D.quest_desc: [""]
 	quest.42C3EB3A6171163D.quest_subtitle: "烧炼&6氟矿石&r获得"
 	quest.42CAD58B6D89A5D1.quest_desc: ["我一向反对杀生和抢劫，&e尽管流浪商人会掉落一块绿宝石&r"]
 	quest.42CAD58B6D89A5D1.title: "威尼斯商人"
+	quest.42CFA25489F77543.quest_desc: [
+		"&b平原&r是主世界&6最开阔的群系&r，起伏很小，&6草方块&r一直铺到天边，零星长着&b橡树与高草丛&r。"
+		""
+		"&b马、驴、羊、牛与猪&r在这里成群出现，&b村庄&r常常在此处落定，是最适合安家的地形。"
+	]
+	quest.42CFA25489F77543.title: "平原"
 	quest.435E29B4A71A0BEB.quest_desc: [""]
 	quest.435E29B4A71A0BEB.quest_subtitle: "烧矿获得"
 	quest.437D175F43F8A588.quest_desc: [
@@ -1219,7 +1443,12 @@
 		""
 		"PS:在发展&6核工业&r后，实现&6超导&r会更加容易"
 	]
+	quest.43895104D4958CD4.title: "荆棘城堡"
+	quest.43BE8A7E0ACE3BC8.quest_desc: ["专门用于接&6外卖订单&r的手机，适合兼职"]
+	quest.43C10026A232E1EF.quest_desc: ["让宠物在窝附近自由活动;哨子一响,游荡中的宠物便转为跟随。"]
 	quest.43F7168EF72BAA3A.title: "感应供应器"
+	quest.4420DF4D03774850.quest_desc: ["&b三月七&r：板栗三吃、荠菜、蚕蛹，还有一坨不该出现在餐桌上的东西。"]
+	quest.4420DF4D03774850.title: "山野杂食"
 	quest.44363FE04DE0481A.quest_desc: [
 		"&b瓦尔特&r：如果你对这个世界的&6科技&r感兴趣，我非常高兴你能为我&6收集资料&r。"
 		""
@@ -1237,12 +1466,6 @@
 		"森林的某处坐落着&b谜题羊树丛&r，&6谜题羊&r即在此活动。"
 	]
 	quest.444E2E46C5491AD0.title: "魔法森林"
-	quest.4473D749875FE9C9.quest_desc: [
-		"&d闪电收集器&r是&6闪电体系&r的起点。雷电击中&6收集器&r正上方的&6避雷针&r时,它会将&6闪电能量&r直接注入&6ME网络&r。"
-		""
-		"&d过载水晶&r召唤/&d特斯拉线圈&r放电)→&d高压闪电&r"
-		"自然闪电→&d极高压闪电&r"
-	]
 	quest.447ED000E0516774.title: "冰淇淋"
 	quest.4489EAD85CE50271.quest_subtitle: "修复了流浪商人不掉落经验的问题"
 	quest.44D4711C7C280D36.quest_desc: [
@@ -1261,12 +1484,13 @@
 		""
 		"{image:trailblazer:textures/quests/desert_pyramid.png width:200 height:130 align:center click_action:none:}"
 	]
-	quest.44F4740C025E94A9.title: "发现沙漠神殿"
+	quest.44F4740C025E94A9.title: "沙漠神殿"
 	quest.44F70C66E53045F5.quest_desc: [" 在&6远古城市&r的战利品箱中可以找到"]
-	quest.451D6D8F4E887676.quest_desc: ["待补充，按F2键可以打开UI"]
-	quest.451D6D8F4E887676.title: "每日委托"
+	quest.453909AA4752524E.quest_desc: ["右键获取&b龙息&r"]
 	quest.453B1F80FE613FDD.quest_desc: ["&b瓦尔特&r：你在&6化工方面&r的成就令人欣慰，看起来，我们可以开始&b核工业&r了。"]
 	quest.453B1F80FE613FDD.title: "瓦尔特通讯3"
+	quest.45747E0E6B52695D.quest_desc: ["文明之源，河岸的&6泥土&r常常会被冲刷为&6沙子或沙砾&r，河畔常种植&b甘蔗&r。&6不同气候带&r的河流有不同的特征，也会有各种各样的&6鱼类&r。最为特别的想必是&b鱿鱼&r，它们体型巨大，受伤后&6会喷墨逃离&r"]
+	quest.45747E0E6B52695D.title: "河流"
 	quest.458FA20937056886.quest_desc: [
 		"&6家园之杖&r可以用于&6标记住宅&r，在住宅里&6放置家具能提供装饰点数&r，达到一定值时可以&6为住宅提供特殊效果&r！"
 		""
@@ -1282,7 +1506,9 @@
 		"&6400DP&r &b生命恢复II+饱和+速度I&r"
 		"&6500DP&r &b生命恢复II+饱和+速度I+主副手及装备每5秒恢复一点耐久。&r"
 	]
-	quest.459AC76740555598.quest_desc: ["2个箱子合并为&6大箱子&r，&bshift+右键&r抱起便于搬运，如果要搬很多需要&6纸箱&r"]
+	quest.458FA20937056886.title: "装修"
+	quest.459AC76740555598.quest_desc: ["2个箱子合并为&6大箱子&r，&bshift+右键&r抱起便于搬运，或者使用&6纸箱&r"]
+	quest.459AC76740555598.quest_subtitle: "装了很多东西之后千万不要再把箱子拆掉"
 	quest.459B881A86C0E6C9.quest_desc: [""]
 	quest.459B881A86C0E6C9.quest_subtitle: "溶解&6火珊瑚&r或挖掘&6下界钴矿石&r获得"
 	quest.459B881A86C0E6C9.title: "钴"
@@ -1300,6 +1526,15 @@
 		"&6附魔台&r在关闭界面后也能&6储存物品&r，且消耗青金石和经验可以&6刷新附魔效果&r。"
 	]
 	quest.4618332F651AB229.quest_subtitle: "是魔法嘛？"
+	quest.463CD49B0A0D6AF5.quest_desc: ["&b薰衣草原野&r是成片的紫色花田，薰衣草一直铺到视线尽头，风一吹整片都在动。&b山羊&r、&b驴&r和&b兔子&r在田边吃草，蜂巢随处可见。地势开阔、光线好，花还能做染料，很适合定居。薰衣草能做成紫色染料，也能装饰房间。"]
+	quest.463CD49B0A0D6AF5.title: "薰衣草原野"
+	quest.46512C85547A5BC2.quest_desc: ["两格宽的&6发酵桶&r能自动吸收（也可手动放入）周围&6粪便&r存进左半，慢慢发酵成&b有机肥料&r存进右半。&b高蛋白聚合物&r也能放进左半发酵成&6有机肥料&r。"]
+	quest.465BFAD9BB6100E1.quest_desc: [
+		"借助&6刷石机&r获取&b灵魂熔岩&r。"
+		"&6下界合金酸&r溶解&b远古石头&r制取&b振金&r。"
+		"在&6熔岩源&r旁放置&b振金块&r可直接将其转化为&b灵魂熔岩&r"
+	]
+	quest.469F31C295D71C7B.quest_desc: ["使用&b启圣之尘&r可以&6重置物品的副属性&r，刷取更强力的数值。"]
 	quest.46A3D4C28E75713C.quest_desc: [
 		"&b量子网络桥&r可以将网络延伸至无限距离，甚至跨越维度。"
 		""
@@ -1322,19 +1557,6 @@
 	quest.47071A7B4FDD2B29.quest_desc: [""]
 	quest.47071A7B4FDD2B29.quest_subtitle: "溶解&6灵魂沙&r获得"
 	quest.471BD317E53B9858.quest_desc: ["&b钻石&r是这个世界的&6稀缺资源&r，可用于合成比铁&6更强力的装备和工具&r。部分&6金质物品包裹钻石&r能进一步增强功能。"]
-	quest.47246CF301523E6D.quest_desc: [
-		"&e装配步骤：&r"
-		""
-		"1.将&d过载装备工作站&r接入&bME 网络&r"
-		""
-		"2.放入&d苍穹织雷&r"
-		""
-		"3.在&6核心槽&r安装&d极限过载核心&r"
-		""
-		"4.放入&6模块&r"
-		""
-		"5.默认按G打开&d过载设备中枢&r，切换模块和设备设置"
-	]
 	quest.473F5368CC717AB5.quest_desc: [
 		"书上说，它是&6ME网络&r的核心，给它供电才能维持网络。"
 		""
@@ -1357,7 +1579,7 @@
 		""
 		"&b禁用&r：即关闭。"
 	]
-	quest.47C9CD9CBEB2ED25.title: "自动化产线一"
+	quest.47C2D8C9DCA64292.quest_subtitle: "通过岩浆和红石发电，3200RF/t"
 	quest.47CA863FBD84F3D4.quest_desc: [""]
 	quest.47CA863FBD84F3D4.quest_subtitle: "溶解&6赭黄蛙明灯&r获得"
 	quest.47EDFCA3B0C3E5FE.title: "能量导管"
@@ -1366,6 +1588,12 @@
 	quest.481E7E39BE55398A.quest_desc: ["讨厌牛头人，必须生吞活剥！"]
 	quest.482258C9B200088E.quest_desc: ["多出来的一个&6末影之眼&r还可以制作&b传送石&r来学习它的&6传送特性&r"]
 	quest.4833B7A7C00B4F2E.quest_desc: ["&6输入/输出&r存储在&bME网络&r中的&6能量&r，无线传输，无速率上限。"]
+	quest.4842B209CA7CC270.quest_desc: [
+		"通过&b跃迁&r获取的各类&b光锥&r，会基于&6角色经验&r提供&6基础加成&r，基于&6光锥效果&r提供不同&6特殊加成&r"
+		""
+		"&e星级越高，加成越强&r"
+	]
+	quest.4842B209CA7CC270.title: "如光锥之所见"
 	quest.484C6BB4A211A42A.quest_desc: [""]
 	quest.484C6BB4A211A42A.quest_subtitle: "&6氰化钾&r溶解&6花岗岩&r获得"
 	quest.48C438C8DF423B69.quest_desc: [
@@ -1387,18 +1615,24 @@
 		"&b氢气&r和&b氧气&r是后续加工的&6重要化学原料&r"
 	]
 	quest.494DA4E86CDD34E1.quest_desc: [
-		"&6大世界的宝箱&r里必定出现&b星琼&r，&61-5个不等&r，完成任务也会获得不同数量&6星琼&r。&6星琼&r不能直接兑换资源，却可以通过&b原石&r来制作&6抽卡资源&r——&e纠缠之缘&r。（&69个原石块&r合成）"
+		"&6大世界的宝箱&r里必定出现&b星琼&r，&61-5个不等&r，完成任务也会获得不同数量&6星琼&r。"
 		""
-		"&6纠缠之缘50抽保底&6，&e必出金并且不歪&r。&6出金&r时我会获得一个&b魂符&r。而有了它，我就可以召唤&b女仆&r与我并肩作战了。"
+		"按&6F6&r打开&b祈愿界面&r可以将&6星琼&r作为&b抽卡材料&r抽取相应资源，&650抽保底&6。"
+		""
+		"卡池分为&b光锥&r和&b角色池&r："
+		""
+		"&6光锥&r使用&b星轨通票&r抽取，有&675%概率&r抽中当期up；"
+		"&6角色&r使用&b星轨专票&r抽取，&6必定&r抽中当期up。"
 	]
 	quest.494DA4E86CDD34E1.quest_subtitle: "还没尝过呢！尝起来怎么样？"
 	quest.494DA4E86CDD34E1.title: "抽卡"
-	quest.4980D0F0E9AA07DA.quest_desc: [
-		"在&b远古城市&r潜匿的巨型生物，只要&6足够小心&r，通常不会惊动它。"
+	quest.495B90485F5C2526.quest_desc: [
+		"&b火山岛屿&r的地表由&6焦黑的岩块与火山灰&r堆成，草木难生，热气从石缝里冒出来。"
 		""
-		"&b监守者&r一旦苏醒，即使&6残骸裹身&r，恐怕也难以幸免于难。"
+		"岸边水下的&b棘骸&r只在你落水时才会攻击，&b溺尸&r则会在夜里爬上岸。"
 	]
-	quest.4980D0F0E9AA07DA.quest_subtitle: ".&6500♥"
+	quest.495B90485F5C2526.title: "火山岛屿"
+	quest.49705C50135B1657.title: "祸水澡堂"
 	quest.4990713056DF0509.quest_desc: ["更高级的合成台，能执行更大的配方"]
 	quest.49990B6C534B5E7A.quest_desc: ["能将食物（包括&6腐肉、蜘蛛眼&r）转为&b营养糊剂&r的机器，后者可以被再次转化为&b营养液&r以&6培育大多数植物&r"]
 	quest.49AA64879DBBC2B7.quest_desc: [
@@ -1406,28 +1640,43 @@
 		""
 		"而&b通用动力工厂&r是能用&6电力&r兼容一切&6动力加工&r的机器，为了避免复杂&6动力加工&r，接入&b机械加工&r不失为明智之举。"
 	]
+	quest.49AC4C74FDA8005F.quest_desc: ["海神的遗物，&b三叉戟&r具有非常强的&6远程伤害&r，在附魔后还会具有&6穿透伤害&r，甚至解锁&b引雷&r、&b激流&r等能力"]
 	quest.49EB170E7363006B.quest_desc: [""]
 	quest.49EB170E7363006B.quest_subtitle: "嬗变&6铂&r获得"
+	quest.49F4754EA4D0B2F1.quest_desc: ["过秤重量&6≥30斤&r时,全服通报。"]
 	quest.49FD6497B3FF7192.quest_subtitle: "嬗变&6氪&r获得"
-	quest.4B020B5AA12371CA.quest_desc: ["&6不需要电&r的作业元件，可以&6粉碎矿石&r等作进一步加工。有的&6岩石类矿物&r能够被粉碎为对应的&6粉碎粗矿与矿粒&r。用&b粉碎轮&r&6粉碎&r一些矿石后再&6洗涤&r有概率得到副产物。"]
+	quest.4A632905477275BC.quest_desc: ["在工作台里把水桶、泥和空桶放在一起，就能合成出泥桶。"]
+	quest.4A70EBB8EB36F71E.quest_desc: ["船头雕着独角兽的大帆船，三根桅杆都还立着。"]
+	quest.4A70EBB8EB36F71E.title: "独角兽大帆船"
+	quest.4AA2E392DAC42D37.quest_desc: [
+		"&b黑河&r的水色深得发黑，河岸两侧长着&6深色沼泽树与棕色蘑菇&r，河床里埋着&b远古化石&r。"
+		""
+		"&b青蛙&r蹲在浅滩上叫，夜里偶尔能遇到从泥水里爬出的&b沼骸&r。"
+	]
+	quest.4AA2E392DAC42D37.title: "黑河"
+	quest.4B020B5AA12371CA.quest_desc: [
+		"作业元件，可以&6粉碎矿石&r等作进一步加工。有的&6岩石类矿物&r能够被粉碎为对应的&6粉碎粗矿与矿粒&r。用&b粉碎轮&r&6粉碎&r一些矿石后再&6洗涤&r有概率得到副产物。"
+		""
+		"&6岩浆膏&r（&b粉碎&r）→&6烈焰粉&r"
+		"&6海晶砂粒&r（&b粉碎&r）→&6荧石粉"
+	]
 	quest.4B020B5AA12371CA.title: "粉碎"
 	quest.4B029A2373BB8A55.quest_desc: ["可以重复使用的哦"]
-	quest.4B029A2373BB8A55.title: "清除掉落物"
+	quest.4B029A2373BB8A55.title: "处理掉落物"
 	quest.4B083A0A5821D7AD.quest_desc: ["&b恶地&r像是一片荒凉的&6红沙漠&r，遍地是&6红沙、红砂岩、陶瓦&r，&6红、橙、黄、棕、白与浅灰&r的色调让这里显得千篇一律"]
 	quest.4B083A0A5821D7AD.quest_subtitle: "地如其名"
 	quest.4B083A0A5821D7AD.title: "恶地"
 	quest.4B38DB9B6CF50876.quest_desc: [""]
 	quest.4B38DB9B6CF50876.quest_subtitle: "&6花岗岩&r的成分之一"
+	quest.4B814A652DA294E5.title: "裸岩山峰"
 	quest.4B8D08CD7BFAD121.quest_subtitle: ".&e8*13=104格&r，不同颜色独立存储空间"
+	quest.4BA103C1FB039709.quest_desc: ["&b葱郁河溪&r是温暖地区的河流，水清见底，两岸长满蕨类、灌木和高草。水里有&b鲑鱼&r、&b热带鱼&r，偶尔还能看到&b海豚&r游过。钓鱼和取水都方便，沿河找遗迹也比在密林里瞎转高效。两岸的草丛里常藏着野花，水浅的地方可以直接蹚过去。"]
+	quest.4BA103C1FB039709.title: "葱郁河溪"
 	quest.4BA28CB8425D7D79.quest_desc: ["虽说是&6石磨&r，但是也能&6研磨矿石&r。"]
 	quest.4BD8594452561867.quest_subtitle: "对一个方块使用,它会计算你看向的方块与前述方块之间的距离(三个坐标轴相加),最多48格。"
 	quest.4C95895E69830054.quest_desc: [""]
 	quest.4C95895E69830054.quest_subtitle: "嬗变&6铱&r获得"
-	quest.4CF83980205109F0.quest_desc: [
-		"&d收集器&r可以放入一枚&d电鸣水晶&r。水晶&6是否存在&r以及水晶的&6催化进度&r,会决定每次雷击的&d闪电&r产量"
-		""
-		"&6收集器&r被&6自然闪电&r命中时且能存储闪电时，水晶会获得&b催化值&r。催化值达到最大值后，&6电鸣水晶&r会转化为&d完美电鸣水晶&r，提供稳定的&6最大闪电产量&r"
-	]
+	quest.4D656BA842D06F7F.title: "风蚀恶地"
 	quest.4D87F8C0C7CE8475.quest_desc: [""]
 	quest.4D87F8C0C7CE8475.title: "如果开局没领到房子"
 	quest.4DB307C10C0996F5.quest_desc: [
@@ -1435,19 +1684,18 @@
 		""
 		"海底的地形相似于&6丘陵&r，有多个山峰和山谷，主要由&6沙砾&r组成。有些山峰可能足以在海洋表面形成&b岛屿&r。"
 		""
-		"地面覆盖着&b海草和海带&r，海带的“森林”经常到达水面。水中生物，如&b鳕鱼，鱿鱼和海豚&r等，经常在&6海洋&r中生成。"
-		""
-		"&b沉船、海底废墟&r经常出现在海洋群系，在&6深海&r，还有可能找到&b海底神殿&r。"
+		"地面覆盖着&b海草和海带&r，海带的“森林”经常到达水面。水中生物，如&b鳕鱼，鱿鱼和海豚&r等，经常在&6海洋&r中生成。和&6海豚&r一起游泳还有可能得到&b海豚的祝福"
+		"&r"
 	]
 	quest.4DB307C10C0996F5.quest_subtitle: "潮水啊，我已来"
 	quest.4DB307C10C0996F5.title: "海洋"
-	quest.4DBCCEDFF14E7EF0.quest_desc: ["味道有点怪，但是还行"]
 	quest.4DDA0ED71CC96E5A.quest_desc: [
-		"&b无限粉&r是在&6深板岩或基岩上自然熄灭的火&r余下的灰烬。用于制作&b虚空框架&r，搭建一些&6基础机器&r。"
+		"制作&b虚空框架&r后，可以开始搭建一些&6基础机器&r。"
 		""
-		"&b合金炉&r可以将&6不同金属加工成合金&r，需要&6电容&r才能工作。"
+		"&b合金炉&r可以&6烧炼矿物&r或将&6不同金属加工成合金&r，但需要&6电容&r才能工作。"
 	]
-	quest.4E17D11EA6925C30.title: "能量"
+	quest.4E5D4C1CD0CA3F90.quest_desc: ["有时不能总是靠自己准备食材，&6上网采购&r也不失为一个好主意"]
+	quest.4E5D4C1CD0CA3F90.title: "物资采购"
 	quest.4EB3F91C98310EA1.quest_desc: [
 		"神秘的&6传送门遗迹&r，将其用&b黑曜石&r或&b哭泣的黑曜石&r补全后，可以成为通往&4下界&r&6的入口&r。"
 		""
@@ -1455,13 +1703,16 @@
 	]
 	quest.4EB3F91C98310EA1.title: "发现废弃下界传送门"
 	quest.4EBF357EFAD55DE5.quest_desc: ["&b丹恒&r：在成功击退&6袭击&r后，你会获得&b村庄英雄&r效果，村民们会为你&6送礼&r，昂贵的礼物可能包含&b鞘翅、远古残骸、附魔钻石装备&r等等，同时它们的&6交易价格也会有显著降低&r。"]
-	quest.4F13929014BABE7C.title: "汤"
-	quest.4F340A6990D2D7DC.quest_desc: ["离了Minecraft 我上吃这么丰盛的早餐"]
-	quest.4F340A6990D2D7DC.title: "早餐"
 	quest.4F348B0585340882.quest_desc: ["部分材料冷冻后会变成&6肉卷&r"]
 	quest.4F6B57F95292AC80.quest_desc: ["&bAE2&r的扳手，似乎和其他扳手没什么区别"]
 	quest.4F6BC57D32179E1D.quest_desc: ["&6融合矿粉和圆石&r，8矿粉+1圆石=1对应矿石。红石，青金石为16合一"]
 	quest.4FA9C6BC0E8E8907.quest_desc: ["机器&6附魔&r的设备，需要&6电力&r才能运行，可能得向&b瓦尔特&r取取经。"]
+	quest.4FAF1B26E45C721F.quest_desc: [
+		"&b泥沼&r是水与泥搅在一起的低地，脚下是&6黏糊糊的泥浆&r，水面浮着睡莲与&b红紫两色野花&r。"
+		""
+		"&b青蛙、牛与羊&r在草甸边缘活动，闷热的空气里藏着&b沼骸&r。"
+	]
+	quest.4FAF1B26E45C721F.title: "泥沼"
 	quest.4FC7D9BAF743F689.quest_desc: [
 		"在&l&5下界&r&r能找到一座座&6由暗红色砖块纵横交错组成的桥&r，那是&b下界要塞&r的一部分，在其中能找到飞行的烈焰人。"
 		""
@@ -1478,7 +1729,6 @@
 	]
 	quest.4FD3A7C398580722.title: "前往下界"
 	quest.4FE0EAC60FA30016.title: "药水回收"
-	quest.5013EB9D8A8A8E94.quest_subtitle: ".&6 300♥"
 	quest.504F975AE6F9E178.quest_desc: ["一座巨大的&b迷宫&r，入口位于地表，地下&6有两层迷宫&r，其中会生成&b米诺陶&r和&b迷宫史莱姆&r，第二层是&bboss米诺菇&r的所在地"]
 	quest.504F975AE6F9E178.title: "迷宫"
 	quest.50794173FEACDE53.quest_desc: [
@@ -1488,10 +1738,17 @@
 	]
 	quest.508CDE38FF1F9E77.title: "基础装备"
 	quest.50B705D6091D1869.quest_desc: ["烧水的大炉子罢了"]
+	quest.50D89A51313D915F.quest_desc: ["黑石砌的塔，二十三格高，塔顶的灯早就灭了。"]
+	quest.50D89A51313D915F.title: "黑暗塔"
+	quest.518B94DE8CBC6FD1.quest_desc: ["下界合金装备"]
 	quest.518B94DE8CBC6FD1.title: "残骸裹身"
-	quest.521F7D47C07326D0.quest_desc: ["有了加速器果然可以得到不少东西"]
+	quest.51E68527342FA13B.quest_desc: ["&b牛、猪、羊、鸡、鸭、鹅&r等家畜家禽每消耗&61点饱食度&r,就有概率在脚下&6拉便便&r，&b右键&r即可拾取&b化粪发酵桶&r会自动吸收周围 8格内的&6粪便&r。"]
+	quest.51E68527342FA13B.quest_subtitle: "mcgame不是这样的😭"
+	quest.51E68527342FA13B.title: "处理动物粪便"
+	quest.521F7D47C07326D0.quest_desc: ["有了&6加速器&r以后，可以量产不少东西。当然，如果能找到&b铀晶体&r，&b钚球&r并不需要通过&6加速器&r来量产"]
 	quest.523500B93FF5FACE.title: "樱桃"
 	quest.5264E1AF9C2A17F0.quest_desc: ["性能强大的&6电容&r，能充分发挥&6刚需电容的机器&r的性能，而直接由&b八位电容&r就可制得，拆解后就能留下&b恒星合金&r了"]
+	quest.5288A5A15D98860D.title: "高级家电"
 	quest.5293F47A64FB2D2A.quest_desc: [""]
 	quest.5293F47A64FB2D2A.quest_subtitle: "汇聚量子之力"
 	quest.52D6FE5D51CB4787.quest_desc: ["寄居着和我长得一样的&b巨人、矿工&r（？）、它们的&6小屋&r和他们亲手栽培的&6巨树&r。要想拿到&b巨人镐&r非杀矿工不可"]
@@ -1502,6 +1759,8 @@
 		"&6恩特罗化的福鲁伊克斯母岩&r是&b恩特罗水晶&r的来源,将&6恩特罗种子&r注入&b福鲁伊克斯块&r来获得。&6恩特罗芽&r的生长机制类似于&6赛特斯石英&r，但&6母岩&r会不可避免的&6退化&r。"
 	]
 	quest.52DE3ECC52C7D2AA.title: "扩展ME网络"
+	quest.52E7F8A86B0FB457.quest_desc: ["花岗岩砌的堡垒，四十八格见方，墙体厚得离谱，从大门走到内院要连穿三道门。"]
+	quest.52E7F8A86B0FB457.title: "花岗岩堡垒"
 	quest.52F7AD0C0EDA3D91.quest_desc: ["于&6荒冷的冰川&r之上，辉煌的宫殿高耸入云，作为&b冰雪女王&r的禁地，&6格外引人注目&r。殿内&6楼梯繁杂、物资颇丰&r，但也布满&b冰雪守卫&r和&b冰精灵&r，它们想必是&6女王的守卫&r。"]
 	quest.52F7AD0C0EDA3D91.title: "极光宫殿"
 	quest.52F7CE6A485B7A7F.quest_desc: [""]
@@ -1524,6 +1783,9 @@
 	quest.53BB6B96087A46D5.quest_desc: ["通电产生激光，会&6破坏&r激光沿途的&6方块&r并&6杀伤生物&r"]
 	quest.53CBA338FDE0E78D.quest_desc: [""]
 	quest.53CBA338FDE0E78D.quest_subtitle: "使用&6无限粉&r发电的机器，效率忘了，总之不推荐"
+	quest.53E5E5ABD5B2510E.quest_desc: ["三艘著名战舰，怪物"]
+	quest.53E5E5ABD5B2510E.quest_subtitle: "指南针搜索各战舰名字"
+	quest.53E5E5ABD5B2510E.title: "天际战舰"
 	quest.5408F830AFCA45C2.title: "石材厂"
 	quest.545EB96CDAA87F7E.quest_desc: [
 		"&b暮初恶魂&r的栖居之地，位于&2黑暗森林中心&r。内部布满了各类红石与&6砷铅铁&r所组成的&6谜题和防御机关&r，以及大量破损的&6实验场&r。"
@@ -1531,6 +1793,7 @@
 		"&7据说它曾经高耸入云，但主人疏于管理，使它的木质外壳上布满了蛀洞。随着高塔主人最后一次实验意外的发生，他和他的高塔彻底沦陷，巨量的砷铅铁辐射染红了半座黑暗森林，而严重的砷铅铁反应所带来的下界入侵炸毁了高塔的顶层，并破坏了塔楼的大量结构。&r"
 	]
 	quest.545EB96CDAA87F7E.title: "黑暗高塔"
+	quest.548717D3BB767C43.title: "末地远古城市"
 	quest.54C7447AC604429F.title: "疯狂星期四"
 	quest.54D53F1A8D6C6C7D.quest_desc: [
 		"群系地表覆盖大量&6幽匿块和幽匿脉络&r，偶尔生成&6幽匿感测体、幽匿催发体和幽匿尖啸体&r，不像是什么好地方。"
@@ -1543,19 +1806,40 @@
 	]
 	quest.54D53F1A8D6C6C7D.quest_subtitle: "Deep ♂ dark ♂ fantasies"
 	quest.54D53F1A8D6C6C7D.title: "进入深暗之域"
+	quest.54D9EFB1BF907254.quest_desc: ["一家合格的店铺既要有&6外卖&r又要能&6堂食&r。&b外卖&r需要用&6牛皮纸&r打包，&b堂食&r则需要&6装盘&r，因此备好&6货架&r是个好主意"]
 	quest.54E47C73DAA971A2.quest_desc: [""]
 	quest.54E47C73DAA971A2.quest_subtitle: "&6闪长岩&r的成分之一"
 	quest.550B52C5353010B6.quest_desc: [""]
 	quest.550B52C5353010B6.quest_subtitle: "分离&6海水&r获得"
 	quest.550B52C5353010B6.title: "钾"
-	quest.552CEE81C1632104.quest_desc: ["&b摩拉&r可由&6金块&r切制而得，也可在战利品箱中获取"]
 	quest.554324D74A164E91.quest_desc: ["液态&6富硅岩燃料&r可以用带&b离子膜升级&r的&b先进电动泵&r抽取&6六氟化硅岩&r获得。"]
 	quest.55440F6EC08011AD.quest_desc: [
 		"尽管有&6数字型采矿机&r，但&6资源本身分布有限、需要反复寻找矿脉&r。主世界的&6基岩层&r分布着无限&6矿物资源节点&r，但只有&b基岩层矿机&r才能获取。"
 		""
 		"将其放置在&6基岩层&r附近的合适位置，接入电力并配置&6末影激光器&r即可启动。矿机会向&6下方3*3区域&r的资源节点进行探测和钻取，持续开采节点产出资源。"
 	]
-	quest.5555E71AB0530DA7.quest_desc: ["将基片产线的副产物&6乙烯&r先用气液转换器冷凝为液态乙烯，在&6加压反应室&r中与氧一起，可以将&6基片&r加工为&b高密度聚乙烯球&r，进一步由&6富集仓&r加工为&b高密度聚乙烯纸&r。·"]
+	quest.554DB2FD8E691D48.quest_desc: [" 下面摆两个雪块可以生成瓜傀儡"]
+	quest.5555E71AB0530DA7.quest_desc: [
+		"&6化学清洗机&r：&6轻石脑油&r + 水蒸汽 → &b乙烯&r。"
+		""
+		"&6铝晶体&r烧制成&b氧化铝粉&r；"
+		""
+		"&6加压反应室&r：50 mB &b烈酒&r + 200 mB 水蒸气 + 1 份氧化铝粉 → 1 份铝粉 + 250 mB &b乙烯&r。"
+		""
+		"&6化学结晶室&r：1000mB &6乙烯&r→1份&b高密度聚乙烯球&r。3份球富集为&b高密度聚乙烯片&r，或者用&6塑料片&r直接合成"
+	]
+	quest.5564E51046BBA385.quest_desc: ["&b通气管&r有助于更长时间的&6水下呼吸&r，对探索&b水下世界&r有更大帮助"]
+	quest.55F6C1B532BBF94B.quest_desc: [
+		"手持&b护林员写字板&r右键任意一株树的原木,就能把它所在的区块登记为你的&b林业网点&r。"
+		""
+		"一个区块只认一处&6网点&r,且区块内至少要有&65棵树&r。"
+		""
+		"手持&6写字板&r打开网点一览:每处网点的&6坐标、评分&r与&6当前状况&r都列在上面,还能给网点&6取名、直接解除登记&r。"
+		""
+		"写字板会在出事时&6提醒&r你。新网点从&660分&r起步,每处理一次&b突发状况&r&6加 12分&r;事情处理&62天&r是宽限,再拖下去每天&6扣8分&r。"
+		""
+		"评分达到&680&r,网点即为「&b兴盛&r」,所在区块享受六项加成:&6作物加速、牲畜愉悦、钓鱼多宝、掉落翻倍、村民降价、挖掘时运&r。"
+	]
 	quest.560FD5BCD7F2F4A7.title: "蒜"
 	quest.5610DDBBF5E81182.quest_desc: [
 		"提供&b应力&r的设备。"
@@ -1569,11 +1853,15 @@
 	quest.5610DDBBF5E81182.quest_subtitle: "在通用机械时代，仍有人坚持传统机械动力"
 	quest.5610DDBBF5E81182.title: "风车与水车"
 	quest.5645F436479424B6.title: "击杀：10x猪灵蛮兵"
+	quest.569979C34E400B10.quest_desc: ["异界的&6核心遗迹&r，怪物极其危险，做好准备再前往"]
+	quest.569979C34E400B10.quest_subtitle: "指南针搜索【远古金字塔】即可"
+	quest.569979C34E400B10.title: "远古金字塔"
 	quest.56A39BDDC1AEE18A.quest_desc: ["用于&b蒸发&r和&b冷凝&r&6液体或化学物&r，名字听起来挺高级。"]
-	quest.56A92BFD070A9AE8.quest_desc: ["&6核心加工机器&r，需要连接&6ME网络&r（获取网络中的&d闪电&r）并&6通电&r后放入材料工作"]
+	quest.56A3F837B895299E.quest_desc: ["通体浅色石材的城堡，四十八格见方，尖顶和拱窗排得整整齐齐，像从画里搬出来的。"]
+	quest.56A3F837B895299E.title: "大理石城堡"
 	quest.56BC5195354C0B03.quest_subtitle: "骷髅头可以烧成凋灵骷髅头"
 	quest.56FB8C92FA01DAEF.quest_desc: [
-		"&6祈愿金光&r的副产物，右键召唤&b女仆&r！"
+		"&6跃迁产物&r，右键召唤&b女仆&r！"
 		"感觉有了它们，开拓也就&6不再孤单&r了"
 		""
 		""
@@ -1581,6 +1869,7 @@
 		""
 		"{entity:touhou_little_maid:maid ent_size:1.0 off_x:0.0 off_y:0.0 rot:0.0 spin:USE_GLOBAL idle:USE_GLOBAL walk:USE_GLOBAL width:100 height:100 align:center}"
 	]
+	quest.56FC9BCAC804441D.title: "蚀败之楼"
 	quest.5721AEE086A7D905.quest_desc: ["生成于&2积雪森林&r中的&6大型洞窟&r，是&b雪怪首领&r和大量&6雪怪&r的居所。"]
 	quest.5721AEE086A7D905.title: "雪怪巢穴"
 	quest.5723ED95E0703BAC.quest_desc: [
@@ -1591,6 +1880,14 @@
 	quest.5746F2E49C5FE078.quest_desc: ["在离开之前，再看看这个世界吧..."]
 	quest.5746F2E49C5FE078.title: "星穹火箭"
 	quest.5757A0935807A82D.title: "李子"
+	quest.577EE1F46DF75BB6.quest_desc: [
+		"&b热带沙滩&r是无人之境里的暖水海岸，&6热带树木与灌木&r一直长到浪线边，沙下埋着&b海龟蛋&r。"
+		""
+		"浅水里游着&b热带鱼、河豚与海豚&r，岸边还开着成片的暖色野花。"
+	]
+	quest.577EE1F46DF75BB6.title: "热带沙滩"
+	quest.57897885D288EBCD.quest_desc: ["&b蚂蚁之园&r是海上的一座生态小岛，植被茂密，&b蚂蚁&r在土丘间来回搬运食物。岛上有牛羊等常见动物，淡水也找得到，适合前期落脚。岛不大，资源有限，住久了还是得回大陆补给。岛边的浅海里能捞到热带鱼，土丘下面就是蚂蚁的巢。"]
+	quest.57897885D288EBCD.title: "蚂蚁之园"
 	quest.57C67C528753E21A.quest_desc: ["&bME水晶修复器&r可以修复&6母岩&r的状态，直至&6无暇&r"]
 	quest.57CEED42DC7921BE.title: "下界合金模板"
 	quest.57D34669E02D5253.quest_desc: ["&6放上食材&r后，使用&6纯净水&r&e右键最底层&r即可开始工作，蒸几个香香软软的&b鸡蛋糕&r试试吧"]
@@ -1603,8 +1900,14 @@
 	quest.5813553378DC04F1.quest_desc: ["&6下界要塞&r里会自然刷新&6凋灵骷髅&r、&6烈焰人&r等生物，楼梯间常常种植&6灵魂沙和地狱疣&r，走廊拐角有概率找到&6战利品箱子&r。"]
 	quest.5813553378DC04F1.quest_subtitle: "指南针 搜索【下界要塞】即可"
 	quest.5813553378DC04F1.title: "下界要塞"
-	quest.581CA655D2CB5E1C.title: "饭"
 	quest.585771DEBD7468DB.quest_desc: ["一碰就碎的神剑"]
+	quest.585771DEBD7468DB.quest_subtitle: "不可打上无法破坏标签"
+	quest.585AD960E2220A6A.quest_desc: [
+		"&b雪林&r是终年覆雪的森林，&6云杉上压着厚雪&r，地面结着一层薄霜，偶有&b霜花&r从雪里探出。"
+		""
+		"&b狼、狐狸、兔子与北极熊&r在林中活动，夜里会出现&b流浪者&r。"
+	]
+	quest.585AD960E2220A6A.title: "雪林"
 	quest.5860698E84B0568B.quest_desc: [
 		"&b被动发电&r"
 		"把&6热力发电机&r贴着&6岩浆源或流动岩浆&r放置就会自动发电，浸在岩浆中时也计入发电效率。"
@@ -1617,15 +1920,20 @@
 		"&b连接机器&r"
 		"用&6通用线缆&r连接&6热力发电机&r与&6储能设备&r或其他机器"
 	]
-	quest.5860698E84B0568B.quest_subtitle: "前期最容易上手的&6发电设备&r。有两种发电方式。"
+	quest.5860698E84B0568B.quest_subtitle: "电力时代"
+	quest.5860698E84B0568B.title: "科技"
 	quest.5864EAC57EE164BD.quest_desc: [""]
 	quest.5864EAC57EE164BD.quest_subtitle: "燃煤发电机，发电效率取决于电容，无电容为&e20FE/t&r"
 	quest.588256978C3194DF.quest_desc: ["可以转换生物的神奇粉末"]
+	quest.58CD3C53AC4DE9F5.title: "机械巢穴"
 	quest.592093803623C2A3.quest_desc: ["&6试炼密室&r会生成&b旋风人&r，击败后掉落&b旋风棒&r，是制作&b重锤&r的必要材料。"]
 	quest.5924F4E78C2BAA72.quest_subtitle: "使用&6氢气&r作为燃料的飞行装备。"
-	quest.594758CFF25522CA.title: "精锻用魔矿"
+	quest.595DAB5C7F0F87AC.quest_desc: ["四十五格高的木塔，楼梯一圈圈往上，钟挂在塔顶。"]
+	quest.595DAB5C7F0F87AC.title: "修道院塔"
 	quest.596082803A1C6220.quest_desc: [""]
 	quest.596082803A1C6220.quest_subtitle: "烧矿获得"
+	quest.5962BC2382EF0F68.quest_desc: ["整座工场都用深板岩切出来，四十八格见方，传送带和料斗还停着，等人重新开工。"]
+	quest.5962BC2382EF0F68.title: "石料工场"
 	quest.5969A8B7D0D07EA6.quest_desc: [
 		"在发展科技之前，需要先采集一些&b锇&r和&b铝&r，其中&b锇矿&r只能用&6钻石镐&r及更高等级的镐采集。"
 		""
@@ -1633,6 +1941,7 @@
 	]
 	quest.59C7C4B1F8483033.quest_desc: [""]
 	quest.59C7C4B1F8483033.quest_subtitle: "溶解&6绿宝石&r获得"
+	quest.59CDAB6B3D6C1C18.title: "疆盗塔楼"
 	quest.59D8FEBB5F641C46.quest_desc: [
 		"一个&6自动合成装置&r包含3个部分:"
 		""
@@ -1666,17 +1975,21 @@
 	]
 	quest.59D8FEBB5F641C46.quest_subtitle: "开造！"
 	quest.59D8FEBB5F641C46.title: "开始自动合成吧！"
+	quest.59E6D88CD19998C4.quest_desc: ["一个包含&b试炼刷怪笼&r和&b宝库&r的地下结构。"]
+	quest.59E6D88CD19998C4.title: "试炼密室"
+	quest.59F0B9A80E76BF0C.quest_desc: ["&b三月七&r：拆好的蟹肉虾肉、虾皮咸蛋，还有炸带鱼段与炸虫子。"]
+	quest.59F0B9A80E76BF0C.title: "熟食与炸物"
 	quest.5A5E2EA88F371AC8.quest_desc: ["古卷可以提供更强力的附魔"]
 	quest.5A7971FAE18F8711.title: "箱柜"
+	quest.5A8692B560069BFA.title: "深海鱼飨"
+	quest.5A872F3EFFB0EC16.title: "向日葵平原"
 	quest.5A880F72946C2D6A.quest_desc: [""]
 	quest.5A880F72946C2D6A.quest_subtitle: "吸附&6盐水&r获得"
 	quest.5A880F72946C2D6A.title: "锂"
-	quest.5AB07642D822B24B.quest_desc: ["由&b炽魂之耘灵锄&r耕耘&6灵魂土&r得到，或者用&b永恒锭&r右键&6耕地&r转化。作物种植时&6不需要水源&r，并且&6成熟得更快&r。"]
+	quest.5AB07642D822B24B.quest_desc: ["由&b炽魂之耘灵锄&r耕耘&6灵魂土&r得到，或者用&b永恒粒&r右键&6肥沃耕地&r转化。作物种植时&6不需要水源&r，并且&6成熟得更快&r。"]
 	quest.5AB4D0258E8F9ED0.quest_desc: [""]
 	quest.5AB4D0258E8F9ED0.quest_subtitle: "&6镧系元素&r基本可以通过粒子对撞获得"
 	quest.5AB4D0258E8F9ED0.title: "镧系"
-	quest.5ABAA468D1CCD49D.quest_desc: ["一个优秀的矿工总是会将&6矿物整个采掘&r，经过&6精加工实现增产&r。如果只挖掘破碎的&b粗矿&r，加工产量就会有所&6减少&r"]
-	quest.5ABAA468D1CCD49D.title: "精准采集"
 	quest.5AD397911F0C1219.quest_desc: [""]
 	quest.5AD397911F0C1219.quest_subtitle: "&6钾粉&r与&6中子素尘埃&r对撞而得"
 	quest.5B3A23826FD8A9C6.quest_desc: [
@@ -1684,7 +1997,13 @@
 		""
 		"在下界，&6炽足兽&r配备鞍之后也可以用&b诡异菌钓竿&r牵引，帮助跨越&6岩浆湖&r"
 	]
-	quest.5B9213459C5CA3BB.title: "肉"
+	quest.5B4515BAE23F4C01.quest_desc: ["这难道是&b终末&r的尽头了？"]
+	quest.5B4515BAE23F4C01.title: "末影高地"
+	quest.5B505F3C3DA8B93B.title: "雪原"
+	quest.5B631EB7EA05776C.quest_desc: ["进阶装备材料"]
+	quest.5B791844DF89BAFB.quest_desc: ["灾厄村民的哨塔，二十五格高，窗口朝四面开着。"]
+	quest.5B791844DF89BAFB.title: "灾厄塔"
+	quest.5BA541DB8FCC93A9.title: "自杀标记"
 	quest.5BADAAD16CAD65EF.quest_desc: [""]
 	quest.5BADAAD16CAD65EF.quest_subtitle: "烧矿获得"
 	quest.5BCA9BCE3C5EB893.quest_desc: ["哈，当然你可以在前期利用&6末影接口&r的机器炼出&b钢锭&r，但...你不可能一直这么做的"]
@@ -1697,10 +2016,19 @@
 		"作物成熟后，&b右键收割&r保留幼苗。"
 	]
 	quest.5BF4000473ECB84F.title: "《论耕作》"
+	quest.5C2DAFC2C3F9FE58.title: "斗兽场"
 	quest.5C38B572AFE06070.quest_desc: [""]
 	quest.5C38B572AFE06070.quest_subtitle: "&e256FE/t&r,燃烧&6石油或柴油等流体燃料&r来产出大量能量的机器。"
+	quest.5C52E42DB318790D.quest_desc: [
+		"通过&6钓鱼&r或者击杀&b河豚&r拿到&b河豚&r后，可以酿造&b水肺药水&r"
+		""
+		"不同的材料可以进一步参与酿造："
+		"&6红石&r可以&6延长其时间&r"
+		"&6荧石&r可以&6加强其效果&r"
+		"&6火药&r可以将其转化为&b喷溅药水&r"
+		"&6龙息&r可以将其转化为&b滞留药水&r"
+	]
 	quest.5C554954510BEE68.quest_desc: ["可以随身携带的箱子。"]
-	quest.5C99972856E89260.quest_desc: ["强力的&d模块化装备&r"]
 	quest.5C9FFD4938487CD1.quest_desc: [""]
 	quest.5C9FFD4938487CD1.quest_subtitle: "&6用尽的核废料混合物&r转化获得"
 	quest.5CD153FB51DDA626.quest_desc: [
@@ -1728,18 +2056,28 @@
 	quest.5CD153FB51DDA626.title: "暮色森林"
 	quest.5CD6B5674D26B1DD.quest_desc: ["发展终局科技后才能制作，但那时我还需要箱子吗？"]
 	quest.5CD6B5674D26B1DD.quest_subtitle: ".&e10*26=260格"
-	quest.5CD8A524B2A60F78.quest_desc: ["能直接将&6圆石&r碾碎为&6沙子&r，将&6石头&r碾碎成&b矿砂&r，&6深板岩&r碾碎成&b深层矿沙&r，&6花岗岩&r碾碎为&b红沙&r。&6矿沙&r可以在&b冲筛机&r中进行下一步加工"]
+	quest.5CDE66A6EEC118D7.quest_desc: ["按&bF2&r查看&6委托&r，一次&6最多接取4项&r，&6每个游戏日&r结算一次奖励"]
+	quest.5CDE66A6EEC118D7.title: "委托"
 	quest.5CFD62BC5C6BDBC5.quest_desc: [
 		"在&6极光宫殿&r探索获得，被射中的生物会获得&6冻结&r效果。"
 		""
 		"和&d三月七&r那把有点像啊"
 	]
 	quest.5D8DF7A4BD0E1703.quest_desc: ["可以通过&6锇或其他物质&r实现&6压缩&r功能，比如&b将木炭块压缩为钻石&r"]
+	quest.5D9CEFCF7D00EBB1.quest_desc: ["&b三月七&r：河鱼最省事的吃法就是架火烤，连鮰鱼都能整条上架。"]
+	quest.5D9CEFCF7D00EBB1.title: "炭火河鱼"
 	quest.5DA7FA3D2C192C3D.quest_desc: ["一本辞典。"]
 	quest.5DB3192B38A18269.quest_desc: [""]
 	quest.5DB3192B38A18269.quest_subtitle: "溶解&6鱼类和海晶石&r获得"
 	quest.5DE1FACAA93DA1AE.quest_desc: ["实则也是&6电动擀面杖&r，可以执行多种&6面团配方&r，自带电源"]
-	quest.5E43D55108D35143.title: "&e每月纠缠之缘兑换"
+	quest.5E2A6F836CAA0FEC.quest_desc: ["使用&b暮光权杖&r造成致命一击即可获得"]
+	quest.5E5AB8CDDCF14998.quest_desc: [
+		"&b冻河&r整条河面都结了&6厚冰&r，可以直接走过去，省下绕路的时间。"
+		""
+		"冰下的鱼群以&b鲑鱼&r为主，凿开冰钓鱼也行；上游若是雪山，河岸两侧会同时出现积雪与针叶林。"
+	]
+	quest.5E5AB8CDDCF14998.title: "冻河"
+	quest.5E7B4B255013D510.title: "白桦森林"
 	quest.5E85952034B5748B.quest_desc: [
 		"在&6泥土&r上搭建&63格高&r的&b作物架&r。然后在最高层的侧面继续横向延伸。"
 		""
@@ -1749,11 +2087,15 @@
 	]
 	quest.5EA8F60D8242B580.quest_desc: [""]
 	quest.5EA8F60D8242B580.quest_subtitle: "溶解&6海晶石&r获得"
+	quest.5ECE929681785623.title: "大型神庙"
 	quest.5EF1546F21EC1557.quest_desc: [
 		"手动合成&6控制电路&r和&6钢制机壳&r什么的实在是太麻烦了，果然有&6用电自动合成&r的机器，这样就方便多啦。"
 		""
 		"准备好原料，在&b公式装配器&r中摆放配方后，存入&b合成配方&r，此时&6输入原料&r，打开机器便会按照配方来合成。"
 	]
+	quest.5F05F8D28C2533CA.quest_desc: [""]
+	quest.5F05F8D28C2533CA.quest_subtitle: "无限水"
+	quest.5F05F8D28C2533CA.title: "灌溉系统"
 	quest.5F0AE7F3663765F9.quest_desc: [
 		"足够漆黑的地方有&b僵尸、骷髅、苦力怕&r出没。因此，安全起见，在房子周围插满火把为妙。"
 		""
@@ -1767,16 +2109,22 @@
 	]
 	quest.5F37F34D4F22B532.quest_subtitle: "Sakura"
 	quest.5F37F34D4F22B532.title: "樱花树林"
-	quest.5F5FF281F9D0C374.quest_desc: ["熟悉的感觉，&z又回来了&r"]
-	quest.5F5FF281F9D0C374.title: "&e首发十连必出金!"
+	quest.5F8E72C49D3735A7.quest_desc: [
+		"&6海神装备&r在水下时&6增加护甲，盔甲韧性，移动速度，和游泳速度&r。"
+		""
+		"&6头盔&r和&6胸甲&r在水下时给予玩家&b潮涌核心&r效果。"
+		""
+		"&6护腿&r和&6靴子&r在水下时给予玩家&b海豚恩惠&r效果。"
+	]
+	quest.5F8E72C49D3735A7.title: "海神套装"
 	quest.5F9080179DACC4A6.quest_subtitle: "我还能说什么呢"
-	quest.60198557314C807A.quest_desc: [""]
-	quest.60198557314C807A.quest_subtitle: "最大&e224FE/t&r，需要搭建多方块结构"
+	quest.5FCC1943B66F4D28.title: "旅商营地"
 	quest.601B49CF7CF3B85A.quest_desc: ["用&b小刀&r可以将&6生肉&r切成碎块，在制作美食时可以减少消耗。"]
-	quest.601B49CF7CF3B85A.title: "第一件厨具"
+	quest.601B49CF7CF3B85A.title: "烹饪"
 	quest.602529BDCAE70D86.quest_desc: ["将&63杯酿好的&l优质&r&6酒&r倒进去，&b长按右键摇晃&r就可以开始&6调制&r了，而调好之后需要&6倒进摆放好的杯中&r。"]
 	quest.602529BDCAE70D86.quest_subtitle: "来杯好酒摇一摇"
 	quest.602529BDCAE70D86.title: "调酒师"
+	quest.6060F8B50889438D.title: "风袭森林"
 	quest.6081141D9290088B.quest_desc: [
 		"&b离心机&r通过高速旋转&6转化物品&r，安装&b流体处理插件&r后可以加入&6流体&r,从而制取&b塑料片&r。"
 		""
@@ -1793,8 +2141,11 @@
 		""
 		"{image:trailblazer:textures/quests/mekanism_process/fission_reactor_open.png width:99 height:114 align:center click_action:none:}"
 	]
+	quest.6092D1341C302FD3.quest_subtitle: "其实不是必需品"
 	quest.60B8170866B5C595.quest_desc: [""]
 	quest.60B8170866B5C595.quest_subtitle: "&6铷粉&r与&6中子素尘埃&r对撞而得"
+	quest.60BDF67221CA71CF.quest_desc: ["四十五格宽的巢居缠满蛛网，通道窄得只能侧身走，尽头是成片的卵。"]
+	quest.60BDF67221CA71CF.title: "蛛形巢居"
 	quest.612CD89A632B5531.quest_desc: ["&b丹恒&r：击杀佩戴&6灾厄之旗&r的&6掠夺者队长&r掉落。饮用后会获得&b不祥之兆&r，此时进入村庄会转变为&b袭击之兆&r，&6效果30秒&r倒计时结束后会触发&b袭击&r。不用慌张，倒计时期间可以&6喝下牛奶&r消除效果。"]
 	quest.6132FFF68A490487.quest_desc: [
 		"&6森林&r是常见的繁茂生物群系，在其绵延的地形中有大量的&b橡树与白桦&r。"
@@ -1812,27 +2163,38 @@
 	]
 	quest.6171781D667BCACE.quest_subtitle: "银狼做的悬赏板，看看吧"
 	quest.6171781D667BCACE.title: "悬赏板"
+	quest.6174C711B81A6216.quest_desc: [
+		"分为上下两层，上方为充斥&6村民&r的酒吧，从吧台处的&6通道&r可以前往地下。"
+		""
+		"在此处可以获得&6初级的战利品&r，对起步探险有所帮助。"
+		""
+		"同时该处还可以获得一些&6稀奇古怪的药水&r，大多数都具有&6怪怪的效果&r。"
+	]
+	quest.6174C711B81A6216.title: "绿荫酒吧"
 	quest.617D7DED714EAB6E.quest_desc: [""]
 	quest.617D7DED714EAB6E.quest_subtitle: "&6铬&r与&6中子素尘埃&r对撞而得"
-	quest.6184032A24E125E5.title: "脚饰"
 	quest.6191CB7CEFC5A503.quest_desc: [""]
 	quest.6191CB7CEFC5A503.quest_subtitle: "溶解&6粉红色染料&r获得"
 	quest.61C8002506FD238B.quest_desc: [""]
 	quest.61C8002506FD238B.quest_subtitle: "化合&6海水和氯&r获得"
 	quest.61EE85C9A7119E38.quest_desc: ["&6粘土&r烧制的材料，不错的&6建材&r，且都可以&6染色&r"]
 	quest.61EE85C9A7119E38.title: "常见建材"
+	quest.620941E294FF4B24.quest_desc: ["击败所有&6远古守卫者&r后的奖励"]
 	quest.62650436C55F78DE.quest_subtitle: "能源充足时为&e1.2MFE/t"
-	quest.626F569C5BD70EC5.title: "项链"
 	quest.6276EFB93F68002D.quest_desc: [""]
-	quest.6276EFB93F68002D.quest_subtitle: "溶解&6绿宝石&r获得，&6橙色染料&r也可提取出&6重铬酸钾&r"
+	quest.6276EFB93F68002D.quest_subtitle: "挖矿或溶解&6绿宝石&r获得，&6橙色染料&r也可提取出&6重铬酸钾&r"
 	quest.62CA7FE33ED39777.quest_subtitle: "在&6冶金灌注机&r中用煤炭灌注富集铁"
-	quest.62FF92426F8FEE99.quest_desc: ["&6作弊道具&r。&e只能领取一次&r"]
-	quest.62FF92426F8FEE99.title: "以太编辑"
-	quest.63B32088652CC7BC.title: "面/粉"
+	quest.62D4E85630B5430F.quest_desc: ["&b三月七&r：爆炒、椒盐、麻辣、蒜蓉——重口味的做法都归这一档。"]
+	quest.62D4E85630B5430F.title: "猛火快炒"
+	quest.636F1F2C71A18CA8.quest_desc: ["村民开的旅店，房间从底排到顶，走廊绕成螺旋。"]
+	quest.636F1F2C71A18CA8.title: "村民旅店"
+	quest.637AE17B49265A60.title: "石岸"
 	quest.63B7199606A531F1.quest_desc: ["&6冰雪女王&r概率掉落，用如其名"]
+	quest.63E4E9415D79A2A7.quest_desc: ["使用&b共鸣核心&r，可以对&6满级武器&r进行&6升阶&r，得到更强大的突破。"]
 	quest.63E622F32CD176FE.title: "烤串"
 	quest.645DCED75140996D.quest_desc: ["&6小型空心矿山&r中探索获得，用于&6探测附近的矿物&r"]
-	quest.648436B48BE1C372.title: "钓鱼佬之梦"
+	quest.648436B48BE1C372.quest_desc: ["&b竿体、线轮、鱼线、浮漂、铅坠、鱼饵&r六大配件各带独立参数，配置完善才能钓对鱼。抛出&6鱼钩&r、静候&6浮漂&r动静;咬钩后进入&6遛鱼阶段&r:准星周围会出现&6受力方向弧,&r朝着与弧相反的方向转视角、稳住镜头,就能把鱼收入囊中。"]
+	quest.648436B48BE1C372.title: "渔业"
 	quest.64DC596F058FA8B1.quest_subtitle: "高级农场里可以选刷怪塔"
 	quest.64E0AD4921A7C7E3.quest_desc: ["这不纯纯僵尸肉？"]
 	quest.64F5E4B19F9BC572.quest_desc: ["性价比之神"]
@@ -1844,27 +2206,33 @@
 	quest.65445032CF2B5938.quest_subtitle: "电解&6水&r获得"
 	quest.65445032CF2B5938.title: "氧"
 	quest.654A6D1B646AB054.quest_desc: ["由&6余烬面粉&r制作，用于制作&b烈焰蛋糕&r，为&6烈焰人燃烧室&r提供更强力的燃烧以完成更多配方，如将&6圆石&r炼为&6熔岩&r，&6煤炭块&r压缩为&6钻石&r"]
+	quest.6592D7F5CCC652CF.quest_desc: ["更方便的进行&6冶金灌注&r的机器"]
+	quest.65A36DBB70F5134D.title: "炙烤海鲜"
+	quest.65B0148EE28075D9.quest_desc: ["&b岩岸&r是岩石构成的海岸，礁石一层层伸进海里，浪打在石头上溅起白沫。&b海龟&r会爬上岩缝产卵，浅水里能看到热带鱼。礁石缝里常卡着海草和小鱼，退潮时能走到更远的礁石上。"]
+	quest.65B0148EE28075D9.title: "岩岸"
 	quest.662CCE223014763B.quest_desc: ["这个倒是嚼的动"]
 	quest.662CCE223014763B.title: "肉干"
+	quest.66370BE474C4572E.quest_desc: [
+		"&b积雪的沙滩&r是覆雪的沙岸，海水冷得发黑，岸边结着薄冰。"
+		""
+		"这里&6没有海龟&r，只有&b流浪者&r在远处游荡；雪层下的沙子照样能挖，烧玻璃的原料不用愁。"
+	]
+	quest.66370BE474C4572E.title: "积雪的沙滩"
 	quest.667E5F663E06DE58.title: "振金升级模板"
-	quest.669304A7F0D0FA7F.quest_desc: ["其实我最喜欢浣熊了，尤其是&6拿着球棒的浣熊&r。"]
-	quest.669304A7F0D0FA7F.title: "寻找你的同类"
+	quest.66BE66E1C8B8A289.quest_desc: ["古老的&6深海&r中埋藏这样一座&6神殿&r...击败盘踞其中的&b远古守卫者&r, 打开顶端的&b宝库&r，获得传说中的&b三叉戟&r"]
+	quest.66BE66E1C8B8A289.quest_subtitle: "指南针搜索【三叉戟试炼神殿】或【海底神殿】均可"
+	quest.66C1E3A053555F9F.title: "疏林恶地"
 	quest.6713024341F8DFD5.quest_desc: [
 		"&b月相罗盘&r只能在&2幽灵森林&r的&6墓地&r中找到，其作用类似于时钟。"
 		""
 		"不会显示昼夜周期，而是显示月亮周期的八个不同阶段。当将鼠标悬停在物品上面时，将以文本形式显示月亮当前的月相。"
 	]
+	quest.671F70BA5937E82B.quest_desc: ["顶层有一个&6战利品箱&r。必定尝试生成一个&b繁花之宫&r地图，但如果因为&6距离过远定位失败&r则只会生成&6空地图&r。"]
+	quest.671F70BA5937E82B.title: "灯塔"
 	quest.6723A08D94EB13B5.quest_desc: ["第二道工序"]
 	quest.672AB1B85DADE954.title: "鸡肉"
+	quest.672EC579C0DBF042.title: "唱片回收"
 	quest.67484233F13A5F9C.quest_desc: ["&bATM模板&r可以将&6下界合金装备&r升级成更具备&6攻击力与实用性&r的武器与工具"]
-	quest.674F1659A29B592F.title: "&d纠缠之缘"
-	quest.6759189332E3EBDB.quest_desc: [
-		"手持物品&b右键&r垃圾桶可以将物品扔进去，最多存储三个物品。&bshift+右键&r可以拿出来"
-		""
-		"&6在垃圾桶上跳跃&r有&6惊喜&r"
-	]
-	quest.6759189332E3EBDB.quest_subtitle: ".&6注意不是大世界垃圾桶&r"
-	quest.6759189332E3EBDB.title: "垃圾桶"
 	quest.67911E9D59BABBB9.quest_desc: ["用&6部分资源&r右键一只&6鸡&r就可以将其转化为一只&b资源鸡&r！"]
 	quest.67911E9D59BABBB9.title: "鸡棒"
 	quest.67ADB06469EFA7C5.quest_desc: [
@@ -1872,11 +2240,11 @@
 		""
 		"&6针叶林&r的&6地形比森林更平坦&r，但其中仍然有丘陵和起伏。"
 		""
-		"&b狼&r在&6针叶林&r里以比森林略高的概率生成，这使狼群更加多见。"
-		""
-		"&b兔子&r还会在&6针叶林&r中生成，但由于狼追逐并杀死它们，因此并不常见。"
-		""
 		"由于气候较冷，&6降雨&r在&6针叶林&r海拔较高的地方会变为&6降雪&r。"
+		""
+		"&b狼与狐狸&r在树间穿行；&b兔子&r也会四处跑动，但由于狼追逐并杀死它们，因此并不常见。"
+		""
+		"&b原始针叶林&r的云杉能长成&62×2 的巨树&r，树冠遮天，地上散落&6苔石与蕨类&r。"
 	]
 	quest.67ADB06469EFA7C5.quest_subtitle: "一座座云杉好像大黑塔（"
 	quest.67ADB06469EFA7C5.title: "针叶林"
@@ -1888,13 +2256,14 @@
 	quest.68021E264E47D288.title: "蘑菇岛"
 	quest.682088B09EE00FAE.quest_desc: [""]
 	quest.682088B09EE00FAE.quest_subtitle: "烧矿获得"
+	quest.6885E214FB225DDE.quest_subtitle: "农业炸药"
 	quest.689926C5D182D2A7.quest_desc: ["那天我晾干面包，发现干面包硬的能打人"]
-	quest.6902EDC9875AE0FB.quest_desc: [""]
-	quest.69AD0F3B9FF71FAA.quest_desc: [
-		"&d苍穹粉&r是&d闪电科技装备体系&r的根源,只能在&b末地&r生成。"
-		"将一块&bME破坏面板&r朝上安放在&6末地最顶层&r，并接入已供电的&bME网络&r，&b破坏面板&r便会自行生成&d苍穹粉&r。"
-	]
-	quest.69C3E61BFD036D55.title: "银狼给游戏削弱的难度"
+	quest.6902EDC9875AE0FB.quest_desc: ["&6氰化钾&r溶解&6凝灰岩&r或&6砂岩&r获取&b硼&r"]
+	quest.69B6CFFCA11C613A.title: "暖海"
+	quest.69C3E61BFD036D55.title: "银狼开的商店"
+	quest.69E4A306175D9D4B.quest_desc: ["&b守卫者&r掉落物制作的金属，可用于制作&6装备&r和&6武器&r"]
+	quest.6A2D105C9EB309EF.quest_desc: ["四十八格见方、四十八格高的苔石神庙，回廊绕进去像走迷宫，中间的祭坛还立着。"]
+	quest.6A2D105C9EB309EF.title: "远古神庙"
 	quest.6AB5A428DBE7120E.quest_subtitle: "离心&6碘&r获得"
 	quest.6AD1C9188DA92969.quest_desc: ["&b三月七&r：这个世界也可以自己&6做饭&r欸！&6种点菜、做点美食、养点小动物&r，感觉也挺舒畅的嘛！我都想去你的世界看看了！"]
 	quest.6AD1C9188DA92969.title: "&6三月七的建议&r"
@@ -1902,13 +2271,20 @@
 		"&b机械手&r将原来的手部动作也进一步自动化了，&6制作机壳&r不必在进行手动操作。"
 		"值得一提的是，&6机械手&r手持&6钢制机壳&r时可以直接将&6工作台&r转化为&b公式装配器&r。"
 	]
+	quest.6B3AC68F34CE8F56.title: "铸造厂"
 	quest.6B6147939FCA1762.quest_desc: ["和&6末影箱&r有点像，不过更大，性能也更强"]
 	quest.6B6147939FCA1762.quest_subtitle: ".&e6*9=54格"
+	quest.6B921F27DF8E09F3.quest_desc: ["&b三月七&r：小龙虾、对虾、皮皮虾、帝王蟹、大闸蟹、梭子蟹，一路到鲍鱼扇贝。"]
+	quest.6B921F27DF8E09F3.title: "虾兵蟹将"
 	quest.6BC4C10669E545BF.quest_subtitle: "是兄弟就来砍我"
+	quest.6BE0924E3B205DFB.quest_desc: ["使用时放置一台&b收割机&r。右键&6驾驶&r,收割机会&6自动收割周围7×7&r范围内的成熟作物&6并补种&r，同时&6拾取掉落物&r收入自身容器，可&b潜行右键&r或骑乘时直接打开。"]
+	quest.6C04EE9972ECBEDA.quest_desc: ["手持&b捕虫网&r破坏&6草、蕨&r等植被，可能捕捉到&6蜜蜂、蝉、蝗虫、蚕&r。在昆虫培育箱里放入&6饲料、载体、父代&r后就会产出子代了。任意昆虫的 &6卵&r 或 &6成虫&r都可以直接合成&b高蛋白聚合物&r。"]
 	quest.6C6EABE0223705E7.quest_desc: ["当前阶段最高级的合金了，能制造&6高级机器&r、大幅提高&6机器并行能力&r、&6管道传输能力&r"]
 	quest.6CC4EC6612714FBD.quest_desc: [""]
 	quest.6CC4EC6612714FBD.quest_subtitle: "&6石砖&r的成分之一"
-	quest.6CDCC530CDE91214.title: "自动化产线三"
+	quest.6CC9644C1C1F50D6.quest_desc: ["沙岩砌的清真寺，二十六格见方，穹顶和宣礼塔都还在，地砖拼着花纹。"]
+	quest.6CC9644C1C1F50D6.title: "清真寺"
+	quest.6CD4D1EB7563B239.title: "冷水海洋"
 	quest.6CE5C2AF2AB23186.quest_desc: [
 		"&b冲压&r"
 		"加工&6置物台&r上的物品。主要用于将金属锭加工为&6金属板&r。"
@@ -1924,6 +2300,16 @@
 	quest.6CF148EF09980A4E.quest_desc: [""]
 	quest.6CF148EF09980A4E.quest_subtitle: "溶解&6幻翼膜&r获得"
 	quest.6D2D3419998E7746.quest_subtitle: "这才是真正的音乐"
+	quest.6D4A1D8B364FEABE.quest_desc: ["洞穴里积着绿色的液体，踩上去会掉血，深处的巢还在渗出毒气。"]
+	quest.6D4A1D8B364FEABE.title: "剧毒巢穴"
+	quest.6D575C4F5A8871E3.quest_desc: [
+		"&b暖水深海&r是暖水海洋下方的深水区，水色从青蓝迅速转暗，海底铺着沙砾与海草。"
+		""
+		"&b梭鱼&r在深处巡游，&b热带鱼、河豚与海豚&r也时常出现，溺尸则会从暗处浮上来。"
+	]
+	quest.6D575C4F5A8871E3.title: "暖水深海"
+	quest.6DB94E68378BEB9C.quest_desc: ["&b河沼&r是温暖湿润的沼泽型群系，浅水在树根间蜿蜒，岸边长着密不透风的灌丛。&b青蛙&r和&b鹦鹉&r在这里出没，夜里会刷出&b沼骸&r。水面平静，划船穿行比走路快，但小心水下的淤泥把你陷住。浅水里有鱼，岸边能采到黏土。"]
+	quest.6DB94E68378BEB9C.title: "河沼"
 	quest.6DC6426090C2322C.title: "棒冰"
 	quest.6DFFEAE326787E90.quest_desc: [
 		"&b黄昏权杖&r：发射魔法球造成&6远程魔法伤害&r"
@@ -1933,11 +2319,21 @@
 	]
 	quest.6DFFEAE326787E90.title: "巫妖权杖"
 	quest.6E070FABA070AD5B.title: "装备回收"
+	quest.6E2F1FF1F79134F2.quest_desc: ["一整座被遗弃的城镇，街道上长满了草。"]
+	quest.6E2F1FF1F79134F2.title: "废墟城镇"
+	quest.6E2FB73BDEABBD74.quest_desc: ["&b炼金遗迹&r是埋在地下的&6炼金术士工坊&r，走廊两侧摆着装满材料的陶罐。这里没有日夜，只有幽暗的烛火。翻找&b可疑的沙砾&r和陶罐，能挖到炼金配方与古代工具，偶尔还会撞见守着遗迹的&b沼骸&r。遗迹里没有光源，记得自己带。"]
+	quest.6E2FB73BDEABBD74.title: "炼金遗迹"
 	quest.6E4E24DA3C08689C.quest_desc: ["&6僵尸&r的掉落物，可以做成&6肉干&r凑合着吃。"]
 	quest.6E4E24DA3C08689C.title: "抵挡怪物"
+	quest.6E671E59D031995F.quest_desc: ["&b三月七&r：鱿鱼三吃、海蜇、海参、海胆、海肠，还有鱼头鱼籽鱼泡这些边角精华。"]
+	quest.6E671E59D031995F.title: "海味珍馐"
+	quest.6E7AA0573D125AB3.quest_subtitle: "戴在头上,收获农作物时有概率让 &b时运+1"
 	quest.6F918F7C362BDD84.quest_desc: ["别忘了鹿"]
 	quest.6FBA640FE9B59FA9.quest_desc: [""]
 	quest.6FBA640FE9B59FA9.quest_subtitle: "烧矿获得"
+	quest.6FCBC9F63662CDD8.quest_desc: ["钓鱼的其他工具"]
+	quest.6FCBC9F63662CDD8.quest_subtitle: "铺成一片放进水里就是鱼塘"
+	quest.6FD367505C4970F7.quest_desc: ["神殿的守卫者，会释放&6穿透射线攻击&r并施加&6挖掘疲劳&r"]
 	quest.70128F8673F2448B.quest_desc: ["矿洞里有一些&6安山岩&r，它们与铁粒可以合成&e&l安山合金&r&r，可以制作一些&6基础工业设施&r，来适应前期发展。"]
 	quest.701F8A553E92D81F.quest_desc: ["积累足量的&6反物质&r后，便可以制作&b反质子核合成机&r，运用&6反物质&r进行特殊的&6物质&r转化。"]
 	quest.704E264ABDA69FBA.quest_desc: [
@@ -1949,8 +2345,8 @@
 	]
 	quest.704E264ABDA69FBA.title: "铂处理"
 	quest.707B2B089BAB50CA.quest_subtitle: "加压反应&6锶&r获得"
-	quest.70A620F3139CC50A.title: "深海"
-	quest.70ACE87AC437C4D5.title: "其他饮品"
+	quest.70A643C5DB66C685.quest_desc: ["深板岩要塞，窗口透不出光，里面比外面冷。"]
+	quest.70A643C5DB66C685.title: "黑暗要塞"
 	quest.70B197E61A2F44A5.quest_desc: [
 		"使用&6蒸汽&r产生大量能量的大型机器，当前产出大约&e73KFE/t&r，理论最大产出约&e44MFE/t&r"
 		""
@@ -1965,24 +2361,36 @@
 	]
 	quest.70F53FE2F7F4454A.quest_subtitle: "这双眼究竟看到了多远"
 	quest.711A8992672BCAA9.quest_subtitle: "女巫把黏液球炼化了"
-	quest.716B961CB88EEA59.quest_desc: [""]
-	quest.716B961CB88EEA59.title: "&d相遇之缘"
+	quest.71320F53B53960B5.quest_desc: ["&b双锋裂界之剑&r拥有&b“剑气”模式&r。主手持剑的情况下，按住&6shift＋右键&r将开启或关闭&b剑气模式&r。此时点击&b右键&r释放一道带有&6虚空伤害&r的&6剑气&r。"]
+	quest.714AA728425D702F.quest_desc: ["埋在地下的石砖大厅，四十五格见方，顶部压得很低，走进去像进了墓室。"]
+	quest.714AA728425D702F.title: "地下纪念碑"
 	quest.716F53E66C314C32.title: "atm升级模板"
-	quest.718E21049D9912A9.quest_desc: [
-		"在繁殖出&b末影鸡&r前，或许还需要一些获得末影珍珠的办法。"
-		""
-		"拿着空&6灵魂瓶&r右键&6末影人&r可以得到&b末影人的灵魂&r。将&b电动刷怪笼&r与&b装有末影人的灵魂瓶&r绑定（过程还需要些经验），提供&6电容&r通电后选择捕获模式就会得到源源不断的&6末影人灵魂&r。"
-	]
+	quest.71701E2DA2647448.quest_desc: ["掠夺者头目的宅邸，门前挂着战利品。"]
+	quest.71701E2DA2647448.title: "掠夺者庄园"
+	quest.718E21049D9912A9.quest_desc: ["拿着空&6灵魂瓶&r右键&6末影人&r可以得到&b末影人的灵魂&r。将&b电动刷怪笼&r与&b装有末影人的灵魂瓶&r绑定（过程还需要些经验），提供&6电容&r通电后选择捕获模式就会得到源源不断的&6末影人灵魂&r。"]
 	quest.719433533580F326.quest_desc: ["用&b绞肉机&r绞&6肉&r可以得到&6肉馅&r。"]
 	quest.71FC5FFD453E1100.quest_desc: ["凝聚宇宙光谱的&6合金&r，似乎已接近寰宇之尽头..."]
 	quest.72667BEA2ABF6600.quest_subtitle: "或许它才知道海的味道..."
 	quest.72667BEA2ABF6600.title: "鱼"
+	quest.72785E5CDB52FEA6.quest_desc: ["箱子里有鱼类和渔具"]
+	quest.72785E5CDB52FEA6.title: "渔屋"
 	quest.727897A0BB737C3F.quest_desc: ["&6压榨食物麸皮&r可以得到&b食用油&r"]
 	quest.72CE46124C8778F7.quest_desc: [""]
+	quest.7325EE3355A93AEE.quest_desc: ["吃剩的&b脏餐盘&r需要在&b洗碗机&r里洗过后才能使用"]
+	quest.73294696781B3D62.quest_desc: ["&b无人洞穴&r是在地表之下铺开的溶洞网络，钟乳石、暗河和开阔的洞厅连在一起。上层还能照到一点光，越往下越黑。矿工最熟悉这里：煤、铁、铜都容易找，运气好还能撞见地下湖。洞顶的钟乳石会往下滴水，声音很清楚。"]
+	quest.73294696781B3D62.title: "无人洞穴"
 	quest.732F79BF20937D4A.quest_desc: ["所有末影箱&6共享内容&r，因此，不失为一种&6跨空间存储&r的选择"]
 	quest.732F79BF20937D4A.quest_subtitle: ".&e3*9=27格"
 	quest.73C4EAD7FC743883.quest_desc: ["传统的&6磨粉工具&r"]
+	quest.740AA5AC261A4F82.quest_desc: ["&b无限粉&r是在&6深板岩或基岩上自然熄灭的火&r余下的灰烬。直接把&6深板岩&r扔进&6火&r里也就机会转化获得，是前期工业的&6重要原料&r"]
+	quest.748BCEC70127175B.quest_desc: ["四十三格长的沉船，船体断成两截，货舱里的箱子还锁着。"]
+	quest.748BCEC70127175B.title: "远古沉船"
 	quest.74FAFB247C6417B1.quest_desc: ["脆脆的，还不赖。"]
+	quest.75085688EAE09A14.quest_desc: [
+		"&b冰刺之地&r是雪原的稀有变种：平坦的雪面上立着成片的&6高冰刺&r。"
+		"这里&6只下雪不下雨&r，地表没有树木，&b兔子与北极熊&r在冰刺之间穿行。"
+	]
+	quest.75085688EAE09A14.title: "冰刺之地"
 	quest.754765A0F030757E.quest_desc: [
 		"气宇轩昂的&6城堡&r，如今空无一人。似乎有些不甘，但&1暮色森林&r的征途也就到此为此了。"
 		""
@@ -2002,7 +2410,6 @@
 	quest.75875F0F2035F312.title: "物品导管"
 	quest.759EBEC72BC1A884.quest_desc: [""]
 	quest.759EBEC72BC1A884.quest_subtitle: "&6石砖&r的成分之一"
-	quest.75BF4F884FC9E0BC.quest_desc: ["&d过载样板供应器&r是&bME样板供应器&r的增强版本，拥有&b36&r个样板措位，并支持&6无线模式&r。"]
 	quest.75D569500F79FA1B.quest_desc: [
 		"&b丹恒&r：看起来这个世界存在文明，但&b螺丝咕姆先生&r也无法理解它们的语言，好在它们对你没有敌意，甚至会被&b绿宝石&r所吸引。"
 		""
@@ -2026,6 +2433,7 @@
 	]
 	quest.7641C28434802B50.title: "探索"
 	quest.7650FD8BE7B25404.title: "莲藕"
+	quest.7670B0C20E49ECEE.quest_desc: ["使用&b EMC&r实现一定物质&6等价转化&r的机器"]
 	quest.76A6BEF471A1E09D.quest_desc: [""]
 	quest.76A6BEF471A1E09D.quest_subtitle: "溶解&6石英&r获得"
 	quest.76AC2862AD1CD23D.quest_desc: ["将两件&6无附魔、满耐久（前提是有耐久)&r的&6相同物品&r放在铁砧上融合，消耗&6550点经验&r可以使&e物品无法破坏&r"]
@@ -2040,19 +2448,12 @@
 		""
 		"&6无人机&r运输需要&6消耗能量&r。若需要运输流体，则&6发送端和接收端&r都要安装&6流体处理插件&r。安装&b控制单元插件&r后，还可以&6监测库存、能量和运行状态&r，并控制无人机港的收发。"
 	]
-	quest.7762DE801699FE1D.quest_desc: [
-		"&d无线网络系统&r允许你&6跨越长距离&r扩展&d过载ME网络&r,无需铺设线缆。&d无线过载控制器&r在指定频率上广播,"
-		""
-		"一个或多个&6无线接收器&r调谐到同一频率即可建立&d虚拟网格连接&r。"
-		""
-		"&d高级无线过载控制器&r支持&6跨纬度扩展&r"
-	]
 	quest.776D09DAB6F122E0.quest_desc: ["烧制&b砖窑&r的材料，做成&6砖块&r也挺好看的"]
+	quest.776D09DAB6F122E0.title: "烧瓷"
 	quest.77771F8A4D28D955.quest_desc: ["住宅的&6装饰点数每积累100点&r后玩家会获得&b华丽物质&r。用于制作&b家装核心&r。"]
 	quest.778532C4D6B2C63C.quest_desc: [""]
 	quest.778532C4D6B2C63C.quest_subtitle: "挖掘获得"
 	quest.778532C4D6B2C63C.title: "汞"
-	quest.778B43591FDEBF15.title: "凉菜"
 	quest.77FFFEBAB6D4AC34.quest_desc: ["味甘，好吃。"]
 	quest.781F267F4EBD9940.quest_desc: ["辐射加工的更高一级&6合金&r，可以开始全面升级&6管道和工厂&r了"]
 	quest.781F267F4EBD9940.title: "辐光合金"
@@ -2062,12 +2463,22 @@
 		"&bBoss幻影骑士&r的房间一般被&6黑曜石环绕&r，入口被&6铁栏杆堵住&r，需要耐心寻找发现。"
 	]
 	quest.782BECB8F81B72B2.title: "骑士要塞"
+	quest.785EF58F42228609.title: "蘑菇村落"
 	quest.78D44652A420ACC9.quest_desc: ["由&6华丽物质和黑曜石制作&r，当&b家装核心&r被放置在住宅区域内时，&6住宅内的&r&6任何方块将不会被破坏&r。"]
 	quest.798370B7CF10DFB8.title: "姜"
+	quest.7988A06E564E67A4.quest_desc: [
+		"&b渡渡鸟岛屿&r是海上一座温和的小岛，沙岸平缓，植被稀疏。"
+		""
+		"&b渡渡鸟&r成群在岛上踱步，遇到敌对生物只会吐出&6无害的种子&r；它们不会繁殖也不会游泳，对危险浑然不觉。"
+	]
+	quest.7988A06E564E67A4.title: "渡渡鸟岛屿"
 	quest.799355F92BCAB356.quest_desc: ["按照&b螺丝咕姆先生&r说的，现在可以开始着手&6自动合成&r了。"]
 	quest.7A19BBEBADCF02B4.title: "资深商人"
+	quest.7A24193B3CA18846.quest_desc: [""]
+	quest.7A24193B3CA18846.title: "废弃寺庙"
 	quest.7A2BD3CDB2491C81.quest_desc: ["&b汤锅&r是做菜&6重要的工具&r之一，但是下方要有&6热源&r才能工作，因此最好再做一个&b炉灶&r。"]
 	quest.7A2BD3CDB2491C81.quest_subtitle: "俗话说，不会做菜的农夫不是好开拓者。"
+	quest.7A2BD3CDB2491C81.title: "烧烤"
 	quest.7A4F87C710298C70.quest_desc: [""]
 	quest.7A4F87C710298C70.quest_subtitle: "&6氟石&r与&6中子素块&r对撞获得"
 	quest.7A5C9CCEAC033453.quest_desc: [
@@ -2112,11 +2523,11 @@
 	]
 	quest.7A5C9CCEAC033453.title: "通用机械的开端:锇"
 	quest.7AE51D1D68BA7A85.quest_desc: [
-		"&b丹恒&r：螺丝咕姆先生说，这个世界还存在&9暮色森林&r维度，让我想到&6无名客的信条&r："
+		"&b姬子&r：螺丝咕姆先生说，这个世界还存在&9暮色森林&r维度，也许让你想起&6无名客的信条&r："
 		""
 		"&e即使银河暮色苍茫，仍应将长夜照亮。&r"
 		""
-		"开拓者，我相信&9暮色&r一行会有不小的收获，如果你已准备好了，就动身前赴&9暮色森林&r，照亮长夜吧。"
+		"我相信&9暮色&r一行会有不小的收获，如果你已准备好了，就动身前赴&9暮色森林&r，照亮长夜吧。"
 		""
 		"做一个&62×2的水池&r，周围放上&6花草&r，往水里扔一颗&6钻石&r后，&b暮色传送门&r就开启了。"
 	]
@@ -2130,15 +2541,26 @@
 		"在&b丹恒&r的记录中记载了&b末地维度&r的&6进入方法&r"
 	]
 	quest.7B2B4E82F937FC67.quest_desc: ["原本存储容量的设备，现在似乎只能作为&6机器组件&r..."]
-	quest.7B354559781A0101.title: "物品"
-	quest.7B87ECB67CE55E09.quest_desc: ["&d迟早要有这一天...&r"]
+	quest.7B4440116FABD16C.title: "积雪山坡"
 	quest.7B88FBF973BFC09B.quest_desc: ["古法&6酿酒&r必备工具"]
 	quest.7B88FBF973BFC09B.quest_subtitle: "可思索"
+	quest.7B88FBF973BFC09B.title: "酿酒"
+	quest.7B9E61EBE1063C83.quest_desc: ["三层老宅，地板踩上去会响，屋顶长满了草。"]
+	quest.7B9E61EBE1063C83.title: "古老宅邸"
 	quest.7BAF4EE13658FA74.quest_desc: [
 		"&6铁砧&r还可以给物品命名，需要&6消耗经验&r。这就做一把&e【我的神镐】&r"
 		""
 		"&b潜行右键&r给&6命名牌&r改名后，可以把名字用到生物上"
 	]
+	quest.7BD12B199DC4BB95.quest_desc: ["玄武岩堆起来的旧堡垒，四十八格见方，墙根被风蚀出坑，主体结构却还结实。"]
+	quest.7BD12B199DC4BB95.title: "旧堡垒"
+	quest.7C08E941A4812D04.quest_desc: [
+		"&b潮池&r是退潮后留在礁石间的浅水洼，水浅而清，温度随日照起伏。"
+		""
+		"&b鳚鱼&r一受惊就钻回石缝，&b热带鱼与鲑鱼&r在池里打转，涨潮时&b蜘蛛蟹与溺尸&r会顺着水漫进来。"
+	]
+	quest.7C08E941A4812D04.title: "潮池"
+	quest.7C0E5C64EB8DE44B.quest_desc: ["给&6鸡&r喷上&b伤害吸收药水&r后用&b音爆枪&r攻击即可"]
 	quest.7C2875B7235CCC01.quest_desc: [""]
 	quest.7C2875B7235CCC01.quest_subtitle: "&6末地石&r的成分之一"
 	quest.7C349A4B201E6EC7.quest_desc: ["&6简易的磨粉机&r，可能会有&6副产物&r，&b无限粉块&r磨粉后可以借此增产。多余的&6无限粉&r可以拿来发电"]
@@ -2149,8 +2571,16 @@
 		""
 		"部分矿物经过粉碎也会有&6副产物矿&r产出。"
 	]
+	quest.7C588147E5BF7CD1.title: "繁花森林"
+	quest.7C87D7B8ADCA8151.quest_desc: [
+		"&b风袭热带草原&r的地形被风蚀得&6支离破碎&r，草皮像浮岛一样悬在半空。"
+		""
+		"&b马与犰狳&r照常出现，但沟壑多、视野差；想抄近路的话，带几颗&b末影珍珠&r比跳崖靠谱。"
+	]
+	quest.7C87D7B8ADCA8151.title: "风袭热带草原"
 	quest.7CAA8E70C267A208.quest_desc: [""]
 	quest.7CAA8E70C267A208.quest_subtitle: "溶解&6末影珍珠&r等获得"
+	quest.7D60E2D661968804.quest_desc: ["将&6作物&r投入桶内，堆满后会自动转化为&6骨粉&r"]
 	quest.7D7966A0799CB988.quest_desc: [""]
 	quest.7D7966A0799CB988.quest_subtitle: "&6锝粉&r与&6中子素尘埃&r对撞而得"
 	quest.7D81A421F7021179.quest_subtitle: "电解&6氯化钠&r获得"
@@ -2170,9 +2600,28 @@
 	]
 	quest.7E071FA2242E44BD.quest_desc: [""]
 	quest.7E071FA2242E44BD.quest_subtitle: "分离&6压缩空气&r获得，重要化工材料"
+	quest.7E12BB1E9DF27004.title: "天际驰骋者"
+	quest.7E26766B35CFC5B7.quest_desc: ["一套完整的&6灌溉系统&r由&b水泵、水管&r组成，只需将&b水泵&r放入水中，连接&b旋转/扇形水管&r后就会开始灌溉"]
 	quest.7E61267C5D2BCB16.title: "奖励一览"
 	quest.7EB123F2B112FA1F.quest_desc: [""]
 	quest.7EB123F2B112FA1F.quest_subtitle: "嬗变&6锇&r获得"
+	quest.7ECA1116F6749E27.quest_desc: [
+		"&b秋叶林&r是一片&6常年停在秋天&r的森林，树冠由金黄到橙红层层渐变，落叶铺满林间空地。"
+		""
+		"&b狐狸、狼与兔子&r在落叶堆里穿行，林下还长着&6棕色蘑菇与成片野花&r。"
+	]
+	quest.7ECA1116F6749E27.title: "寒林"
+	quest.7ECF70AC6EDCEED1.quest_desc: ["&b雪岸&r是寒冷海岸线的变种，沙滩被雪和冰层覆盖，海水冷得发黑。&b海龟&r偶尔会爬上岸，夜里则有&b流浪者&r远远地射箭。沿岸能找到冰、沙子和海带，风景干净，适合做一间面朝海的小屋。海面上漂着碎冰，船不好走。"]
+	quest.7ECF70AC6EDCEED1.title: "雪岸"
+	quest.7EFC55B9126F7E9D.quest_desc: [
+		"处于井内的粒子云中会获得&6时长160秒的随机药水效果&r。"
+		""
+		"当井中烟雾为&b黑色&r时，药水效果为&6速度II，生命恢复I和急迫I&r其中一种；"
+		""
+		"当井中烟雾为&b白色&r时，药水效果为&6凋零I和抗性提升I&r其中一种。"
+	]
+	quest.7EFC55B9126F7E9D.title: "许愿井"
+	quest.7F0DE5353E0E4D2B.title: "幻梦塔楼"
 	quest.7F114C04257F9A45.quest_desc: [""]
 	quest.7F114C04257F9A45.quest_subtitle: "中子活化&6钚&r获得"
 	quest.7F3AB49D6DC13C1B.quest_desc: [
@@ -2182,27 +2631,320 @@
 		""
 		"&6能量线缆&r无法直接连接到&6原子锻造器&r;它需要由&b目标标识器&r绑定&b末影激光器&r供能。"
 	]
+	quest.7F4BAA51F6E4BEE5.title: "沙滩"
 	quest.7F674CFE695EFE33.quest_desc: ["提高机器的&6能源利用率&r和&6存电能力&r"]
 	quest.7F69F3A1EACBCC5A.quest_desc: ["第一道工序"]
 	quest.7F69F3A1EACBCC5A.quest_subtitle: "自动化的开端"
-	quest.7F8153BDB50DB383.title: "跨空间传输"
+	quest.7F9A0212AC058C68.quest_desc: ["威力十足的&6可投掷物&r，&b魂火&r会让生物&6无视火焰免疫&r持续烧伤；&b禁锢&r则会&6限制生物行动&r"]
 	quest.7FAA4AA67EEAEA0C.quest_desc: [
 		"附近应该有一些&b树&r...用&6石斧&r破坏它们，用&b~&r键&6一次性破坏整棵树&r。一棵大树能一次收获很多&6原木&r。"
 		""
 		"&e背包自带了合成台&r，所以，大抵不用再做一个了..."
 	]
 	quest.7FAA4AA67EEAEA0C.title: "认识世界"
+	quest.7FB0898DB2E3D443.quest_desc: [
+		"有丰富的&6铁&r和&6末影珍珠"
+		"&r"
+	]
+	quest.7FB0898DB2E3D443.title: "幽灵海盗船"
 	quest.7FB1B9761F75702D.quest_desc: [
 		"&6Atm 矿石&r只能被&6下界合金及以上&r的挖掘等级的镐手动挖掘"
 		""
 		"在&b深暗之域&r地下洞穴表面露出的岩石，而&b采矿&r维度的生成量相对多。"
 	]
+	quest.7FBD1F822640A21B.quest_desc: ["&6异界&r的怪物更加危险，&b忠诚者僵尸、骷髅&r们会自然生成，少数情况下还会出现&b牧师&r和&b狂热者&r，它们有着&6更高生命和攻击&r，因而更难对付，必须提前做好&6应对之策&r。"]
+	quest.7FC7234282C02E49.quest_desc: ["建在深板岩层的要塞，二十三格宽，越往下越阴冷。"]
+	quest.7FC7234282C02E49.title: "深板岩要塞"
 	quest.7FEEDA36CB259B09.quest_desc: [
 		"&b巨魔洞窟&r中有多处&6小型黑曜石房间&r，在其内部的箱子里可以找到&b魔豆&r，种植在&b肥沃泥土&r上会长出&6通天豆茎&r到达&b云上小屋&r。。"
 		""
 		"洞窟中央有一座&6巨大的黑曜石房间&r，使用在&6云上小屋&r获得的&b巨人镐&r挖开后，即可获得&b余烬之灯&r，烧尽沿途的荆棘"
 	]
 	quest.7FEEDA36CB259B09.title: "巨魔洞窟"
+	quest.82921F4DCB8EA052.quest_desc: ["船首立着独角兽雕像的大帆船。"]
+	quest.82921F4DCB8EA052.title: "独角兽大帆船"
+	quest.82CE226AAEFC0A58.quest_desc: ["平原上拔地而起的巨型城堡，围墙内自成一座小城。"]
+	quest.82CE226AAEFC0A58.title: "孤堡"
+	quest.83BF71B6DFE0308A.quest_desc: ["&b三月七&r：骆驼奶、羊奶、狗奶，番石榴和柚子的果汁果酱冰淇淋。"]
+	quest.83BF71B6DFE0308A.title: "奶与果饮"
+	quest.83D7D85514F08439.quest_desc: ["&b三月七&r：鳗鱼饭、海肠捞饭、寿司、鸭血粉丝汤、鸽子汤，主食和汤羹齐了。"]
+	quest.83D7D85514F08439.title: "一饭一汤"
+	quest.881E2D7924153BDC.quest_desc: [
+		"&b石岸&r是海陆之间少见的&6裸岩地带&r，地表由&b石头、安山岩和沙砾&r拼成，几乎没有植被。"
+		""
+		"崖壁被浪&6掏成陡坎&r，落脚处全是碎石；崖下的浅水里能看到&b海带与鱼群&r，退潮时最好走。"
+	]
+	quest.881E2D7924153BDC.title: "石岸"
+	quest.88739407C635A985.quest_desc: ["&b寒冷岛屿&r是寒冷海域里的小岛，岸线由礁石和碎冰组成，岛上是稀疏的针叶林。&b蜘蛛蟹&r在石缝间爬动，夜里会刷出&b溺尸&r。地方不大，但胜在安静，适合做一个远离大陆的据点。岛周围的海水冷得刺骨，掉下去很危险。"]
+	quest.88739407C635A985.title: "寒冷岛屿"
+	quest.899203DECA02A5CF.quest_desc: [
+		"&b积雪的针叶林&r是覆雪的云杉林，&6地面终年积雪&r，湖面结冰。"
+		""
+		"&b狼、狐狸与兔子&r在雪地上留下成串脚印；伐木时留意脚下，雪层下面可能是坑或者水。"
+	]
+	quest.899203DECA02A5CF.title: "积雪的针叶林"
+	quest.8B664341859C63D7.quest_desc: [
+		"&b稀疏丛林&r是丛林与草原的过渡，&6丛林树零星分布&r，空地长满高草。"
+		""
+		"&b鹦鹉与豹猫&r仍会出现，但没有密林遮天，行进快、视野好；赶路时顺手砍几根丛林原木最划算。"
+	]
+	quest.8B664341859C63D7.title: "稀疏丛林"
+	quest.8B79CEA459060491.quest_desc: ["&b热带沙滩&r是温暖海域的沙滩，沙子细白，近岸的水清得能看见珊瑚和&b热带鱼&r。&b海龟&r会爬上沙滩产卵，&b海豚&r常在浅水区游动。风景是全部沙滩里最好的，适合度假式建家。椰树和灌木沿着岸线长了一排，沙子可以烧成玻璃。"]
+	quest.8B79CEA459060491.title: "热带沙滩"
+	quest.8EAA87526EB04B9A.quest_desc: [
+		"&b热带高原&r是热带草原抬升后的台地，边缘是陡峭的&6砂岩崖&r，顶上铺着金合欢与高草。"
+		""
+		"&b羊驼与狼&r在这里生成，站在崖边能看到远处的草原与村庄；上下台地要提前修路，别徒手爬。"
+	]
+	quest.8EAA87526EB04B9A.title: "热带高原"
+	quest.8F0142C1472D0BDE.quest_desc: [
+		"&b向日葵平原&r是平原的稀有变种，成片的&6向日葵&r始终朝着同一个方向。"
+		""
+		"这里照样有&b马、驴与村庄&r，地势开阔、光线充足；向日葵能做成&b黄色染料&r，也是很好的地标。"
+	]
+	quest.8F0142C1472D0BDE.title: "向日葵平原"
+	quest.8F9107C1AAD3D95B.quest_desc: ["&b寒林&r是偏冷的针叶林，云杉笔直地长到很高的地方，地面铺着松针和苔藓。狼、狐狸和兔子在林间活动，冬天会积一层薄雪。木材管够，视野也不差，适合把据点建在林缘，伐木和打猎都方便。云杉木材又直又长，砍起来很省事。"]
+	quest.8F9107C1AAD3D95B.title: "寒林"
+	quest.920722AB0B9B6844.quest_desc: ["&b幻霞&r是一片只在&6梦境会面点&r里出现的群系，天空、雾和水面全是纯粹的黑色，安静得没有一点声音。这里不会刷怪，也没有可采的资源，更像一段被保存下来的记忆。能找到它本身就是运气，进去走一圈再出来吧。"]
+	quest.920722AB0B9B6844.title: "幻霞"
+	quest.956506C20D412491.quest_desc: [
+		"&b沙漠&r中的大部分是由沙子构成的&6平原和丘陵&r，上面点缀着一些&6仙人掌和枯萎的灌木&r，很难见到&6河流和湖泊&r。"
+		""
+		"这里会生成独有的&6米黄色兔子&r和&6尸壳&r。受到后者攻击会出现很明显的&e饥饿&r。"
+		""
+		"显然这里&6不会下雨&r。丹恒说沙漠可能挖到&b化石&r，我倒要看看。"
+	]
+	quest.956506C20D412491.title: "沙漠"
+	quest.9864B33761EA094C.quest_desc: ["&b热带岛屿&r是暖海中的热带小岛，沙滩、椰林和珊瑚礁围成一圈，水色是标准的宣传画蓝。&b热带鱼&r在礁石间穿梭，夜里会有&b溺尸&r上岸。风景一流，适合把家安在这里。岛中央有淡水池，可以直接取水，岛上的沙子烧成玻璃很划算。"]
+	quest.9864B33761EA094C.title: "热带岛屿"
+	quest.9A5596DCA30878A2.quest_desc: [
+		"&b雪原&r放眼望去几乎只能看到雪。"
+		""
+		"这里&6不会下雨&r，只会下雪。湖泊与河流都会结冰。"
+	]
+	quest.9A5596DCA30878A2.title: "雪原"
+	quest.9C8290FEFA67C266.quest_desc: ["&b杂石平原&r是开阔的草原，草地里散落着石块和小片裸岩，视野一直能看到很远。&b马&r、&b驴&r和牛羊在这里吃草，适合放牧和跑马。地势平，建家方便，缺点是遮挡少，夜里容易被围。石头可以就地取材，不用专门下矿。"]
+	quest.9C8290FEFA67C266.title: "杂石平原"
+	quest.9CB4F3D78DF98B24.quest_desc: [
+		"&b草甸&r坐落在&6山地的高处&r，是一片开阔的&b花海草原&r，&6蒲公英、滨菊与矢车菊&r铺满地面。"
+		""
+		"地势&6平缓&r、视野极佳，&b羊、兔子与驴&r在此定居，偶尔有几棵&b橡树与桦树&r点缀其间，很适合安家。"
+	]
+	quest.9CB4F3D78DF98B24.title: "草甸"
+	quest.9D0BFA3292991187.quest_desc: ["&b黑河&r是一条水色发暗的河流，河面几乎不反光，两岸是低矮的湿地林。水里有&b蛙&r，岸边偶尔能看到&b溺尸&r游荡。河水深且缓，适合钓鱼；沿河走走，能找到藏在泥岸边的遗迹与矿洞入口。河水的颜色来自泥沙，别担心是污染。"]
+	quest.9D0BFA3292991187.title: "黑河"
+	quest.9FF6DBFEABA2BECF.quest_desc: [
+		"&b尖峭山峰&r的山脊像刀锋一样&6陡直破碎&r，几乎没有落脚的地方。"
+		""
+		"&b山羊&r照样能在岩壁上行走，顶峰积雪终年不化；想上去得靠&b脚手架与水桶&r，风景却是全图最好的。"
+	]
+	quest.9FF6DBFEABA2BECF.title: "尖峭山峰"
+	quest.A0197FC7FB80B42E.quest_desc: ["&b河流&r是陆地之间蜿蜒的水道，两岸多是&6沙子、黏土和沙砾&r。顺着河走能省下不少赶路时间，也方便钓鱼和取水。河底偶尔埋着&b沉船&r或&b海底废墟&r，值得下水看看。黏土挖回去烧成&b红砖&r，盖房子正好用。渡河前先看清流向，别被冲走。"]
+	quest.A0197FC7FB80B42E.title: "河流"
+	quest.A0B80B2427A5944C.quest_desc: ["&b三月七&r：枫树汁熬成糖浆，梨和松子顺手就能采。甜口的东西最治愈了！"]
+	quest.A0B80B2427A5944C.title: "枫糖与果香"
+	quest.A19D54608B7B62D8.quest_desc: [
+		"&b沙滩&r是海洋与陆地之间的过渡带，由&6沙子&r铺成，岸边零星长着几株&6甘蔗&r，沙里还埋着&b海龟蛋&r。"
+		""
+		"地形&6平坦低缓&r，涨潮时会没入&b海水&r；夜里&b海龟&r爬上沙滩产卵，白天则是钓鱼与看海的好地方。"
+	]
+	quest.A19D54608B7B62D8.title: "沙滩"
+	quest.A3D62BADA022D81A.quest_desc: ["&b暖水深海&r是暖水海洋的深水区，海底铺着珊瑚和海草，水色是透亮的青蓝。&b热带鱼&r、&b海豚&r和鱿鱼在珊瑚间穿行，潜水时视野极好。深处可能有海底遗迹，带上水肺药水再下去。水下光线很足，不用火把也能看清。"]
+	quest.A3D62BADA022D81A.title: "暖水深海"
+	quest.AB057EABFA034D81.quest_desc: [
+		"&b积雪山坡&r是山峰与林地之间的过渡，&6缓坡上覆着雪&r，零星长着云杉。"
+		""
+		"&b山羊与兔子&r在这里出没，坡下就是雪林与针叶林；雪层下面藏着&6细雪&r，踩空会整个人陷进去。"
+	]
+	quest.AB057EABFA034D81.title: "积雪山坡"
+	quest.AC3E5EC0C249A676.quest_desc: [
+		"&b冷水海洋&r的水色偏深蓝，海底是沙砾与海草，&b鳕鱼与鲑鱼&r成群游动，偶尔还能看到&b鱿鱼&r。"
+		""
+		"这里没有珊瑚，也没有暖水鱼群；想钓鳕鱼来这片海最稳，记得带&6水下呼吸&r再下潜。"
+	]
+	quest.AC3E5EC0C249A676.title: "冷水海洋"
+	quest.AD2014AFDA0BF335.quest_desc: ["&b深色针叶林&r是云杉林的阴暗变种，树距更密，地面几乎照不到阳光，蘑菇和蕨类铺满林下。狼和兔子在这里出没，刷怪率比普通针叶林高。木头和蘑菇都不缺，适合需要大量木材的人常驻。林下蘑菇成片，顺手就能采一篮。"]
+	quest.AD2014AFDA0BF335.title: "深色针叶林"
+	quest.B1C3A2714E5126FD.quest_desc: [
+		"&b繁花森林&r的花比普通森林密得多，&6郁金香、铃兰、绒球葱、虞美人&r铺满林间空地，&b蜜蜂&r绕着花丛飞。"
+		""
+		"这里的&6树距更大&r、光线更好，是收集染料和蜂蜜的理想地点；蜂巢别乱敲，先把&b营火&r放在下面。"
+	]
+	quest.B1C3A2714E5126FD.title: "繁花森林"
+	quest.B4F67DB107B14EDE.quest_desc: ["&b三月七&r：鹅、鸽子、鹌鹑、火鸡，放血去毛之后才算真正开始。"]
+	quest.B4F67DB107B14EDE.title: "飞禽入馔"
+	quest.B54598D9821C769E.quest_desc: ["&b三月七&r：沙丁、秋刀、带鱼段、鲳鱼、石斑，海鱼烤起来油脂更足。"]
+	quest.B54598D9821C769E.title: "海边烤鱼"
+	quest.B8DD08748512554A.quest_desc: ["&b火山岛屿&r是火山活动形成的小岛，地表是黑色的玄武岩和火山灰，偶尔能看见岩浆从裂缝里透出红光。周围海水温暖，&b热带鱼&r照样成群。岛上资源贫瘠，来一趟主要是看风景。火山灰踩上去很松，走起来费劲。"]
+	quest.B8DD08748512554A.title: "火山岛屿"
+	quest.B9C64F1B0E0500AC.quest_desc: ["一座规模庞大的石砌城堡，塔楼与城墙连成一体。"]
+	quest.B9C64F1B0E0500AC.title: "卡斯蒂略城堡"
+	quest.BE38124200370A52.quest_desc: ["轻快的护卫舰，专挑落单的商船下手。"]
+	quest.BE38124200370A52.title: "海盗护卫舰"
+	quest.BEBCFCBAD590BEA9.quest_desc: [
+		"&b白桦森林&r以成片的&6白桦&r为主，树干笔直发白，林下光线比橡木林亮。"
+		""
+		"&6蘑菇与花&r散落其间，&b蜜蜂&r常在树上的蜂巢旁打转；想大批量取白桦木，来这里最省事。"
+	]
+	quest.BEBCFCBAD590BEA9.title: "白桦森林"
+	quest.C13C3CDF6F2BA6B7.quest_desc: ["&b沙滩&r是海洋与陆地之间的过渡带：一片由&6沙子&r铺成的缓坡，潮水拍上来又退下去。这里常能捡到&b海龟蛋&r，夜里会刷出&b溺尸&r。往海里走走，还能顺手捞到&b海带&r和海草。挖沙子时留意脚下。黄昏时海龟会上岸产卵，别把蛋踩了。"]
+	quest.C13C3CDF6F2BA6B7.title: "沙滩"
+	quest.C2B1780E697754DD.quest_desc: ["&b原始森林边缘&r是古林与外部群系的交界，树高从十几格慢慢降下来，光线也一点点变亮。这里既有古林的粗木，也有外围的普通树种，采集效率高。想进古林又怕迷路，从边缘切入最稳。边缘的树矮一些，砍起来更轻松。"]
+	quest.C2B1780E697754DD.title: "原始森林边缘"
+	quest.C33DB5E1DC693028.quest_desc: ["&b雪林&r是积雪覆盖的森林，云杉和落叶树混生，地上积着厚厚一层雪。&b北极熊&r、&b狐狸&r和&b狼&r在这里活动，踩雪的脚步声很远都能听见。木材不缺，但夜里很冷，取暖和照明都要提前准备。雪层下面可能藏着坑，走的时候留意。"]
+	quest.C33DB5E1DC693028.title: "雪林"
+	quest.C490B21D16755434.quest_desc: ["掠夺者把要塞搬上了船，甲板上架着弩炮。"]
+	quest.C490B21D16755434.title: "掠夺者海盗船"
+	quest.C492740FA667A6E6.quest_desc: [
+		"&b疏林恶地&r是恶地高原上的&6疏落金合欢&r，红土上长着零星树冠，比普通恶地多一层绿色。"
+		""
+		"&b犰狳与狼&r会在这里出没，陶瓦与金矿照样能挖；站到高处还能看到整片红色台地。"
+	]
+	quest.C492740FA667A6E6.title: "疏林恶地"
+	quest.C59064C6D33008C9.quest_desc: ["&b原始森林边际&r是古林里的一片空地，四周被高耸的树干围住，头顶终于能看见天空。阳光照进来，草和花长得比林下好，动物也爱在这里停留。适合当临时营地，砍树和辨方向都方便。空地上偶尔能看到倒下的巨木。"]
+	quest.C59064C6D33008C9.title: "原始森林边际"
+	quest.C5AB6BA0DAEB5485.quest_desc: ["四十八格见方、半沉在泥水里的神庙，台阶一路向下，越往里水越深。"]
+	quest.C5AB6BA0DAEB5485.title: "沉没神庙"
+	quest.C82E78D015F6E904.quest_desc: [
+		"丛林是&6植物茂密的生物群系&r，遍布大量的丛林树，其密度与&b黑森林&r相媲美。"
+		""
+		"然而与敦实的&6深色橡树&r不同，大型&6丛林树&r能生长得非常高，最高可超过 30 格方块，是&6主世界最高的树&r。"
+		""
+		"在地面上也生长着很多&6丛林灌木&r，这常常阻碍动物生存。"
+		""
+		"{@pagebreak}"
+		""
+		"许多树叶和原木会被&b藤蔓&r覆盖。橡树也可能在丛林中生长。"
+		""
+		"丛林是&b可可果&r与&b丛林原木&r的唯一来源。"
+		""
+		"这里还会生成特有的&b豹猫、西瓜与熊猫&r。&b丛林神庙&r是这里特有的结构。"
+		""
+		"丛林中偶尔会出现几株&b竹子&r，不过它在丛林的变种&b竹林&r中更加常见。"
+	]
+	quest.C82E78D015F6E904.title: "丛林"
+	quest.C8E38CD164B54DAE.quest_desc: ["四十一格宽的城堡，拱廊和塔楼连成一体，中庭摆着石桌。"]
+	quest.C8E38CD164B54DAE.title: "加泰罗尼亚城堡"
+	quest.CA744C76DB90048D.quest_desc: ["&b裸岩山峰&r是高海拔的裸岩地带，山顶常年覆着&6雪&r，山腰裸露着石头与沙砾。这里会生成&b山羊&r，它们能在几乎垂直的崖壁上跳跃。爬上去视野极好，但小心摔下来。山上不长树，出发前记得带够吃的。山体里也有常见的矿石。"]
+	quest.CA744C76DB90048D.title: "裸岩山峰"
+	quest.CF4C2D162266AE47.quest_desc: ["&b冻河&r是寒冷群系里的河流，水面结着一层&6冰&r，冰下仍有水在流。破开冰面就能钓鱼，也能沿着冰面快速通行。两岸常是&b积雪的沙滩&r和针叶林，走起来安静得只剩踩雪声。冰面很滑，冲刺时小心刹不住。冰下的鱼照样咬钩。"]
+	quest.CF4C2D162266AE47.title: "冻河"
+	quest.D18B4451A726A884.quest_desc: ["&b三月七&r：金枪鱼、鲱鱼、扁鲹、鮟鱇，海里游的都在这儿了，生熟两吃。"]
+	quest.D18B4451A726A884.title: "远洋鱼获"
+	quest.D3B1AED05E1CF3B4.quest_desc: [
+		"&b针叶林&r是一个&6寒冷且繁茂&r的生物群系。与森林中的橡树和白桦树相比，只有&b云杉&r可以在&6针叶林&r中生长。"
+		""
+		"&6针叶林&r的&6地形比森林更平坦&r，但其中仍然有丘陵和起伏。"
+		""
+		"&b狼&r在&6针叶林&r里以比森林略高的概率生成，这使狼群更加多见。"
+		""
+		"&b兔子&r还会在&6针叶林&r中生成，但由于狼追逐并杀死它们，因此并不常见。"
+		""
+		"由于气候较冷，&6降雨&r在&6针叶林&r海拔较高的地方会变为&6降雪&r。"
+	]
+	quest.D3B1AED05E1CF3B4.title: "针叶林"
+	quest.D465A27CDE5CB91F.quest_desc: ["&b三月七&r：寿司卷、三明治、蚌肉浓汤、蒸蚌……海边的厨房比你想的热闹。"]
+	quest.D465A27CDE5CB91F.title: "海港食堂"
+	quest.D51924654EC5E493.quest_desc: ["&b海草床&r是浅海里成片的海草区，水草随水流摆动，鱼群在其间穿行。&b热带鱼&r、&b海豚&r和鱿鱼常来这里觅食，海龟也会游过。水下视野好，适合采集海草和找海底遗迹。海草可以拿来做堆肥，也能喂海龟，潜下去之前先换口气。"]
+	quest.D51924654EC5E493.title: "海草床"
+	quest.D55E30FF3A350926.quest_desc: [
+		"&b裸岩山峰&r是&6高耸入云&r的山顶，积雪早被山风吹散，只剩&b石头、沙砾与方解石&r裸露在外。"
+		""
+		"这里&6不生草木&r，也少有生物停留，攀上峰顶便能俯瞰整片山地与远处的海岸线。"
+	]
+	quest.D55E30FF3A350926.title: "裸岩山峰"
+	quest.D7D446E573D15111.quest_desc: ["&b潮池&r是潮间带留下的小水洼，退潮后一洼一洼地分布在礁石之间，里面困着&b热带鱼&r和&b鲑鱼&r。水很浅，随手就能捞。潮池边缘常能看到海星和贝壳，适合慢慢逛。水洼不深，弯腰就能看清里面的东西，别把鱼全捞走。"]
+	quest.D7D446E573D15111.title: "潮池"
+	quest.D800281033E3BBDD.quest_desc: [
+		"&b沼泽&r的整体色调很暗淡，暗绿色的水面上有&6许多睡莲&r漂浮，在水底能找到&6粘土、沙子和泥土&r。"
+		""
+		"橡树覆有&6藤蔓&r，且有时会扎根在水中。&6蘑菇和甘蔗生成非常丰富&r。"
+		""
+		"&b沼泽小屋&r只会在此生成。"
+		""
+		"&b史莱姆&r会在晚上根据月相自然生成。"
+	]
+	quest.D800281033E3BBDD.title: "沼泽"
+	quest.D8C307EABD0E5CBD.quest_desc: ["&b向日葵平原&r是平原的稀有变种，成片的&6向日葵&r朝着同一个方向，风一吹像金色波浪。这里&b蜜蜂&r和蜂巢特别多，适合养蜂；地形平坦，也适合把家安在花田边上。向日葵还能做成&b黄色染料&r，顺手摘几朵带走。花田里蜂巢多，记得带上剪刀，蜂蜜能直接收。"]
+	quest.D8C307EABD0E5CBD.title: "向日葵平原"
+	quest.D8D213BD9480286A.quest_desc: [
+		"&b原始白桦森林&r的白桦长得&6更高更粗&r，树冠在高处合拢，林下几乎没有灌木。"
+		""
+		"走在里面能看到成排的白色树干，&6蜂巢&r挂在枝头；木材产量比普通白桦林更可观，砍一片就够盖房。"
+	]
+	quest.D8D213BD9480286A.title: "原始白桦森林"
+	quest.D9E93A400710D30D.quest_desc: ["&b渡渡鸟岛屿&r是一座与世隔绝的小岛，&b渡渡鸟&r在沙滩和草地上成群走动，完全不怕人。岛上还有海龟和热带鱼，食物不缺。这种鸟别处见不到，来都来了，抓一只回去养也不错。岛不大，绕一圈用不了几分钟，记得留几只别抓光。"]
+	quest.D9E93A400710D30D.title: "渡渡鸟岛屿"
+	quest.DA336989498DC90F.quest_desc: ["东方帆装的海盗船，帆上打着补丁。"]
+	quest.DA336989498DC90F.title: "海盗戎克船"
+	quest.DAC5C9B8589E729F.quest_desc: ["三十六格拉开的游牧营地，帐篷围成一圈，篝火还在烧。"]
+	quest.DAC5C9B8589E729F.title: "游牧营地"
+	quest.DAD0050BD6F3ECB3.quest_desc: ["深色石砖砌成的要塞，内部走廊幽深。"]
+	quest.DAD0050BD6F3ECB3.title: "黑暗要塞"
+	quest.E17F4713875D674C.quest_desc: [
+		"&b原始松木针叶林&r的松树&6高大笔直&r，地面铺着&6灰化土与粗土&r，蕨类成片。"
+		""
+		"&b狼、狐狸与兔子&r数量不少，林间空地偶尔立着&6苔石巨岩&r；一趟能拉回大量原木，适合长期驻点伐木。"
+	]
+	quest.E17F4713875D674C.title: "原始松木针叶林"
+	quest.E2325B398BC6121F.quest_desc: [
+		"&b风袭森林&r长在丘陵的高处，&6云杉贴着山脊生长&r，山风把树冠吹得歪斜。"
+		""
+		"&b羊驼&r会在草坡上吃草，山体里藏着&b绿宝石矿&r；坡陡，砍树时小心连人带原木滚下去。"
+	]
+	quest.E2325B398BC6121F.title: "风袭森林"
+	quest.E2F6977B8D67CD24.quest_desc: [
+		"&b冰冻深海&r是冻洋下方的深水，海面被&6厚冰&r封住，只能从冰缝里下潜。"
+		""
+		"&b北极熊&r偶尔在浮冰上出现，海底的&6沉船&r常被冰层遮住；这里水色近乎全黑，没带光源基本什么都看不见。"
+	]
+	quest.E2F6977B8D67CD24.title: "冰冻深海"
+	quest.E3E6CD8115DEAF1C.quest_desc: ["&b三月七&r：煎饼、硬饼干、蘑菇土豆泥，还有一锅女巫炖菜——山里也能吃得像样。"]
+	quest.E3E6CD8115DEAF1C.title: "山居面点"
+	quest.E5283C11AB7BE3AC.quest_desc: [
+		"&b暖水海洋&r的海底铺满&6珊瑚块与珊瑚扇&r，水色是透亮的青蓝，&b热带鱼群&r在珊瑚间穿梭。"
+		""
+		"这里&6不生成海底神殿&r，却是采珊瑚、抓热带鱼的好地方。珊瑚离水会很快变白，挖的时候记得用&b精准采集&r。"
+	]
+	quest.E5283C11AB7BE3AC.title: "暖水海洋"
+	quest.E61DF71CE49BFCB0.quest_desc: ["&b石岸&r是陡峭的海岸线，由&6石头、沙砾&r堆成，浪直接拍在岩壁上。地形崎岖、不好落脚，却是找&b海底废墟&r和&b沉船&r的好地方——它们常常就沉在岸边的浅水里。攀爬时注意别掉进海里，退潮也救不了你。脚下的碎石踩上去哗啦作响。"]
+	quest.E61DF71CE49BFCB0.title: "石岸"
+	quest.EDBFF178E3DC0660.quest_desc: [
+		"&b风蚀恶地&r是恶地被风削出的&6尖塔与土柱&r，红橙条纹的陶瓦层层叠叠，走起来像迷宫。"
+		""
+		"这里&6不生成树木&r，&b犰狳&r在干热的沙地上打滚；金矿与红砂岩露头不少，顺手就能挖一趟。"
+	]
+	quest.EDBFF178E3DC0660.title: "风蚀恶地"
+	quest.EE6A41B3AFF0F0EC.quest_desc: ["&b秋叶林&r是温带的落叶林，树冠从橙到红层层铺开，风一吹落满一地。林子里狼、狐狸和兔子都不怕人，食物很好找。颜色最漂亮的时候是清晨，光线从红叶间漏下来，适合拍照，也适合搭一间木屋住下。落叶铺满地面，走路会沙沙作响。"]
+	quest.EE6A41B3AFF0F0EC.title: "秋叶林"
+	quest.F20D1CB2F258B18F.quest_desc: ["&b三月七&r：生蚝、扇贝、蛏子、海螺、海胆，连着壳往火上一放。"]
+	quest.F20D1CB2F258B18F.title: "烤贝与烤蟹"
+	quest.F3A8E51C62388B60.quest_desc: ["&b三月七&r：驼峰、驴肉、狗肉、羊驼肉，配上知了猴、蚂蚱和蚕蛹。"]
+	quest.F3A8E51C62388B60.title: "烤肉与虫宴"
+	quest.F50F55AF6825270C.quest_desc: ["地下空洞里堆着白骨与灵魂沙。"]
+	quest.F50F55AF6825270C.title: "凋灵洞穴"
+	quest.F5E066038559D101.quest_desc: ["&b三月七&r：无人之境的林子里，鹿、马、蛙和钩嘴鲈都不缺。&6生的熟的&r都算数，别浪费。"]
+	quest.F5E066038559D101.title: "林间猎获"
+	quest.F5E0BCD70BA0BFA0.quest_desc: ["沼泽深处的毒巢，连空气都是绿的。"]
+	quest.F5E0BCD70BA0BFA0.title: "剧毒巢穴"
+	quest.F845A008B5517488.quest_desc: [
+		"&b红树林沼泽&r的浅水里长着&6红树&r，粗壮的根系泡在水中，泥巴踩上去会下陷。"
+		""
+		"&b青蛙&r在泥地上跳，&6蝌蚪与热带鱼&r在根须间游动；挖&b泥巴&r能做泥砖，树根上偶尔挂着&6蜂巢&r。"
+	]
+	quest.F845A008B5517488.title: "红树林沼泽"
+	quest.F98140FDE30AE658.quest_desc: ["&b泥沼&r是一片常年积水的低地，泥炭、枯木和浮萍铺满地面，走上去会往下陷。&b史莱姆&r在这里特别多，夜里还有&b沼骸&r。泥炭可以挖来当燃料，浮萍下偶尔藏着好东西，但别在夜里久留。泥炭层很厚，挖开下面还是泥。"]
+	quest.F98140FDE30AE658.title: "泥沼"
+	quest.FA8F7D6D29F1F52D.quest_desc: ["&b三月七&r：五种蛋、水煮大虾，加上清蒸蟹和清蒸石斑，吃的就是原味。"]
+	quest.FA8F7D6D29F1F52D.title: "水煮清蒸"
+	quest.FAF2E2655CE46FD5.quest_desc: [
+		"&b竹林&r是丛林里最密的一种，&6竹子成片疯长&r，头顶几乎不透光。"
+		""
+		"&b熊猫&r只在这里生成，&6丛林神庙&r也可能藏在竹丛后面；竹子能做&b脚手架&r和木棍，砍一片够用很久。"
+	]
+	quest.FAF2E2655CE46FD5.title: "竹林"
+	quest.FD6CF6902A67FC40.quest_desc: ["&b平原&r是最常见的地形：一望无际的&6草地&r，散落着橡树，偶尔有村庄和马群。地势平缓、资源好找，开局在这里落脚最省心；缺点是风景单调，夜里会有&b僵尸&r成片刷新。平原也是少数能刷出&b马&r的地形，驯一匹代步很划算。"]
+	quest.FD6CF6902A67FC40.title: "平原"
 	reward.00A07950A251CDCA.title: "那天下雨了"
 	reward.07A7F64FC6A02E81.title: "无限石油"
 	reward.16498976568FBA3C.title: "允许流动熔岩转化为熔岩源"
@@ -2210,10 +2952,11 @@
 	reward.1C85D8105C30003A.title: "无法破坏-附魔书"
 	reward.1D5F033259F14AEA.title: "强化耐久-附魔书"
 	reward.21AD2742AE46AC69.title: "新增3个通用饰品槽位"
+	reward.243DE185C1F88180.title: "一键清除掉落物（附近32格）"
 	reward.2457A3C2D4CAE01E.title: "抢夺X"
 	reward.274A016FEF517246.title: "白天"
-	reward.290745037419986D.title: "第二章似乎解锁了新的内容..."
-	reward.37131317B738BA6F.title: "ME无限频道"
+	reward.30B847367A3AF052.title: "一键收集掉落物（附近32格）"
+	reward.365530FF50A21145.title: "取消进度提示"
 	reward.3773B3E5548EFF17.title: "免疫冻伤"
 	reward.38D4E74D70C8E8C8.title: "10x 流浪拴绳"
 	reward.3B1F02D6B14BF19D.title: "免疫火焰伤害"
@@ -2222,19 +2965,22 @@
 	reward.4D3437F4F4AC0E32.title: "禁用鞘翅移动速度检测"
 	reward.515B5DE5E5B6D418.title: "免疫摔落"
 	reward.569604C6E6F80EED.title: "解锁商店"
-	reward.576A6793664E74A1.title: "你还需要这些黑曜石回来"
+	reward.5A04A378F8305496.title: " AE无限频道限制"
 	reward.5A79D3745ECBC985.title: "中午"
 	reward.5BF9AB6171682FFC.title: "阿里阿德涅的线团"
 	reward.5DFF39A1FBB06B1F.title: "&6关闭&r死亡不掉落"
 	reward.5E65E3F8D73B343D.title: "链锤附魔"
 	reward.64F3FDA30C11A8C7.title: "晚上"
+	reward.65D89B62F6EB80FB.title: "这个任务是完不成的"
 	reward.67EE12F0696CF184.title: "三更半夜"
 	reward.74F0DC3A163BA154.title: "让暴风雨来的更猛烈些吧"
+	reward.7E920EA2F64ACD2A.title: "看什么看"
 	reward.7EFB9C3935C67D6C.title: "经验修补-附魔书"
 	reward.7F03CA364C8B5CE8.title: "死亡不掉落（防止资源损失）"
 	reward_table.02ACD98B3110F021.title: "宠物"
 	reward_table.04BFD3A240FF1832.title: "随机平凡资源奖励"
 	reward_table.071A21EAD881DA3E.title: "默认世界指令"
+	reward_table.09CDEFE099C7D4EE.title: "处理掉落物"
 	reward_table.0E28CBB725775811.title: "石材"
 	reward_table.0E67F3886A865A97.title: "暮色"
 	reward_table.0F7CED0D73039047.title: "药水"
@@ -2252,82 +2998,99 @@
 	reward_table.580A8B17B200187C.title: "死亡不掉落"
 	reward_table.7E073805350AA2DA.title: "机械动力奖励"
 	reward_table.7E0C70488337BA3A.title: "猪灵赌场"
+	task.00B888EC2B5FED00.title: "三级战斗神殿"
 	task.00DDF09BC7A961E4.title: "Any #twilightforest:scepters"
+	task.00F6388177089298.title: "天际征服者"
+	task.01D2EE5E7FF289B2.title: "斗兽场"
 	task.01D4599A0C4B39B9.title: "参与瓦尔特的日志"
 	task.01E93003516F53BE.title: "作物"
-	task.031E3120ACAFC715.title: "主食"
+	task.0530BEACB88DD0A1.title: "丛林"
+	task.068F482FAA671A34.title: "Any #c:music_discs"
 	task.07A0F7E1FB89E4E1.title: "木材"
 	task.08C0A6A844AB91F9.title: "饰品"
 	task.0D21DA2DD7800A95.title: "混凝土粉末"
-	task.0DB53BDD51A72C89.title: "Any #minecraft:logs"
+	task.0F4AD9489EE21EA1.title: "货币战争饰品"
+	task.1187EFA9DF0A90D6.title: "生兔肉"
 	task.11B0FD1F36086EDA.title: "发现试炼密室"
 	task.15E5F7124EB44B7B.title: "参与姬子的日志"
+	task.1617384202526A24.title: "Any #curios:light_cone"
 	task.17609F7148373778.title: "基础装备"
 	task.19E2A394DAB07D3D.title: "观察：铁矿石"
 	task.1D3BE88CC70DAC8E.title: "烤猪肉"
 	task.1DA2D63831090F48.title: "盾牌"
 	task.2016418B6D1571D4.title: "卤肉"
-	task.24F3FA3DC97B7A63.title: "观察浣熊"
+	task.20656E9BDAD24692.title: "原始松木针叶林"
+	task.228FA7260F2F7174.title: "Any #minecraft:hoes"
+	task.25046C83BF17559E.title: "竹林"
 	task.2529F290A869C62C.title: "Any #minecraft:trim_templates"
+	task.25D3242603B12F4B.title: "生鹅肉"
 	task.26370205CE8E607C.title: "樱桃"
 	task.2638DD16ED818D3C.title: "砖块"
-	task.2A4E50974DAB71EA.title: "躺赢道具"
+	task.2657182A8CE6210C.title: "这个任务是完不成的"
+	task.267106CBE12CFE7E.title: "熟兔肉"
 	task.2BE5B9F6F81C1075.title: "睡袋"
 	task.2E4C1C6D9CC20465.title: "棒冰"
 	task.2E4DFB70C449A658.title: "面粉"
+	task.2F5D9E46C838D75A.title: "繁花之宫"
 	task.2F5FE4C424BDF560.title: "生肉"
+	task.2FFAEA91C03624C4.title: "四级战斗神殿"
 	task.31D6AC73533B7BC5.title: "生羊肉"
 	task.31F8E9E5C584BA7D.title: "烤羊肉"
+	task.3356B8B51F31A10F.title: "白桦森林"
 	task.34230B828E5A59B5.title: "水果"
-	task.34443CAA6C774580.title: "脚饰"
 	task.36E233C018A242B8.title: "奖励一览"
 	task.370495409C6B883B.title: "烤牛肉"
+	task.37082B3B0F62509F.title: "或许应该先写好遗嘱..."
 	task.39937F9D5F32CEA9.title: "羊毛"
 	task.3A32AD39ADB48771.title: "常见工作方块"
 	task.3B2E2874052F25B4.title: "果酱"
 	task.3CEA7BA04FCA6A0C.title: "靴子"
 	task.3EB0B3C3531175CA.title: "试炼开始！"
 	task.3FF8A684C33BEFE8.title: "Any #c:armors"
-	task.40FE97218C0891AE.title: "饮品"
 	task.4148DD5E44351B65.title: "护腿"
+	task.4247FDBB1D0D01E5.title: "末地远古城市"
 	task.444C6ED4E73FECA3.title: "熟鱼肉"
-	task.467AF8568BC99285.title: "流体"
 	task.46ABDDE70C52C569.title: "Any #kaleidoscope_cookery:kitchen_knife"
 	task.46CF43030785A08B.title: "任务引导"
-	task.49D90A93F5F7FED4.title: "Any #c:cobblestones"
+	task.48C8BC460F8291CC.title: "针叶林"
+	task.4AD4D87AE0FE35B0.title: "天际挑战者"
 	task.4C79BC16850BA636.title: "种子"
-	task.4CAA50207744C087.title: "物品"
 	task.4D31126000DA2C2A.title: "生猪肉"
 	task.4F261C40B787B370.title: "烤串"
 	task.4F5B8446529F776A.title: "炸物"
-	task.504649822009B4E9.title: "箱子"
-	task.50D0E766708B8083.title: "清楚掉落物"
+	task.4FC0E4DFDA54E597.title: "深色针叶林"
+	task.50D0E766708B8083.title: "处理掉落物"
 	task.514B31D04250D2A8.title: "参与丹恒的日志"
 	task.528B40DA74456060.title: "生鱼肉"
 	task.5467754DEFAED893.title: "头盔"
-	task.55FDD5A2DA470316.title: "跨空间"
-	task.57CBDD470DFEF67A.title: "头饰"
+	task.55B43098CC1A2445.title: "原始云杉针叶林"
 	task.5873AB1A56CEA799.title: "任意书"
-	task.59DE9454988A8282.title: "元素晶石"
-	task.5C0B0475A2313B05.title: "切食机"
+	task.5A6392BC57AAEF48.title: "原始白桦森林"
+	task.5BA9A6B73A9F75EB.title: "末地城堡"
 	task.5D2653C3DB93F22B.title: "参与三月七的日志"
 	task.5DF6B5998BFF3939.title: "发现宝库"
 	task.5F70BCF8B18C613E.title: "不祥之瓶"
 	task.5F9A2F2A837AB52E.title: "疯狂星期四"
+	task.61414B3C56099872.title: "天际驰骋者"
 	task.61A4FCEEFA229872.title: "陶瓦"
-	task.667C5731EA67A376.title: "主菜"
 	task.66E7BE0F4AF2F86D.title: "混凝土"
 	task.67444523DC9D6B3C.title: "生鸡肉"
 	task.6819A3355457AC1D.title: "Any #c:potions"
 	task.6A31E2CF1EBD56FB.title: "熟鸡肉"
 	task.6AAA21CD6A25C6A0.title: "鱼类"
 	task.6C198EC19EAEEED5.title: "冰淇淋"
+	task.6D5199E1549F8A39.title: "熟鹅肉"
+	task.6EFB82337B5F5641.title: "积雪的针叶林"
+	task.733468BB7E2EFA8C.title: "五级战斗神殿"
+	task.73995DE53E1BD147.title: "提丰遗骸"
 	task.73F78F56D2670AA6.title: "肉干"
 	task.74820016BB865554.title: "生牛肉"
-	task.74BF3625323E4F47.title: "能量"
 	task.776EB75E5DFF9AFC.title: "开启开拓之旅"
 	task.78A25439FDBCF71D.title: "胸甲"
+	task.798EF2C7E703A7B0.title: "稀疏丛林"
 	task.7A3481E34A153238.title: "Any #artifacts:artifacts"
 	task.7AE6F61276BFB5CD.title: "木板"
+	task.7BD243403E6C323C.title: "天际驰骋者"
 	task.7DE0E563FC9350DC.title: "发现下界要塞"
+	task.7F992ABCB7A14704.title: "发现三叉戟试炼神殿"
 }

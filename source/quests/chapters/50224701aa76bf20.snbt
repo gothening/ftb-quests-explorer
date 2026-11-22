@@ -10,24 +10,52 @@
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [{
-		entity_vis_size: 1.0f
-		id: "4BD8594452561867"
-		rewards: [{
-			count: 5
-			id: "128E3EC916E61BC6"
-			item: {
-				count: 1
-				id: "primogemcraft:xingqiong"
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "4BD8594452561867"
+			rewards: [{
+				count: 5
+				id: "128E3EC916E61BC6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0949EE22C85A473E"
+				item: { count: 1, id: "quark:abacus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "earthmobsmod:mud_bucket"
 			}
-			type: "item"
-		}]
-		tasks: [{
-			id: "0949EE22C85A473E"
-			item: { count: 1, id: "quark:abacus" }
-			type: "item"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+			id: "4A632905477275BC"
+			tasks: [{
+				consume_items: false
+				id: "1CAB6FD29517A17A"
+				item: { count: 1, id: "earthmobsmod:mud_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A1CC73447E1DE04"
+			tasks: [{
+				id: "1016AFB9A3594E89"
+				item: { count: 1, id: "buildinggadgets2:gadget_building" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+	]
 }

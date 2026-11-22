@@ -46,8 +46,8 @@
 			entity_vis_size: 1.0f
 			id: "029ED8FA12828245"
 			tasks: [{
-				id: "0166464BF5DD3584"
-				item: { count: 1, id: "chemlib:magnesium" }
+				id: "49A676155C7D7FF6"
+				item: { count: 1, id: "moremekanismprocessing:magnesium_ingot" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -128,8 +128,8 @@
 			entity_vis_size: 1.0f
 			id: "6276EFB93F68002D"
 			tasks: [{
-				id: "41CD0197B2CB26AD"
-				item: { count: 1, id: "chemlib:chromium" }
+				id: "70959FC4750523D5"
+				item: { count: 1, id: "thetitansneo:chromium_ingot" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -162,7 +162,7 @@
 			id: "459B881A86C0E6C9"
 			tasks: [{
 				id: "31A9085ADB491BA8"
-				item: { count: 1, id: "ultramarine:cobalt_dust" }
+				item: { count: 1, id: "chemlib:cobalt_dust" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -458,7 +458,7 @@
 			id: "682088B09EE00FAE"
 			tasks: [{
 				id: "61E392418CD3AA2C"
-				item: { count: 1, id: "mekmm:ingot_silver" }
+				item: { count: 1, id: "alltheores:silver_ingot" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -480,7 +480,7 @@
 			id: "215B79F86DAFA5BF"
 			tasks: [{
 				id: "6622775372969062"
-				item: { count: 1, id: "alltheores:platinum_ingot" }
+				item: { count: 1, id: "oritech:platinum_ingot" }
 				type: "item"
 			}]
 			x: 11.5d

@@ -26,6 +26,19 @@ function mimeForFile(filePath) {
   return MIME_BY_EXTENSION[path.extname(filePath).toLowerCase()] ?? "application/octet-stream";
 }
 
+function listTextureFiles(directory, relativeDirectory = "") {
+  const files = [];
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const relative = relativeDirectory ? `${relativeDirectory}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      files.push(...listTextureFiles(path.join(directory, entry.name), relative));
+    } else if (entry.name.toLowerCase().endsWith(".png")) {
+      files.push(`textures/${relative}`);
+    }
+  }
+  return files;
+}
+
 function parseResourceRef(ref) {
   const value = String(ref ?? "").trim();
   if (!value) return null;
@@ -324,6 +337,51 @@ export class ResourceResolver {
     const resolved = resolveItemIconDetailed(this, itemId).asset ?? null;
     this.itemIconCache.set(itemId, resolved);
     return resolved;
+  }
+
+  // Models with a runtime-only loader (builtin/entity, codechickenlib:class)
+  // still ship a flat texture under item/ block/ or entity/ often named after
+  // the item, so fall back to a basename lookup instead of a blank icon.
+  textureStemIndex() {
+    if (this.textureStemIndexCache) return this.textureStemIndexCache;
+    const index = new Map();
+    const add = (namespace, resourcePath) => {
+      const stem = resourcePath.slice(resourcePath.lastIndexOf("/") + 1, -4);
+      const key = `${namespace}:${stem}`;
+      const list = index.get(key);
+      if (list) list.push(resourcePath);
+      else index.set(key, [resourcePath]);
+    };
+    for (const key of this.modJars.buildIndex().keys()) {
+      const colon = key.indexOf(":");
+      const namespace = key.slice(0, colon);
+      const resourcePath = key.slice(colon + 1);
+      if (/^textures\/(item|block|entity)\//.test(resourcePath)) add(namespace, resourcePath);
+    }
+    for (const root of this.filesystem.roots) {
+      const assetsRoot = path.join(root, "assets");
+      if (!fs.existsSync(assetsRoot)) continue;
+      for (const namespace of fs.readdirSync(assetsRoot)) {
+        const texturesRoot = path.join(assetsRoot, namespace, "textures");
+        if (!fs.existsSync(texturesRoot)) continue;
+        for (const resourcePath of listTextureFiles(texturesRoot)) {
+          if (/^textures\/(item|block|entity)\//.test(resourcePath)) add(namespace, resourcePath);
+        }
+      }
+    }
+    this.textureStemIndexCache = index;
+    return index;
+  }
+
+  findTextureByStem(namespace, stem) {
+    const candidates = this.textureStemIndex().get(`${namespace}:${stem}`);
+    if (!candidates?.length) return null;
+    const rank = (resourcePath) => (resourcePath.startsWith("textures/item/") ? 0
+      : resourcePath.startsWith("textures/block/") ? 1 : 2);
+    const [best] = [...candidates].sort((left, right) => (rank(left) - rank(right))
+      || (left.length - right.length)
+      || left.localeCompare(right));
+    return { path: best };
   }
 
   resolveItemIconDetails(itemId) {

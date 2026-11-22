@@ -1,0 +1,1432 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "54d1657b880ac92e"
+	group: "387494013EF92831"
+	icon: {
+		id: "minecraft:stone"
+	}
+	id: "54D1657B880AC92E"
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font景观"
+			height: 0.4583333333333333d
+			id: "6EB3000156EA772A"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font小型结构"
+			height: 0.4583333333333333d
+			id: "0C4FBD366EF1D78D"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font中型结构"
+			height: 0.4583333333333333d
+			id: "2429622E23035A60"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font大型结构"
+			height: 0.4583333333333333d
+			id: "08F19128349ED12F"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -10.0d
+			y: 3.0d
+		}
+	]
+	order_index: 2
+	quest_enhance_chapter_quest_prerequisites: [8521305843033975632L]
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "09F04ECE875FED3D"
+			rewards: [{
+				id: "1DA3EACF83FD57C6"
+				item: {
+					count: 1
+					id: "oneiricconcept:big_rock"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E5BB2E2E9B952B3"
+				item: { count: 1, id: "oneiricconcept:big_rock" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0A6D1F38D9325825"
+			tasks: [{
+				icon: {
+					id: "minecraft:bone_block"
+				}
+				id: "58451D22F8CF985E"
+				structure: "dungeons_arise:ceryneian_hind"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: -4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1135AA4D4E4779DC"
+			tasks: [{
+				icon: {
+					id: "minecraft:stone"
+				}
+				id: "73995DE53E1BD147"
+				structure: "dungeons_arise:typhon"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "2812302F6B9BA002"
+			tasks: [{
+				id: "497FD981B6480888"
+				structure: "minecraft:jungle_pyramid"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+			}
+			id: "44F4740C025E94A9"
+			tasks: [{
+				id: "74A79ED3BAB7C3F7"
+				structure: "minecraft:desert_pyramid"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "4EB3F91C98310EA1"
+			tasks: [{
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "291F6D71F597DD82"
+				structure: "#minecraft:ruined_portal"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/end_portal_frame_top"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "380294EAE850A34F"
+			tasks: [{
+				id: "1FFA93E21FBB2E76"
+				structure: "minecraft:stronghold"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cyan_wool"
+			}
+			id: "7A24193B3CA18846"
+			tasks: [{
+				id: "57CFAAEF48159CF6"
+				structure: "dungeons_arise:abandoned_temple"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:red_mushroom_block"
+			}
+			id: "32C1DC1F93A68EDC"
+			tasks: [{
+				id: "7591E98A09412F3E"
+				structure: "dungeons_arise:mushroom_house"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:jungle_wood"
+			}
+			id: "081699E000992924"
+			tasks: [{
+				id: "4767A9A8CDFB1EA4"
+				structure: "dungeons_arise:jungle_tree_house"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "5ECE929681785623"
+			tasks: [{
+				id: "135CE647B7DBA0E4"
+				structure: "formationsoverworld:large_temple"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "397077F0FC1D6D4A"
+			tasks: [{
+				id: "5A151168822FD54E"
+				structure: "dungeons_arise:small_blimp"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "7FB0898DB2E3D443"
+			tasks: [{
+				id: "6820D1DBAF21C46D"
+				structure: "dungeons_arise:undead_pirate_ship"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:brown_wool"
+			}
+			id: "5FCC1943B66F4D28"
+			tasks: [{
+				id: "1968BE0C7DB584F9"
+				structure: "dungeons_arise:merchant_campsite"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2451A58236739D49"
+			tasks: [{
+				icon: {
+					id: "minecraft:white_wool"
+				}
+				id: "13F5ABC27B8077BA"
+				structure: "dungeons_arise:illager_galley"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "09D6C6011F123BC9"
+			tasks: [{
+				icon: {
+					id: "minecraft:purple_wool"
+				}
+				id: "48FFC5B21BC4EEBA"
+				structure: "dungeons_arise:illager_campsite"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72785E5CDB52FEA6"
+			tasks: [{
+				icon: {
+					id: "minecraft:oak_planks"
+				}
+				id: "0D1FC5BC096131AE"
+				structure: "dungeons_arise:fishing_hut"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "671F70BA5937E82B"
+			tasks: [{
+				icon: {
+					id: "minecraft:redstone_lamp"
+				}
+				id: "66A37385A7BFB93B"
+				structure: "dungeons_arise:lighthouse"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7EFC55B9126F7E9D"
+			tasks: [{
+				icon: {
+					id: "minecraft:cobblestone"
+				}
+				id: "49E00B2669EE5786"
+				structure: "dungeons_arise:wishing_well"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_leaves"
+			}
+			id: "6174C711B81A6216"
+			tasks: [{
+				id: "2CF5B9C05CDA0A1E"
+				structure: "dungeons_arise:greenwood_pub"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:deepslate_bricks"
+			}
+			id: "50D89A51313D915F"
+			tasks: [{
+				id: "6D62C30BA6BCC518"
+				structure: "ati_structures:dark_tower"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:smooth_basalt"
+			}
+			id: "7FC7234282C02E49"
+			tasks: [{
+				id: "462E39041DF908D9"
+				structure: "ati_structures:deepslate_keep"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:polished_granite"
+			}
+			id: "0A541E8DC7AD5A66"
+			tasks: [{
+				id: "232A23B62880B547"
+				structure: "ati_structures:old_home"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "212FCF8EE3211B5E"
+			tasks: [{
+				id: "027E6178C1EE2EE9"
+				structure: "ati_structures:rotting_temple"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "03E8264BAFFF785F"
+			tasks: [{
+				id: "0D1BD7217DBA95FF"
+				structure: "ati_structures:rotting_temple_underground"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dark_oak_log"
+			}
+			id: "13ED40A6833EE7C3"
+			tasks: [{
+				id: "23B5CECA1A03EA59"
+				structure: "ati_structures:illager_homestead"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:chest_minecart"
+			}
+			id: "33ACC4C351321008"
+			tasks: [{
+				id: "3E4B2B015F635C64"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dark_prismarine"
+			}
+			id: "0BFD7FDCA419884E"
+			tasks: [{
+				id: "28DE779E17ED4A1A"
+				structure: "dungeons_arise:monastery"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dripstone_block"
+			}
+			id: "49705C50135B1657"
+			tasks: [{
+				id: "23AB46FD1CEDDF72"
+				structure: "dungeons_arise:bathhouse"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "2AEDE615A9E4AC7F"
+			tasks: [{
+				id: "777A1ADC81A467D5"
+				structure: "dungeons_arise:heavenly_conqueror"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "0BC209294913119F"
+			tasks: [{
+				id: "513D7DCBCC07EFA3"
+				structure: "dungeons_arise:heavenly_challenger"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "7E12BB1E9DF27004"
+			tasks: [{
+				id: "7BD243403E6C323C"
+				structure: "dungeons_arise:heavenly_rider"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C2DAFC2C3F9FE58"
+			tasks: [{
+				icon: {
+					id: "minecraft:stone_bricks"
+				}
+				id: "01D2EE5E7FF289B2"
+				structure: "dungeons_arise:coliseum"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:spruce_wood"
+			}
+			id: "0D1914903CD68696"
+			tasks: [{
+				id: "6BAB5673B441E305"
+				structure: "dungeons_arise:illager_fort"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "27B1EA1EC6EC1647"
+			tasks: [{
+				icon: {
+					id: "minecraft:light_gray_terracotta"
+				}
+				id: "05EB35C5C97AB5F0"
+				structure: "dungeons_arise:bandit_village"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "03BB4DCBB8E27646"
+			tasks: [{
+				id: "1BC847E1858FB3F1"
+				structure: "dungeons_arise:illager_windmill"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1831BC331F6F98EF"
+			tasks: [{
+				icon: {
+					id: "minecraft:brown_mushroom_block"
+				}
+				id: "6E4EE057CD48C236"
+				structure: "dungeons_arise:mushroom_mines"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mushroom_stem"
+			}
+			id: "785EF58F42228609"
+			tasks: [{
+				id: "10120D9EEDA48038"
+				structure: "dungeons_arise:mushroom_village"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:polished_andesite"
+			}
+			id: "001318922897A70A"
+			tasks: [{
+				id: "0F7CC61885B92490"
+				structure: "dungeons_arise:plague_asylum"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mangrove_planks"
+			}
+			id: "3847DEBD15C8BE5B"
+			tasks: [{
+				id: "71FD88AC069BEF65"
+				structure: "ati_structures:gnome_hut"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dark_oak_planks"
+			}
+			id: "28045A9591CC7612"
+			tasks: [{
+				id: "4DF4B4F7E16EEEE5"
+				structure: "ati_structures:dojo"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mud_bricks"
+			}
+			id: "117734DE2D4D7CE4"
+			tasks: [{
+				id: "73937810436B9715"
+				structure: "ati_structures:small_keep"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cobbled_deepslate"
+			}
+			id: "70A643C5DB66C685"
+			tasks: [{
+				id: "0F49E41EDCB2C680"
+				structure: "ati_structures:dark_keep"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dark_oak_planks"
+			}
+			id: "7B9E61EBE1063C83"
+			tasks: [{
+				id: "2FBE708FE0D8FA91"
+				structure: "ati_structures:old_residence"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "6CC9644C1C1F50D6"
+			tasks: [{
+				id: "5E6CE13292E513E7"
+				structure: "ati_structures:mosque"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:polished_andesite"
+			}
+			id: "5B791844DF89BAFB"
+			tasks: [{
+				id: "27ABEFAD8B0F8E20"
+				structure: "ati_structures:illager_tower"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dark_oak_log"
+			}
+			id: "3639341FB297C6CE"
+			tasks: [{
+				id: "74FDD65CF4425E8C"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2C495BB1B1DE7EE0"
+			tasks: [{
+				icon: {
+					id: "minecraft:terracotta"
+				}
+				id: "2F5D9E46C838D75A"
+				structure: "dungeons_arise:shiraz_palace"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lime_stained_glass"
+			}
+			id: "23D1C609427B440B"
+			tasks: [{
+				id: "4013EEEE2B64D54A"
+				structure: "dungeons_arise:keep_kayra"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cherry_leaves"
+			}
+			id: "158D52EBABC803AA"
+			tasks: [{
+				id: "189BC2C089AEB5D7"
+				structure: "dungeons_arise:kisegi_sanctuary"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:deepslate_tiles"
+			}
+			id: "34EB94A2991B0599"
+			tasks: [{
+				id: "61036BDA13F90AD0"
+				structure: "#minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1FE91CFD79D103D6"
+			tasks: [{
+				icon: {
+					id: "minecraft:prismarine_bricks"
+				}
+				id: "4B5CD8CEF5B6515B"
+				structure: "#nova_structures:trident_trial_monument"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "59E6D88CD19998C4"
+			rewards: [{
+				count: 5
+				id: "4829BF47CDBE4646"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:waxed_cut_copper"
+				}
+				id: "6117D9EDBB4D83A5"
+				structure: "minecraft:trial_chambers"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43895104D4958CD4"
+			rewards: [{
+				count: 5
+				id: "285F815454D720E6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:polished_granite"
+				}
+				id: "3FBBC6CE05EE3D4E"
+				structure: "#dungeons_arise:explorer_maps/thornborn_towers"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6B3AC68F34CE8F56"
+			tasks: [{
+				icon: {
+					id: "minecraft:obsidian"
+				}
+				id: "35B3BEED67C39117"
+				structure: "dungeons_arise:foundry"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oxidized_cut_copper"
+			}
+			id: "58CD3C53AC4DE9F5"
+			tasks: [{
+				id: "240C23FA5EFE0875"
+				structure: "dungeons_arise:mechanical_nest"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:magenta_terracotta"
+			}
+			id: "59CDAB6B3D6C1C18"
+			tasks: [{
+				id: "13551960C9870456"
+				structure: "dungeons_arise:bandit_towers"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "56FC9BCAC804441D"
+			tasks: [{
+				icon: {
+					id: "minecraft:red_glazed_terracotta"
+				}
+				id: "3B4655D2F3BAA9FB"
+				structure: "dungeons_arise:infested_temple"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "3D4046C3B5F09437"
+			tasks: [{
+				id: "797F56686E4D9A88"
+				structure: "dungeons_arise:scorched_mines"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:andesite"
+			}
+			id: "20B06FD86E7D0767"
+			tasks: [{
+				id: "76CE172EEC2E2566"
+				structure: "nova_structures:lone_citadel"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bookshelf"
+			}
+			id: "71701E2DA2647448"
+			tasks: [{
+				id: "119E706F10D04B0C"
+				structure: "nova_structures:illager_manor"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "6E2F1FF1F79134F2"
+			tasks: [{
+				id: "1AADEB652DA50021"
+				structure: "nova_structures:ruin_town"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cauldron"
+			}
+			id: "26298DC4D0CFDC68"
+			tasks: [{
+				id: "64671330511202B1"
+				structure: "nova_structures:witch_villa"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:slime_block"
+			}
+			id: "6D4A1D8B364FEABE"
+			tasks: [{
+				id: "767705787842F422"
+				structure: "nova_structures:toxic_lair"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "117B2DD45F5B8620"
+			tasks: [{
+				id: "3175E7FE192E34B8"
+				structure: "dungeons_arise:illager_corsair"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "4A70EBB8EB36F71E"
+			tasks: [{
+				id: "1C350D1DD04E3242"
+				structure: "dungeons_arise_seven_seas:unicorn_galleon"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_terracotta"
+			}
+			id: "022B9A93AF1098EB"
+			tasks: [{
+				id: "12737554E2DD5161"
+				structure: "dungeons_arise_seven_seas:victory_frigate"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_planks"
+			}
+			id: "15CF7B63D08A0B9E"
+			tasks: [{
+				id: "1D6FAA2B6756B579"
+				structure: "dungeons_arise_seven_seas:pirate_junk"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:spruce_planks"
+			}
+			id: "1D5C46E237651F38"
+			tasks: [{
+				id: "616FF3F4BF2B7B78"
+				structure: "dungeons_arise_seven_seas:corsair_corvette"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "6A2D105C9EB309EF"
+			tasks: [{
+				id: "1BA3BF29167A6013"
+				structure: "ati_structures:ancient_temple"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:polished_deepslate"
+			}
+			id: "5962BC2382EF0F68"
+			tasks: [{
+				id: "4DEB75556ADF83A1"
+				structure: "ati_structures:ati_stoneworks"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:smooth_sandstone"
+			}
+			id: "3B7A3294AB45B7C8"
+			tasks: [{
+				id: "4AC97DEA2DAFBC51"
+				structure: "ati_structures:desert_outpost"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "37BD859DCDE33D97"
+			tasks: [{
+				id: "25529612FBB70193"
+				structure: "ati_structures:fortified_temple"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:polished_granite"
+			}
+			id: "52E7F8A86B0FB457"
+			tasks: [{
+				id: "3906C963CDED166F"
+				structure: "ati_structures:granite_fort"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "3AB9452856E91985"
+			tasks: [{
+				id: "2B977D6136545B18"
+				structure: "ati_structures:herobrine_stronghold"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bamboo_planks"
+			}
+			id: "04B11F84A5B277F1"
+			tasks: [{
+				id: "7EF61C4C184A54C0"
+				structure: "ati_structures:jungle_settlement"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_planks"
+			}
+			id: "1A8651D4BAB1F11E"
+			tasks: [{
+				id: "63CF33452F6A3AC4"
+				structure: "ati_structures:manor"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:quartz_block"
+			}
+			id: "56A3F837B895299E"
+			tasks: [{
+				id: "77F0082B6642E10D"
+				structure: "ati_structures:marble_chateau"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:smooth_basalt"
+			}
+			id: "7BD12B199DC4BB95"
+			tasks: [{
+				id: "1EE5096305AD9310"
+				structure: "ati_structures:old_fort"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "022A24E571DC81F7"
+			tasks: [{
+				id: "568B07E7567FA37A"
+				structure: "ati_structures:quarry"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "422B497EF8113F8C"
+			tasks: [{
+				id: "0467EC07ACD7E7A0"
+				structure: "ati_structures:ruined_castle"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:packed_mud"
+			}
+			id: "40F65725684D98EA"
+			tasks: [{
+				id: "0CB5C315BFFEF789"
+				structure: "ati_structures:sinking_temple"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "0B07E3051E7C0DF5"
+			tasks: [{
+				id: "25C26E0067B42F85"
+				structure: "ati_structures:steam_house"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "37D36965FB3DDB7C"
+			tasks: [{
+				id: "4534A1BF6032931C"
+				structure: "ati_structures:tavern"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "636F1F2C71A18CA8"
+			tasks: [{
+				id: "53F8887D4DD51A51"
+				structure: "ati_structures:villager_inn"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "15C412E234453F4C"
+			tasks: [{
+				id: "2CD421DA8747DDDE"
+				structure: "ati_structures:warden_monument"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "181ED1D5396BC7AA"
+			tasks: [{
+				id: "6C3362371E3AFC9D"
+				structure: "ati_structures:wither_keep"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "60BDF67221CA71CF"
+			tasks: [{
+				id: "1F5E057204B74AA1"
+				structure: "ati_structures:arachnid_dwelling"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stripped_oak_wood"
+			}
+			id: "595DAB5C7F0F87AC"
+			tasks: [{
+				id: "1D6F94932E6E0622"
+				structure: "ati_structures:monastery_tower"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stripped_spruce_wood"
+			}
+			id: "1C921AAE189F8996"
+			tasks: [{
+				id: "454F0EE940A1CFD3"
+				structure: "ati_structures:overgrown_outpost"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "714AA728425D702F"
+			tasks: [{
+				id: "64C0BC7526A2C2A4"
+				structure: "ati_structures:underground_monument"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "748BCEC70127175B"
+			tasks: [{
+				id: "52E5113B0A4E5D70"
+				structure: "ati_structures:ancient_vessel"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "334799257C1C2BE2"
+			tasks: [{
+				id: "43BC9FB2B46AB374"
+				structure: "ati_structures:ice_tribe"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "1A233E12EB8B00A7"
+			tasks: [{
+				id: "17A84D8DE9517F09"
+				structure: "ati_structures:woodland_keep"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "11ED7F2CD7FA34B8"
+			tasks: [{
+				id: "10DE733A3F35B821"
+				structure: "ati_structures:castillo"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "13BA5DC0352954E9"
+			tasks: [{
+				id: "0564EA6AC90286CD"
+				structure: "ati_structures:catalonian_castle"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 1.5d
+		}
+	]
+}

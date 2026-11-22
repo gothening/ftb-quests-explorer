@@ -1,0 +1,18 @@
+{
+	id: "09CDEFE099C7D4EE"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			command: "/kill @e[type=item,distance=..32]"
+			id: "243DE185C1F88180"
+			team_reward: false
+			type: "command"
+		}
+		{
+			command: "/tp @e[type=item,distance=..32] @p"
+			id: "30B847367A3AF052"
+			type: "command"
+		}
+	]
+}

@@ -4,7 +4,7 @@
 	filename: "67d40010185daeb6"
 	group: "64455473278BA5BB"
 	icon: {
-		id: "primogemcraft:shenmiwanou"
+		id: "primogemcraft:unidentified_doll"
 	}
 	id: "67D40010185DAEB6"
 	images: [{
@@ -72,11 +72,52 @@
 			id: "326FCE9A8054EECB"
 			tasks: [{
 				id: "7C448F101162137C"
-				item: { count: 1, id: "primogemcraft:shenmiwanou" }
+				item: { count: 1, id: "primogemcraft:unidentified_doll" }
 				type: "item"
 			}]
 			x: 2.0d
 			y: -1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "earthmobsmod:teacup_pig_pot"
+			}
+			id: "383267E179306873"
+			tasks: [{
+				consume_items: false
+				id: "03467AC1A7863D79"
+				item: { count: 1, id: "earthmobsmod:teacup_pig_pot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "earthmobsmod:horn_flute"
+			}
+			id: "259BB0A9936F9AE4"
+			tasks: [{
+				consume_items: false
+				id: "1902F9E761C6865E"
+				item: { count: 1, id: "earthmobsmod:horn_flute" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "554DB2FD8E691D48"
+			tasks: [{
+				id: "517CC66314AD421A"
+				item: { count: 1, id: "earthmobsmod:carved_melon" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
 		}
 	]
 }

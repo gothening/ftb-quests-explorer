@@ -18,34 +18,22 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:xingqiong"
+				id: "primogemcraft:stellar_jade"
 			}
 			id: "07443A3474907A5A"
-			rewards: [
-				{
-					id: "3295380B71497444"
-					item: {
-						count: 1
-						id: "oneiricconcept:stardust_baseballer"
+			rewards: [{
+				auto: "enabled"
+				exclude_from_claim_all: true
+				icon: {
+					components: {
+						"ftbquests:icon": "ftbteams:textures/accept.png"
 					}
-					type: "item"
+					id: "ftbquests:custom_icon"
 				}
-				{
-					id: "463E32C878FD8950"
-					item: {
-						count: 1
-						id: "mcphone:phone"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					exclude_from_claim_all: true
-					id: "107BB0CF20BD6E88"
-					table_id: 511758800198425150L
-					type: "all_table"
-				}
-			]
+				id: "107BB0CF20BD6E88"
+				table_id: 511758800198425150L
+				type: "all_table"
+			}]
 			shape: "none"
 			size: 4.0d
 			tasks: [{
@@ -68,15 +56,16 @@
 			}
 			id: "4B029A2373BB8A55"
 			rewards: [{
-				command: "/kill @e[type=item]"
-				id: "174AF7FA7AAB5D63"
-				type: "command"
+				exclude_from_claim_all: true
+				id: "7394655BA26A1B22"
+				table_id: 706484464498758894L
+				type: "choice"
 			}]
 			tasks: [{
 				id: "50D0E766708B8083"
 				type: "checkmark"
 			}]
-			x: -6.5d
+			x: -7.0d
 			y: 0.0d
 		}
 		{
@@ -115,7 +104,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
+			x: -5.0d
 			y: 0.0d
 		}
 		{
@@ -129,6 +118,12 @@
 			id: "1763F5AB4D647A7D"
 			rewards: [{
 				command: "/gamerule doInsomnia false"
+				icon: {
+					components: {
+						"ftbquests:icon": "better_beacons:textures/mob_effect/phantom_bane.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
 				id: "4EB69189DFF04046"
 				type: "command"
 			}]
@@ -136,7 +131,7 @@
 				id: "042597B561F3F7FB"
 				type: "checkmark"
 			}]
-			x: -5.5d
+			x: -6.0d
 			y: 0.0d
 		}
 		{
@@ -208,6 +203,30 @@
 			}]
 			x: -4.0d
 			y: 1.0d
+		}
+		{
+			can_repeat: true
+			entity_vis_size: 1.0f
+			id: "5BA541DB8FCC93A9"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				command: "/kill @p"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftbchunks:textures/waypoint_death.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "7E920EA2F64ACD2A"
+				type: "command"
+			}]
+			tasks: [{
+				id: "37082B3B0F62509F"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
 		}
 	]
 }
