@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "3f55c241aab4f414"
 	group: "7E18D2B281281CE2"
 	icon: {
@@ -12,9 +12,6 @@
 	id: "3F55C241AAB4F414"
 	images: [ ]
 	order_index: 2
-	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -330,7 +327,7 @@
 				type: "item"
 			}]
 			x: 10.5d
-			y: 10.0d
+			y: 9.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -345,7 +342,7 @@
 				type: "item"
 			}]
 			x: 11.5d
-			y: 10.0d
+			y: 9.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -360,7 +357,7 @@
 				type: "item"
 			}]
 			x: 12.5d
-			y: 10.0d
+			y: 9.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1155,7 +1152,7 @@
 				type: "item"
 			}]
 			x: 13.5d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1170,7 +1167,7 @@
 				type: "item"
 			}]
 			x: 11.5d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1185,7 +1182,7 @@
 				type: "item"
 			}]
 			x: 10.5d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1200,7 +1197,7 @@
 				type: "item"
 			}]
 			x: 12.5d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1259,8 +1256,8 @@
 				item: { count: 1, id: "projecte:gem_boots" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 8.0d
+			x: 2.5d
+			y: 11.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1274,8 +1271,8 @@
 				item: { count: 1, id: "projecte:gem_chestplate" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 8.0d
+			x: 0.5d
+			y: 11.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1289,8 +1286,8 @@
 				item: { count: 1, id: "projecte:gem_helmet" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 8.0d
+			x: -0.5d
+			y: 11.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1304,8 +1301,8 @@
 				item: { count: 1, id: "projecte:gem_leggings" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 8.0d
+			x: 1.5d
+			y: 11.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2099,7 +2096,7 @@
 				type: "item"
 			}]
 			x: 13.5d
-			y: 10.0d
+			y: 9.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2140,6 +2137,50 @@
 			}]
 			x: 18.5d
 			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5FAF7C00AC27370F"
+			tasks: [{
+				id: "21FF13D4B1CAB3CE"
+				item: { count: 1, id: "thetitansneo:harcadium_helmet" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4CECBEBF4FCA0A98"
+			tasks: [{
+				id: "0CF5B604DE0592F5"
+				item: { components: { "minecraft:custom_data": { SolsItemRarity: "UNCOMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATK_PERCENT", MainStatValue: 7.0d, RerollCount: 0, Seed: -993108717638084448L, SubStats: [{ Type: "DEF_FLAT", Upgrades: 0, Value: 0.5d }], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "28372092490E8680"
+			tasks: [{
+				id: "6D8C5863CF2073D3"
+				item: { components: { "minecraft:custom_data": { SolsItemRarity: "RARE", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATK_FLAT", MainStatValue: 1.0d, RerollCount: 0, Seed: 4942483600764926368L, SubStats: [ { Type: "MOVEMENT_SPEED", Upgrades: 0, Value: 1.5d }, { Type: "CRIT_DAMAGE", Upgrades: 0, Value: 7.0d } ], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_leggings" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7EC1217C462CA59E"
+			tasks: [{
+				id: "6057801844D5DF61"
+				item: { components: { "minecraft:custom_data": { SolsItemRarity: "COMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "HP_FLAT", MainStatValue: 3.0d, RerollCount: 0, Seed: -2617493883245411980L, SubStats: [ ], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_boots" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
 		}
 	]
 }

@@ -163,6 +163,11 @@ export function collectAssetRefs(model) {
   };
   const addImage = (ref) => add("image", ref);
   const addItem = (item) => add("item", item?.id);
+  const addBlockTextures = (item) => {
+    for (const ref of Object.values(item?.resolution?.blockModel?.textures ?? {})) {
+      addImage(ref);
+    }
+  };
 
   for (const ref of [
     "ftblibrary:textures/gui/background_squares.png",
@@ -196,24 +201,32 @@ export function collectAssetRefs(model) {
 
   for (const chapter of model.chapters) {
     addItem(chapter.icon);
+    addBlockTextures(chapter.icon);
     for (const image of model.images.filter((entry) => entry.chapterId === chapter.id)) addImage(image.image);
   }
   for (const quest of model.quests) {
     const icon = questIconRef(quest);
     add(icon.kind, icon.ref);
+    addBlockTextures(quest.icon);
     for (const task of quest.tasks) {
       const taskAsset = taskIconRef(task);
       add(taskAsset.kind, taskAsset.ref);
+      addBlockTextures(task.icon);
+      addBlockTextures(task.item);
     }
     for (const reward of quest.rewards) {
       const rewardAsset = rewardIconRef(reward);
       add(rewardAsset.kind, rewardAsset.ref);
+      addBlockTextures(reward.icon);
+      addBlockTextures(reward.item);
     }
   }
   for (const rewardTable of model.rewardTables) {
     for (const entry of rewardTable.entries) {
       const rewardAsset = rewardIconRef(entry.reward);
       add(rewardAsset.kind, rewardAsset.ref);
+      addBlockTextures(entry.reward.icon);
+      addBlockTextures(entry.reward.item);
     }
   }
 

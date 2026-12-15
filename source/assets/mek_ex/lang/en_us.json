@@ -1,6 +1,5 @@
 {
   "itemGroup.mek_ex.mekanism_expand": "Mekanism: Expand",
-
   "block.mek_ex.potion_nebulizer": "Potion Nebulizer",
   "block.mek_ex.basic_wind_generator": "Basic Wind Generator",
   "block.mek_ex.advanced_wind_generator": "Advanced Wind Generator",
@@ -13,7 +12,6 @@
   "block.mek_ex.antimatter_supercharged_coil": "Antimatter Supercharged Coil",
   "block.mek_ex.block_antimatter": "Block of Antimatter",
   "block.mek_ex.multiblocks_builder": "MultiblocksBuilder",
-
   "description.mek_ex.nuclear_control_tank": "The casing used in the Nuclear Control Tank multiblock, a structure capable of storing great amounts of fluid and chemicals and radioactive materials.",
   "description.mek_ex.nuclear_control_valve": "A valve that can be placed on a Nuclear Control Tank multiblock, allowing for fluids and chemicals and and radioactive materials. to be inserted and extracted via external piping.",
   "description.mek_ex.neutron_activator": "A powered and self-radiation chemical activating machine.",
@@ -33,9 +31,8 @@
   "description.mek_ex.potion_nebulizer": "A machine that can nebulize potion, extending the duration of the nebulize potion to 10 times the original",
   "description.mek_ex.sonar_detection_unit": "Scans nearby blocks matching configured filters and outlines them. Stack up to 4 for larger range.",
   "description.mek_ex.multiblocks_builder": "A machine that quickly builds multiblock structures.",
-
   "gui.mek_ex.upgrades.capacity_effect": "Energy storage multiplier: 1.5x per upgrade",
-  "gui.mek_ex.nuclear_control_tank":"Nuclear Control Tank",
+  "gui.mek_ex.nuclear_control_tank": "Nuclear Control Tank",
   "gui.mek_ex.environmental_radiation_generator": "Environmental Radiation Generator",
   "gui.mek_ex.radiation_storage": "Rad: %s/%s",
   "gui.mek_ex.environmental_radiation": "Radiation: %s",
@@ -86,7 +83,6 @@
   "gui.mek_ex.multiblocks_builder.status.done": "Done",
   "gui.mek_ex.multiblocks_builder.status.no_recipe": "No recipe",
   "gui.mek_ex.multiblocks_builder.status.no_energy": "No power",
-
   "recipe.mek_ex.multiblock_build.unnamed": "Unnamed Multiblock",
   "recipe.mek_ex.multiblock.dynamic_tank": "Dynamic Tank",
   "recipe.mek_ex.multiblock.induction_matrix": "Induction Matrix",
@@ -99,7 +95,6 @@
   "recipe.mek_ex.multiblock.industrial_turbine_no_water_return": "Industrial Turbine (No Water Return)",
   "recipe.mek_ex.multiblock.fusion_reactor": "Fusion Reactor",
   "recipe.mek_ex.multiblock.mekanism_heart": "Mekanism Heart",
-
   "container.mek_ex.basic_wind_generator": "Basic Wind Generator",
   "container.mek_ex.advanced_wind_generator": "Advanced Wind Generator",
   "container.mek_ex.elite_wind_generator": "Elite Wind Generator",
@@ -111,7 +106,6 @@
   "container.mek_ex.multiblocks_builder": "MultiblocksBuilder",
   "container.mek_ex.electric_skateboard": "Electric Skateboard",
   "container.mek_ex.block_antimatter": "Mekanism Heart",
-
   "item.mek_ex.upgrade_capacity": "Capacity Upgrade",
   "item.mek_ex.upgrade_void": "Void Upgrade",
   "upgrade.mek_ex.void": "Void",
@@ -119,17 +113,12 @@
   "gui.mek_ex.upgrades.void_effect": "Void: +12.5% ore keep chance per upgrade (100% at 8)",
   "item.mek_ex.electric_skateboard": "Electric Skateboard",
   "item.mek_ex.module_sonar_detection_unit": "Sonar Detection Unit",
-
   "module.mek_ex.sonar_detection_unit": "Sonar Detection Unit",
   "module.mek_ex.sonar_filters": "Filters",
-
   "upgrade.mek_ex.capacity.desc": "Increases generator energy storage by 50% per upgrade. Maximum of 4 upgrades.",
   "upgrade.mek_ex.capacity": "Capacity",
-
   "sound_event.mek_ex.environmental_radiation_generator": "Environmental Radiation Generator running",
-
   "entity.mek_ex.electric_skateboard": "Electric Skateboard",
-
   "config.jade.plugin_mek_ex.entity_data_provider": "MekEX Entity Data",
   "config.jade.plugin_mek_ex.tooltip_renderer": "MekEX Energy Display",
   "config.jade.plugin_mek_ex.remove_builtin": "Hide Jade Energy for MekEX"

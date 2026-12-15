@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "front": "earthmobsmod:block/carved_melon",
-    "side": "minecraft:block/melon_side",
-    "top": "minecraft:block/melon_top"
-  }
-}

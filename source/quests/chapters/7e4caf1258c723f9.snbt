@@ -1,16 +1,24 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "7e4caf1258c723f9"
 	group: "7E18D2B281281CE2"
 	icon: {
 		id: "twilightforest:lich_trophy"
 	}
 	id: "7E4CAF1258C723F9"
-	images: [ ]
+	images: [{
+		click_action: "none:quest_enhance:text_v3:10.0:37:kaleidoscope_chinesefood:couplet_font即使银河暮色苍茫，仍应将长夜照亮。"
+		color: 16777045
+		height: 0.4583333333333333d
+		id: "6EADC77D7A8D8E49"
+		image: ""
+		rotation: 0.0d
+		width: 1.4166666666666667d
+		x: -2.0d
+		y: -10.5d
+	}]
 	order_index: 1
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{

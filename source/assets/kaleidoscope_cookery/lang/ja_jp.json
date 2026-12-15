@@ -205,7 +205,7 @@
   "tooltip.kaleidoscope_cookery.stockpot": "熱源の上に設置して料理します。スープの素を加え、食材を加え、蓋をして煮込みます。",
   "tooltip.kaleidoscope_cookery.stockpot.fail": "蓋を開けると調理が一時停止します。手順を間違えると怪しげなシチューが出来上がります。",
   "tooltip.kaleidoscope_cookery.stockpot_lid": "鍋の蓋であり、信頼できる盾でもあります。",
-    "tooltip.kaleidoscope_cookery.teapot.statue.put_ingredient": "準備段階",
+  "tooltip.kaleidoscope_cookery.teapot.statue.put_ingredient": "準備段階",
   "tooltip.kaleidoscope_cookery.teapot.statue.processing": "調理中",
   "tooltip.kaleidoscope_cookery.teapot.statue.finished": "完了",
   "tooltip.kaleidoscope_cookery.teapot.add_tea_fluid.state_incorrect": "現在の状態は %s のため、流体を追加できません",

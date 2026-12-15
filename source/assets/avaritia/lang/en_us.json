@@ -73,9 +73,7 @@
   "advancements.avaritia.singularity.title": "Running low on stock",
   "advancements.avaritia.star_fuel.desc": "Get stellar fuel",
   "advancements.avaritia.star_fuel.title": "Stellar Energy",
-
   "attribute.name.generic.walking_speed": "WALKING SPEED",
-
   "block.avaritia.blaze_cube_block": "Blaze Cube Block",
   "block.avaritia.compressed_chest": "Compressed Chest",
   "block.avaritia.compressed_crafting_table": "Compressed Crafting Table",
@@ -105,7 +103,6 @@
   "block.avaritia.soul_farmland": "Soul Farmland",
   "block.avaritia.star_fuel_block": "Star Fuel Block",
   "block.avaritia.tesseract": "Tesseract",
-
   "button.avaritia.side_config_button_1": "Configure Input and Output",
   "button.avaritia.side_config_button_2": "Click to open the six-sided configuration interface",
   "button.avaritia.lock_button_1": "Recipe Locked",
@@ -114,7 +111,6 @@
   "button.avaritia.lock_button_4": "Can click lock when there is a recipe",
   "button.avaritia.eject_button_1": "Pop-up material",
   "button.avaritia.eject_button_2": "Click to pop up all materials into the inventory",
-
   "config.avaritia.axe_chain_count": "Axe Chain Count",
   "config.avaritia.axe_chain_count.tooltip": "Chain number of endless axe cutting trees",
   "config.avaritia.blade_slash_damage": "Blade Slash Damage",
@@ -221,14 +217,12 @@
   "config.jade.plugin_avaritia.compressor": "Compressor",
   "config.jade.plugin_avaritia.crafting_table": "Avaritia Crafting",
   "config.jade.plugin_avaritia.extreme_smithing": "Extreme Smithing",
-
   "container.end_crafting_table": "End Crafting Table",
   "container.extreme_crafting_table": "Extreme Crafting Table",
   "container.nether_crafting_table": "Nether Crafting Table",
   "container.sculk_crafting_table": "Sculk Crafting Table",
   "container.extreme_smithing": "Extreme Smithing Table",
   "container.infinity_chest": "§6Amount: %s / %s",
-
   "death.attack.infinity": "%1$s was obliterated by %2$s",
   "death.attack.infinity.0": "%1$s was sliced to ribbons",
   "death.attack.infinity.1": "%1$s was sliced to ribbons",
@@ -241,17 +235,14 @@
   "death.attack.infinity.player.2": "%1$s was excised from existence by %2$s",
   "death.attack.infinity.player.3": "%1$s was overkilled by %2$s",
   "death.attack.infinity.player.4": "%1$s was annihilated by %2$s",
-
   "direction.avaritia.down": "down",
   "direction.avaritia.east": "east",
   "direction.avaritia.north": "north",
   "direction.avaritia.south": "south",
   "direction.avaritia.up": "up",
   "direction.avaritia.west": "west",
-
   "effect.avaritia.burning": "Burning",
   "effect.avaritia.burning.description": "Deals fire damage equal to 5% of maximum health every 20 ticks (1 second). \n\nThis debuff forces the creature to lose health and can only be alleviated in water or powder snow.\n\nThe health loss effect is similar to wither or poison.",
-
   "emi.category.avaritia.compressor": "Neutronium Compressor",
   "emi.category.avaritia.end_crafting_table": "End Craft",
   "emi.category.avaritia.extreme_crafting_table": "Extreme Craft",
@@ -261,7 +252,6 @@
   "emi.tooltip.avaritia.neutron_collector": "Collect Neutron Pile",
   "emi.tooltip.avaritia.neutron_pile": "By neutron collector, you can get a neutron pile after a while",
   "emi.tooltip.shapeless.recipe": "Shapeless Recipe",
-
   "gui.avaritia.addChannel.tip1": "Add \"%d\"",
   "gui.avaritia.addChannel.tip2": "§aLClick§r : Add to yours",
   "gui.avaritia.addChannel.tip3": "§dLSHIFT§r + §aLClick§r : Add to public",
@@ -329,7 +319,6 @@
   "gui.avaritia.view.all": "§aAll",
   "gui.avaritia.view.fluid": "§aFluids",
   "gui.avaritia.view.item": "§aItems",
-
   "info.avaritia.channel.add_success": "Success add channel: %s %s %s",
   "info.avaritia.channel.load_error": "Load Channel Error!",
   "info.avaritia.channel.load_finish": "Channel load finished!",
@@ -340,7 +329,6 @@
   "info.avaritia.infinity_chest.load_finish": "Infinity chest load finished!",
   "info.avaritia.infinity_chest.load_success": "Success load infinity chest: %s %s %s",
   "info.avaritia.infinity_chest.save_success": "Success save infinity chest: %s %s %s",
-
   "item.avaritia.blaze_axe": "Blaze Bush Axe",
   "item.avaritia.blaze_bow": "Blaze Shining Bow",
   "item.avaritia.blaze_cube": "Blaze Cube",
@@ -399,10 +387,8 @@
   "item.avaritia.star_fuel": "Star Fuel",
   "item.avaritia.ultimate_stew": "Ultimate Stew",
   "item.avaritia.upgrade_smithing_template": "Upgrade Smithing Template",
-
   "itemGroup.tab.Infinity": "Re:Avaritia",
   "itemGroup.tab.Singularity": "Avaritia:Singularity",
-
   "jei.category.avaritia.compressor": "Neutronium Compressor",
   "jei.category.avaritia.end_crafting_table": "End Craft",
   "jei.category.avaritia.extreme_crafting_table": "Extreme Craft",
@@ -417,17 +403,13 @@
   "jei.tooltip.avaritia.neutron_pile": "By neutron collector, you can get a neutron pile after a while",
   "jei.tooltip.avaritia.refined_coal": "Use Blaze Bush Axe to chop logs and obtain",
   "jei.tooltip.shapeless.recipe": "Shapeless Recipe",
-
   "key.avaritia.categories": "Avaritia KeyBindings",
   "key.avaritia.config": "Open Avaritia Config",
   "key.avaritia.filter": "Open filter screen",
   "key.avaritia.neutron_ring": "Open Neutron Ring",
-
   "rarity.cosmic.name": "Cosmic",
   "rarity.legend.name": "Legend",
-
   "screen.avaritia.side_config.title": "IO Config",
-
   "singularity.avaritia.aluminum": "Aluminum",
   "singularity.avaritia.amethyst_shard": "Amethyst Shard",
   "singularity.avaritia.blue_ice": "Blue Ice",
@@ -457,10 +439,8 @@
   "singularity.avaritia.titanium": "Titanium",
   "singularity.avaritia.uranium": "Uranium",
   "singularity.avaritia.zinc": "Zinc",
-
   "title.avaritia.config.title": "Re：Avaritia",
   "title.avaritia.resourcepack": "Avaritia Old Resourcepack",
-
   "tooltip.armor.desc": "Armor",
   "tooltip.armor_toughness.desc": "Armor Toughness",
   "tooltip.avaritia.active": "%s mode active!",

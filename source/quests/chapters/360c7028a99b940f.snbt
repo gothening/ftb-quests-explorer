@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "360c7028a99b940f"
 	group: "7E18D2B281281CE2"
 	icon: {
@@ -12,9 +12,6 @@
 	id: "360C7028A99B940F"
 	images: [ ]
 	order_index: 3
-	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -29,7 +26,7 @@
 				item: { count: 1, id: "ae2:matter_cannon" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 30.5d
 			y: 3.0d
 		}
 		{
@@ -60,8 +57,8 @@
 				item: { count: 1, id: "allthemodium:allthemodium_mace" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2DD3490F3B931067"]
@@ -77,7 +74,7 @@
 				type: "item"
 			}]
 			x: 16.5d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["73E864890A7F491C"]
@@ -108,8 +105,8 @@
 				item: { count: 1, id: "allthemodium:unobtainium_mace" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["11027C313C6AF5E3"]
@@ -125,7 +122,7 @@
 				type: "item"
 			}]
 			x: 18.5d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["471C045D71B00290"]
@@ -156,8 +153,8 @@
 				item: { count: 1, id: "allthemodium:vibranium_mace" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 11.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["0E3FA93672CCA0F6"]
@@ -173,7 +170,7 @@
 				type: "item"
 			}]
 			x: 17.5d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -188,7 +185,7 @@
 				type: "item"
 			}]
 			x: 11.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -202,8 +199,8 @@
 				item: { count: 1, id: "avaritia:blaze_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 3.0d
+			x: 23.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -233,7 +230,7 @@
 				type: "item"
 			}]
 			x: 12.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -247,8 +244,8 @@
 				item: { count: 1, id: "avaritia:crystal_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 3.0d
+			x: 24.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -268,21 +265,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "avaritia:infinity_axe"
-			}
-			id: "13F87B88A1FC1337"
-			tasks: [{
-				consume_items: false
-				id: "7856E60CA4610517"
-				item: { count: 1, id: "avaritia:infinity_axe" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 2.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "avaritia:infinity_bow"
 			}
 			id: "40C8AEEBA74C34B6"
@@ -292,8 +274,8 @@
 				item: { count: 1, id: "avaritia:infinity_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 3.0d
+			x: 25.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -307,8 +289,8 @@
 				item: { count: 1, id: "avaritia:infinity_crossbow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 3.0d
+			x: 23.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -322,8 +304,8 @@
 				item: { count: 1, id: "avaritia:infinity_mace" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.0d
+			x: 10.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -352,8 +334,8 @@
 				item: { count: 1, id: "avaritia:infinity_trident" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 12.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -367,8 +349,8 @@
 				item: { count: 1, id: "create:cardboard_sword" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 7.0d
+			x: 18.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -382,7 +364,7 @@
 				item: { count: 1, id: "create:potato_cannon" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: 3.0d
 		}
 		{
@@ -409,7 +391,7 @@
 				type: "item"
 			}]
 			x: 24.0d
-			y: 4.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -423,7 +405,7 @@
 				item: { count: 1, id: "draconicevolution:chaotic_staff" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -450,7 +432,7 @@
 				type: "item"
 			}]
 			x: 17.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["29AD2E0E6DBD35BF"]
@@ -476,7 +458,7 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 4.0d
+			y: 10.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -490,7 +472,7 @@
 				item: { count: 1, id: "draconicevolution:draconic_staff" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 30.5d
 			y: 0.0d
 		}
 		{
@@ -517,7 +499,7 @@
 				type: "item"
 			}]
 			x: 16.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -532,7 +514,7 @@
 				type: "item"
 			}]
 			x: 22.0d
-			y: 4.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["0988F415B8AF2435"]
@@ -558,7 +540,7 @@
 				type: "item"
 			}]
 			x: 15.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -587,23 +569,8 @@
 				item: { count: 1, id: "enderio:staff_of_levity" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.5d
 			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "excessive_utilities:compound_bow"
-			}
-			id: "1D1BC29040ACE6B1"
-			tasks: [{
-				consume_items: false
-				id: "64619F9D80289558"
-				item: { count: 1, id: "excessive_utilities:compound_bow" }
-				type: "item"
-			}]
-			x: 23.0d
-			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -617,8 +584,8 @@
 				item: { count: 1, id: "excessive_utilities:etheric_sword" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 1.0d
+			x: 19.5d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -633,7 +600,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: 3.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -647,8 +614,8 @@
 				item: { count: 1, id: "excessive_utilities:magical_boomerang" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 12.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -662,8 +629,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(kaleidoscope_cookery:kitchen_knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.0d
+			x: 12.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6EF3D04FCAC16956"]
@@ -678,8 +645,8 @@
 				item: { count: 1, id: "l2archery:eagle_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -2.5d
+			x: 24.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4C5ABBAF8CEA6CD9"]
@@ -694,8 +661,8 @@
 				item: { count: 1, id: "l2archery:earth_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -4.5d
+			x: 25.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["50317B5DC43E7BF3"]
@@ -710,8 +677,8 @@
 				item: { count: 1, id: "l2archery:ender_aim_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -1.5d
+			x: 24.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["718EEB540E4F41FE"]
@@ -726,8 +693,8 @@
 				item: { count: 1, id: "l2archery:explosion_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -6.5d
+			x: 25.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5A5CDDBDCFE66507"]
@@ -742,8 +709,8 @@
 				item: { count: 1, id: "l2archery:flame_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -6.5d
+			x: 24.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5A5CDDBDCFE66507"]
@@ -758,8 +725,8 @@
 				item: { count: 1, id: "l2archery:froze_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -7.5d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E3D7C52D795A175"]
@@ -774,8 +741,8 @@
 				item: { count: 1, id: "l2archery:gaia_bow" }
 				type: "item"
 			}]
-			x: 26.0d
-			y: -4.5d
+			x: 26.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4C7D72260C06A513"]
@@ -790,8 +757,8 @@
 				item: { count: 1, id: "l2archery:glow_aim_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: -1.0d
+			x: 23.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["4C7D72260C06A513"]
@@ -806,8 +773,8 @@
 				item: { count: 1, id: "l2archery:iron_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: -3.0d
+			x: 23.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["50317B5DC43E7BF3"]
@@ -822,8 +789,8 @@
 				item: { count: 1, id: "l2archery:magnify_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -0.5d
+			x: 24.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["4C7D72260C06A513"]
@@ -838,8 +805,8 @@
 				item: { count: 1, id: "l2archery:master_bow" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: -6.0d
+			x: 23.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5A5CDDBDCFE66507"]
@@ -854,8 +821,8 @@
 				item: { count: 1, id: "l2archery:slow_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -4.5d
+			x: 24.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["15D872DA563F4705"]
@@ -870,8 +837,8 @@
 				item: { count: 1, id: "l2archery:starter_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: -3.0d
+			x: 22.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5A5CDDBDCFE66507"]
@@ -886,8 +853,8 @@
 				item: { count: 1, id: "l2archery:storm_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -5.5d
+			x: 24.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6EF3D04FCAC16956"]
@@ -902,8 +869,8 @@
 				item: { count: 1, id: "l2archery:turtle_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -3.5d
+			x: 24.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["24262FD6A2212FD6"]
@@ -918,8 +885,8 @@
 				item: { count: 1, id: "l2archery:wind_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -5.5d
+			x: 25.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5C88B77E782CB27E"]
@@ -934,8 +901,8 @@
 				item: { count: 1, id: "l2archery:winter_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -7.5d
+			x: 25.5d
+			y: 0.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -964,7 +931,7 @@
 				item: { count: 1, id: "l2complements:hellfire_wand" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.5d
 			y: 2.0d
 		}
 		{
@@ -994,7 +961,7 @@
 				item: { count: 1, id: "l2complements:scepter_of_boreas" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 29.5d
 			y: 2.0d
 		}
 		{
@@ -1009,7 +976,7 @@
 				item: { count: 1, id: "l2complements:scepter_of_helios" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 30.5d
 			y: 2.0d
 		}
 		{
@@ -1054,7 +1021,7 @@
 				item: { count: 1, id: "l2complements:sonic_shooter" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.5d
 			y: 3.0d
 		}
 		{
@@ -1084,7 +1051,7 @@
 				item: { count: 1, id: "l2complements:winterstorm_wand" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: 2.0d
 		}
 		{
@@ -1099,8 +1066,8 @@
 				item: { count: 1, id: "mekanism:electric_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 4.0d
+			x: 26.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1114,7 +1081,7 @@
 				item: { count: 1, id: "mekanism:flamethrower" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 29.5d
 			y: 3.0d
 		}
 		{
@@ -1129,8 +1096,8 @@
 				item: { count: 1, id: "minecraft:bow" }
 				type: "item"
 			}]
-			x: 21.0d
-			y: -3.0d
+			x: 21.5d
+			y: 4.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1145,7 +1112,7 @@
 				type: "item"
 			}]
 			x: 22.0d
-			y: 1.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1175,7 +1142,7 @@
 				type: "item"
 			}]
 			x: 14.5d
-			y: -0.5d
+			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1189,8 +1156,8 @@
 				item: { count: 1, id: "minecraft:mace" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 9.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -1225,7 +1192,7 @@
 				type: "item"
 			}]
 			x: 15.5d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1239,8 +1206,8 @@
 				item: { count: 1, id: "minecraft:trident" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 4.0d
+			x: 11.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1255,7 +1222,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: 3.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1284,7 +1251,7 @@
 				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.5d
 			y: 4.0d
 		}
 		{
@@ -1299,7 +1266,7 @@
 				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun_plus" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 29.5d
 			y: 4.0d
 		}
 		{
@@ -1330,8 +1297,8 @@
 				item: { count: 1, id: "oneiricconcept:mora_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 1.0d
+			x: 22.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1392,8 +1359,8 @@
 				item: { count: 1, id: "oritech:chainsaw" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 2.0d
+			x: 9.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1407,8 +1374,8 @@
 				item: { count: 1, id: "oritech:electric_mace" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.0d
+			x: 9.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1422,7 +1389,7 @@
 				item: { count: 1, id: "oritech:portable_laser" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 30.5d
 			y: 4.0d
 		}
 		{
@@ -1437,91 +1404,8 @@
 				item: { count: 1, id: "oritech:promethium_axe" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_diamond"
-			}
-			id: "6A691431230DF31C"
-			tasks: [{
-				consume_items: false
-				id: "4F82EC547CA794DF"
-				item: { count: 1, id: "prefab:item_swift_blade_diamond" }
-				type: "item"
-			}]
-			x: 16.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_gold"
-			}
-			id: "13CC602ACB107B3A"
-			tasks: [{
-				consume_items: false
-				id: "351E0FE1902426FE"
-				item: { count: 1, id: "prefab:item_swift_blade_gold" }
-				type: "item"
-			}]
-			x: 15.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_netherite"
-			}
-			id: "5C4CC007C950992C"
-			tasks: [{
-				consume_items: false
-				id: "34E0013C22E71E1A"
-				item: { count: 1, id: "prefab:item_swift_blade_netherite" }
-				type: "item"
-			}]
-			x: 17.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "prefab:item_swift_blade_steel"
-			}
-			id: "530D435A25B398E0"
-			tasks: [
-				{
-					id: "563DB8121F49F31D"
-					item: { count: 1, id: "prefab:item_swift_blade_steel" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "5EF042C14250B0AD"
-					item: { count: 1, id: "prefab:item_swift_blade_iron" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 14.5d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:shivada_jade_axe"
-			}
-			id: "7E8EF0B6374C630D"
-			tasks: [{
-				consume_items: false
-				id: "6300A03F9D1A0109"
-				item: { count: 1, id: "primogemcraft:shivada_jade_axe" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 1.0d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1537,21 +1421,6 @@
 			}]
 			x: 14.5d
 			y: 5.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "primogemcraft:varunada_lazurite_axe"
-			}
-			id: "0F7A2990380E2669"
-			tasks: [{
-				consume_items: false
-				id: "14981B53C1BFF40E"
-				item: { count: 1, id: "primogemcraft:varunada_lazurite_axe" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1610,8 +1479,8 @@
 				item: { count: 1, id: "primogemcraft:black_tassel" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 10.0d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1625,8 +1494,8 @@
 				item: { count: 1, id: "primogemcraft:staff_of_homa" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 4.0d
+			x: 9.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1640,8 +1509,8 @@
 				item: { count: 1, id: "primogemcraft:primordial_jade_winged_spear" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 4.0d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1655,8 +1524,8 @@
 				item: { count: 1, id: "primogemcraft:deathmatch" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 12.0d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1745,8 +1614,8 @@
 				item: { count: 1, id: "primogemcraft:favonius_lance" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 3.0d
+			x: 11.0d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1760,8 +1629,8 @@
 				item: { count: 1, id: "primogemcraft:beginners_protector" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 9.0d
+			y: 7.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1812,21 +1681,6 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "primogemcraft:vajrada_amethyst_axe"
-			}
-			id: "4FE75A5063072828"
-			tasks: [{
-				consume_items: false
-				id: "3F2B78DB75BAD369"
-				item: { count: 1, id: "primogemcraft:vajrada_amethyst_axe" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 1.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
 				id: "projecte:dm_sword"
 			}
 			id: "7157458C6B423674"
@@ -1867,8 +1721,8 @@
 				item: { count: 1, id: "quark:flamerang" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.0d
+			x: 11.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1882,8 +1736,8 @@
 				item: { count: 1, id: "quark:pickarang" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1897,8 +1751,8 @@
 				item: { count: 1, id: "twilightforest:block_and_chain" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 1.0d
+			x: 11.0d
+			y: 5.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1913,7 +1767,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1927,8 +1781,8 @@
 				item: { count: 1, id: "twilightforest:ender_bow" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 2.0d
+			x: 26.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1957,7 +1811,7 @@
 				item: { count: 1, id: "twilightforest:fortification_scepter" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.5d
 			y: 1.0d
 		}
 		{
@@ -2003,7 +1857,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2017,7 +1871,7 @@
 				item: { count: 1, id: "twilightforest:ice_bomb" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 29.5d
 			y: 0.0d
 		}
 		{
@@ -2032,8 +1886,8 @@
 				item: { count: 1, id: "twilightforest:ice_bow" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 2.0d
+			x: 25.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2077,8 +1931,8 @@
 				item: { count: 1, id: "twilightforest:knightmetal_axe" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 1.0d
+			x: 11.0d
+			y: 2.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2107,7 +1961,7 @@
 				item: { count: 1, id: "twilightforest:lifedrain_scepter" }
 				type: "item"
 			}]
-			x: 28.0d
+			x: 29.5d
 			y: 1.0d
 		}
 		{
@@ -2123,7 +1977,7 @@
 				type: "item"
 			}]
 			x: 24.0d
-			y: 1.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2152,8 +2006,8 @@
 				item: { count: 1, id: "twilightforest:triple_bow" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 2.0d
+			x: 27.0d
+			y: 8.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2167,7 +2021,7 @@
 				item: { count: 1, id: "twilightforest:twilight_scepter" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 30.5d
 			y: 1.0d
 		}
 		{
@@ -2182,7 +2036,7 @@
 				item: { count: 1, id: "twilightforest:zombie_scepter" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: 1.0d
 		}
 		{
@@ -2213,8 +2067,8 @@
 				item: { count: 1, id: "l2archery:sun_bow" }
 				type: "item"
 			}]
-			x: 26.0d
-			y: -6.5d
+			x: 26.5d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2224,8 +2078,8 @@
 				item: { count: 1, id: "flavor_immersed_daily:cowpea" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 8.0d
+			x: 17.0d
+			y: 9.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -2235,8 +2089,8 @@
 				item: { count: 1, id: "twilightforest:stale_bread" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 7.0d
+			x: 17.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["4ECB1E5EBAF7B566"]
@@ -2275,16 +2129,15 @@
 			y: 11.0d
 		}
 		{
-			dependencies: ["038987890D6880E2"]
 			entity_vis_size: 1.0f
-			id: "42D11F1610D1285E"
+			id: "480136AF8A48CDE8"
 			tasks: [{
-				id: "6E429D05DBD3A8C5"
-				item: { count: 1, id: "settlements:ballista" }
+				id: "21FF31522FE1A373"
+				item: { count: 1, id: "himeko_adventure:frozen_tilapia" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 1.0d
+			x: 18.0d
+			y: 9.5d
 		}
 	]
 }

@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "0b07eb66101f01b1"
 	group: "512B54981EE0D939"
 	icon: {
@@ -9,14 +9,12 @@
 	id: "0B07EB66101F01B1"
 	images: [ ]
 	order_index: 5
-	quest_enhance_chapter_quest_prerequisites: [4915186275933243418L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			entity_vis_size: 1.0f
 			id: "16689EF35758E854"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -31,6 +29,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5A880F72946C2D6A"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -45,6 +44,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "029ED8FA12828245"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "49A676155C7D7FF6"
 				item: { count: 1, id: "moremekanismprocessing:magnesium_ingot" }
@@ -56,6 +56,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "550B52C5353010B6"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -71,7 +72,7 @@
 		{
 			entity_vis_size: 1.0f
 			icon: {
-				id: "chemlib:calcium"
+				id: "mekanismelements:dust_calcium_oxide"
 			}
 			id: "2D4D04931B36118D"
 			rewards: [{
@@ -82,6 +83,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				id: "2FC11B34E669FDC3"
 				item: { count: 1, id: "mekanismelements:dust_calcium_oxide" }
@@ -93,7 +95,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "299F704B60D21747"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "6342457F09F96425"
 				item: { count: 1, id: "chemlib:scandium" }
@@ -105,6 +107,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "085B565B7C5B8F9C"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "63B3FE87C5BEFC7D"
 				item: { count: 1, id: "chemlib:titanium_dust" }
@@ -116,6 +119,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "59C7C4B1F8483033"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "418F756324BBC4CF"
 				item: { count: 1, id: "chemlib:vanadium_dust" }
@@ -127,9 +131,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6276EFB93F68002D"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "70959FC4750523D5"
-				item: { count: 1, id: "thetitansneo:chromium_ingot" }
+				item: { count: 1, id: "chemlib:chromium_ingot" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -138,6 +143,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "09DB423467B073BE"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "5C94C475A8CD16E3"
 				item: { count: 1, id: "chemlib:manganese_dust" }
@@ -149,6 +155,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "596082803A1C6220"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "62B9727DF9E9E949"
 				item: { count: 1, id: "minecraft:iron_ingot" }
@@ -160,6 +167,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "459B881A86C0E6C9"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "31A9085ADB491BA8"
 				item: { count: 1, id: "chemlib:cobalt_dust" }
@@ -171,6 +179,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "435E29B4A71A0BEB"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "21E99F9BEDC95E88"
 				item: { count: 1, id: "oritech:nickel_ingot" }
@@ -182,6 +191,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "27531F74F38CD0CD"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "12556865BFEC620A"
 				item: { count: 1, id: "minecraft:copper_ingot" }
@@ -193,6 +203,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5BADAAD16CAD65EF"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "5179A1959A273A61"
 				item: { count: 1, id: "create:zinc_ingot" }
@@ -204,6 +215,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6CC4EC6612714FBD"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "57E5AA5D17E110A4"
 				item: { count: 1, id: "chemlib:gallium" }
@@ -215,9 +227,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0FA273BA457E35AC"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "176FE6759EB233A2"
-				item: { count: 1, id: "alltheores:aluminum_ingot" }
+				item: { count: 1, id: "moremekanismprocessing:aluminum_ingot" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -234,6 +247,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				id: "144E28DD901531B5"
 				item: { count: 1, id: "oritech:silicon" }
@@ -245,7 +259,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "079C97936C407C34"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4B5300ABBBBFFD0A"
 				item: { count: 1, id: "chemlib:boron_dust" }
@@ -257,6 +271,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "2E9B5F2814B902C4"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "673E8853EF1530B7"
 				item: { count: 1, id: "mekanism:enriched_carbon" }
@@ -268,6 +283,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7E071FA2242E44BD"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -290,6 +306,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -312,6 +329,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				id: "38A6D121AA4B1897"
 				item: { count: 1, id: "mekanism:fluorite_gem" }
@@ -323,7 +341,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "47CA863FBD84F3D4"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "03C03AF3459E430C"
 				item: { count: 1, id: "chemlib:neon" }
@@ -335,6 +353,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0887ABF6A6B4647A"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -349,6 +368,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7D81A421F7021179"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -363,6 +383,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "07E16257F85933D6"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0C34C1E59B2339DC"
 				item: { count: 1, id: "chemlib:phosphorus" }
@@ -374,6 +395,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "27DCCFB74AC5ED2D"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "5A97575F9429A2BA"
 				item: { count: 1, id: "mekanism:dust_sulfur" }
@@ -385,7 +407,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "49FD6497B3FF7192"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4951EBC9E2E6C8CC"
 				item: { count: 1, id: "chemlib:argon" }
@@ -397,6 +419,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "52F7CE6A485B7A7F"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4E32DA2A3CDF88B4"
 				item: { count: 1, id: "chemlib:germanium" }
@@ -408,6 +431,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6191CB7CEFC5A503"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "53386CC8AAFD7B8D"
 				item: { count: 1, id: "chemlib:arsenic" }
@@ -419,6 +443,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5DB3192B38A18269"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7B2C6B8C8E5CA4E4"
 				item: { count: 1, id: "chemlib:selenium" }
@@ -430,6 +455,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "61C8002506FD238B"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -444,7 +470,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "25B3F9BB92274A60"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4C9AEB61B4B8EE25"
 				item: { count: 1, id: "chemlib:krypton" }
@@ -456,9 +482,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "682088B09EE00FAE"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "61E392418CD3AA2C"
-				item: { count: 1, id: "alltheores:silver_ingot" }
+				item: { count: 1, id: "moremekanismprocessing:silver_ingot" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -467,6 +494,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6FBA640FE9B59FA9"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "626CE7A2C89143DC"
 				item: { count: 1, id: "minecraft:gold_ingot" }
@@ -478,6 +506,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "215B79F86DAFA5BF"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "6622775372969062"
 				item: { count: 1, id: "oritech:platinum_ingot" }
@@ -489,9 +518,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "140C6B5E6EF7B77D"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "72E1696276AD67AE"
-				item: { count: 1, id: "alltheores:iridium_ingot" }
+				item: { count: 1, id: "moremekanismprocessing:iridium_ingot" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -500,6 +530,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1EC698295A379285"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "414CA5445F9EFB53"
 				item: { count: 1, id: "mekanism:ingot_osmium" }
@@ -511,7 +542,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7D7966A0799CB988"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "2B8CB9B9594CDFED"
 				item: { count: 1, id: "chemlib:rhenium" }
@@ -523,6 +554,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "484C6BB4A211A42A"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "48DAAB498FA82164"
 				item: { count: 1, id: "chemlib:tungsten_ingot" }
@@ -534,6 +566,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "3D12DAE8EBCFE594"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4B7A170BB76A0912"
 				item: { count: 1, id: "mekanism:ingot_tin" }
@@ -545,6 +578,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "3FA2448C3BB800A3"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1E9535B0DE87ECE9"
 				item: { count: 1, id: "mekanism:ingot_lead" }
@@ -556,9 +590,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "778532C4D6B2C63C"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "64732D98AD93D332"
-				item: { count: 1, id: "alltheores:cinnabar" }
+				item: { count: 1, id: "chemlib:mercury_sulfide_dust" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -570,7 +605,7 @@
 				id: "chemlib:rubidium"
 			}
 			id: "5AD397911F0C1219"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7D43F9C687B21934"
 				item: { count: 1, id: "chemlib:rubidium" }
@@ -582,6 +617,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "2E731052D133D215"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -596,6 +632,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "759EBEC72BC1A884"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0B6D82E179AA59D7"
 				item: { count: 1, id: "chemlib:zirconium" }
@@ -607,6 +644,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5EA8F60D8242B580"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "218DE8C6EEFB7CDB"
 				item: { count: 1, id: "chemlib:niobium" }
@@ -618,7 +656,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "617D7DED714EAB6E"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7E3DDD0A9FA39E5E"
 				item: { count: 1, id: "chemlib:molybdenum" }
@@ -630,6 +668,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "4B38DB9B6CF50876"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "23512ADE902F1989"
 				item: { count: 1, id: "chemlib:technetium" }
@@ -641,7 +680,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7EB123F2B112FA1F"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4B24F56B6A0E6C4B"
 				item: { count: 1, id: "chemlib:ruthenium" }
@@ -653,7 +692,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "4C95895E69830054"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "659703F3720E8202"
 				item: { count: 1, id: "chemlib:rhodium" }
@@ -665,7 +704,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "49EB170E7363006B"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "404999A110BCEBFE"
 				item: { count: 1, id: "chemlib:palladium" }
@@ -677,6 +716,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "001A7DAF7ED6D321"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "2F4C3DAD738774DE"
 				item: { count: 1, id: "chemlib:cadmium" }
@@ -688,6 +728,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "132568775026EC7B"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -702,6 +743,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "54E47C73DAA971A2"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "29F450EFCCD57503"
 				item: { count: 1, id: "chemlib:indium" }
@@ -713,6 +755,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1C5CB85494AA3F1F"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "3E912BA7C61966EC"
 				item: { count: 1, id: "chemlib:antimony" }
@@ -724,7 +767,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "19CA2B442138045D"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0FDDEC9C2CB15E6D"
 				item: { count: 1, id: "chemlib:tellurium" }
@@ -739,7 +782,7 @@
 				id: "chemlib:cesium"
 			}
 			id: "60B8170866B5C595"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "01877D4E9889A25D"
 				item: { count: 1, id: "chemlib:cesium" }
@@ -751,6 +794,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "76A6BEF471A1E09D"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "30396F2729A762ED"
 				item: { count: 1, id: "chemlib:barium_dust" }
@@ -762,6 +806,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5AB4D0258E8F9ED0"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "67CFF3E9AF266CD1"
 				type: "checkmark"
@@ -780,7 +825,7 @@
 				}
 				type: "item"
 			}]
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "5A79ADA00D8802F0"
 				item: { count: 1, id: "chemlib:hafnium" }
@@ -803,7 +848,7 @@
 				}
 				type: "item"
 			}]
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1D16F5AFC33FC13D"
 				item: { count: 1, id: "chemlib:tantalum_dust" }
@@ -815,7 +860,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1A4920F3C2C718D3"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7C85D41BF408F3D7"
 				item: { count: 1, id: "chemlib:thallium" }
@@ -827,7 +872,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "06EA0AD704735C09"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7A3CE0AC6C67E4A8"
 				item: { count: 1, id: "chemlib:bismuth" }
@@ -839,7 +884,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "3EC1C3A084EF0C68"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "644F2FACFC29B2A7"
 				item: { count: 1, id: "mekanism:pellet_plutonium" }
@@ -851,6 +896,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1754C5BD8ECA7C81"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "37E7F9C7198EB912"
 				item: { count: 1, id: "mekanism:pellet_polonium" }
@@ -862,7 +908,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7A4F87C710298C70"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "386490F1B89A50E8"
 				item: { count: 1, id: "chemlib:astatine" }
@@ -874,6 +920,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "13735B631C4743B0"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1641FDD0DFBBE816"
 				item: { count: 1, id: "chemlib:radon" }
@@ -888,7 +935,7 @@
 				id: "chemlib:francium"
 			}
 			id: "38D923049DE70BC5"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4B28481209190296"
 				item: { count: 1, id: "chemlib:francium" }
@@ -900,7 +947,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1984AF45011F278F"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4419B9969E9918E7"
 				item: { count: 1, id: "chemlib:radium" }
@@ -920,7 +967,7 @@
 				}
 				type: "item"
 			}]
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7366C3F78D60D322"
 				type: "checkmark"
@@ -931,7 +978,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0C6DFD71FC16B381"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "096CE10280EBFF4A"
 				item: { count: 1, id: "chemlib:lanthanum" }
@@ -943,7 +990,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6CF148EF09980A4E"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "4B2E97064D6CC5C7"
 				item: { count: 1, id: "chemlib:cerium" }
@@ -955,7 +1002,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "55ABBFA3E76A58DF"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0B7FAEBBA739F22C"
 				item: { count: 1, id: "chemlib:praseodymium" }
@@ -967,7 +1014,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7CAA8E70C267A208"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "34EE26BB2CA8D39A"
 				item: { count: 1, id: "chemlib:neodymium" }
@@ -979,7 +1026,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1F26C04006F3A3D0"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "28826A30F4FA3F66"
 				item: { count: 1, id: "oritech:prometheum_ingot" }
@@ -991,7 +1038,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0631ABD4859F68C1"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "6FBFBECEB24299F9"
 				item: { count: 1, id: "chemlib:samarium" }
@@ -1003,7 +1050,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "338F3D3FCC1C1E84"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "09691E03904F09F8"
 				item: { count: 1, id: "chemlib:europium" }
@@ -1015,7 +1062,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "05A5584878E50260"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "101DED6D960839A4"
 				item: { count: 1, id: "chemlib:gadolinium" }
@@ -1027,7 +1074,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "067FA8CD98B02731"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "6CDAB572840AB57E"
 				item: { count: 1, id: "chemlib:terbium" }
@@ -1039,7 +1086,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1BF88E02DFB41F27"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1BF5DDB89F87DF3D"
 				item: { count: 1, id: "chemlib:dysprosium" }
@@ -1051,7 +1098,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "36B9F3B71E6AFABC"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "5E8C97AAEDFBA035"
 				item: { count: 1, id: "chemlib:holmium" }
@@ -1063,7 +1110,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1FAC71EA03F72293"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "23BA82453967DBCF"
 				item: { count: 1, id: "chemlib:erbium" }
@@ -1075,7 +1122,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "47071A7B4FDD2B29"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1BE63A9C33DF2F3E"
 				item: { count: 1, id: "chemlib:thulium" }
@@ -1087,7 +1134,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "19F27D0DF0DBCEDD"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "763D7065CE86B2BC"
 				item: { count: 1, id: "chemlib:ytterbium" }
@@ -1099,7 +1146,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0369711A0E8C19C6"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "2119F1D56DF8D568"
 				item: { count: 1, id: "chemlib:lutetium" }
@@ -1111,7 +1158,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "60A5A9D517BE1F87"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "3784B94B13B8A912"
 				item: { count: 1, id: "chemlib:actinium" }
@@ -1123,7 +1170,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7C2875B7235CCC01"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "28C6E1DC3FB11984"
 				item: { count: 1, id: "chemlib:thorium" }
@@ -1135,7 +1182,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "27D15B2932119998"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "7970BDE5EE098CFB"
 				item: { count: 1, id: "chemlib:protactinium" }
@@ -1147,10 +1194,10 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1D7E5E1669A58232"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "6C3D71E736BB3ECF"
-				item: { count: 1, id: "mekanism:ingot_uranium" }
+				item: { count: 1, id: "chemlib:uranium_ingot" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -1159,7 +1206,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7C79DA9E40883DA8"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "03491C8CAE04E1F0"
 				item: { count: 1, id: "chemlib:neptunium" }
@@ -1171,7 +1218,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7F114C04257F9A45"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0C69ABD601809CA5"
 				item: { count: 1, id: "chemlib:americium" }
@@ -1186,7 +1233,7 @@
 				id: "chemlib:curium"
 			}
 			id: "5C9FFD4938487CD1"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "557987D2B85A199E"
 				item: { count: 1, id: "chemlib:curium" }
@@ -1198,7 +1245,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "33072460E4873C6F"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1A1F433130AB7240"
 				item: { count: 1, id: "chemlib:berkelium" }
@@ -1210,7 +1257,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "1DD25F95B6BCCF77"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "53C398740F8E8A88"
 				item: { count: 1, id: "chemlib:californium" }
@@ -1222,7 +1269,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "318CCA16B3EFF422"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "1C9006F21B42A33F"
 				item: { count: 1, id: "chemlib:einsteinium" }
@@ -1234,7 +1281,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "45E45B1E3519C1BD"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "15C16215E9BDAE93"
 				item: { count: 1, id: "chemlib:fermium" }
@@ -1246,7 +1293,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "2898A3DBD2FE8E24"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "07D0B3986D3F583D"
 				item: { count: 1, id: "chemlib:mendelevium" }
@@ -1258,7 +1305,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0F9FFFDA5DF1D102"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "41F4731203B6141A"
 				item: { count: 1, id: "chemlib:nobelium" }
@@ -1270,7 +1317,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "23405A2381326D43"
-			shape: "none"
+			shape: "awt_diamond"
 			tasks: [{
 				id: "0DDB7C024BD8BDC6"
 				item: { count: 1, id: "chemlib:lawrencium" }
@@ -1282,6 +1329,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "0AF7C2E473E4AEF0"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -1296,6 +1344,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "6AB5A428DBE7120E"
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -1318,6 +1367,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000
@@ -1340,6 +1390,7 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_diamond"
 			tasks: [{
 				fluid: {
 					amount: 1000

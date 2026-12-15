@@ -13,7 +13,6 @@
   "menu.title.beyonddimensions.restocker_menu": "网络补货器",
   "menu.title.beyonddimensions.stock_emitter_menu": "存量发信器",
   "menu.title.beyonddimensions.primary_net_switcher": "主网络切换器",
-
   "tooltip.beyonddimensions.network_open_key": "按【%s】打开维度网络",
   "tooltip.item.unstable_space_time.long_data": "时空仍在稳定中，仍需%s个稳定周期，请保持随身携带",
   "tooltip.beyonddimensions.item.xp_exchange": "手持时：右键打开设置界面\n在仓库GUI中：右键存入经验，左键点击经验流体取出经验",
@@ -22,11 +21,9 @@
   "tooltip.jade.beyonddimensions.net.permission.none": "无",
   "config.jade.plugin_beyonddimensions.net_info": "网络信息",
   "config.jade.plugin_beyonddimensions.contents": "设备内容",
-
   "istack.beyonddimensions.storage_num.item": "已存储：%s个",
   "istack.beyonddimensions.storage_num.fluid": "已存储：%smB",
   "istack.beyonddimensions.storage_num.long_type": "已存储：%s",
-
   "key.categories.beyonddimensions": "超越维度",
   "key.beyonddimensions.open_gui": "打开维度网络",
   "key.beyonddimensions.open_terminal_quick_key": "快速打开物品栏中的终端",
@@ -37,7 +34,6 @@
   "key.beyonddimensions.open_magnet_gui_key": "打开磁铁界面",
   "key.beyonddimensions.open_primary_net_switcher_key": "打开主网络切换器",
   "key.beyonddimensions.cycle_primary_net_key": "循环切换主网络",
-
   "item.beyonddimensions.net_creater": "维度网络发生器",
   "item.beyonddimensions.net_member_inviter": "成员连接符",
   "item.beyonddimensions.net_manager_inviter": "管理员连接符",
@@ -79,13 +75,11 @@
   "msg.beyonddimensions.machine_config_card.too_large": "配置数据过大（%s KiB，上限 %s KiB），未复制；请移除槽位里数据量大的物品",
   "msg.beyonddimensions.matter_compress_ball.too_large": "服务器已拒绝：这个配方会生成数据量过大的压缩物质球，可能造成死档",
   "item.beyonddimensions.warden_soul_tag_item": "灵魂标记器",
-
   "menu.title.beyonddimensions.xp_exchange_menu": "经验棒设置",
   "menu.text.beyonddimensions.net.default_name": "网络 #%s",
   "menu.text.beyonddimensions.primary_net_switcher.permission.member": "成员",
   "menu.text.beyonddimensions.primary_net_switcher.permission.manager": "管理员",
   "menu.text.beyonddimensions.primary_net_switcher.permission.owner": "所有者",
-
   "block.beyonddimensions.net_control": "网络控制器",
   "block.beyonddimensions.net_interface": "网络接口",
   "block.beyonddimensions.net_pathway": "维度网络通道",
@@ -103,14 +97,10 @@
   "block.beyonddimensions.ars_source_pathway": "维度魔源通道",
   "block.beyonddimensions.mana_pool_pathway": "维度魔力池",
   "block.beyonddimensions.schematicannon_pathway": "蓝图接口",
-
   "fluid_type.beyonddimensions.xp_fluid": "液态经验",
-
   "creativetab.beyonddimensions.items": "超越维度-物品",
   "creativetab.beyonddimensions.blocks": "超越维度-方块",
-
   "beyonddimensions.message.insufficient_materials": "缺少足够材料",
-
   "msg.beyonddimensions.network_created": "你从宇宙中撕开了一个裂隙...",
   "msg.beyonddimensions.item_net_bound": "物品被绑定到%d号网络",
   "msg.beyonddimensions.item_net_unbound": "物品从%d号网络解绑",
@@ -124,12 +114,10 @@
   "msg.beyonddimensions.cant_delete_net": "无法删除网络，你必须是网络主人才能执行此操作",
   "msg.beyonddimensions.item_net_destroyed": "你已经删除自身所在的网络",
   "msg.beyonddimensions.net_gift_done": "成功合并%s号网络",
-
   "types.beyonddimensions.energytype.name": "FE能量",
   "types.beyonddimensions.warden_soul_type.name": "监守者之魂",
   "types.beyonddimensions.source_type.name": "魔源",
   "types.beyonddimensions.mana_type.name": "植物魔力",
-
   "msg.beyonddimensions.magnet.close": "磁铁被禁用",
   "msg.beyonddimensions.magnet.open": "磁铁被启用",
   "msg.beyonddimensions.magnet.itemclose": "禁用磁铁物品吸取",

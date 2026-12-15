@@ -1,7 +1,7 @@
 {
 	id: "09CDEFE099C7D4EE"
 	loot_size: 1
-	order_index: 20
+	order_index: 12
 	rewards: [
 		{
 			command: "/kill @e[type=item,distance=..32]"

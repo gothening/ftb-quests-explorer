@@ -1,7 +1,7 @@
 {
 	id: "071A21EAD881DA3E"
 	loot_size: 1
-	order_index: 19
+	order_index: 11
 	rewards: [
 		{
 			command: "/gamerule keepInventory true"
@@ -29,8 +29,13 @@
 			type: "command"
 		}
 		{
-			command: "/gamerule announceAdvancements false"
-			id: "365530FF50A21145"
+			command: "/gamerule mobGriefing false"
+			id: "2D09EA8D56DA2396"
+			type: "command"
+		}
+		{
+			command: "/gamerule fallingMeat false"
+			id: "3E5D02C49FA63494"
 			type: "command"
 		}
 	]

@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "54d1657b880ac92e"
 	group: "387494013EF92831"
 	icon: {
@@ -50,9 +50,6 @@
 		}
 	]
 	order_index: 2
-	quest_enhance_chapter_quest_prerequisites: [8521305843033975632L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{

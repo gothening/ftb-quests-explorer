@@ -73,9 +73,7 @@
   "advancements.avaritia.singularity.title": "庫存告急",
   "advancements.avaritia.star_fuel.desc": "獲取恆星燃料",
   "advancements.avaritia.star_fuel.title": "恆星能源",
-
   "attribute.name.generic.walking_speed": "移動速度",
-
   "block.avaritia.blaze_cube_block": "熾骨立方塊",
   "block.avaritia.compressed_chest": "壓縮箱子",
   "block.avaritia.compressed_crafting_table": "壓縮工作台",
@@ -105,7 +103,6 @@
   "block.avaritia.soul_farmland": "靈魂耕地",
   "block.avaritia.star_fuel_block": "恆星燃料塊",
   "block.avaritia.tesseract": "超立方體",
-
   "button.avaritia.side_config_button_1": "配置輸入輸出",
   "button.avaritia.side_config_button_2": "點擊打開六面配置介面",
   "button.avaritia.lock_button_1": "已鎖定配方",
@@ -114,7 +111,6 @@
   "button.avaritia.lock_button_4": "有配方時可點擊鎖定",
   "button.avaritia.eject_button_1": "彈出材料",
   "button.avaritia.eject_button_2": "點擊彈出所有材料到物品欄",
-
   "config.avaritia.axe_chain_count": "斧連鎖數量",
   "config.avaritia.axe_chain_count.tooltip": "無盡斧砍樹的連鎖數量",
   "config.avaritia.blade_slash_damage": "劍氣斬擊傷害",
@@ -221,13 +217,11 @@
   "config.jade.plugin_avaritia.compressor": "中子態素壓縮機",
   "config.jade.plugin_avaritia.crafting_table": "無盡合成",
   "config.jade.plugin_avaritia.extreme_smithing": "終焉鍛造台",
-
   "container.end_crafting_table": "終末工作台",
   "container.extreme_crafting_table": "終焉工作台",
   "container.nether_crafting_table": "煉獄工作台",
   "container.sculk_crafting_table": "伏聆工作台",
   "container.extreme_smithing": "終焉鍛造台",
-
   "death.attack.infinity": "%1$s 被 %2$s 徹底粉碎",
   "death.attack.infinity.0": "%1$s 被蒸發",
   "death.attack.infinity.1": "%1$s 被切成條",
@@ -240,17 +234,14 @@
   "death.attack.infinity.player.2": "%1$s 被 %2$s 抹殺了存在",
   "death.attack.infinity.player.3": "%1$s 被 %2$s 趕盡殺絕",
   "death.attack.infinity.player.4": "%1$s 被 %2$s 所湮滅",
-
   "direction.avaritia.down": "下面",
   "direction.avaritia.east": "右面",
   "direction.avaritia.north": "前面",
   "direction.avaritia.south": "後面",
   "direction.avaritia.up": "上面",
   "direction.avaritia.west": "左面",
-
   "effect.avaritia.burning": "灼燒",
   "effect.avaritia.burning.description": "每 20Tick（1秒）造成一次 5％ 最大生命值的火焰傷害。\n\n該 debuff 會讓生物強制扣血，只能在水中、細雪中緩解。\n\n扣血效果類似凋零、中毒。",
-
   "emi.category.avaritia.compressor": "中子素壓縮",
   "emi.category.avaritia.end_crafting_table": "終末合成",
   "emi.category.avaritia.extreme_crafting_table": "終焉合成",
@@ -260,7 +251,6 @@
   "emi.tooltip.avaritia.neutron_collector": "用於收集中子素塵埃",
   "emi.tooltip.avaritia.neutron_pile": "通過中子素收集器，你能在一段時間後獲得一個中子素塵埃",
   "emi.tooltip.shapeless.recipe": "無序配方",
-
   "gui.avaritia.addChannel.tip1": "添加 \"%d\"",
   "gui.avaritia.addChannel.tip2": "§a左鍵§r：添加到你名下",
   "gui.avaritia.addChannel.tip3": "§d左SHIFT§r＋§a左鍵§r：添加到公有",
@@ -328,7 +318,6 @@
   "gui.avaritia.view.all": "§a所有",
   "gui.avaritia.view.fluid": "§a流體",
   "gui.avaritia.view.item": "§a物品",
-
   "info.avaritia.channel.add_success": "成功添加頻道：%s %s %s",
   "info.avaritia.channel.load_error": "載入頻道錯誤",
   "info.avaritia.channel.load_finish": "頻道數據載入完畢",
@@ -339,7 +328,6 @@
   "info.avaritia.infinity_chest.load_finish": "無盡箱子數據載入完畢",
   "info.avaritia.infinity_chest.load_success": "成功載入無盡箱子：%s %s %s",
   "info.avaritia.infinity_chest.save_success": "成功保存無盡箱子：%s %s %s",
-
   "item.avaritia.blaze_axe": "熾滅之焚林斧",
   "item.avaritia.blaze_bow": "熾陽之輝耀弓",
   "item.avaritia.blaze_cube": "熾骨立方",
@@ -397,10 +385,8 @@
   "item.avaritia.star_fuel": "恆星燃料",
   "item.avaritia.ultimate_stew": "超級煲",
   "item.avaritia.upgrade_smithing_template": "羽化模板",
-
   "itemGroup.tab.Infinity": "無盡：重生",
   "itemGroup.tab.Singularity": "無盡：奇點",
-
   "jei.category.avaritia.compressor": "中子素壓縮",
   "jei.category.avaritia.end_crafting_table": "終末合成",
   "jei.category.avaritia.extreme_crafting_table": "終焉合成",
@@ -415,17 +401,13 @@
   "jei.tooltip.avaritia.neutron_pile": "通過中子素收集器，你能在一段時間後獲得一個中子素塵埃",
   "jei.tooltip.avaritia.refined_coal": "使用焚林斧砍伐原木獲取",
   "jei.tooltip.shapeless.recipe": "無序配方",
-
   "key.avaritia.categories": "無盡貪婪的按鍵綁定",
   "key.avaritia.config": "打開設定介面",
   "key.avaritia.filter": "打開過濾介面",
   "key.avaritia.neutron_ring": "打開中子素戒指",
-
   "rarity.cosmic.name": "無盡",
   "rarity.legend.name": "傳說",
-
   "screen.avaritia.side_config.title": "中子壓縮器－輸入輸出配置",
-
   "singularity.avaritia.aluminum": "鋁",
   "singularity.avaritia.amethyst_shard": "紫水晶",
   "singularity.avaritia.blue_ice": "藍冰",
@@ -455,10 +437,8 @@
   "singularity.avaritia.titanium": "鈦",
   "singularity.avaritia.uranium": "鈾",
   "singularity.avaritia.zinc": "鋅",
-
   "title.avaritia.config.title": "無盡貪婪：重生",
   "title.avaritia.resourcepack": "無盡貪婪舊版紋理",
-
   "tooltip.armor.desc": "盔甲",
   "tooltip.armor_toughness.desc": "盔甲韌性",
   "tooltip.avaritia.active": "%s 模式已啟動！",

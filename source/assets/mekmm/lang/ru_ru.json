@@ -1,7 +1,6 @@
 {
   "constants.mekmm.more_machine": "Mekanism: More Machine",
   "constants.mekmm.large_machine": "Mekanism: Large Machine",
-
   "item.mekmm.scrap": "Утиль",
   "item.mekmm.scrap_box": "Коробка с утилем",
   "item.mekmm.empty_crystal": "Пустой кристалл",
@@ -18,10 +17,8 @@
   "item.mekmm.raw_silver": "Raw Silver",
   "item.mekmm.nugget_silver": "Silver Nugget",
   "item.mekmm.enriched_silver": "Enriched Silver",
-
   "block.mekanism.silver_ore": "Silver Ore",
   "block.mekanism.deepslate_silver_ore": "Deepslate Silver Ore",
-
   "block.mekmm.basic_oxidizing_factory": "Базовая фабрика окисления",
   "block.mekmm.advanced_oxidizing_factory": "Продвинутая фабрика окисления",
   "block.mekmm.elite_oxidizing_factory": "Элитная фабрика окисления",
@@ -184,7 +181,6 @@
   "block.mekmm.wireless_transmission_station": "Беспроводная передающая станция",
   "block.mekmm.author_doll": "Кукла автора (LostMyself)",
   "block.mekmm.modeler_doll": "Кукла модельера (TedXenon)",
-
   "block.mekmm.basic_mid_chemical_tank": "Базовая средняя хим. цистерна",
   "block.mekmm.advanced_mid_chemical_tank": "Продвинутая средняя хим. цистерна",
   "block.mekmm.elite_mid_chemical_tank": "Элитная средняя хим. цистерна",
@@ -203,14 +199,12 @@
   "block.mekmm.large_gas_burning_generator": "Большой газосжигающий генератор",
   "block.mekmm.large_wind_generator": "Large Wind Generator",
   "block.mekmm.solar_heat_generator": "Solar Heat Generator",
-
   "chemical.mekmm.nutritional_paste": "Питательная паста",
   "chemical.mekmm.nutrient_solution": "Питательный раствор",
   "chemical.mekmm.uu_matter": "Материя UU",
   "chemical.mekmm.unstable_dimensional_gas": "Нестабильный межпространственный газ",
   "chemical.mekmm.dirty_silver": "Dirty Silver Slurry",
   "chemical.mekmm.clean_silver": "Clean Silver Slurry",
-
   "container.mekmm.basic_oxidizing_factory": "Базовая фабрика окисления",
   "container.mekmm.advanced_oxidizing_factory": "Продвинутая фабрика окисления",
   "container.mekmm.elite_oxidizing_factory": "Элитная фабрика окисления",
@@ -367,7 +361,6 @@
   "container.mekmm.ambient_gas_collector": "Сборщик окружающего газа",
   "container.mekmm.wireless_charging_station": "Беспроводная зарядная станция",
   "container.mekmm.wireless_transmission_station": "Беспроводная передающая станция",
-
   "container.mekmm.basic_mid_chemical_tank": "Базовая средняя хим. цистерна",
   "container.mekmm.advanced_mid_chemical_tank": "Продвинутая средняя хим. цистерна",
   "container.mekmm.elite_mid_chemical_tank": "Элитная средняя хим. цистерна",
@@ -386,11 +379,9 @@
   "container.mekmm.large_gas_burning_generator": "Большой газосжигающий генератор",
   "container.mekmm.large_wind_generator": "Large Wind Generator",
   "container.mekmm.solar_heat_generator": "Solar Heat Generator",
-
   "charging.mekmm.equips": "Зарядка снаряжения",
   "charging.mekmm.inventory": "Зарядка инвентаря",
   "charging.mekmm.curios": "Зарядка Curios",
-
   "factory.mekmm.recycling": "Переработка",
   "factory.mekmm.planting": "Посадка",
   "factory.mekmm.stamping": "Штамповка",
@@ -407,10 +398,8 @@
   "factory.mekmm.liquifying": "Сжижение",
   "factory.mekmm.pigment_extracting": "Pigment Extracting",
   "factory.mekmm.painting": "Painting",
-
   "large_wind_generator.mekmm.inactive": "Machine not activated",
   "large_wind_generator.mekmm.same_block_nearby": "Surrounded by same machines",
-
   "description.mekanism.silver_ore": "An excellent conductive material.",
   "description.mekmm.recycler": "Машина, которая уничтожает ненужные вещи, если есть рецепты.",
   "description.mekmm.planting_station": "Продвинутая машина, способная выращивать урожай.",
@@ -426,10 +415,8 @@
   "description.mekmm.wireless_transmission_station": "A machine capable of wirelessly transmitting five types of substances.",
   "description.mekmm.author_doll": "Кукла со скином автора (Просто украшение)",
   "description.mekmm.modeler_doll": "Кукла со скином модельера (Спасибо всем, кто предоставил текстуры и модели для mekmm)",
-
   "tooltip.mekmm.is_blocking": "Заблокировано над машиной",
   "tooltip.mekmm.no_blocking": "Не заблокировано над машиной",
-
   "gui.mekmm.configuration": "Конфигурация",
   "gui.mekmm.wts.energy_rate": "Скорость передачи энергии: %1$s/т",
   "gui.mekmm.wts.fluids_rate": "Скорость передачи жидкостей: %1$s мБ/т",
@@ -438,19 +425,14 @@
   "gui.mekmm.wts.heat_rate": "Heat transmission Rate:%1$s/t",
   "gui.mekmm.solar_heat.coolant_conversion_rate": "Скорость преобразования теплоносителя: %s",
   "gui.mekmm.solar_heat.reflector_damage": "Износ отражателя: %s/т",
-
   "button.mekmm.disconnect": "Отключить",
   "button.mekmm.highlight": "Подсветка",
-
   "transmitter.mekmm.config": "Конфиг. беспроводной передающей станции",
-
   "list.mekmm.name": "Имя: %1$s",
   "list.mekmm.pos": "Позиция: %1$s",
   "list.mekmm.direction": "Направление: %1$s",
   "list.mekmm.type": "Тип передатчика: %1$s",
-
   "view.mekmm.connection_information": "Просмотр информации о подключении",
-
   "connector.mekmm.from": "Подключение от %1$s",
   "connector.mekmm.to": "Подключение к %1$s со стороны %2$s",
   "connector.mekmm.disconnect": "Отключение от %1$s со стороны %2$s",
@@ -460,13 +442,10 @@
   "connector.mekmm.cleared": "Соединение разорвано",
   "connector.mekmm.lose": "На %1$s нет блока, или блок не тот, что был до подключения",
   "connector.mekmm.detail": "Измерение: %1$s; Позиция: %2$s",
-
   "general.item_replicator.recipes": "Рецепт для Репликатора предметов",
   "general.fluid_replicator.recipes": "Рецепт для Жидкостного репликатора",
   "general.chemical_replicator.recipes": "Рецепт для Химического репликатора",
-
   "info.mekmm.jei.unstable_dimensional_gas": "Используйте Сборщик окружающего газа для сбора (%1$s мБ/т) и будьте осторожны, не ставьте блоки над машиной.",
-
   "tag.item.c.ores.silver": "Silver Ores",
   "tag.item.c.raw_materials.silver": "Raw Silver Materials",
   "tag.item.c.ingots.silver": "Silver Ingots",
@@ -482,7 +461,6 @@
   "tag.block.c.ores.silver": "Silver Ores",
   "tag.block.c.storage_blocks.silver": "Silver Storage Blocks",
   "tag.block.c.storage_blocks.raw_silver": "Raw Silver Storage Blocks",
-
   "configuration.mekmm.general.energy.max_transmission_rate": "Макс. скорость передачи энергии",
   "configuration.mekmm.general.energy.max_transmission_rate.tooltip": "Установите максимальную выходную скорость энергии при беспроводной передаче",
   "configuration.mekmm.general.fluids.max_transmission_rate": "Макс. скорость передачи жидкостей",
@@ -679,7 +657,6 @@
   "mekmm.configuration.section.mekanismmoremachine.generators.toml": "Конфиг генераторов",
   "mekmm.configuration.section.mekanismmoremachine.generators.toml.title": "Mekanism: MoreMachine - Конфиг генераторов",
   "mekmm.configuration.title": "Конфиг Mekanism: MoreMachine",
-
   "configuration.mekanism.world.silver.top_level": "Silver Generation Settings",
   "configuration.mekanism.world.silver.top_level.button": "Edit Silver Settings",
   "configuration.mekanism.world.silver.top_level.tooltip": "Generation Settings for Silver ore.",
@@ -723,6 +700,5 @@
   "configuration.mekanism.world.silver.large.max": "Max Anchor",
   "configuration.mekanism.world.silver.large.max.button": "Edit Max Anchor",
   "configuration.mekanism.world.silver.large.max.tooltip": "Maximum (inclusive) height anchor for Large Silver Veins. This defines the maximum y-level that Large Silver Veins can spawn at.",
-
   "fml.menu.mods.info.description.mekmm": "Добавляет больше механизмов и фабрик в Mekanism"
 }

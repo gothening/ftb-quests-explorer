@@ -4,7 +4,6 @@
   "block.chemlib.lamp_krypton": "Криптоновая Лампа",
   "block.chemlib.lamp_neon": "Неоновая Лампа",
   "block.chemlib.lamp_xenon": "Ксеноновая Лампа",
-
   "item.chemlib.element_hydrogen": "Водород",
   "item.chemlib.element_helium": "Гелий",
   "item.chemlib.element_lithium": "Литий",
@@ -123,7 +122,6 @@
   "item.chemlib.element_livermorium": "Ливерморий",
   "item.chemlib.element_tennessine": "Теннессин",
   "item.chemlib.element_oganesson": "Оганесон",
-
   "item.chemlib.ingot_lithium": "Слиток Лития",
   "item.chemlib.ingot_beryllium": "Слиток Бериллия",
   "item.chemlib.ingot_boron": "Слиток Бора",
@@ -223,7 +221,6 @@
   "item.chemlib.ingot_livermorium": "Слиток Ливермория",
   "item.chemlib.ingot_tennessine": "Слиток Теннессина",
   "item.chemlib.ingot_oganesson": "Слиток Оганесона",
-
   "item.chemlib.compound_carbon_dioxide": "Диоксид Углерода",
   "item.chemlib.compound_cellulose": "Целлюлоза",
   "item.chemlib.compound_aluminum_oxide": "Оксид Алюминия",
@@ -332,7 +329,6 @@
   "item.chemlib.compound_manganese_hydroxide": "Гидроксид Марганца",
   "item.chemlib.compound_cadmium_hydroxide": "Гидроксид Кадмия",
   "item.chemlib.compound_copper_ii_hydroxide": "Гидроксид Меди(II)",
-
   "item.chemlib.compound_lithium_chloride": "Хлорид Лития",
   "item.chemlib.compound_rubidium_chloride": "Хлорид Рубидия",
   "item.chemlib.compound_cesium_chloride": "Хлорид Цезия",
@@ -359,7 +355,6 @@
   "item.chemlib.compound_zinc_carbonate": "Карбонат Цинка",
   "item.chemlib.compound_cadmium_carbonate": "Карбонат Кадмия",
   "item.chemlib.compound_lead_carbonate": "Карбонат Свинца",
-
   "item.chemlib.compound_lithium_sulfate": "Сульфат Лития",
   "item.chemlib.compound_sodium_sulfate": "Сульфат Натрия",
   "item.chemlib.compound_potassium_sulfate": "Сульфат Калия",
@@ -400,8 +395,6 @@
   "item.chemlib.compound_potassium_ethyl_xanthate": "Этиловый Сантогенат Калия",
   "item.chemlib.compound_sulfur_trioxide": "Трехокись Серы",
   "item.chemlib.compound_barium_sulfide": "Сульфид Бария",
-
-
   "item.chemlib.compound_cocaine_family": "Универсальная Кола",
   "item.chemlib.compound_psilocybin_family": "Псиллиум",
   "item.chemlib.compound_mescaline_family": "Мескит",

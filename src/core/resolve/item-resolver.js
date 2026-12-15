@@ -110,12 +110,17 @@ export class ItemResolver {
       texturePath: icon.texturePath ?? null,
       texture: icon.texture ?? null,
       textureKey: icon.textureKey ?? null,
+      blockModel: icon.blockModel ?? null,
       asset: icon.asset ?? null
     };
   }
 
   resolveIcon(itemId) {
     return this.resolve(itemId).asset;
+  }
+
+  translateKey(key) {
+    return this.nameResolver.lookupKey(key);
   }
 }
 

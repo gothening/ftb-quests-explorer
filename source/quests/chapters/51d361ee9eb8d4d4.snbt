@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "51d361ee9eb8d4d4"
 	group: "374F9CF3808ED22B"
 	icon: {
@@ -9,8 +9,6 @@
 	id: "51D361EE9EB8D4D4"
 	images: [ ]
 	order_index: 0
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -20,18 +18,31 @@
 				id: "minecraft:oak_log"
 			}
 			id: "7FAA4AA67EEAEA0C"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0903F8FA26D775F9"
-				table_id: 342224790532069426L
-				type: "loot"
-			}]
-			tasks: [
+			rewards: [
 				{
-					id: "744D6D79F11173A4"
-					stage: "1"
-					type: "gamestage"
+					exclude_from_claim_all: true
+					id: "0903F8FA26D775F9"
+					table_id: 342224790532069426L
+					type: "loot"
 				}
+				{
+					id: "0E690A392EDE93E5"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "34DC9A1AC69AD46E"
+					item: {
+						count: 1
+						id: "minecraft:stone_axe"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
 				{
 					id: "07A0F7E1FB89E4E1"
 					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -49,7 +60,14 @@
 		{
 			dependencies: ["07443A3474907A5A"]
 			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbchunks:textures/waypoint_home.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1E1F83DDCEB714B5"
+			preset: "normal"
 			rewards: [
 				{
 					id: "2EDAAD1A60CA5B38"
@@ -70,11 +88,18 @@
 					id: "569604C6E6F80EED"
 					type: "toast"
 				}
+				{
+					id: "6EF06F4346694170"
+					item: {
+						count: 1
+						id: "minecraft:white_bed"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
-				id: "1499D9617E715207"
-				item: { count: 1, id: "prefab:item_house" }
-				type: "item"
+				id: "08A8496561EBDA3C"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: -1.5d
@@ -137,6 +162,7 @@
 			}
 			id: "1F3414BD8C65AEBF"
 			optional: true
+			preset: "goal"
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "41698E91E3F8C358"
@@ -180,6 +206,7 @@
 				id: "minecraft:wheat"
 			}
 			id: "22F1F5F59DD38D29"
+			preset: "goal"
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "064D260A57F654D3"
@@ -224,6 +251,7 @@
 				id: "explorerscompass:explorerscompass"
 			}
 			id: "7641C28434802B50"
+			preset: "goal"
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "6F74FB2A182FEBCD"
@@ -237,14 +265,9 @@
 					type: "item"
 				}
 				{
-					id: "2BE5B9F6F81C1075"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(comforts:sleeping_bags)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "64758878F61D95BF"
+					id: "4B2C0F5A24ACEC32"
 					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					optional_task: true
 					type: "item"
 				}
 				{
@@ -261,6 +284,7 @@
 			dependencies: ["7FAA4AA67EEAEA0C"]
 			entity_vis_size: 1.0f
 			id: "5F0AE7F3663765F9"
+			preset: "normal"
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "5556E115E8DC2EF9"
@@ -278,59 +302,13 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["7FAA4AA67EEAEA0C"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:rotten_flesh"
-			}
-			id: "6E4E24DA3C08689C"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "6C46793C20AEF8AE"
-				table_id: 342224790532069426L
-				type: "loot"
-			}]
-			tasks: [
-				{
-					id: "336BEC01BD987A48"
-					item: { count: 1, id: "minecraft:rotten_flesh" }
-					type: "item"
-				}
-				{
-					id: "0EC3C7FF05A24F0E"
-					item: { count: 1, id: "twilightforest:oak_drying_rack" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -1.0d
-			y: 0.5d
-		}
-		{
-			entity_vis_size: 1.0f
-			id: "4D87F8C0C7CE8475"
-			rewards: [{
-				id: "77580DE82342AC94"
-				item: {
-					count: 1
-					id: "prefab:item_house"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5BC4D520B7140564"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.5d
-		}
-		{
 			dependencies: ["31320B9CE61A7177"]
 			entity_vis_size: 1.0f
 			icon: {
-				id: "mekanismgenerators:heat_generator"
+				id: "welt_tech:redstone_generator"
 			}
 			id: "5860698E84B0568B"
+			preset: "goal"
 			require_sequential_tasks: false
 			rewards: [{
 				id: "391A547AA38EECA0"
@@ -343,8 +321,8 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "74D20F76E832745D"
-					item: { count: 1, id: "mekanismgenerators:heat_generator" }
+					id: "43C4EB1926BEA752"
+					item: { count: 1, id: "welt_tech:redstone_generator" }
 					type: "item"
 				}
 				{
@@ -356,6 +334,28 @@
 			]
 			x: 1.5d
 			y: 2.5d
+		}
+		{
+			dependencies: ["7FAA4AA67EEAEA0C"]
+			entity_vis_size: 1.0f
+			id: "7B8122159BBE25D6"
+			preset: "normal"
+			rewards: [{
+				count: 5
+				id: "0F9150B032C997B7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A223AB6038FF005"
+				item: { count: 1, id: "primogemcraft:take_the_journey" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
 		}
 	]
 }

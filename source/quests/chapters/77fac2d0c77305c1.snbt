@@ -1,7 +1,7 @@
 {
 	autofocus_id: "19B33C9F36CD9593"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "77fac2d0c77305c1"
 	group: "387494013EF92831"
 	hide_quest_until_deps_complete: true
@@ -11,13 +11,13 @@
 	id: "77FAC2D0C77305C1"
 	images: [ ]
 	order_index: 1
-	quest_enhance_chapter_quest_prerequisites: [4351161520885562885L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/dark_forest.png"
@@ -43,8 +43,13 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["07443A3474907A5A"]
+			dependencies: [
+				"07443A3474907A5A"
+				"7641C28434802B50"
+				"444EBDC4D1EF627C"
+			]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
 			hide_dependent_lines: true
 			icon: {
 				components: {
@@ -72,7 +77,10 @@
 			y: 5.0d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:cherry_leaves"
 			}
@@ -86,8 +94,13 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["19B33C9F36CD9593"]
+			dependencies: [
+				"19B33C9F36CD9593"
+				"3EE44A2048BCB2FE"
+			]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/lush_caves.png"
@@ -113,8 +126,13 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["19B33C9F36CD9593"]
+			dependencies: [
+				"19B33C9F36CD9593"
+				"3EE44A2048BCB2FE"
+			]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:biome_icon/dripstone_caves"
@@ -140,7 +158,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "traverse:textures/immersiveoverlays/autumnal_forest.png"
@@ -165,7 +186,10 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/boreal_forest.png"
@@ -190,7 +214,10 @@
 			y: 3.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "autumnity:textures/immersiveoverlays/maple_forest.png"
@@ -215,7 +242,10 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/maple_grove.png"
@@ -240,7 +270,10 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/old_growth_forest.png"
@@ -265,7 +298,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/prairie.png"
@@ -290,7 +326,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["2AEF7DB8D485EDE6"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/bayou.png"
@@ -315,7 +354,10 @@
 			y: 10.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:mud"
 			}
@@ -337,7 +379,10 @@
 			y: 6.5d
 		}
 		{
+			dependencies: ["2AEF7DB8D485EDE6"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "clifftree:textures/immersiveoverlays/bog.png"
@@ -362,7 +407,10 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["2AEF7DB8D485EDE6"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/dark_swamp.png"
@@ -387,7 +435,10 @@
 			y: 10.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:lily_pad"
 			}
@@ -409,7 +460,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["3463F2AD31C2B2BA"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:sand"
 			}
@@ -431,7 +485,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:mud"
 			}
@@ -453,7 +510,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "bloom:textures/immersiveoverlays/tropical_beach.png"
@@ -478,7 +538,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/lavender_field.png"
@@ -503,7 +566,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["3EE44A2048BCB2FE"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "clifftree:textures/immersiveoverlays/caves.png"
@@ -528,7 +594,10 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["3EE44A2048BCB2FE"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:deepslate"
 			}
@@ -550,7 +619,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:snow_block"
 			}
@@ -572,7 +644,10 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "nomansland:textures/immersiveoverlays/frozen_woods.png"
@@ -597,7 +672,10 @@
 			y: 3.5d
 		}
 		{
+			dependencies: ["3EE44A2048BCB2FE"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:decorated_pot"
 			}
@@ -619,29 +697,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
-			icon: {
-				id: "minecraft:pink_stained_glass"
-			}
-			id: "0FAB15E9E7C29569"
-			rewards: [{
-				id: "55E88BB2108203EF"
-				item: {
-					count: 1
-					id: "trailblazer:trailblaze_record"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				biome: "nomansland:dream"
-				id: "20B81617640AA21A"
-				type: "biome"
-			}]
-			x: -5.0d
-			y: 1.5d
-		}
-		{
-			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/ant_gardens.png"
@@ -666,7 +725,10 @@
 			y: 10.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/cold_island.png"
@@ -691,7 +753,10 @@
 			y: 10.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/deep_warm_ocean.png"
@@ -716,7 +781,10 @@
 			y: 8.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/dodo_island.png"
@@ -741,7 +809,10 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/rocky_shore.png"
@@ -766,7 +837,10 @@
 			y: 6.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/sandy_island.png"
@@ -791,7 +865,10 @@
 			y: 10.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/seagrass_meadow.png"
@@ -816,7 +893,10 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/tide_pool.png"
@@ -841,7 +921,10 @@
 			y: 8.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/tropical_island.png"
@@ -866,7 +949,10 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["68021E264E47D288"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "spawn:textures/immersiveoverlays/volcanic_island.png"
@@ -891,7 +977,10 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "quark:textures/immersiveoverlays/glimmering_weald.png"
@@ -916,7 +1005,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/beach.png"
@@ -941,7 +1033,10 @@
 			y: 6.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/stony_shore.png"
@@ -966,7 +1061,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/meadow.png"
@@ -991,7 +1089,10 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/stony_peaks.png"
@@ -1016,7 +1117,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/lukewarm_ocean.png"
@@ -1041,7 +1145,10 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/cold_ocean.png"
@@ -1066,7 +1173,10 @@
 			y: 8.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/frozen_ocean.png"
@@ -1091,7 +1201,10 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/frozen_river.png"
@@ -1116,7 +1229,10 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/flower_forest.png"
@@ -1141,7 +1257,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/birch_forest.png"
@@ -1174,7 +1293,10 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["2AEF7DB8D485EDE6"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/mangrove_swamp.png"
@@ -1199,7 +1321,10 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/sunflower_plains.png"
@@ -1224,7 +1349,10 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["42CFA25489F77543"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_plains.png"
@@ -1249,7 +1377,10 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["45747E0E6B52695D"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_beach.png"
@@ -1274,7 +1405,10 @@
 			y: 6.5d
 		}
 		{
+			dependencies: ["2FBD9AA411E30E00"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/savanna_plateau.png"
@@ -1299,7 +1433,10 @@
 			y: 3.5d
 		}
 		{
+			dependencies: ["2FBD9AA411E30E00"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_savanna.png"
@@ -1324,7 +1461,10 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["4B083A0A5821D7AD"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/eroded_badlands.png"
@@ -1349,7 +1489,10 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["4B083A0A5821D7AD"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/wooded_badlands.png"
@@ -1374,7 +1517,10 @@
 			y: 8.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:biome_icon/frozen_peaks"
@@ -1399,7 +1545,10 @@
 			y: 3.5d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/jagged_peaks.png"
@@ -1424,7 +1573,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_slopes.png"
@@ -1449,7 +1601,10 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/grove.png"
@@ -1474,7 +1629,10 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_hills.png"
@@ -1499,7 +1657,10 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_forest.png"
@@ -1524,7 +1685,10 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["14B976A7B483BB57"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_gravelly_hills.png"
@@ -1549,7 +1713,10 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["3EE44A2048BCB2FE"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/deep_dark.png"
@@ -1576,6 +1743,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/ocean.png"
@@ -1603,6 +1772,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/desert.png"
@@ -1628,7 +1799,10 @@
 			y: 6.0d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/jungle.png"
@@ -1667,7 +1841,10 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["6132FFF68A490487"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/old_growth_spruce_taiga.png"
@@ -1718,6 +1895,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/old_growth_birch_forest.png"
@@ -1745,6 +1924,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/swamp.png"
@@ -1772,6 +1953,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/savanna.png"
@@ -1799,6 +1982,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_gravelly_hills.png"
@@ -1826,6 +2011,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/badlands.png"
@@ -1853,6 +2040,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "environmental:textures/immersiveoverlays/snowy_pine_barrens.png"
@@ -1880,6 +2069,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/mushroom_fields.png"
@@ -1907,6 +2098,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/river.png"
@@ -1940,6 +2133,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "3EE44A2048BCB2FE"
 			rewards: [{
 				id: "1FEA64F7C04454C3"
@@ -1967,6 +2162,8 @@
 		{
 			dependencies: ["19B33C9F36CD9593"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "42CFA25489F77543"
 			rewards: [{
 				id: "32CDAF29AE4CBA07"
@@ -1992,7 +2189,10 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/deep_ocean.png"
@@ -2035,7 +2235,10 @@
 			y: 8.5d
 		}
 		{
+			dependencies: ["4DB307C10C0996F5"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/warm_ocean.png"
@@ -2060,7 +2263,10 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["186D1F43F6B772E3"]
 			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon: {
 				components: {
 					"ftbquests:icon": "minecraft:textures/immersiveoverlays/ice_spikes.png"

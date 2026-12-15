@@ -13,7 +13,6 @@
   "menu.title.beyonddimensions.restocker_menu": "ネットワーク補充機",
   "menu.title.beyonddimensions.stock_emitter_menu": "在庫エミッター",
   "menu.title.beyonddimensions.primary_net_switcher": "主ネットワーク切替",
-
   "tooltip.beyonddimensions.network_open_key": "【%s】でディメンションネットワークを開く",
   "tooltip.item.unstable_space_time.long_data": "時空は安定化中、残り%s回の安定化サイクルが必要です。常に携帯してください。",
   "tooltip.beyonddimensions.item.xp_exchange": "手に持った状態：右クリックで設定を開く\nストレージGUI内：右クリックで経験値を保存、液体経験値を左クリックで経験値を取り出す",
@@ -22,11 +21,9 @@
   "tooltip.jade.beyonddimensions.net.permission.none": "なし",
   "config.jade.plugin_beyonddimensions.net_info": "ネットワーク情報",
   "config.jade.plugin_beyonddimensions.contents": "装置の中身",
-
   "istack.beyonddimensions.storage_num.item": "保存済み：%s個",
   "istack.beyonddimensions.storage_num.fluid": "保存済み：%smB",
   "istack.beyonddimensions.storage_num.long_type": "保存済み：%s",
-
   "key.categories.beyonddimensions": "次元を超えて",
   "key.beyonddimensions.open_gui": "ディメンションネットワークを開く",
   "key.beyonddimensions.open_terminal_quick_key": "インベントリ内のターミナルをすばやく開く",
@@ -37,7 +34,6 @@
   "key.beyonddimensions.open_magnet_gui_key": "マグネットGUIを開く",
   "key.beyonddimensions.open_primary_net_switcher_key": "主ネットワーク切替を開く",
   "key.beyonddimensions.cycle_primary_net_key": "主ネットワークを巡回切替",
-
   "item.beyonddimensions.net_creater": "ディメンションネットワーク生成器",
   "item.beyonddimensions.net_member_inviter": "メンバー接続器",
   "item.beyonddimensions.net_manager_inviter": "管理者接続器",
@@ -79,13 +75,11 @@
   "msg.beyonddimensions.machine_config_card.too_large": "設定データが大きすぎます（%s KiB、上限 %s KiB）。コピーしませんでした。スロットからデータの大きいアイテムを取り除いてください",
   "msg.beyonddimensions.matter_compress_ball.too_large": "サーバーが拒否しました：このレシピはデータ量が大きすぎる圧縮物質球を作り、セーブデータが読み込めなくなるおそれがあります",
   "item.beyonddimensions.warden_soul_tag_item": "魂マーカー",
-
   "menu.title.beyonddimensions.xp_exchange_menu": "経験値の杖設定",
   "menu.text.beyonddimensions.net.default_name": "ネットワーク #%s",
   "menu.text.beyonddimensions.primary_net_switcher.permission.member": "メンバー",
   "menu.text.beyonddimensions.primary_net_switcher.permission.manager": "管理者",
   "menu.text.beyonddimensions.primary_net_switcher.permission.owner": "所有者",
-
   "block.beyonddimensions.net_control": "ネットワーク制御装置",
   "block.beyonddimensions.net_interface": "ネットワークインターフェース",
   "block.beyonddimensions.net_pathway": "ディメンションネットワーク通路",
@@ -103,14 +97,10 @@
   "block.beyonddimensions.ars_source_pathway": "ディメンション魔素源通路",
   "block.beyonddimensions.mana_pool_pathway": "ディメンションマナプール",
   "block.beyonddimensions.schematicannon_pathway": "概略図インターフェース",
-
   "fluid_type.beyonddimensions.xp_fluid": "液体経験値",
-
   "creativetab.beyonddimensions.items": "超次元 - アイテム",
   "creativetab.beyonddimensions.blocks": "超次元 - ブロック",
-
   "beyonddimensions.message.insufficient_materials": "材料が不足しています",
-
   "msg.beyonddimensions.network_created": "あなたは宇宙に裂け目を開けました...",
   "msg.beyonddimensions.item_net_bound": "アイテムを%d番ネットワークにバインドしました",
   "msg.beyonddimensions.item_net_unbound": "アイテムの%d番ネットワークへのバインドを解除しました",
@@ -124,12 +114,10 @@
   "msg.beyonddimensions.cant_delete_net": "ネットワークを削除できません―所有者のみが実行可能です",
   "msg.beyonddimensions.item_net_destroyed": "自身が属するネットワークを削除しました",
   "msg.beyonddimensions.net_gift_done": "%s番ネットワークをマージしました",
-
   "types.beyonddimensions.energytype.name": "FE",
   "types.beyonddimensions.warden_soul_type.name": "ウォーデンの魂",
   "types.beyonddimensions.source_type.name": "魔素源",
   "types.beyonddimensions.mana_type.name": "Botaniaのマナ",
-
   "msg.beyonddimensions.magnet.close": "マグネットが無効",
   "msg.beyonddimensions.magnet.open": "マグネットが有効",
   "msg.beyonddimensions.magnet.itemclose": "アイテムマグネットが無効",

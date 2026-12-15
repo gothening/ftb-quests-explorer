@@ -302,14 +302,12 @@
   "gui.draconicevolution.reactor.shutdown": "Выключить",
   "gui.draconicevolution.reactor.status": "Статус",
   "gui.draconicevolution.reactor.title": "Реактор Дракона",
- 
   "gui.draconicevolution.transfuser.balanced_charge": "Задать сбалансированный приоритет\nВходящая энергия будет распределена между всеми 4 слотами, но каждый слот будет ограничен на 1/4 от общего кол-ва входящей энергии.",
   "gui.draconicevolution.transfuser.mode_buffer": "Буфер\n - Поглощает энергию из внешних источников\n - Поглощает энергию из слотов разрядки\n - Разряжает внешние потребители\n - Разряжает слоты зарядки",
   "gui.draconicevolution.transfuser.mode_charge": "Зарядка\n - Поглощает энергию из внешних источников\n - Поглощает энергию из буферных слотов\n - Можно извлечь после полной зарядки",
   "gui.draconicevolution.transfuser.mode_disabled": "Выключить\n - Слот выключен",
   "gui.draconicevolution.transfuser.mode_discharge": "Разрядка\n - Разряжает внешние потребители\n - Разряжает буферные слоты\n - Можно извлечь после полной разрядки",
   "gui.draconicevolution.transfuser.sequential_charge": "Задать последовательный приоритет\nСамый левый предмет получит приоритет на зарядку.\nКак только этот предмет будет заряжен, приоритет получит следующий.",
-  
   "gui.reactor.status.beyond_hope.info": "ВЗРЫВ НЕИЗБЕЖЕН!!!",
   "gui.reactor.status.cold.info": "Выключен",
   "gui.reactor.status.cooling.info": "Охлаждается",
@@ -458,7 +456,7 @@
   "item_dislocate.draconicevolution.activate": "Item Dislocator Activated",
   "item_dislocate.draconicevolution.deactivate": "Item Dislocator Deactivated",
   "item_prop.draconicevolution.aoe_safe": "Безопасный режим",
-  "item_prop.draconicevolution.aoe_safe.blocked": "\u00A79(\u00A7aБезопасный \u00A7aрежим \u00A7aвключен\u00A79) \u00A7cОперация \u00A7cотменена, \u00A7cтак \u00A7cкак \u00A7cбыла \u00A7cобнаружена \u00A7cтайл-сущность",
+  "item_prop.draconicevolution.aoe_safe.blocked": "§9(§aБезопасный §aрежим §aвключен§9) §cОперация §cотменена, §cтак §cкак §cбыла §cобнаружена §cтайл-сущность",
   "item_prop.draconicevolution.aoe_safe.info": "Если включен, инструмент будет проверять наличие тайл-сущностей (например, механизмов) в пределах своей области работы. Это не даст Вам случайно разрушить половину базы одним неверным щелчком.",
   "item_prop.draconicevolution.attack_aoe": "Радиус атаки",
   "item_prop.draconicevolution.attack_aoe.info": "Позволяет регулировать область, охватываемую взмахом этого оружия. Охватывает разворот в 100 градусов в том направлении, куда Вы смотрите.",
@@ -495,7 +493,6 @@
   "item_prop.draconicevolution.shield_mod.enabled.info": "Позволяет отключить ваш щит. Это предотвратит использование энергии вашим щитом, но оставит вас уязвимым для получения урона.",
   "item_prop.draconicevolution.walk_speed": "Скорость хотьбы",
   "item_prop.draconicevolution.walk_speed.info": "Позволяет регулировать скорость хотьбы.",
-  
   "key.draconicevolution.dislocator_blink": "Продвинутый телепортер: Телепорт. по напр. взгляда",
   "key.draconicevolution.dislocator_down": "Продвинутый телепортер: выбрать точку ниже",
   "key.draconicevolution.dislocator_gui": "GUI продвинутого телепортера",
@@ -506,7 +503,6 @@
   "key.draconicevolution.toggle_magnet": "Включить телепортационный магнит",
   "key.draconicevolution.tool_config": "Настроить инструмент",
   "key.draconicevolution.tool_modules": "Меню модулей инструмента",
-  
   "modular_item.draconicevolution.cant_install.level_high": "Уровень модуля слишком высок для этого модульного предмета.",
   "modular_item.draconicevolution.cant_install.not_supported": "Этот модуль не поддерживается данным модульным предметом.",
   "modular_item.draconicevolution.cant_install.wont_fit": "Модуль не вмещается в этом положении.",

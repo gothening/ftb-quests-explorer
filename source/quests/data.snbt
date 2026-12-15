@@ -8,16 +8,10 @@
 	disable_gui: false
 	drop_book_on_death: false
 	drop_loot_crates: false
-	emergency_items: [
-		{
-			count: 1
-			id: "ftbquests:book"
-		}
-		{
-			count: 1
-			id: "minecraft:totem_of_undying"
-		}
-	]
+	emergency_items: [{
+		count: 1
+		id: "trailblazer:conscience"
+	}]
 	emergency_items_cooldown: 1200
 	fallback_locale: "en_us"
 	grid_scale: 0.5d
@@ -31,8 +25,8 @@
 	pause_game: true
 	presets: {
 		goal: {
-			shape: "hexagon"
-			size: 2.0d
+			shape: "awt_diamond"
+			size: 1.2d
 		}
 		info: {
 			shape: "gear"
@@ -44,7 +38,7 @@
 		}
 	}
 	progression_mode: "default"
-	show_lock_icons: false
+	show_lock_icons: true
 	verify_on_load: false
 	version: 13
 }

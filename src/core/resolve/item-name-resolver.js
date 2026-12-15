@@ -40,7 +40,8 @@ export class ItemNameResolver {
   language(namespace, locale) {
     const key = `${namespace}:${locale}`;
     if (this.languageCache.has(key)) return this.languageCache.get(key);
-    const language = this.assetResolver.readJsonAsset(namespace, `lang/${locale}.json`);
+    const language = this.assetResolver.readLanguageAsset?.(namespace, locale)
+      ?? this.assetResolver.readJsonAsset(namespace, `lang/${locale}.json`);
     this.languageCache.set(key, language && typeof language === "object" ? language : null);
     return this.languageCache.get(key);
   }
@@ -49,6 +50,22 @@ export class ItemNameResolver {
     for (const locale of [this.locale, this.fallbackLocale, "en_us"]) {
       const value = plainLanguageValue(this.language(namespace, locale)?.[key]);
       if (value != null) return { value, locale };
+    }
+    return null;
+  }
+
+  lookupKey(key) {
+    const value = String(key ?? "");
+    if (!value) return null;
+    const parts = value.split(".");
+    const namespaces = ["ftbquests", "minecraft"];
+    if (["entity", "block", "item", "fluid_type", "fluid", "effect", "enchantment", "advancements", "stat"].includes(parts[0])
+      && parts.length >= 3) {
+      namespaces.unshift(parts[1]);
+    }
+    for (const namespace of new Set(namespaces)) {
+      const resolved = this.lookup(namespace, value);
+      if (resolved) return resolved.value;
     }
     return null;
   }

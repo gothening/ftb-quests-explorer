@@ -10,7 +10,7 @@
 		string_id: "ae2"
 	}
 	loot_size: 1
-	order_index: 15
+	order_index: 7
 	rewards: [
 		{
 			count: 32

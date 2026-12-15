@@ -1,7 +1,7 @@
 {
 	autofocus_id: "207FC3F3CC4ED6EB"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "082571b231b62dc5"
 	group: "512B54981EE0D939"
 	icon: {
@@ -10,9 +10,6 @@
 	id: "082571B231B62DC5"
 	images: [ ]
 	order_index: 6
-	quest_enhance_chapter_quest_prerequisites: [6288980993359470712L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -31,21 +28,47 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3DA80FDD3201D2E5"]
+			dependencies: ["74002A4704E264C4"]
 			entity_vis_size: 1.0f
 			hide_details_until_startable: false
 			icon: {
 				id: "avaritia_integration:alloy_infinity"
 			}
 			id: "207FC3F3CC4ED6EB"
-			rewards: [{
-				id: "280E310FA14BCA16"
-				item: {
-					count: 1
-					id: "avaritia:infinity_elytra"
+			rewards: [
+				{
+					id: "42C8E2660FB184BA"
+					item: {
+						count: 1
+						id: "avaritia:infinity_helmet"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "788B4A606AFC14B1"
+					item: {
+						count: 1
+						id: "avaritia:infinity_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "1E23E0827E6ADB19"
+					item: {
+						count: 1
+						id: "avaritia:infinity_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "41C85D3FF27AE7E2"
+					item: {
+						count: 1
+						id: "avaritia:infinity_boots"
+					}
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "6143F82EA42F2F5E"
@@ -155,13 +178,6 @@
 			}]
 			x: 0.0d
 			y: 3.0d
-		}
-		{
-			dependencies: ["74002A4704E264C4"]
-			entity_vis_size: 1.0f
-			id: "3DA80FDD3201D2E5"
-			x: 0.0d
-			y: 0.0d
 		}
 	]
 }

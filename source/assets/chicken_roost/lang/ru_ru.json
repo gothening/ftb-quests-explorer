@@ -554,5 +554,4 @@
   "roost_chicken.interface.stackmode.half": "ПОЛОВИНА",
   "roost_chicken.interface.stackmode.full": "ПОЛНОСТЬЮ",
   "roost_chicken.interface.roundrobin.info": "Включить/Отключить режим Round Robin"
-
 }

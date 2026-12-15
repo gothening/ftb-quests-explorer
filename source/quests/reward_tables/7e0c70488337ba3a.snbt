@@ -10,7 +10,7 @@
 		string_id: "gold"
 	}
 	loot_size: 1
-	order_index: 5
+	order_index: 2
 	rewards: [
 		{
 			count: 32

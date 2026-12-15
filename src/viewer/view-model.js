@@ -9,6 +9,9 @@ import {
   taskDisplayName
 } from "../core/model/display-name.js";
 import { nodeToJs, serializeSnbt } from "../core/parser/snbt.js";
+import {
+  TextValue
+} from "../core/model/translation.js";
 
 function textToJson(text) {
   if (!text) return null;
@@ -18,6 +21,75 @@ function textToJson(text) {
     plainText: json.resolvedText?.plainText ?? "",
     resolvedText: json.resolvedText
   };
+}
+
+function plainTextToJson(text, locale) {
+  if (!text) return null;
+  return textToJson(new TextValue({ resolvedValue: text, locale, resolvedLocale: locale }));
+}
+
+function localizedTypeName(itemResolver, category, type, fallback) {
+  const key = `ftbquests.${category}.ftbquests.${String(type ?? "").toLowerCase()}`;
+  return itemResolver?.translateKey?.(key) ?? fallback;
+}
+
+function firstTaskFallbackTitle(quest, itemResolver) {
+  // Mirrors FTBQ Quest.getAltTitle(): the first task's title, where a task
+  // without a custom title falls back to its alt title.
+  const task = quest.tasks[0];
+  if (!task) return itemResolver?.translateKey?.("ftbquests.unnamed") ?? null;
+  if (task.title && !task.title.missing) {
+    const titleJson = textToJson(task.title);
+    if (titleJson?.plainText) return titleJson.plainText;
+  }
+  const type = String(task.type ?? "item").toLowerCase();
+  const translate = (key) => itemResolver?.translateKey?.(key) ?? null;
+  const raw = task.raw ? nodeToJs(task.raw) ?? {} : {};
+  if (type === "item") {
+    const stack = task.item ?? task.icon;
+    if (stack?.id) {
+      const resolution = itemResolver?.resolve(stack);
+      if (resolution?.displayName) return resolution.displayName;
+    }
+  } else if (type === "kill") {
+    if (typeof raw.entity === "string") {
+      const [namespace, ...rest] = raw.entity.split(":");
+      const entityName = rest.length > 0 ? translate(`entity.${namespace}.${rest.join(":")}`) : null;
+      if (entityName) {
+        const template = translate("ftbquests.task.ftbquests.kill.title");
+        return template
+          ? template.replace("%s", String(raw.value ?? 1)).replace("%s", entityName)
+          : entityName;
+      }
+    }
+  } else if (type === "fluid") {
+    const fluidId = typeof raw.fluid?.id === "string" ? raw.fluid.id : null;
+    if (fluidId) {
+      const colon = fluidId.indexOf(":");
+      const namespace = colon < 0 ? "minecraft" : fluidId.slice(0, colon);
+      const path = colon < 0 ? fluidId : fluidId.slice(colon + 1);
+      const fluidName = translate(`fluid_type.${namespace}.${path}`)
+        ?? translate(`fluid.${namespace}.${path}`)
+        ?? translate(`block.${namespace}.${path}`);
+      if (fluidName) return fluidName;
+    }
+  } else if (type === "advancement" && typeof raw.advancement === "string") {
+    const colon = raw.advancement.indexOf(":");
+    const namespace = colon < 0 ? "minecraft" : raw.advancement.slice(0, colon);
+    const path = (colon < 0 ? raw.advancement : raw.advancement.slice(colon + 1)).replaceAll("/", ".");
+    const title = translate(`advancements.${namespace}.${path}.title`);
+    if (title) return title;
+  }
+  return translate(`ftbquests.task.ftbquests.${type}`) ?? taskDisplayName(type);
+}
+
+function questTitleJson(quest, itemResolver, locale, cache) {
+  if (!quest.title?.missing || !itemResolver) return textToJson(quest.title);
+  if (cache.has(quest.id)) return cache.get(quest.id);
+  const fallback = firstTaskFallbackTitle(quest, itemResolver);
+  const title = fallback ? plainTextToJson(fallback, locale) : textToJson(quest.title);
+  cache.set(quest.id, title);
+  return title;
 }
 
 function itemToJson(item, itemResolver = null) {
@@ -42,6 +114,7 @@ function itemToJson(item, itemResolver = null) {
       texturePath: resolved.texturePath,
       texture: resolved.texture,
       textureKey: resolved.textureKey,
+      blockModel: resolved.blockModel ?? null,
       iconRef: resolved.iconRef ?? null
     }
     : null;
@@ -102,7 +175,7 @@ function rewardToJson(reward, book, itemResolver = null) {
     rewardTableTitle: table ? textToJson(table.title) : null,
     weight: reward.weight,
     hasCustomTitle: reward.hasCustomTitle,
-    displayName: item?.resolution?.displayName ?? rewardDisplayName(reward.type),
+    displayName: item?.resolution?.displayName ?? localizedTypeName(itemResolver, "reward", reward.type, rewardDisplayName(reward.type)),
     title: textToJson(reward.title),
     item,
     icon: itemToJson(reward.icon, itemResolver),
@@ -121,7 +194,7 @@ function taskToJson(task, book, itemResolver = null) {
     questId: task.questId,
     optional: task.optional,
     hasCustomTitle: task.hasCustomTitle,
-    displayName: item?.resolution?.displayName ?? taskDisplayName(task.type),
+    displayName: item?.resolution?.displayName ?? localizedTypeName(itemResolver, "task", task.type, taskDisplayName(task.type)),
     title: textToJson(task.title),
     item,
     icon: itemToJson(task.icon, itemResolver),
@@ -161,20 +234,20 @@ function questFallbackIcon(quest) {
   return null;
 }
 
-function questToJson(quest, book, chapter, itemResolver = null) {
+function questToJson(quest, book, chapter, itemResolver = null, locale = "zh_cn", titleCache = new Map()) {
   const dependencies = quest.dependencies.map((id) => {
     const target = book.getQuest(id);
     return {
       id,
       exists: Boolean(target),
       chapterId: target?.chapterId ?? null,
-      title: target ? textToJson(target.title) : null
+      title: target ? questTitleJson(target, itemResolver, locale, titleCache) : null
     };
   });
   const dependents = book.dependencyGraph.getDependents(quest.id).map((target) => ({
     id: target.id,
     chapterId: target.chapterId,
-    title: textToJson(target.title)
+    title: questTitleJson(target, itemResolver, locale, titleCache)
   }));
 
   const effectiveIcon = quest.icon ?? questFallbackIcon(quest);
@@ -190,7 +263,7 @@ function questToJson(quest, book, chapter, itemResolver = null) {
     effectiveShape: quest.shape || chapter?.settings?.defaultQuestShape || "circle",
     icon: itemToJson(effectiveIcon, itemResolver),
     iconSource: quest.icon ? "explicit" : (effectiveIcon ? "first-task" : null),
-    title: textToJson(quest.title),
+    title: questTitleJson(quest, itemResolver, locale, titleCache),
     subtitle: textToJson(quest.subtitle),
     description: textToJson(quest.description),
     dependencies,
@@ -219,6 +292,8 @@ function chapterFallbackIcon(chapter) {
 
 export function buildViewerModel(book, validation, options = {}) {
   const itemResolver = options.itemResolver ?? null;
+  const locale = options.locale ?? book.metadata.locale ?? "zh_cn";
+  const questTitleCache = new Map();
   const metadata = options.metadata
     ? {
       instanceRoot: null,
@@ -285,7 +360,9 @@ export function buildViewerModel(book, validation, options = {}) {
     quest,
     book,
     chapterMap.get(normalizeId(quest.chapterId)),
-    itemResolver
+    itemResolver,
+    locale,
+    questTitleCache
   ));
   const tasks = book.tasks.map((task) => taskToJson(task, book, itemResolver));
   const rewards = book.rewards.map((reward) => rewardToJson(reward, book, itemResolver));
@@ -298,7 +375,7 @@ export function buildViewerModel(book, validation, options = {}) {
       targetId: link.targetId,
       targetExists: Boolean(target),
       targetChapterId: target?.chapterId ?? null,
-      targetTitle: target ? textToJson(target.title) : null,
+      targetTitle: target ? questTitleJson(target, itemResolver, locale, questTitleCache) : null,
       x: link.x,
       y: link.y,
       shape: link.shape,
@@ -321,7 +398,7 @@ export function buildViewerModel(book, validation, options = {}) {
       rotation: image.rotation,
       dependencyId: image.dependencyId,
       dependencyExists: Boolean(dependency),
-      dependencyTitle: dependency ? textToJson(dependency.title) : null,
+      dependencyTitle: dependency ? questTitleJson(dependency, itemResolver, locale, questTitleCache) : null,
       settings: {
         clickAction: image.clickAction,
         dev: image.dev,

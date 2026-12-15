@@ -1,1 +1,18 @@
-{ }
+{
+	quest.6F48414C4C010001.title: "忘却之庭 第 1 层·首通"
+	quest.6F48414C4C010002.title: "忘却之庭 第 2 层·首通"
+	quest.6F48414C4C010003.title: "忘却之庭 第 3 层·首通"
+	quest.6F48414C4C010004.title: "忘却之庭 第 4 层·首通"
+	quest.6F48414C4C010005.title: "忘却之庭 第 5 层·首通"
+	quest.6F48414C4C010006.title: "忘却之庭 第 6 层·首通"
+	quest.6F48414C4C010007.title: "忘却之庭 第 7 层·首通"
+	quest.6F48414C4C010008.title: "忘却之庭 第 8 层·首通"
+	task.6F48414C4C020001.title: "完整通关本层"
+	task.6F48414C4C020002.title: "完整通关本层"
+	task.6F48414C4C020003.title: "完整通关本层"
+	task.6F48414C4C020004.title: "完整通关本层"
+	task.6F48414C4C020005.title: "完整通关本层"
+	task.6F48414C4C020006.title: "完整通关本层"
+	task.6F48414C4C020007.title: "完整通关本层"
+	task.6F48414C4C020008.title: "完整通关本层"
+}

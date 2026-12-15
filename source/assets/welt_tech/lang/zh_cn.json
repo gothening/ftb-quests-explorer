@@ -1,0 +1,7 @@
+{
+  "block.welt_tech.redstone_generator": "红石发电机",
+  "gui.welt_tech.redstone_generator.active": "主动  %s FE/t",
+  "gui.welt_tech.redstone_generator.passive": "被动  %s FE/t（%s 面）",
+  "gui.welt_tech.redstone_generator.total": "总计  %s FE/t",
+  "gui.welt_tech.redstone_generator.stored": "%s / %s FE"
+}

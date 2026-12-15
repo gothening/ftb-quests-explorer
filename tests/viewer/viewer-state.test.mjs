@@ -34,7 +34,7 @@ test("dependency navigation jumps to a cross-chapter target", () => {
 
 test("search state is global and can select a result target", () => {
   const viewer = state();
-  viewer.setSearch("进入末地");
+  viewer.setSearch("饰品出售");
   assert.equal(viewer.searchResults.length > 0, true);
   const questResult = viewer.searchResults.find((result) => result.kind === "quest");
   assert.equal(Boolean(questResult), true);

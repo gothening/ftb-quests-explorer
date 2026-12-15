@@ -1,17 +1,22 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "14675c2c463a709a"
 	group: "7E18D2B281281CE2"
 	icon: {
 		id: "primogemcraft:shining_trapezohedron_die"
 	}
 	id: "14675C2C463A709A"
-	images: [ ]
+	images: [{
+		height: 1.0d
+		id: "2902AA82B166D5DB"
+		image: "fancymenu:textures/fully_transparent.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -3.5d
+		y: 19.5d
+	}]
 	order_index: 5
-	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{

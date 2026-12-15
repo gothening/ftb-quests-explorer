@@ -1,7 +1,7 @@
 {
 	id: "0E67F3886A865A97"
 	loot_size: 1
-	order_index: 16
+	order_index: 8
 	rewards: [
 		{ id: "4FA262E1355E8571", item: { count: 1, id: "twilightforest:travellers_goggles" } }
 		{ id: "6536744638867037", item: { count: 1, id: "twilightforest:travellers_wings" } }

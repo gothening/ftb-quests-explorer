@@ -3,7 +3,6 @@
   "spawn.spawn_eggs": "Спавн - Яйца призыва",
   "item.spawn.spawn": "Спавн",
   "item.spawn.spawn_eggs": "Яйцо призыва",
-
   "subtitles.entity.spawn.fish.flop": "Рыба плещется",
   "subtitles.entity.spawn.fish.hurt": "Рыба ранена",
   "subtitles.entity.spawn.fish.death": "Рыба погибает",
@@ -11,7 +10,6 @@
   "subtitles.entity.spawn.fish.ambient": "Плаванье",
   "entity.spawn.bird_egg": "Яйцо",
   "spawn.personality.tooltip": "🎵 %1$s",
-
   "entity.spawn.angler_fish": "Удильщик",
   "entity.spawn.angler_fish.description": "Пассивный водный моб, обитающий в глубоких водах. Его можно кормить блестящими предметами, чтобы он поделился ночным зрение. На суше он сдувается. Помещается в ведро.",
   "variant.spawn.angler_fish.olive": "Оливковый",
@@ -24,7 +22,6 @@
   "subtitles.entity.spawn.angler_fish.effect.deny": "Удильщик утомился",
   "advancements.spawn.interact_with_angler_fish.title": "Удильщик, сияй!",
   "advancements.spawn.interact_with_angler_fish.description": "Дайте удильщику светяшек, и ваши глаза засияют",
-
   "entity.spawn.tuna": "Тунец",
   "entity.spawn.tuna.description": "Пассивный водный моб, которого можно разводить. Сам в ведро не помещается, но помещается икринка.",
   "variant.spawn.tuna.bluefin": "Синий тунец",
@@ -51,7 +48,6 @@
   "subtitles.entity.spawn.tuna_egg.broken": "Икринка тунца лопнула",
   "advancements.spawn.baby_mob_bucket.title": "Вы готовы, дети?",
   "advancements.spawn.baby_mob_bucket.description": "Соберите икринку тунца или маленькую рыбу-луну в ведро",
-
   "entity.spawn.seahorse": "Морской конёк",
   "entity.spawn.seahorse.description": "Пассивный водный моб, обитающий в коралловых рифах и лугах морской травы. В зависимости от места обитания, он бывает разных форм, размеров и расцветок. Помещается в ведро.",
   "item.spawn.seahorse_spawn_egg": "Яйцо призыва морского конька",
@@ -91,7 +87,6 @@
   "item.spawn.music_disc_water_horse": "Пластинка",
   "lore.spawn.music_disc_water_horse": "Пластинка, которую можно получить, убив маленького наездника на морском коньке, и которую можно вставить в проигрыватель. Это необычная находка.",
   "item.spawn.music_disc_water_horse.desc": "Ninni - Water Horse",
-
   "entity.spawn.snail": "Улитка",
   "entity.spawn.snail.description": "Пассивный моб, обитающий в лесах и выделяющий слизь при намокании. У неё есть панцирь, который можно сбить снарядами.",
   "variant.spawn.snail.podzol": "Подзольная",
@@ -133,7 +128,6 @@
   "advancements.spawn.got_stuck_in_mucus.description": "Увязните в склизком муцине... Гадость...",
   "advancements.spawn.went_through_ghostly_mucus.title": "Бстр",
   "advancements.spawn.went_through_ghostly_mucus.description": "Пройдите сквозь блок призрачного муцина",
-
   "entity.spawn.hamster": "Хомяк",
   "entity.spawn.hamster.description": "Пассивный моб, обитающий на открытых травянистых участках, которого можно приручить с помощью семечек подсолнуха. Он собирает предметы и хранит их в своих защёчных мешочках. Территориальный и энергичный, не переносит экстремальных температур.",
   "block.spawn.dried_hamster": "Высохший хомяк",
@@ -165,7 +159,6 @@
   "advancements.spawn.open_hamster_inventory.description": "Загляните в защёчные мешочки прирученного хомячка",
   "death.attack.dry_up.item": "%1$s был высушен %2$s с помощью %3$s",
   "death.attack.dry_up.player": "%1$s был высушен %2$s",
-
   "jei.spawn.block_recipe.anthill": "Муравьиное гниение",
   "tooltip.spawn.loot_table": "Выпало с: %s",
   "biome.spawn.ant_gardens": "Муравьиные сады",
@@ -234,7 +227,6 @@
   "advancements.spawn.obtain_ant_farm.description": "Создайте муравьиную ферму - новое жилище для этих милашек",
   "advancements.spawn.hatch_ant.title": "Малышки муравьишки",
   "advancements.spawn.hatch_ant.description": "Выведите муравья из куколки",
-
   "biome.spawn.seagrass_meadow": "Луга морской травы",
   "block.spawn.algal_sand": "Водорослевый песок",
   "lore.spawn.algal_sand": "Блок песка с растущими на нём водорослями",
@@ -244,7 +236,6 @@
   "lore.spawn.big_sea_pickle": "Блок, который излучает свет, когда находится под водой.",
   "advancements.spawn.play_jukebox_in_seagrass_meadows.title": "И всё равно качает",
   "advancements.spawn.play_jukebox_in_seagrass_meadows.description": "Заставьте луга морской травы ожить под крутой музон, даже если он приглушён",
-
   "entity.spawn.clam": "Моллюск",
   "entity.spawn.clam.description": "Пассивный водный моб, обитающий в океанах и на пляжах. Собирается вручную или с помощью рыболовной сети.",
   "item.spawn.clam_spawn_egg": "Яйцо призыва моллюска",
@@ -318,7 +309,6 @@
   "advancements.spawn.catch_with_net.description": "Словите кучку живности сетью",
   "advancements.spawn.catch_16_mobs_with_net.title": "Улов века",
   "advancements.spawn.catch_16_mobs_with_net.description": "Словите 16 существ сетью",
-
   "entity.spawn.sea_cow": "Морская корова",
   "entity.spawn.sea_cow.description": "Пассивный моб, обитающий на лугах морской травы, которого можно доить с помощью ведра. Выращивает водоросли на спине и ест высокую морскую траву, иногда находя в ней безделушки, если перед этим покормить морскую корову ламинарией или морской травой. Когда вырастет, не помещается в ведро. Выпадает кожа.",
   "variant.spawn.sea_cow.temperate": "Пятнистая",
@@ -350,7 +340,6 @@
   "subtitles.entity.spawn.flukeshroom.milk": "Флуушрум подоена",
   "subtitles.entity.spawn.flukeshroom.convert": "Флуушрум трансформируется",
   "subtitles.item.spawn.bucket.fill_sea_cow": "Морской телёнок пойман",
-
   "entity.spawn.octopus": "Осьминог",
   "entity.spawn.octopus.description": "Водный моб, редко встречающийся в океанах. Может быть пойман с помощью множества предметов, включая рыболовные сети.",
   "variant.spawn.octopus.beetroot": "Свекольный",
@@ -375,7 +364,7 @@
   "spawn.container.lockedBreakPrevented": "%s может быть сломан только владельцем",
   "spawn.container.createdKey": "Помойте %s в котле, чтобы это перестало являться ключом",
   "spawn.item.isKey": "%s думает, что это ключ",
-   "subtitles.item.spawn.goat_horn.octopus": "Пердёж из козьего рога",
+  "subtitles.item.spawn.goat_horn.octopus": "Пердёж из козьего рога",
   "subtitles.entity.spawn.octopus.idle": "Осьминог бормочет",
   "subtitles.entity.spawn.octopus.hurt": "Осьминог ранен",
   "subtitles.entity.spawn.octopus.death": "Осьминог погибает",
@@ -387,7 +376,6 @@
   "subtitles.entity.spawn.octopus.slap": "Осьминог шлёпает",
   "advancements.spawn.catch_octopus_in_nautilus_shell.title": "В раковину иди!",
   "advancements.spawn.catch_octopus_in_nautilus_shell.description": "Поймайте осьминога в раковину",
-
   "entity.spawn.herring": "Сардина",
   "entity.spawn.herring.description": "Пассивный водный моб, обитающий в океанах и собирающийся в большие группы. Помещается в ведро.",
   "variant.spawn.herring.blue": "Синяя",
@@ -407,14 +395,12 @@
   "lore.spawn.herring_roll": "Ролл из сардин и риса, восстанавливает насыщенность.",
   "item.spawn.canned_herring": "Консервированные сардины",
   "lore.spawn.canned_herring": "Несколько законсервированных ломтиков сельди. Можно есть до 8 раз. Можно есть быстро.",
-
   "entity.spawn.pilot_fish": "Лоцман",
   "entity.spawn.pilot_fish.description": "Пассивный водный моб, придерживающийся более крупных мобов. Помещается в ведро.",
   "variant.spawn.pilot_fish.zebra": "Зебра",
   "item.spawn.pilot_fish_spawn_egg": "Яйцо призыва лоцмана",
   "item.spawn.pilot_fish_bucket": "Лоцман в ведре",
   "lore.spawn.pilot_fish_bucket": "Ведро с лоцманом внутри.",
-
   "entity.spawn.blenny": "Морская собачка",
   "entity.spawn.blenny.description": "По-настоящему пугливый пассивный водный моб, обитающий в приливных бассейнах. Помещается в ведро.",
   "variant.spawn.blenny.mimic": "Мимическая",
@@ -424,7 +410,6 @@
   "item.spawn.blenny_spawn_egg": "Яйцо призыва морской собачки",
   "item.spawn.blenny_bucket": "Морская собачка в ведре",
   "lore.spawn.blenny_bucket": "Ведро с морской собачкой внутри.",
-
   "entity.spawn.bluefish": "Луфарь",
   "entity.spawn.bluefish.description": "Нейтральный водный моб, обитающий в океанах и холодных водоемах. Может начать кусаться, если находящиеся поблизости мобы получили урон. Помещается в ведро.",
   "variant.spawn.bluefish.blue": "Синий",
@@ -443,7 +428,6 @@
   "lore.spawn.bluefish_roll": "Ролл из луфаря и риса, восстанавливает насыщенность.",
   "subtitles.entity.spawn.bluefish.attack": "Луфарь кусается",
   "subtitles.entity.spawn.bluefish.eat": "Луфарь бурлит",
-
   "entity.spawn.sunfish": "Рыба-луна",
   "entity.spawn.sunfish.description": "Пассивный водный моб, которого можно встретить в океанах. Днем он греется, а ночью плавает у самого дна. Когда вырастет, не помещается в ведре, но помещаются мальки.",
   "variant.spawn.sunfish.earl": "Утро",
@@ -455,7 +439,6 @@
   "lore.spawn.baby_sunfish_bucket": "Ведро с мальком рыбы-луны внутри.",
   "advancements.spawn.breed_sunfish.title": "Взрыв жизни!",
   "advancements.spawn.breed_sunfish.description": "Размножьте две рыбы-луны, буквально",
-
   "biome.spawn.rocky_shore": "Скалистый берег",
   "biome.spawn.deep_warm_ocean": "Глубокий тёплый океан",
   "block.spawn.short_windswept_grass": "Выветренная трава",
@@ -464,7 +447,6 @@
   "lore.spawn.tall_windswept_grass": "Колеблемая всеми ветрами трава, встречающаяся в прибрежных районах. Издает шум разбивающихся о берег волн и завывания ветра.",
   "subtitles.block.spawn.windswept_grass.ambient_beach": "Грохот волн",
   "subtitles.block.spawn.windswept_grass.ambient": "Завывание ветра",
-
   "block.spawn.red_algae": "Красные водоросли",
   "lore.spawn.red_algae": "Растение, встречающееся в глубоководных и прибрежных районах. Можно выращивать с помощью костной муки.",
   "block.spawn.red_algae_carpet": "Ковёр красных водорослей",
@@ -474,7 +456,6 @@
   "block.spawn.hazy_algae_block": "Мглистый блок красных водорослей",
   "lore.spawn.hazy_algae_block": "Пучок красных водорослей, который под водой образует морской дым.",
   "subtitles.block.spawn.hazy_algae.bubble": "Захваченный воздух выходит наружу",
-
   "block.spawn.reefstone": "Рифовый камень",
   "lore.spawn.reefstone": "Обычный природный строительный материал. Встречается в прибрежных районах и океанах.",
   "block.spawn.reefstone_stairs": "Ступеньки из рифового камня",
@@ -490,7 +471,6 @@
   "block.spawn.reefstone_tile_stairs": "Ступеньки из рифокаменного плитняка",
   "block.spawn.reefstone_tile_slab": "Плита из рифокаменного плитняка",
   "block.spawn.reefstone_tile_wall": "Ограда из рифокаменного плитняка",
-
   "block.spawn.thorn_coral_block": "Блок шипастого коралла",
   "lore.spawn.thorn_coral_block": "Декоративный блок, который высыхает вне воды.",
   "block.spawn.thorn_coral": "Шипастый коралл",
@@ -551,7 +531,6 @@
   "lore.spawn.dead_spike_coral": "Коралловый блок, который высох из-за того, что находился вне воды.",
   "block.spawn.dead_spike_coral_fan": "Мёртвый веерный игольчатый коралл",
   "lore.spawn.dead_spike_coral_fan": "Коралловый блок, который высох из-за того, что находился вне воды.",
-
   "entity.spawn.stickbug": "Палочник",
   "entity.spawn.stickbug.description": "Обычная палка.",
   "variant.spawn.stickbug.oak": "Дубовый",
@@ -570,7 +549,6 @@
   "subtitles.entity.spawn.stickbug.step": "Палочник текает",
   "advancements.spawn.discover_stickbug.title": "Какой жук подменил палку?",
   "advancements.spawn.discover_stickbug.description": "Попробуйте взять в руку \"обычную\" палку",
-
   "block.spawn.moray_crevice": "Расщелина мурены",
   "lore.spawn.moray_crevice": "Блок рифового камня, внутри которого обитает мурена. Ловит рыбу, которую можно поймать в ведро, плавающую перед ним, если мурена голодна.",
   "subtitles.block.spawn.moray_crevice.ambient": "Мурена урчит",
@@ -580,7 +558,6 @@
   "variant.spawn.moray_crevice.zebra": "Зебра",
   "variant.spawn.moray_crevice.ash": "Пепел",
   "variant.spawn.moray_crevice.dragon": "Дракон",
-
   "block.spawn.spring_dragon_reeds": "Весенний стрекогоз",
   "lore.spawn.spring_dragon_reeds": "Полуводное растение, которое можно выращивать костной мукой. Наполовину погруженное в воду, оно привлекает зеленых стрекоз.",
   "block.spawn.summer_dragon_reeds": "Летний стрекогоз",
@@ -590,7 +567,6 @@
   "block.spawn.winter_dragon_reeds": "Зимний стрекогоз",
   "lore.spawn.winter_dragon_reeds": "Полуводное растение, которое можно выращивать костной мукой. Наполовину погруженное в воду, оно привлекает голубых стрекоз.",
   "subtitles.block.spawn.dragon_reeds.ambient": "Стрекоза жужжит",
-
   "entity.spawn.barracuda": "Барракуда",
   "entity.spawn.barracuda.description": "Нейтральный водный моб, обитающий в теплых глубинах океанов. Ловится в рыболовную сеть.",
   "variant.spawn.barracuda.scrap_metal": "Металлоломная",
@@ -599,8 +575,6 @@
   "subtitles.entity.spawn.barracuda.attack": "Барракуда кусает",
   "subtitles.entity.spawn.barracuda.pickup": "Барракуда поймана",
   "subtitles.entity.spawn.barracuda.release": "Барракуда выпущена",
-
-
   "biome.spawn.tropical_island": "Тропический остров",
   "biome.spawn.sandy_island": "Песчаный остров",
   "biome.spawn.cold_island": "Холодный остров",
@@ -611,7 +585,6 @@
   "advancements.spawn.find_cold_island.description": "Отправляйтесь в путешествие по суше и воде, чтобы найти холодный остров",
   "commands.spawn.locate.island": "Не удается найти структуру, вместо этого найдите биом с таким же названием",
   "commands.spawn.locate.redirect": "Не удаётся найти %1$s напрямую, этот биом появляется в %2$s",
-
   "block.spawn.item_in_a_bottle": "Предмет в бутылке",
   "lore.spawn.item_in_a_bottle": "Застрявшая бутылка, из которой при разбивании выпадает предмет.",
   "block.spawn.barnacle": "Морской жёлудь",
@@ -619,7 +592,6 @@
   "block.spawn.barnacle_cluster": "Скопление морских жёлудей",
   "lore.spawn.barnacle_cluster": "Блок рифового камня, заросший морскими жёлудями. Если она находится под водой и не забита морскими жёлудями, то распространяет их ещё больше.",
   "subtitles.block.spawn.barnacle.note": "Морской жёлудь свистит",
-
   "block.spawn.sea_urchin": "Морской ёж",
   "lore.spawn.sea_urchin": "Обитающее на морском дне колючее животное, которое умирает вне воды. Может носить предмет в качестве шляпы. Количество предметов в стаке может достигать 64 штуки.",
   "block.spawn.dead_sea_urchin": "Мёртвый морской ёж",
@@ -637,7 +609,6 @@
   "death.attack.sea_urchin.player": "%1$s был заколот морским ежом, когда пытался причинить ему боль %2$s",
   "subtitles.block.spawn.sea_urchin.add_item": "Морской ёж надевает шляпу",
   "subtitles.block.spawn.sea_urchin.remove_item": "Морской ёж снимает шляпу",
-
   "block.spawn.sea_star": "Морская звезда",
   "lore.spawn.sea_star": "Обитающее на морском дне животное, которое умирает вне воды. Количество в стаке может достигать 64 штуки.",
   "block.spawn.dead_sea_star": "Мёртвая морская звезда",
@@ -648,7 +619,6 @@
   "variant.spawn.sea_star.grape": "Виноградная",
   "variant.spawn.sea_star.mint": "Мятная",
   "variant.spawn.sea_star.chocolate": "Шоколадная",
-
   "block.spawn.sea_bunny": "Морской кролик",
   "lore.spawn.sea_bunny": "Обитающее на морском дне животное, обитающее в приливных бассейнах. Количество в стаке может достигать 64 штуки.",
   "variant.spawn.sea_bunny.dotted": "Крапчатый",
@@ -657,12 +627,10 @@
   "variant.spawn.sea_bunny.splotched": "Пятнистый",
   "variant.spawn.sea_bunny.chorus": "Хорусовый",
   "variant.spawn.sea_bunny.pepper": "Перечный",
-
   "block.spawn.broad_grass": "Раскидистая трава",
   "lore.spawn.broad_grass": "Широколистное растение, произрастающее в тропических регионах.",
   "block.spawn.tropical_wildflowers": "Тропические лепестки",
   "lore.spawn.tropical_wildflowers": "Цветы, встречающиеся на тропических островах, и из которых можно изготовить красный краситель. Можно выращивать костной мукой",
-
   "fieldguide.name.spawn.date_sapling": "Финиковая пальма",
   "fieldguide.spawn.date_sapling.description": "На финиковых пальмах, произрастающих на тропических островах, часто растут гроздья фиников, которые собирают как традиционным способом, так и с помощью снарядов.",
   "block.spawn.date_log": "Финиковое бревно",
@@ -697,7 +665,6 @@
   "block.spawn.potted_date_sapling": "Финиковый саженец в ведре",
   "item.spawn.date_raft": "Финиковый плот",
   "item.spawn.date_chest_raft": "Грузовой финиковый плот",
-
   "entity.spawn.coastal_crab": "Прибрежный краб",
   "entity.spawn.coastal_crab.description": "Нейтральный моб, обитающий в прибрежных районах, который может пускать пузыри и зарываться в землю. Помещается в ведро.",
   "variant.spawn.coastal_crab.warm": "Красный",
@@ -729,7 +696,6 @@
   "subtitles.item.spawn.coastal_crab_claw.fill": "Клешная прибрежного краба наполнена",
   "subtitles.item.spawn.coastal_crab_claw.shoot": "Выстрел из клешний прибрежного краба",
   "subtitles.item.spawn.coastal_crab_claw.charge": "Клешная прибрежного краба заряжается",
-
   "entity.spawn.spider_crab": "Краб-паук",
   "entity.spawn.spider_crab.description": "Враждебный водный моб, который появляется в холодных океанах и может прыгать, карабкаться по стенам и стрелять морозными пузырями.",
   "variant.spawn.spider_crab.cold": "Красный",
@@ -740,7 +706,6 @@
   "subtitles.entity.spawn.spider_crab.hurt": "Краб-паук ранен",
   "subtitles.entity.spawn.spider_crab.idle": "Краб-паук шипит",
   "subtitles.entity.spawn.spider_crab.step": "Краб-паук",
-
   "entity.spawn.stranded": "Затонувший голем",
   "entity.spawn.stranded.description": "Пассивный моб, атакующий противников, которые с ним сталкиваются. Можно включать и выключать с помощью пчелиных сот и топора.",
   "item.spawn.stranded_spawn_egg": "Яйцо призыва затонувшего голема",
@@ -751,7 +716,6 @@
   "subtitles.entity.spawn.stranded.step": "Затанувший голем блуждает",
   "subtitles.entity.spawn.stranded.activate": "Затанувший голем активирован",
   "subtitles.entity.spawn.stranded.deactivate": "Затанувший голем деактивирован",
-
   "entity.spawn.barbed": "Исколотый",
   "entity.spawn.barbed.description": "Нейтральный моб, обитающий в теплых океанах и атакующий игроков только в воде. Стреляет взрывающимися колючками.",
   "entity.spawn.barb": "Колючка",
@@ -774,7 +738,6 @@
   "item.spawn.music_disc_barbaric": "Пластинка",
   "lore.spawn.music_disc_barbaric": "Пластинка, которую можно получить, когда крипер взрывает исколотого, и которую можно вставить в проигрыватель. Это необычная находка.",
   "item.spawn.music_disc_barbaric.desc": "Ninni - Barbaric",
-
   "entity.spawn.iguana": "Игуана",
   "entity.spawn.iguana.description": "Пассивный моб, обитающий на тропических островах, который может поглощать солнечные лучи и использовать их для приготовления пищи. Маленьким игуанам можно помогать сбрасывать кожу, чтобы получить их доверие.",
   "entity.spawn.sneezed_salt": "Солёный плевок",
@@ -811,8 +774,6 @@
   "subtitles.entity.spawn.iguana.cook": "Предметы шипят",
   "subtitles.block.spawn.iguana_egg.crack": "Яйцо игуаны трескается",
   "subtitles.block.spawn.iguana_egg.hatch": "Маленькая игуана вылупляется",
-
-
   "entity.spawn.seal": "Тюлень",
   "entity.spawn.seal.description": "Пассивный моб, обитающий на холодных островах и в замерзших океанах. Может подвезти вас, если вы угостите его живой рыбой в ведре. Когда вырастет, не помещается в ведро, но помещается белёк",
   "variant.spawn.seal.gray": "Серый",
@@ -844,7 +805,6 @@
   "advancements.spawn.seal_clap.description": "Получите достижение рядом с тюленями",
   "painting.spawn.clown.title": "Клоун",
   "painting.spawn.clown.author": "Ninni",
-
   "entity.spawn.booby": "Олуша",
   "entity.spawn.booby.description": "Пассивный моб, обитающий на песчаных островах, который исполняет брачные танцы и спаривается на всю жизнь.",
   "variant.spawn.booby.blue_footed": "Голубоногая",
@@ -866,10 +826,9 @@
   "subtitles.entity.spawn.booby.eat": "Олуша ест",
   "subtitles.entity.spawn.booby.step": "Олуша ходит вразвалку",
   "subtitles.item.armor.spawn.blue_footed_boots.jump": "Отскок",
-  "subtitles.item.armor.spawn.blue_footed_boots.equip" : "Шлёпанье голубоногих ласт",
+  "subtitles.item.armor.spawn.blue_footed_boots.equip": "Шлёпанье голубоногих ласт",
   "advancements.spawn.discover_booby.title": "Дурак твой дед",
   "advancements.spawn.discover_booby.description": "А вот мой дед на песчаном острове...",
-
   "entity.spawn.dodo": "Додо",
   "entity.spawn.dodo.description": "Пассивный беззащитный моб, обитающий на острове додо, который стреляет безвредными семенами во враждебных мобов. Он не способен размножаться, плавать и не замечает опасности.",
   "entity.spawn.melon_seed": "Арбузное семечко",
@@ -905,7 +864,6 @@
   "subtitles.entity.spawn.dodo.bounce": "Додо подпрыгивает",
   "subtitles.item.armor.spawn.dodo_translator.equip": "Звон переводчика додо",
   "filled_map.spawn.dodo_island": "Карта затерянного острова",
-
   "painting.spawn.its_still_life.title": "Это тоже жизнь",
   "painting.spawn.its_still_life.author": "Ninni",
   "item.spawn.fly_bottle": "Бутылка с мухами",
@@ -925,7 +883,6 @@
   "subtitles.misc.spawn.fly.release": "Муха выпущена",
   "subtitles.misc.spawn.fly.catch": "Муха поймана",
   "subtitles.misc.spawn.fly.thrown": "Мухи летают",
-
   "block.spawn.blasted_sand": "Пепельный песок",
   "lore.spawn.blasted_sand": "Черный песок, который можно найти в вулканических районах и из которого выплавляют стекло. На него действует сила тяжести.",
   "block.spawn.blasted_sandstone": "Пепельный песчаник",
@@ -968,7 +925,6 @@
   "block.spawn.unstable_heliostone": "Нестабильный вулканит",
   "lore.spawn.unstable_heliostone": "Вулканический блок, выброшенный во время извержений. Из него могут быть извлечены полезные минералы.",
   "subtitles.block.spawn.heliostone.land": "Потрескивающие шаги",
-
   "entity.spawn.firekeeper": "Хранитель пламени",
   "entity.spawn.firekeeper.description": "Враждебный моб, состоящий из вулкамня и солнечного камня, который может атаковать с дальнего и близкого расстояния.",
   "item.spawn.firekeeper_spawn_egg": "Яйцо призыва хранителя пламени",
@@ -985,10 +941,8 @@
   "death.attack.volcano_impact": "%1$s предал солнце",
   "death.attack.volcano_impact.item": "%1$s предал солнце, пытаясь причинить боль %2$s убегая от %3$s",
   "death.attack.volcano_impact.player": "%1$s предал солнце, пытаясь причинить боль %2$s",
-
   "painting.spawn.the_reptile.title": "Рептилия",
   "painting.spawn.the_reptile.author": "Ninni",
-
   "config.spawn.section.spawn_general": "General",
   "config.spawn.section.bucket_changes": "Bucket Changes",
   "config.spawn.section.sunflower_changes": "Sunflower Changes",
@@ -1000,7 +954,6 @@
   "config.spawn.section.drowned_changes": "Drowned Changes",
   "config.spawn.section.creeper_changes": "Creeper Changes",
   "config.spawn.section.aggression_changes_and_additions": "Aggression Changes and Additions",
-
   "config.spawn.first_person_fly_opacity": "First Person Fly Opacity",
   "config.spawn.first_person_fly_opacity.tooltip": "Opacity of flies when in first person, leave 0 to disable.",
   "config.spawn.fly_particle_mode": "Fly Spawning",
@@ -1009,7 +962,6 @@
   "config.spawn.lighter_inland_water_for_tagged_biomes.tooltip": "Whether biomes in a tag (by default only Tide Pools) display lighter water above sea level. Can be turned off for performance reasons.",
   "config.spawn.bucket_tooltip": "Bucket Tooltip",
   "config.spawn.bucket_tooltip.tooltip": "Whether bucketed mobs display the contents in the tooltip.",
-
   "config.spawn.add_onto_tabs": "Add Onto Tabs",
   "config.spawn.add_onto_tabs.tooltip": "Whether Spawn items are added to the Minecraft creative tabs.",
   "config.spawn.creative_tab": "Creative Tab",

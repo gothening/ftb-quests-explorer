@@ -1,14 +1,11 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "50224701aa76bf20"
 	group: "7E18D2B281281CE2"
 	id: "50224701AA76BF20"
 	images: [ ]
 	order_index: 6
-	quest_enhance_chapter_quest_prerequisites: [548880886360044269L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -30,21 +27,6 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				id: "earthmobsmod:mud_bucket"
-			}
-			id: "4A632905477275BC"
-			tasks: [{
-				consume_items: false
-				id: "1CAB6FD29517A17A"
-				item: { count: 1, id: "earthmobsmod:mud_bucket" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f

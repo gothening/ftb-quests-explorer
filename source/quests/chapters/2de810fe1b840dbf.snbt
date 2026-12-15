@@ -1,7 +1,7 @@
 {
 	autofocus_id: "0A91639C2E12C47A"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "2de810fe1b840dbf"
 	group: "512B54981EE0D939"
 	icon: {
@@ -13,17 +13,17 @@
 			click_action: "none:"
 			height: 2.0d
 			id: "712616F876ED3CB2"
-			image: "trailblazer:textures/quests/title_and_chapter/earlygame.png"
+			image: "_trailblazer:textures/quests/title_and_chapter/earlygame.png"
 			rotation: 0.0d
 			width: 4.0d
-			x: -4.5d
+			x: -5.0d
 			y: -6.0d
 		}
 		{
 			click_action: "none:"
 			height: 2.0d
 			id: "2877B32A498BF073"
-			image: "trailblazer:textures/quests/title_and_chapter/midgame.png"
+			image: "_trailblazer:textures/quests/title_and_chapter/midgame.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: -5.0d
@@ -33,17 +33,17 @@
 			click_action: "none:"
 			height: 2.0d
 			id: "79F9CF96A9CCD6A4"
-			image: "trailblazer:textures/quests/title_and_chapter/lategame.png"
+			image: "_trailblazer:textures/quests/title_and_chapter/lategame.png"
 			rotation: 0.0d
 			width: 4.2d
-			x: -4.5d
+			x: -4.900390625d
 			y: -1.0d
 		}
 		{
 			click_action: "none:"
 			height: 2.0d
 			id: "0E71FBACC223F689"
-			image: "trailblazer:textures/quests/title_and_chapter/endgame.png"
+			image: "_trailblazer:textures/quests/title_and_chapter/endgame.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: -5.0d
@@ -95,9 +95,6 @@
 		}
 	]
 	order_index: 2
-	quest_enhance_chapter_quest_prerequisites: [4915186275933243418L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [{
 		id: "73E2E726E60EE7F4"
 		linked_quest: "06EA48FC479DD1C0"
@@ -510,7 +507,6 @@
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: false
 			id: "67911E9D59BABBB9"
-			quest_enhance_quest_background: "chicken_roost:textures/bh_ru_logo.png"
 			rewards: [{
 				id: "0DF52E05AF639613"
 				item: {

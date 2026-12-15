@@ -33,7 +33,7 @@ test("search finds translation keys and mod/item identifiers", () => {
 });
 
 test("search across all chapters can locate a result with chapter and quest context", () => {
-  const results = searchViewer(index(), "进入末地", 20);
+  const results = searchViewer(index(), "饰品出售", 20);
   const first = results.find((result) => result.kind === "quest");
   assert.equal(Boolean(first), true);
   assert.equal(Boolean(first.chapterId), true);

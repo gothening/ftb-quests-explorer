@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "unlimited"
 	group: "512B54981EE0D939"
 	hide_quest_until_deps_complete: true
@@ -13,7 +13,7 @@
 			click_action: "none:"
 			height: 4.0d
 			id: "6201D445CC42979A"
-			image: "trailblazer:textures/quests/24.png"
+			image: "_trailblazer:textures/quests/mekanism_process/24.png"
 			position_locked: 1b
 			rotation: 0.0d
 			width: 6.0d
@@ -24,7 +24,7 @@
 			click_action: "none:"
 			height: 4.0d
 			id: "5E2351763C33FCFE"
-			image: "trailblazer:textures/quests/21.png"
+			image: "_trailblazer:textures/quests/mekanism_process/21.png"
 			rotation: 0.0d
 			width: 6.0d
 			x: 0.5d
@@ -32,9 +32,6 @@
 		}
 	]
 	order_index: 1
-	quest_enhance_chapter_quest_prerequisites: [6442866249366011558L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [
 		{
 			id: "257DA7B90E8AF4F9"
@@ -45,49 +42,43 @@
 		{
 			id: "666F1022AFCD6358"
 			linked_quest: "000E84DFDFA923F1"
-			x: -2.0d
+			x: -3.0d
 			y: 4.5d
 		}
 		{
 			id: "27D255C25EF32FC0"
 			linked_quest: "14D5B2FBC28C95B0"
-			x: -3.0d
+			x: -4.0d
 			y: 4.5d
-		}
-		{
-			id: "3595A1AAB9F2DA3A"
-			linked_quest: "109C05FD57BE482C"
-			x: 1.0d
-			y: 3.5d
 		}
 		{
 			id: "777A70630BCDBB38"
 			linked_quest: "0B7B74680B49BB88"
-			x: 0.0d
+			x: -2.0d
 			y: 3.5d
 		}
 		{
 			id: "5236DBE35324E1CA"
 			linked_quest: "5D8DF7A4BD0E1703"
-			x: -1.0d
+			x: -3.0d
 			y: 3.5d
 		}
 		{
 			id: "3F24EF431DEEC482"
 			linked_quest: "3BA20A7ECE89C2C1"
-			x: -2.0d
+			x: -4.0d
 			y: 2.5d
 		}
 		{
 			id: "677F23080B39DE17"
 			linked_quest: "49990B6C534B5E7A"
-			x: -1.0d
+			x: -3.0d
 			y: 2.5d
 		}
 		{
 			id: "56E8B663706C5361"
 			linked_quest: "5EF1546F21EC1557"
-			x: 2.0d
+			x: -2.0d
 			y: 2.5d
 		}
 		{
@@ -270,8 +261,8 @@
 				item: { count: 1, id: "mekanism:steel_casing" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 2.5d
+			x: -2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -433,7 +424,7 @@
 				item: { count: 1, id: "mekanism:energized_smelter" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: -1.0d
 			y: 2.5d
 		}
 		{
@@ -578,7 +569,7 @@
 				item: { count: 1, id: "mekanism:chemical_oxidizer" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: 3.5d
 		}
 		{
@@ -599,7 +590,7 @@
 				item: { count: 1, id: "mekanism:upgrade_speed" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.0d
 			y: 3.5d
 		}
 		{
@@ -620,7 +611,7 @@
 				item: { count: 1, id: "mekanism:upgrade_energy" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 4.0d
 			y: 3.5d
 		}
 		{
@@ -640,7 +631,7 @@
 				item: { count: 1, id: "mekanicalcreate:simulation_chamber" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 2.0d
 			y: 2.5d
 		}
 		{
@@ -659,7 +650,7 @@
 				item: { count: 1, id: "mekanism:combiner" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.0d
 			y: 4.5d
 		}
 		{
@@ -678,7 +669,7 @@
 				item: { count: 1, id: "mekanism:laser" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.0d
 			y: 4.5d
 		}
 		{
@@ -716,7 +707,7 @@
 				item: { count: 1, id: "mekanism:chemical_washer" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -3.0d
 			y: 5.5d
 		}
 		{
@@ -755,7 +746,7 @@
 				item: { count: 1, id: "mekanism:solar_neutron_activator" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: 2.0d
 			y: 4.5d
 		}
 		{
@@ -971,7 +962,7 @@
 				item: { count: 1, id: "mekanism:electrolytic_separator" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -1.0d
 			y: 3.5d
 		}
 		{
@@ -1209,7 +1200,7 @@
 				item: { count: 1, id: "mekanism:electric_pump" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 2.0d
 			y: 3.5d
 		}
 		{
@@ -1264,7 +1255,7 @@
 				item: { count: 1, id: "mekanismelements:air_compressor" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.0d
 			y: 3.5d
 		}
 		{
@@ -1384,7 +1375,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 1.0d
 			y: 3.5d
 		}
 		{
@@ -1438,7 +1429,7 @@
 				item: { count: 1, id: "mek_ex:multiblocks_builder" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 0.0d
 			y: 4.5d
 		}
 		{
@@ -1456,7 +1447,7 @@
 				item: { count: 1, id: "mek_ex:potion_nebulizer" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.0d
 			y: 5.5d
 		}
 		{
@@ -1474,7 +1465,7 @@
 				item: { count: 1, id: "mek_ex:environmental_radiation_generator" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 0.0d
 			y: 5.5d
 		}
 		{
@@ -1754,7 +1745,7 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["23ACBB80A3A33351"]
+			dependencies: ["3118D1A0EF903C61"]
 			entity_vis_size: 1.0f
 			id: "05BD2EB1A64D6E3C"
 			rewards: [{
@@ -1768,8 +1759,8 @@
 				item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 5.5d
+			x: 1.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["23ACBB80A3A33351"]
@@ -1786,7 +1777,19 @@
 				item: { count: 1, id: "mekanism:chemical_crystallizer" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["23ACBB80A3A33351"]
+			entity_vis_size: 1.0f
+			id: "73B68B7B03A0EBCC"
+			tasks: [{
+				id: "1A480BE021673741"
+				item: { count: 1, id: "mekanismsun:alloyer" }
+				type: "item"
+			}]
+			x: 1.0d
 			y: 5.5d
 		}
 	]

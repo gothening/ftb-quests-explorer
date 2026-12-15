@@ -80,7 +80,6 @@
   "utilitarian.drit.description": "It hurts. Grass can grow on this.",
   "utilitarian.grrass.description": "It also hurts. Don't let it be struck by lightning!",
   "utilitarian.cursed_grrass.description": "Spawns extra mobs.",
-
   "utilitarian.configuration.potionEffectTransparency": "Potion Effect Transparency",
   "utilitarian.configuration.noStartupMessagesEnabled": "Enable NoStartup Messages",
   "utilitarian.configuration.noStartupMessagesMessages": "No Startup Messages",

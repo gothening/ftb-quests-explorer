@@ -13,7 +13,6 @@
   "menu.title.beyonddimensions.restocker_menu": "網路補貨器",
   "menu.title.beyonddimensions.stock_emitter_menu": "存量發信器",
   "menu.title.beyonddimensions.primary_net_switcher": "主網路切換器",
-
   "tooltip.beyonddimensions.network_open_key": "按【%s】開啟維度網路",
   "tooltip.item.unstable_space_time.long_data": "時空仍在穩定中，仍需%s個穩定週期，請保持隨身攜帶",
   "tooltip.beyonddimensions.item.xp_exchange": "手持時：右鍵開啟設定介面\n在倉庫GUI中：右鍵存入經驗，左鍵點擊經驗流體取出經驗",
@@ -22,11 +21,9 @@
   "tooltip.jade.beyonddimensions.net.permission.none": "無",
   "config.jade.plugin_beyonddimensions.net_info": "網路資訊",
   "config.jade.plugin_beyonddimensions.contents": "裝置內容",
-
   "istack.beyonddimensions.storage_num.item": "已儲存：%s個",
   "istack.beyonddimensions.storage_num.fluid": "已儲存：%smB",
   "istack.beyonddimensions.storage_num.long_type": "已儲存：%s",
-
   "key.categories.beyonddimensions": "超越維度",
   "key.beyonddimensions.open_gui": "開啟維度網路",
   "key.beyonddimensions.open_terminal_quick_key": "快速開啟物品欄中的終端",
@@ -37,7 +34,6 @@
   "key.beyonddimensions.open_magnet_gui_key": "開啟磁鐵介面",
   "key.beyonddimensions.open_primary_net_switcher_key": "開啟主網路切換器",
   "key.beyonddimensions.cycle_primary_net_key": "循環切換主網路",
-
   "item.beyonddimensions.net_creater": "維度網路發生器",
   "item.beyonddimensions.net_member_inviter": "成員連接符",
   "item.beyonddimensions.net_manager_inviter": "管理員連接符",
@@ -79,13 +75,11 @@
   "msg.beyonddimensions.machine_config_card.too_large": "配置資料過大（%s KiB，上限 %s KiB），未複製；請移除槽位裡資料量大的物品",
   "msg.beyonddimensions.matter_compress_ball.too_large": "伺服器已拒絕：這個配方會產生資料量過大的壓縮物質球，可能造成死檔",
   "item.beyonddimensions.warden_soul_tag_item": "靈魂標記器",
-
   "menu.title.beyonddimensions.xp_exchange_menu": "經驗棒設定",
   "menu.text.beyonddimensions.net.default_name": "網路 #%s",
   "menu.text.beyonddimensions.primary_net_switcher.permission.member": "成員",
   "menu.text.beyonddimensions.primary_net_switcher.permission.manager": "管理員",
   "menu.text.beyonddimensions.primary_net_switcher.permission.owner": "擁有者",
-
   "block.beyonddimensions.net_control": "網路控制器",
   "block.beyonddimensions.net_interface": "網路介面",
   "block.beyonddimensions.net_pathway": "維度網路通道",
@@ -103,14 +97,10 @@
   "block.beyonddimensions.ars_source_pathway": "維度魔源通道",
   "block.beyonddimensions.mana_pool_pathway": "維度魔力池",
   "block.beyonddimensions.schematicannon_pathway": "藍圖介面",
-
   "fluid_type.beyonddimensions.xp_fluid": "液態經驗",
-
   "creativetab.beyonddimensions.items": "超越維度 - 物品",
   "creativetab.beyonddimensions.blocks": "超越維度 - 方塊",
-
   "beyonddimensions.message.insufficient_materials": "缺少足夠材料",
-
   "msg.beyonddimensions.network_created": "你從宇宙中撕開了一個裂隙...",
   "msg.beyonddimensions.item_net_bound": "物品被綁定到%d號網路",
   "msg.beyonddimensions.item_net_unbound": "物品從%d號網路解除綁定",
@@ -124,12 +114,10 @@
   "msg.beyonddimensions.cant_delete_net": "無法刪除網路，你必須是網路主人才能執行此操作",
   "msg.beyonddimensions.item_net_destroyed": "你已經刪除自身所在的網路",
   "msg.beyonddimensions.net_gift_done": "成功合併%s號網路",
-
   "types.beyonddimensions.energytype.name": "FE能量",
   "types.beyonddimensions.warden_soul_type.name": "伏守者之魂",
   "types.beyonddimensions.source_type.name": "魔源",
   "types.beyonddimensions.mana_type.name": "植物魔力",
-
   "msg.beyonddimensions.magnet.close": "磁鐵被停用",
   "msg.beyonddimensions.magnet.open": "磁鐵被啟用",
   "msg.beyonddimensions.magnet.itemclose": "停用磁鐵物品吸取",

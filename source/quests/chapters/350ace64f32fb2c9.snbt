@@ -1,7 +1,7 @@
 {
 	autofocus_id: "6171781D667BCACE"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "350ace64f32fb2c9"
 	group: ""
 	icon: {
@@ -13,9 +13,6 @@
 	id: "350ACE64F32FB2C9"
 	images: [ ]
 	order_index: 1
-	quest_enhance_chapter_quest_prerequisites: [523607453650156122L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -90,45 +87,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["1BE9A5200C7E02B3"]
-			entity_vis_size: 1.0f
-			id: "0031AC01795E8E1D"
-			rewards: [
-				{
-					id: "64CE035BBB70C13F"
-					item: {
-						count: 1
-						id: "prefab:item_aqua_base_improved"
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7CDA162A23585DDF"
-					table_id: 2766003341087500217L
-					type: "loot"
-				}
-			]
-			size: 2.0d
-			tasks: [{
-				entity: "minecraft:guardian"
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
-				id: "4B0232C58E92BA5F"
-				type: "kill"
-				value: 100L
-			}]
-			x: 4.0d
-			y: -10.0d
-		}
-		{
 			dependencies: [
 				"3CBE7D4673A99AA8"
 				"6E6D52448102B4DC"
@@ -136,10 +94,10 @@
 			entity_vis_size: 1.0f
 			id: "1BE9A5200C7E02B3"
 			rewards: [{
-				id: "33958C3287894BDC"
+				id: "2D44CF781F86E9D0"
 				item: {
 					count: 1
-					id: "prefab:item_aqua_base"
+					id: "minecraft:conduit"
 				}
 				type: "item"
 			}]
@@ -180,11 +138,10 @@
 					type: "item"
 				}
 				{
-					count: 320
-					id: "295AD5AEB6E29D76"
+					id: "5E53CC71F11C3BF4"
 					item: {
 						count: 1
-						id: "minecraft:slime_ball"
+						id: "flame_chase_artifacts:privilege_substance_decomposition_liquid"
 					}
 					type: "item"
 				}
@@ -222,7 +179,7 @@
 					value: 50L
 				}
 			]
-			x: -12.0d
+			x: -14.0d
 			y: -8.0d
 		}
 		{
@@ -338,7 +295,7 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -19.0d
+			x: -21.0d
 			y: -8.0d
 		}
 		{
@@ -358,12 +315,15 @@
 			}]
 			size: 2.0d
 			tasks: [{
+				icon: {
+					id: "minecraft:emerald"
+				}
 				id: "0A74EB0892E57865"
 				stat: "minecraft:traded_with_villager"
 				type: "stat"
 				value: 300
 			}]
-			x: -18.0d
+			x: -20.0d
 			y: -10.0d
 		}
 		{
@@ -423,7 +383,7 @@
 					entity_vis_walk_mode: "USE_GLOBAL"
 					id: "365B3693E876BF83"
 					type: "kill"
-					value: 200L
+					value: 100L
 				}
 			]
 			x: -5.0d
@@ -467,7 +427,7 @@
 				type: "stat"
 				value: 50
 			}]
-			x: -17.0d
+			x: -19.0d
 			y: -12.0d
 		}
 		{
@@ -553,7 +513,7 @@
 					value: 1L
 				}
 			]
-			x: -16.0d
+			x: -18.0d
 			y: -10.0d
 		}
 		{
@@ -602,7 +562,7 @@
 					value: 2L
 				}
 			]
-			x: -19.0d
+			x: -21.0d
 			y: -6.0d
 		}
 		{
@@ -647,7 +607,7 @@
 				type: "kill"
 				value: 5L
 			}]
-			x: -17.0d
+			x: -19.0d
 			y: -6.0d
 		}
 		{
@@ -678,7 +638,7 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -15.0d
+			x: -17.0d
 			y: -6.0d
 		}
 		{
@@ -712,7 +672,7 @@
 				entity_vis_walk_mode: "USE_GLOBAL"
 				id: "545833491A2B2B48"
 				type: "kill"
-				value: 1L
+				value: 5L
 			}]
 			x: 3.0d
 			y: -6.0d
@@ -744,7 +704,7 @@
 				entity_vis_walk_mode: "USE_GLOBAL"
 				id: "5571015D889BD832"
 				type: "kill"
-				value: 10L
+				value: 20L
 			}]
 			x: 5.0d
 			y: -6.0d
@@ -778,7 +738,7 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -17.0d
+			x: -19.0d
 			y: -8.0d
 		}
 		{
@@ -863,7 +823,7 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -13.0d
+			x: -15.0d
 			y: -6.0d
 		}
 		{
@@ -896,7 +856,7 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -15.0d
+			x: -17.0d
 			y: -8.0d
 		}
 		{
@@ -928,7 +888,7 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -11.0d
+			x: -13.0d
 			y: -6.0d
 		}
 		{
@@ -1030,11 +990,11 @@
 			entity_vis_size: 1.0f
 			id: "32F8C299F5C73793"
 			rewards: [{
-				count: 5
-				id: "7D3EE51A2F23CC7D"
+				count: 4
+				id: "60750865263198B0"
 				item: {
 					count: 1
-					id: "minecraft:ghast_tear"
+					id: "minecraft:end_crystal"
 				}
 				type: "item"
 			}]
@@ -1155,22 +1115,12 @@
 			dependencies: ["07BD81E87465AC6E"]
 			entity_vis_size: 1.0f
 			id: "6842D1412F5017EE"
-			rewards: [
-				{
-					id: "6212B55015942FD6"
-					item: {
-						count: 1
-						id: "minecraft:creeper_head"
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "325480FF9FB3B074"
-					table_id: 3504009241940765542L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D398A40E5D24ADB"
+				table_id: 3504009241940765542L
+				type: "loot"
+			}]
 			size: 2.0d
 			tasks: [{
 				entity: "minecraft:creeper"
@@ -1225,8 +1175,8 @@
 			id: "6B47E08C26D66D57"
 			rewards: [{
 				exclude_from_claim_all: true
-				id: "6D0E172265F71A3B"
-				table_id: 2766003341087500217L
+				id: "4F46561E20C6E768"
+				table_id: 3504009241940765542L
 				type: "loot"
 			}]
 			size: 2.0d
@@ -1243,7 +1193,7 @@
 				entity_vis_walk_mode: "USE_GLOBAL"
 				id: "246A5F3263DED83B"
 				type: "kill"
-				value: 100L
+				value: 50L
 			}]
 			x: -7.0d
 			y: -8.0d
@@ -1254,8 +1204,8 @@
 			id: "0756EF6F859BF6D5"
 			rewards: [{
 				exclude_from_claim_all: true
-				id: "399483D25156DCAE"
-				table_id: 2766003341087500217L
+				id: "419B452E4C667746"
+				table_id: 3504009241940765542L
 				type: "loot"
 			}]
 			size: 2.0d
@@ -1355,12 +1305,10 @@
 			entity_vis_size: 1.0f
 			id: "64DC596F058FA8B1"
 			rewards: [{
-				id: "610882DCBA5FA810"
-				item: {
-					count: 1
-					id: "prefab:item_farm_advanced"
-				}
-				type: "item"
+				exclude_from_claim_all: true
+				id: "3580CD9232966D26"
+				table_id: 342224790532069426L
+				type: "loot"
 			}]
 			size: 2.0d
 			tasks: [{
@@ -1649,6 +1597,127 @@
 			}]
 			x: -2.0d
 			y: 1.0d
+		}
+		{
+			dependencies: ["6171781D667BCACE"]
+			entity_vis_size: 1.0f
+			id: "4A11BA0440A50A47"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A01019CF3D2E0D3"
+				table_id: 3504009241940765542L
+				type: "loot"
+			}]
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:drowned"
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "374DE12724F0C073"
+				type: "kill"
+				value: 20L
+			}]
+			x: -11.0d
+			y: -6.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["4A11BA0440A50A47"]
+			entity_vis_size: 1.0f
+			id: "447498B070E87C7B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12DEE0A4F3617249"
+				table_id: 2766003341087500217L
+				type: "loot"
+			}]
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:drowned"
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "200B4BEA7D74FB5E"
+				type: "kill"
+				value: 50L
+			}]
+			x: -11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"447498B070E87C7B"
+				"647BF1B49F23FEB2"
+				"6B47E08C26D66D57"
+			]
+			entity_vis_size: 1.0f
+			id: "6772C02BC3DEF6A8"
+			rewards: [
+				{
+					id: "15B0D26CC2131685"
+					item: {
+						count: 1
+						id: "primogemcraft:abundance_fruit_die"
+					}
+					type: "item"
+				}
+				{
+					id: "37A439C1D8D8A439"
+					item: {
+						count: 1
+						id: "twilightforest:zombie_scepter"
+					}
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "1B7AC7113A23B911"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "primogemcraft:abundance_blight_zombie"
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "504649E74E0D024C"
+					type: "kill"
+					value: 50L
+				}
+			]
+			x: -9.0d
+			y: -10.0d
 		}
 	]
 }

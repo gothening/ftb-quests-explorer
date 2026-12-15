@@ -1,6 +1,5 @@
 {
   "itemGroup.kaleidoscope_chinesefood_tab": "Kaleidoscope Chinese Food",
-
   "item.kaleidoscope_chinesefood.raw_steamed_rice_rolls": "Uncooked Rice Noodle Roll",
   "item.kaleidoscope_chinesefood.salt_bucket": "Salt Bucket",
   "item.kaleidoscope_chinesefood.yellow_croaker": "Large Yellow Croaker",
@@ -132,12 +131,10 @@
   "advancement.kaleidoscope_chinesefood.sugar_and_salt_confused.description": "Obtain some salt",
   "advancement.kaleidoscope_chinesefood.first_step.title": "It's Pickling Time!",
   "advancement.kaleidoscope_chinesefood.first_step.description": "Sneak‑right‑click to open and close lid",
-
   "effect.kaleidoscope_chinesefood.lava_swim": "Lava Diver",
   "effect.kaleidoscope_chinesefood.lava_swim.description": "Allows you to swim in lava, and grants fire immunity and night vision while in lava",
   "effect.kaleidoscope_chinesefood.saturation_shield": "Saturation Conversion",
   "effect.kaleidoscope_chinesefood.saturation_shield.description": "Converts excess hunger to Absorption when you have an active Saturation Shield",
-
   "jei.kaleidoscope_chinesefood.pickle_jar": "Pickling Jar",
   "jei.kaleidoscope_chinesefood.ferment_time": "Processing Time: %s",
   "jei.kaleidoscope_chinesefood.freezing": "Freezing",
@@ -170,7 +167,6 @@
   "kaleidoscope_chinesefood.pickle_jar.text_3": "Sneak and right‑click to close lid and start the fermentation process",
   "kaleidoscope_chinesefood.pickle_jar.text_4": "Wait for it...",
   "kaleidoscope_chinesefood.pickle_jar.text_5": "Open lid to retrieve products",
-
   "tooltip.kaleidoscope_doll.doll.contributor_0": "Author: Jiumeng",
   "tooltip.kaleidoscope_doll.doll.contributor_1": "Author: Baimantou",
   "tooltip.kaleidoscope_doll.doll.contributor_2": "Author: Chazaozi",

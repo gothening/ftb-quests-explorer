@@ -27,6 +27,12 @@ import {
   effectiveQuestShape,
   effectiveQuestSize
 } from "./src/viewer/ftb-layout.js";
+import {
+  blockIconDataUrl,
+  hasBlockModel,
+  prepareBlockIcons,
+  registerBlockModels
+} from "./src/viewer/block-model-renderer.js";
 
 const el = {};
 const collapsedGroups = new Set();
@@ -225,6 +231,8 @@ async function loadOnlineDemo() {
 
 function attachViewerState(payload) {
   viewerState = new ViewerState(payload);
+  registerBlockModels(payload);
+  prepareBlockIcons(() => refreshBlockIcons());
   viewerState.subscribe((state, reason) => {
     if (reason === "viewport") applyTransform();
     else if (reason === "search") renderSearchResults();
@@ -341,9 +349,32 @@ function renderAll() {
   renderDiagnosticsSummary();
   renderDiagnostics();
   renderRewardDialog();
+  refreshBlockIcons();
   if (!viewerState.__initialFitDone) {
     viewerState.__initialFitDone = true;
     focusQuestView();
+  }
+}
+
+function blockItemAttr(item) {
+  const itemId = item?.id;
+  if (!itemId || !hasBlockModel(itemId) || item.resolution?.iconRef) return "";
+  return ` data-block-item="${escapeHtml(itemId)}"`;
+}
+
+function itemIconSrc(itemId, iconRef) {
+  if (iconRef) return assetUrl(iconRef);
+  if (hasBlockModel(itemId)) {
+    const dataUrl = blockIconDataUrl(itemId);
+    if (dataUrl) return dataUrl;
+  }
+  return itemIconUrl(itemId);
+}
+
+function refreshBlockIcons() {
+  for (const img of document.querySelectorAll("img[data-block-item]")) {
+    const dataUrl = blockIconDataUrl(img.dataset.blockItem);
+    if (dataUrl && !img.src.startsWith("data:")) img.src = dataUrl;
   }
 }
 
@@ -397,7 +428,7 @@ function renderChapterPanel() {
       button.className = `ftbq-chapter-button${chapter.id === viewerState.currentChapterId ? " active" : ""}`;
       button.dataset.chapterId = chapter.id;
       button.innerHTML = `
-        <img class="ftbq-chapter-icon" src="${escapeHtml(chapterIconUrl(chapter))}" alt="">
+        <img class="ftbq-chapter-icon" src="${escapeHtml(chapterIconUrl(chapter))}"${blockItemAttr(chapter.icon)} alt="">
         <span class="ftbq-chapter-title"></span>
         <span class="ftbq-chapter-count">${chapter.questCount}</span>
       `;
@@ -542,7 +573,7 @@ function renderQuestNodes(quests) {
       <span class="ftbq-shape-layer ftbq-shape-base" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "shape"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "shape"))}')"></span>
       <span class="ftbq-shape-layer ftbq-shape-background" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "background"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "background"))}')"></span>
       <span class="ftbq-shape-layer ftbq-shape-outline" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "outline"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "outline"))}')"></span>
-      <img class="ftbq-quest-icon" src="${escapeHtml(questIconUrl(quest))}" alt="" style="width:${iconSize}px;height:${iconSize}px">
+      <img class="ftbq-quest-icon" src="${escapeHtml(questIconUrl(quest))}"${blockItemAttr(quest.icon)} alt="" style="width:${iconSize}px;height:${iconSize}px">
       ${missing || hidden ? `<img class="ftbq-status-icon" src="${escapeHtml(assetUrl("ftbquests:textures/gui/quest_locked.png"))}" alt="">` : ""}
       ${quest.settings?.optional ? '<span class="ftbq-optional-badge">*</span>' : ""}
     `;
@@ -675,6 +706,13 @@ function renderViewQuestPanel() {
 
   el.viewQuestPanel.hidden = false;
   el.viewQuestIcon.src = questIconUrl(quest);
+  if (hasBlockModel(quest.icon?.id) && !quest.icon?.resolution?.iconRef) {
+    el.viewQuestIcon.dataset.blockItem = quest.icon.id;
+    const blockData = blockIconDataUrl(quest.icon.id);
+    if (blockData) el.viewQuestIcon.src = blockData;
+  } else {
+    delete el.viewQuestIcon.dataset.blockItem;
+  }
   el.viewQuestTitle.innerHTML = renderMinecraftText(quest.title) || quest.id;
 
   const tasks = quest.tasks.length > 0
@@ -737,6 +775,7 @@ function renderViewQuestPanel() {
   icon.onerror = () => { icon.src = assetUrl("ftbquests:textures/gui/quest_locked.png"); };
 
   if (referenceMenuType) renderReferenceMenu(quest, referenceMenuType);
+  refreshBlockIcons();
 }
 
 function renderReferenceMenu(quest, type) {
@@ -773,7 +812,7 @@ function renderTaskButton(task) {
   };
   return `
     <button type="button" class="ftbq-task-button" data-task-id="${escapeHtml(task.id)}" data-tooltip="${tooltipJson(tooltip)}">
-      <img src="${escapeHtml(taskIconUrl(task))}" alt="">
+      <img src="${escapeHtml(taskIconUrl(task))}"${blockItemAttr(task.icon ?? task.item)} alt="">
       ${count != null && count !== 1 ? `<span class="ftbq-item-count">${escapeHtml(String(count))}</span>` : ""}
       ${task.optional ? '<span class="ftbq-optional-task">*</span>' : ""}
     </button>
@@ -797,7 +836,7 @@ function renderRewardButton(reward) {
       data-reward-id="${escapeHtml(reward.id)}"
       ${reward.rewardTableId ? `data-reward-table-id="${escapeHtml(reward.rewardTableId)}"` : ""}
       data-tooltip="${tooltipJson(tooltip)}">
-      <img src="${escapeHtml(rewardIconUrl(reward))}" alt="">
+      <img src="${escapeHtml(rewardIconUrl(reward))}"${blockItemAttr(reward.icon ?? reward.item)} alt="">
       ${count != null && count !== 1 ? `<span class="ftbq-item-count">${escapeHtml(String(count))}</span>` : ""}
     </button>
   `;
@@ -848,7 +887,7 @@ function renderSearchResults() {
     <div class="ftbq-list-entry${result.itemId ? " has-icon" : ""}"
       data-quest-id="${result.questId ? escapeHtml(result.questId) : ""}"
       data-chapter-id="${result.chapterId ? escapeHtml(result.chapterId) : ""}">
-      ${result.itemId ? `<img class="ftbq-list-icon" src="${escapeHtml(result.iconRef ? assetUrl(result.iconRef) : itemIconUrl(result.itemId))}" alt="">` : ""}
+      ${result.itemId ? `<img class="ftbq-list-icon" src="${escapeHtml(itemIconSrc(result.itemId, result.iconRef))}" alt="">` : ""}
       <div class="ftbq-list-kind">${escapeHtml(result.kind)}</div>
       <div class="ftbq-list-match">${escapeHtml(result.label)}${result.displayName && result.displayName !== result.label ? `<br><span>${escapeHtml(result.displayName)}</span>` : ""}<br><span>${escapeHtml(result.match)}</span></div>
     </div>

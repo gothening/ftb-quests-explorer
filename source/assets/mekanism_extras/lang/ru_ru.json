@@ -1,5 +1,5 @@
 {
-  "constants.mekanism_extras.mod_name":"Mekanism: Экстра",
+  "constants.mekanism_extras.mod_name": "Mekanism: Экстра",
   "pack.mekanism_extras.pack_name": "MekE: Остановите мигание!",
   "pack.mekanism_extras.pack_description": "Остановите вспышку предметов и блоков Cosmic и Infinite",
   "item.mekanism_extras.qio_drive_collapse": "Коллапсирующая QIO Ячейка",
@@ -9,14 +9,14 @@
   "item.mekanism_extras.upgrade_stack": "Улучшение: Стек",
   "item.mekanism_extras.upgrade_ionic_membrane": "Улучшение: Ионная мембрана",
   "item.mekanism_extras.upgrade_creative": "Улучшение: Творческое снабжение",
-  "item.mekanism_extras.absolute_tier_installer":"Установщик абсолютного уровня",
-  "item.mekanism_extras.supreme_tier_installer":"Установщик высшего уровня",
-  "item.mekanism_extras.cosmic_tier_installer":"Установщик космического уровня",
-  "item.mekanism_extras.infinite_tier_installer":"Установщик бесконечного уровня",
-  "item.mekanism_extras.absolute_control_circuit":"Абсолютная схема управления",
-  "item.mekanism_extras.supreme_control_circuit":"Высшая схема управления",
-  "item.mekanism_extras.cosmic_control_circuit":"Космическая схема управления",
-  "item.mekanism_extras.infinite_control_circuit":"Бесконечная схема управления",
+  "item.mekanism_extras.absolute_tier_installer": "Установщик абсолютного уровня",
+  "item.mekanism_extras.supreme_tier_installer": "Установщик высшего уровня",
+  "item.mekanism_extras.cosmic_tier_installer": "Установщик космического уровня",
+  "item.mekanism_extras.infinite_tier_installer": "Установщик бесконечного уровня",
+  "item.mekanism_extras.absolute_control_circuit": "Абсолютная схема управления",
+  "item.mekanism_extras.supreme_control_circuit": "Высшая схема управления",
+  "item.mekanism_extras.cosmic_control_circuit": "Космическая схема управления",
+  "item.mekanism_extras.infinite_control_circuit": "Бесконечная схема управления",
   "item.mekanism_extras.alloy_radiance": "Сияющий сплав",
   "item.mekanism_extras.alloy_thermonuclear": "Натринезеритовый сплав",
   "item.mekanism_extras.alloy_shining": "Сияющий натринезеритовый сплав",
@@ -43,7 +43,6 @@
   "item.mekanism_extras.naquadah_hohlraum": "Наквадовый хохлраум",
   "item.mekanism_extras.polonium_containing_solution_bucket": "Ведро жидкого полоний-содержащего раствора",
   "item.mekanism_extras.polonium-208_bucket": "Ведро жидкого полония-208",
-
   "block.mekanism_extras.block_naquadah": "Наквадовый блок",
   "block.mekanism_extras.block_raw_naquadah": "Блок рудного наквада",
   "block.mekanism_extras.naquadah_ore": "Наквадовая руда",
@@ -148,7 +147,6 @@
   "block.mekanism_extras.lead_coated_laser_focus_matrix": "Матрица лазерного фокуса со свинцовым покрытием",
   "block.mekanism_extras.polonium_containing_solution": "Полоний-содержащий раствор",
   "block.mekanism_extras.polonium-208": "Полоний-208",
-
   "chemical.mekanism_extras.molten_thermonuclear": "Расплавленный натринезерит",
   "chemical.mekanism_extras.naquadah_hexafluoride": "Naquadah Hexafluoride",
   "chemical.mekanism_extras.fluorinated_naquadah_uranium_fuel": "Fluorinated Naquadah Uranium Fuel",
@@ -157,16 +155,13 @@
   "chemical.mekanism_extras.rich_uranium_fuel": "Обогащённое урановое топливо",
   "chemical.mekanism_extras.polonium_containing_steam": "Полоний-содержащий пар",
   "chemical.mekanism_extras.polonium-208": "Полоний-208",
-
   "chemical.mekanism_extras.radiance": "Сияние",
   "chemical.mekanism_extras.thermonuclear": "Натринезерит",
   "chemical.mekanism_extras.shining": "Сияющий натринезерит",
   "chemical.mekanism_extras.spectrum": "Спектрал",
   "chemical.mekanism_extras.lead": "Свинец",
-
   "chemical.mekanism_extras.dirty_naquadah": "Загрязнённая наквадовая взвесь",
   "chemical.mekanism_extras.clean_naquadah": "Чистая наквадовая взвесь",
-
   "container.mekanism_extras.absolute_smelting_factory": "Абсолютный плавящий механизм",
   "container.mekanism_extras.supreme_smelting_factory": "Высший плавящий механизм",
   "container.mekanism_extras.cosmic_smelting_factory": "Космический плавящий механизм",
@@ -217,10 +212,8 @@
   "container.mekanism_extras.cosmic_chemical_tank": "Космический химический бак",
   "container.mekanism_extras.infinite_chemical_tank": "Бесконечный химический бак",
   "container.mekanism_extras.naquadah_reactor_logic_adapter": "Логический адаптер наквадового реактора",
-
   "gui.mekanism_extras.upgrades.stack": "Параллельный: %1$sx",
   "gui.mekanism_extras.energy_consumption": "Потребление: %1$sx",
-
   "reactor.mekanism_extras.naquadah_reactor": "Наквадовый реактор",
   "reactor.mekanism_extras.stats.pcs_production": "Производится ПСП: %1$s мВ/т",
   "description.mekanism_extras.naquadah_reactor_casing": "Радиационно-стойкий каркас, может быть использован при строительстве наквадового реактора.",
@@ -228,14 +221,12 @@
   "description.mekanism_extras.naquadah_reactor_controller": "Блок управления всего наквадового реактора.",
   "description.mekanism_extras.lead_coated_laser_focus_matrix": "По сравнению с матрицей лазерного фокуса она способна предотвращать облучение.",
   "description.mekanism_extras.lead_coated_glass": "Укреплённое реакторное стекло, способное предотвратить облучение от реактора.",
-
   "upgrade.mekanism_extras.stack": "Стек",
   "upgrade.mekanism_extras.stack.description": "Увеличьте количество параллельных работ.",
   "upgrade.mekanism_extras.ionic_membrane": "Ионная мембрана",
   "upgrade.mekanism_extras.ionic_membrane.description": "Ионы можно отфильтровать из жидкостей.",
   "upgrade.mekanism_extras.creative": "Творческое снабжение",
   "upgrade.mekanism_extras.creative.description": "Машина не потребляет энергию и не имеет рабочего времени.",
-
   "tag.item.mekanism_extras.alloys": "Сплавы высокого уровня",
   "tag.item.mekanism_extras.alloys.radiance": "Сияющие сплавы",
   "tag.item.mekanism_extras.alloys.thermonuclear": "Натринезеритовые сплавы",
@@ -245,18 +236,15 @@
   "tag.item.c.alloys.supreme": "Высшие сплавы",
   "tag.item.c.alloys.cosmic": "Космические сплавы",
   "tag.item.c.alloys.infinite": "Бесконечные сплавы",
-
   "tag.item.mekanism_extras.enriched": "Обогащённый",
   "tag.item.mekanism_extras.enriched.radiance": "Обогащённый сияние",
   "tag.item.mekanism_extras.enriched.thermonuclear": "Обогащённый натринезерит",
   "tag.item.mekanism_extras.enriched.shining": "Обогащённый сияющий натринезерит",
   "tag.item.mekanism_extras.enriched.spectrum": "Обогащённый спектрал",
-
   "tag.item.c.circuits.absolute": "Абсолютные схемы",
   "tag.item.c.circuits.supreme": "Высшие схемы",
   "tag.item.c.circuits.cosmic": "Космические схемы",
   "tag.item.c.circuits.infinite": "Бесконечные схемы",
-
   "tag.item.c.dusts.radiance": "Сияющая пыль",
   "tag.item.c.dusts.naquadah": "Naquadah Dusts",
   "tag.item.c.ingots.naquadah": "Naquadah Ingots",
@@ -268,27 +256,22 @@
   "tag.item.c.dirty_dusts.naquadah": "Naquadah Dirty Dusts",
   "tag.item.c.shards.naquadah": "Naquadah Shards",
   "tag.item.c.ores.naquadah": "Naquadah Ores",
-
   "tag.item.c.buckets.fluorinated_naquadah_uranium_fuel": "Fluorinated Naquadah Uranium Fuel Buckets",
   "tag.item.c.buckets.naquadah_hexafluoride": "Naquadah Hexafluoride Buckets",
   "tag.item.c.buckets.polonium-208": "Polonium-208 Buckets",
   "tag.item.c.buckets.polonium_containing_solution": "Polonium Containing Solution Buckets",
   "tag.item.c.buckets.rich_naquadah_fuel": "Rich Naquadah Fuel Buckets",
   "tag.item.c.buckets.rich_uranium_fuel": "Rich Uranium Fuel Buckets",
-
   "tag.block.c.storage_blocks.naquadah": "Naquadah Storage Blocks",
   "tag.block.c.storage_blocks.raw_naquadah": "Raw Naquadah Storage Blocks",
   "tag.block.c.ores.naquadah": "Naquadah Ores",
-
   "tag.fluid.c.fluorinated_naquadah_uranium_fuel": "Fluorinated Naquadah Uranium Fuel",
   "tag.fluid.c.naquadah_hexafluoride": "Naquadah Hexafluoride",
   "tag.fluid.c.polonium-208": "Polonium-208",
   "tag.fluid.c.polonium_containing_solution": "Polonium Containing Solution",
   "tag.fluid.c.rich_naquadah_fuel": "Rich Naquadah Fuel",
   "tag.fluid.c.rich_uranium_fuel": "Rich Uranium Fuel",
-
   "matrix.mekanism_extras.reinforced_induction_matrix": "Усиленная индукционная матрица",
-
   "advancements.mekanism_extras.radiance_alloy.title": "Вы находитесь в эпицентре радиации, но вы не знаете.",
   "advancements.mekanism_extras.radiance_alloy.description": "Атомный сплав не самый прочный",
   "advancements.mekanism_extras.thermonuclear_alloy.title": "Эквивалент температуры звезды",
@@ -311,11 +294,9 @@
   "advancements.mekanism_extras.ionic_membrane_upgrade.description": "Заставить насос извлекать только катионы или анионы, разумно ли это?",
   "advancements.mekanism_extras.creative_upgrade.title": "Ты действительно получил его?",
   "advancements.mekanism_extras.creative_upgrade.description": "Если модпак не добавил рецепт, значит, вы сжульничали, верно?",
-
   "info.mekanism_extras.jei.rich_naquadah_fuel": "Обогащённое кремниевое топливо можно извлекать из блока-источника тетрафторида кремния с помощью продвинутой электрической помпы с установленным модулем фильтра.",
   "info.mekanism_extras.jei.rich_uranium_fuel": "Обогащённое урановое топливо можно извлекать из блока-источника гексафторида урана с помощью продвинутой электрической помпы с установленным модулем фильтра.",
   "info.mekanism_extras.jei.polonium_containing_solution": "При впрыске охлаждающей жидкости в наквадовый реактор, образующийся пар будет захватывать полоний-208, который не распадается в реакторе, в результате чего образуется пар, содержащий полоний (ПСП).",
-
   "configuration.mekanism.world.naquadah.top_level": "Naquadah Generation Settings",
   "configuration.mekanism.world.naquadah.top_level.button": "Edit Naquadah Settings",
   "configuration.mekanism.world.naquadah.top_level.tooltip": "Generation Settings for Naquadah ore.",
@@ -359,17 +340,14 @@
   "configuration.mekanism.world.naquadah.middle.per_chunk.tooltip": "Chance that Middle Naquadah Veins generates in a chunk.",
   "configuration.mekanism.world.naquadah.middle.shape": "Distribution shape",
   "configuration.mekanism.world.naquadah.middle.shape.tooltip": "Distribution shape for placing Middle Naquadah Veins.",
-
   "mekanism_extras.configuration.section.mekanism.extras.general.toml": "General Config",
   "mekanism_extras.configuration.section.mekanism.extras.general.toml.title": "Mekanism: Extras - General Config",
   "configuration.mekanism_extras.general.pump.heavy_water": "Heavy Water Amount",
   "configuration.mekanism_extras.general.pump.heavy_water.tooltip": "Amount of Heavy Water in mB that is extracted per block of Water by the Advanced Electric Pump with a Filter Upgrade.",
-
   "mekanism_extras.configuration.section.mekanism.extras.machine.storage.toml": "Storage Config",
   "mekanism_extras.configuration.section.mekanism.extras.machine.storage.toml.title": "Mekanism: Extras - Storage Config",
   "configuration.mekanism_extras.storage.advanced_electric_pump.energy": "Advanced Electric Pump Energy Storage",
   "configuration.mekanism_extras.storage.advanced_electric_pump.energy.tooltip": "Base energy storage in Joules of: Advanced Electric Pump",
-
   "mekanism_extras.configuration.section.mekanism.extras.tiers.toml": "Tier Config",
   "mekanism_extras.configuration.section.mekanism.extras.tiers.toml.title": "Mekanism: Extras - Tier Config",
   "configuration.mekanism_extras.tier.qio": "QIO Drivers",
@@ -570,14 +548,12 @@
   "configuration.mekanism_extras.tier.conductor.infinite.conduction.tooltip": "Conduction value of Infinite Thermodynamic Conductor.",
   "configuration.mekanism_extras.tier.conductor.infinite.capacity.tooltip": "Heat capacity of Infinite Thermodynamic Conductor.",
   "configuration.mekanism_extras.tier.conductor.infinite.insulation.tooltip": "Insulation value of Infinite Thermodynamic Conductor.",
-
   "mekanism_extras.configuration.section.mekanism.extras.machine.usage.toml": "Usage Config",
   "mekanism_extras.configuration.section.mekanism.extras.machine.usage.toml.title": "Mekanism: Extras - Usage Config",
   "configuration.mekanism_extras.usage.advanced_electric_pump.energy": "Advanced Electric Pump Energy Usage",
   "configuration.mekanism_extras.usage.advanced_electric_pump.energy.tooltip": "Energy per operation in Joules of: Advanced Electric Pump",
-
-  "mekanism_extras.configuration.section.mekanism.extras.generators.toml":"Generators Config",
-  "mekanism_extras.configuration.section.mekanism.extras.generators.toml.title":"Mekanism: Extras - Generators Config",
+  "mekanism_extras.configuration.section.mekanism.extras.generators.toml": "Generators Config",
+  "mekanism_extras.configuration.section.mekanism.extras.generators.toml.title": "Mekanism: Extras - Generators Config",
   "configuration.mekanism_extras.server.hohlraum": "Naquadah Hohlraum",
   "configuration.mekanism_extras.server.hohlraum.button": "Edit Naquadah Hohlraum",
   "configuration.mekanism_extras.server.hohlraum.tooltip": "Settings for configuring Naquadah Hohlraum",
@@ -604,11 +580,8 @@
   "configuration.mekanism_extras.server.reactor.thermocouple_efficiency.tooltip": "The fraction of the heat dissipated from the case that is converted to Joules.",
   "configuration.mekanism_extras.server.reactor.water_heating_ratio": "Water Heating Ratio",
   "configuration.mekanism_extras.server.reactor.water_heating_ratio.tooltip": "The fraction of the heat from the casing that is dissipated to water when water cooling is in use. Will impact max heat, and steam generation.",
-
   "mekanism_extras.configuration.title": "Mekanism: Extras Config",
-
   "fml.menu.mods.info.description.mekanism_extras": "Ported \"Mekanism-Evolution\" to a higher version and added some other things as well",
-
   "block.mekanism_extras.absolute_oxidizing_factory": "Absolute Oxidizing Factory",
   "block.mekanism_extras.supreme_oxidizing_factory": "Supreme Oxidizing Factory",
   "block.mekanism_extras.cosmic_oxidizing_factory": "Cosmic Oxidizing Factory",
@@ -673,7 +646,6 @@
   "block.mekanism_extras.supreme_replicating_factory": "Supreme Replicating Factory",
   "block.mekanism_extras.cosmic_replicating_factory": "Cosmic Replicating Factory",
   "block.mekanism_extras.infinite_replicating_factory": "Infinite Replicating Factory",
-
   "container.mekanism_extras.absolute_oxidizing_factory": "Absolute Oxidizing Factory",
   "container.mekanism_extras.supreme_oxidizing_factory": "Supreme Oxidizing Factory",
   "container.mekanism_extras.cosmic_oxidizing_factory": "Cosmic Oxidizing Factory",

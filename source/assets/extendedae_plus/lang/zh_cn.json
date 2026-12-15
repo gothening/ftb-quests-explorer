@@ -14,7 +14,6 @@
   "gui.extendedae_plus.global.supplier_doubling_limit": "供应器翻倍限制设置:",
   "gui.extendedae_plus.global.confirm_tooltip": "确认设置翻倍限制数值",
   "extendedae_plus.message.global_scaling_limit_applied": "已为 %s 个供应器设置翻倍限制为 %s",
-
   "itemGroup.extendedae_plus.main": "扩展AE Plus",
   "block.extendedae_plus.crystal_assembler_plus": "超级水晶装配器",
   "item.extendedae_plus.crystal_assembler_plus": "超级水晶装配器",
@@ -89,7 +88,6 @@
   "tooltip.extendedae_plus.infinity_biginteger_cell.line2": "§b其存在本身，即是对§d熵增§b的终极否定",
   "tooltip.extendedae_plus.entity_speed_card.multiplier": "乘数: %s",
   "tooltip.extendedae_plus.entity_speed_card.max": "最大生效: %s 倍",
-
   "item.extendedae_plus.basic_core": "基础核心",
   "item.extendedae_plus.storage_core": "存储核心",
   "item.extendedae_plus.energy_storage_core": "能源存储核心",
@@ -124,7 +122,6 @@
   "tooltip.extendedae_plus.basic_core.evolving_to": "定向演化：%s",
   "tooltip.extendedae_plus.basic_core.progress": "构建进度：",
   "tooltip.extendedae_plus.basic_core.ready_to_craft": "核心构建完成，等待最终合成",
-
   "block.extendedae_plus.wireless_transceiver": "无线收发器",
   "block.extendedae_plus.4x_crafting_accelerator": "4x并行处理单元",
   "block.extendedae_plus.16x_crafting_accelerator": "16x并行处理单元",
@@ -146,7 +143,6 @@
   "block.extendedae_plus.xbai": "Xbai 玩偶",
   "gui.extendedae_plus.assembler_matrix.pattern": "超级装配矩阵样板核心",
   "gui.extendedae_plus.assembler_matrix.hybrid": "超级装配矩阵混合核心",
-
   "extendedae_plus.upload_to_matrix": "上传到装配矩阵",
   "extendedae_plus.upload_to_matrix.success": "样板已上传到装配矩阵",
   "extendedae_plus.upload_to_matrix.fail_not_crafting": "仅支持上传合成样板，处理样板将被忽略",
@@ -177,7 +173,7 @@
   "extendedae_plus.screen.mapping_management.deleted": "映射已删除",
   "extendedae_plus.screen.mapping_management.delete_failed": "映射删除失败",
   "extendedae_plus.screen.mapping_management.reloaded": "映射已重新加载",
-  "extendedae_plus.button.choose_provider":"上传样板",
+  "extendedae_plus.button.choose_provider": "上传样板",
   "extendedae_plus.button.return_last_pattern": "取回上一个上传样板",
   "key.extendedae_plus.create_pattern": "快速创建样板 (Ctrl+Q)",
   "key.extendedae_plus.fill_search": "从JEI填充搜索框",
@@ -189,7 +185,6 @@
   "message.extendedae_plus.pattern_creation_failed": "创建编码样板失败。",
   "message.extendedae_plus.no_network": "无法访问 AE 网络。",
   "extendedae_plus.pattern.hovertext.player": "由 %s 编码",
-
   "item.extendedae_plus.entity_speed_ticker": "实体加速器",
   "screen.extendedae_plus.entity_speed_ticker.enable": "§c§l机器已被禁用",
   "screen.extendedae_plus.entity_speed_ticker.energy": "能耗: %s FE/t",
@@ -197,11 +192,9 @@
   "screen.extendedae_plus.entity_speed_ticker.speed": "当前加速倍率: %d",
   "screen.extendedae_plus.entity_speed_ticker.multiplier": "额外消耗倍率: %s",
   "screen.extendedae_plus.entity_speed_ticker.warning_network_energy_insufficient": "§c§l网络能量不足",
-
   "item.extendedae_plus.entity_speed_ticker.tip.requirement": "需要放入实体加速卡以启用加速",
   "item.extendedae_plus.entity_speed_ticker.tip.max": "最高可达 1024x 加速",
   "item.extendedae_plus.entity_speed_ticker.tip.energy": "加速将消耗 AE 网络能量，网络能量不足时无法加速",
-
   "config.jade.plugin_extendedae_plus.wireless_transceiver_info": "无线收发器信息",
   "config.jade.plugin_extendedae_plus.wt_frequency": "显示频率",
   "config.jade.plugin_extendedae_plus.wt_master_mode": "显示主/从模式",
@@ -210,17 +203,13 @@
   "config.jade.plugin_extendedae_plus.wt_network_usable": "显示网络在线状态",
   "config.jade.plugin_extendedae_plus.wt_channels": "显示频道使用情况",
   "config.jade.plugin_extendedae_plus.wt_owner": "显示所有者信息",
-
   "screen.extendedae_plus.title": "ExtendedAE Plus 配置",
   "config.extendedae_plus": "ExtendedAE Plus",
-
   "extendedae_plus.configuration.common": "通用配置",
-
   "extendedae_plus.configuration.client": "显示配置",
   "extendedae_plus.configuration.showEncoderPatternPlayer": "显示样板编码玩家",
   "extendedae_plus.configuration.patternTerminalShowSlotsDefault": "样板终端默认显示槽位",
   "extendedae_plus.configuration.extendedPatternProviderShowScalingControls": "扩展样板供应器显示倍率按钮",
-
   "extendedae_plus.configuration.ae": "AE2配置",
   "extendedae_plus.configuration.craftingPauseThreshold": "AE合成计算暂停检查阈值",
   "extendedae_plus.configuration.smartScaling": "智能样板倍增",
@@ -238,13 +227,10 @@
   "extendedae_plus.configuration.entityTickerMultipliers": "实体加速器额外消耗倍率",
   "extendedae_plus.configuration.prioritizeDiskEnergy": "优先从磁盘提取FE能量（仅当Applied Flux模组存在时生效）",
   "config.jade.plugin_extendedae_plus.labeled_wireless_component": "标签无线收发器信息",
-
   "extendedae_plus.configuration.state_on": "开",
   "extendedae_plus.configuration.state_off": "关",
-
   "block.extendedae_plus.labeled_wireless_transceiver": "标签无线收发器",
   "item.extendedae_plus.labeled_wireless_transceiver": "标签无线收发器",
-
   "gui.extendedae_plus.labeled_wireless.info": "收发器信息",
   "gui.extendedae_plus.labeled_wireless.button.new": "新建",
   "gui.extendedae_plus.labeled_wireless.button.delete": "删除",
@@ -257,7 +243,6 @@
   "gui.extendedae_plus.tag_inventory_me_interface.blacklist": "黑名单标签表达式",
   "gui.extendedae_plus.tag_inventory_me_interface.hint": "支持 & | ^ ! ( ) 和 * 通配",
   "gui.extendedae_plus.tag_inventory_me_interface.save": "保存",
-
   "extendedae_plus.jade.label": "标签: %s",
   "extendedae_plus.jade.owner": "所有者: %s",
   "extendedae_plus.jade.owner.public": "所有者: 公共",
@@ -265,7 +250,6 @@
   "extendedae_plus.jade.channels_of": "频道: %s/%s",
   "extendedae_plus.jade.online": "设备在线",
   "extendedae_plus.jade.offline": "设备离线",
-
   "extendedae_plus.tooltip.owner": "所有者: %s",
   "extendedae_plus.tooltip.owner.public": "所有者: 公共",
   "extendedae_plus.tooltip.channels": "频道: %d",
@@ -276,23 +260,19 @@
   "extendedae_plus.tooltip.locked_state": "状态: %s",
   "extendedae_plus.tooltip.swap_processing_outputs": "主副切换",
   "extendedae_plus.tooltip.restore_processing_ratio": "恢复比例",
-
   "gui.extendedae_plus.frequency_input.title": "设置频率",
   "gui.extendedae_plus.frequency_input.field": "频率",
   "gui.extendedae_plus.frequency_input.confirm": "确认",
   "gui.extendedae_plus.frequency_input.cancel": "取消",
   "extendedae_plus.wireless.locked": "已锁定收发器",
   "extendedae_plus.wireless.unlocked": "已解锁收发器",
-
   "group.pattern_provider.name": "样板供应器",
   "group.storage.name": "存储总线",
   "group.entity_ticker.name": "实体加速器",
-
   "gui.tooltips.extendedae_plus.Accelerate": "实体加速",
   "gui.tooltips.extendedae_plus.AccelerateEnabled": "加速目标方块实体的tick",
   "gui.tooltips.extendedae_plus.AccelerateDisabled": "不加速目标方块实体",
   "gui.tooltips.extendedae_plus.AccelerateBlacklisted": "目标在黑名单中",
-
   "gui.tooltips.extendedae_plus.RedstoneControl": "红石控制",
   "gui.tooltips.extendedae_plus.RedstoneControlEnabled": "使用红石信号控制加速",
   "gui.tooltips.extendedae_plus.RedstoneControlDisabled": "忽略红石信号",
@@ -302,7 +282,6 @@
   "gui.tooltips.extendedae_plus.SmartDoubling": "智能翻倍",
   "gui.tooltips.extendedae_plus.SmartDoublingEnabled": "根据请求量对处理样板进行智能翻倍",
   "gui.tooltips.extendedae_plus.SmartDoublingDisabled": "按原始样板数量进行发配",
-
   "extendedae_plus.message.mapping.reload_success": "映射已重载。",
   "extendedae_plus.message.mapping.reload_fail": "重载映射失败（%s）。",
   "extendedae_plus.message.mapping.search_required": "请输入搜索关键字。",
@@ -314,7 +293,6 @@
   "extendedae_plus.message.mapping.delete_not_found": "未找到 \"%s\" 的映射。",
   "extendedae_plus.screen.upload.auto_upload_success": "已自动上传到唯一匹配的样板供应器：%s",
   "extendedae_plus.screen.upload.auto_upload_failed": "自动上传到样板供应器失败：%s",
-
   "extendedae_plus.message.upload.no_pattern": "未找到已编码样板。",
   "extendedae_plus.message.network.invalid": "无法访问 AE 网络。",
   "extendedae_plus.message.matrix.duplicate": "装配矩阵已存在该样板。",
@@ -360,20 +338,16 @@
   "extendedae_plus.message.mirror_binding_tool.range_no_mirror": "所选范围内未找到镜像样板供应器。",
   "extendedae_plus.message.mirror_binding_tool.range_bound": "范围绑定完成：起点 (%d, %d, %d)，终点 (%d, %d, %d)；找到 %d 个镜像样板供应器，成功绑定 %d 个，失败 %d 个。",
   "extendedae_plus.message.mirror_binding_tool.cleared": "已清空绑定工具中记录的主样板供应器和范围选择。",
-
   "extendedae_plus.state.master": "主模式",
   "extendedae_plus.state.slave": "从模式",
   "extendedae_plus.state.locked": "已锁定",
   "extendedae_plus.state.unlocked": "未锁定",
-
   "extendedae_plus.jade.master_named": "主节点：%s (%d, %d, %d)",
   "extendedae_plus.jade.master_pos": "主节点位置：(%d, %d, %d)",
   "extendedae_plus.jade.dimension": "维度：%s",
   "extendedae_plus.jade.network.online": "设备在线",
   "extendedae_plus.jade.network.offline": "设备离线",
-
   "extendedae_plus.screen.global_controller_title": "样板供应器状态控制器",
-
   "gui.extendedae_plus.add_bookmark": "添加书签",
   "tooltip.extendedae_plus.add_missing_to_jei_bookmark": "添加缺失物品到JEI书签",
   "gui.extendedae_plus.force_start": "强制开始",

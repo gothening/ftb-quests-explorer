@@ -79,5 +79,26 @@ test("unknown task types keep a visible fallback without inventing an item name"
   const task = model.tasks.find((entry) => entry.type === "forge_energy");
   assert.ok(task);
   assert.equal(task.title, null);
-  assert.equal(task.displayName, "forge_energy");
+  assert.equal(task.displayName, "Forge 能量");
+});
+
+test("item task display names resolve to zh_cn item names from merged language layers", () => {
+  const model = viewerModel();
+  const task = model.tasks.find((entry) => entry.item?.id === "minecraft:iron_ingot" && !entry.hasCustomTitle);
+  assert.ok(task);
+  assert.equal(task.item.resolution.displayName, "铁锭");
+  assert.equal(task.item.resolution.nameSource, "language");
+  assert.equal(task.displayName, "铁锭");
+});
+
+test("quests without a zh_cn title fall back to the first task title instead of the raw key", () => {
+  const model = viewerModel();
+  assert.equal(model.quests.some((quest) => quest.title?.plainText?.startsWith("quest.")), false);
+  const quest = model.quests.find((entry) => entry.id === "652344E48A354C3D");
+  assert.ok(quest);
+  assert.equal(quest.title.plainText, "夜视仪");
+  assert.equal(quest.tasks[0].item.resolution.displayName, "夜视仪");
+  const untitled = model.quests.find((entry) => entry.id === "109A8B00E223BF4A");
+  assert.ok(untitled);
+  assert.equal(untitled.title.plainText, "试炼开始！");
 });

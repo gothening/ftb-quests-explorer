@@ -13,7 +13,6 @@
   "menu.title.beyonddimensions.restocker_menu": "Сетевой пополнитель",
   "menu.title.beyonddimensions.stock_emitter_menu": "Датчик запаса",
   "menu.title.beyonddimensions.primary_net_switcher": "Переключатель основной сети",
-
   "tooltip.beyonddimensions.network_open_key": "Нажмите [%s], чтобы открыть сеть измерений",
   "tooltip.item.unstable_space_time.long_data": "Пространство-время стабилизируется, осталось %s циклов. Носите с собой постоянно.",
   "tooltip.beyonddimensions.item.xp_exchange": "В руке: ПКМ открывает настройки\nВ интерфейсах хранилища: ПКМ - сохранить опыт, ЛКМ по жидкому опыту - извлечь опыт",
@@ -22,11 +21,9 @@
   "tooltip.jade.beyonddimensions.net.permission.none": "Нет",
   "config.jade.plugin_beyonddimensions.net_info": "Информация о сети",
   "config.jade.plugin_beyonddimensions.contents": "Содержимое устройства",
-
   "istack.beyonddimensions.storage_num.item": "Хранится: %s шт.",
   "istack.beyonddimensions.storage_num.fluid": "Хранится: %s мБ",
   "istack.beyonddimensions.storage_num.long_type": "Хранится: %s",
-
   "key.categories.beyonddimensions": "За Гранью Измерений",
   "key.beyonddimensions.open_gui": "Открыть сеть измерений",
   "key.beyonddimensions.open_terminal_quick_key": "Быстро открыть терминал в инвентаре",
@@ -37,7 +34,6 @@
   "key.beyonddimensions.open_magnet_gui_key": "Открыть интерфейс магнита",
   "key.beyonddimensions.open_primary_net_switcher_key": "Открыть переключатель основной сети",
   "key.beyonddimensions.cycle_primary_net_key": "Следующая основная сеть",
-
   "item.beyonddimensions.net_creater": "Генератор сети измерений",
   "item.beyonddimensions.net_member_inviter": "Пригласитель участников",
   "item.beyonddimensions.net_manager_inviter": "Пригласитель менеджеров",
@@ -79,13 +75,11 @@
   "msg.beyonddimensions.machine_config_card.too_large": "Настройки слишком велики (%s КиБ, предел %s КиБ); ничего не скопировано. Уберите из слотов предметы с большим объёмом данных",
   "msg.beyonddimensions.matter_compress_ball.too_large": "Отклонено сервером: этот рецепт создал бы шар сжатой материи со слишком большим объёмом данных, из-за чего сохранение может перестать загружаться",
   "item.beyonddimensions.warden_soul_tag_item": "Маркер душ",
-
   "menu.title.beyonddimensions.xp_exchange_menu": "Настройки жезла опыта",
   "menu.text.beyonddimensions.net.default_name": "Сеть #%s",
   "menu.text.beyonddimensions.primary_net_switcher.permission.member": "Участник",
   "menu.text.beyonddimensions.primary_net_switcher.permission.manager": "Менеджер",
   "menu.text.beyonddimensions.primary_net_switcher.permission.owner": "Владелец",
-
   "block.beyonddimensions.net_control": "Контроллер сети",
   "block.beyonddimensions.net_interface": "Сетевой интерфейс",
   "block.beyonddimensions.net_pathway": "Канал сети измерений",
@@ -103,14 +97,10 @@
   "block.beyonddimensions.ars_source_pathway": "Межмерный канал источника",
   "block.beyonddimensions.mana_pool_pathway": "Межмерный бассейн маны",
   "block.beyonddimensions.schematicannon_pathway": "Интерфейс схемы",
-
   "fluid_type.beyonddimensions.xp_fluid": "Жидкий опыт",
-
   "creativetab.beyonddimensions.items": "За Гранью - Предметы",
   "creativetab.beyonddimensions.blocks": "За Гранью - Блоки",
-
   "beyonddimensions.message.insufficient_materials": "Недостаточно материалов",
-
   "msg.beyonddimensions.network_created": "Вы прорвали брешь в космосе...",
   "msg.beyonddimensions.item_net_bound": "Предмет привязан к сети №%d",
   "msg.beyonddimensions.item_net_unbound": "Предмет отвязан от сети №%d",
@@ -124,12 +114,10 @@
   "msg.beyonddimensions.cant_delete_net": "Невозможно удалить сеть. Только владелец может это сделать",
   "msg.beyonddimensions.item_net_destroyed": "Вы уничтожили свою текущую сеть",
   "msg.beyonddimensions.net_gift_done": "Сеть %s успешно объединена",
-
   "types.beyonddimensions.energytype.name": "FE",
   "types.beyonddimensions.warden_soul_type.name": "Души Хранителя",
   "types.beyonddimensions.source_type.name": "Источник",
   "types.beyonddimensions.mana_type.name": "Мана Botania",
-
   "msg.beyonddimensions.magnet.close": "Магнит отключён",
   "msg.beyonddimensions.magnet.open": "Магнит включён",
   "msg.beyonddimensions.magnet.itemclose": "Магнит для предметов отключён",

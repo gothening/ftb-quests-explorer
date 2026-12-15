@@ -1,0 +1,27 @@
+{
+	version: 1
+	chapter: "3BDFA3F494F23874"
+	prerequisites: ["1F3414BD8C65AEBF"]
+	decorative_lines: [
+		{
+			nodes: [
+				"q:79e04420f7df2ed"
+				"q:471bd317e53b9858"
+			]
+		}
+		{
+			nodes: [
+				"q:471bd317e53b9858"
+				"q:323ababe7de8e315"
+				"q:4fd3a7c398580722"
+				"q:66be66e1c8b8a289"
+				"q:54d53f1a8d6c6c7d"
+				"q:18940a55c1b6ae47"
+				"q:1b3a62f5bd840b1c"
+				"q:1567725cff15c562"
+				"q:5b4515bae23f4c01"
+				"q:7f0de5353e0e4d2b"
+			]
+		}
+	]
+}

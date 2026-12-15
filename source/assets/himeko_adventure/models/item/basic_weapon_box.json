@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "himeko_adventure:item/basic_weapon_box"
+  }
+}

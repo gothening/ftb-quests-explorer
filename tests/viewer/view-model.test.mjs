@@ -12,22 +12,22 @@ function model() {
 test("builds a read-only view model from the live quest book", () => {
   const viewer = model();
   assert.equal(viewer.readonly, true);
-  assert.equal(viewer.metadata.counts.chapters, 35);
-  assert.equal(viewer.metadata.counts.quests, 3064);
-  assert.equal(viewer.metadata.counts.tasks, 3529);
-  assert.equal(viewer.metadata.counts.rewards, 1307);
-  assert.equal(viewer.metadata.counts.questLinks, 14);
-  assert.equal(viewer.metadata.counts.rewardTables, 20);
-  assert.equal(viewer.metadata.counts.translations, 1103);
+  assert.equal(viewer.metadata.counts.chapters, 30);
+  assert.equal(viewer.metadata.counts.quests, 2939);
+  assert.equal(viewer.metadata.counts.tasks, 3524);
+  assert.equal(viewer.metadata.counts.rewards, 1981);
+  assert.equal(viewer.metadata.counts.questLinks, 11);
+  assert.equal(viewer.metadata.counts.rewardTables, 13);
+  assert.equal(viewer.metadata.counts.translations, 1965);
 });
 
 test("keeps chapter groups, translated chapters, and detail data", () => {
   const viewer = model();
   const chapter = viewer.chapters.find((entry) => entry.id === "0B07EB66101F01B1");
   assert.equal(chapter.title.plainText, "元素周期表");
-  assert.equal(chapter.questCount, 106);
+  assert.equal(chapter.questCount, 105);
   assert.equal(viewer.groups.length >= 5, true);
-  assert.equal(viewer.quests.some((quest) => quest.title.plainText === "进入末地"), true);
+  assert.equal(viewer.quests.some((quest) => quest.title.plainText === "饰品出售"), true);
 });
 
 test("view model exposes tasks, rewards, reward tables, and cross-chapter edges", () => {
@@ -35,7 +35,7 @@ test("view model exposes tasks, rewards, reward tables, and cross-chapter edges"
   const quest = viewer.quests.find((entry) => entry.tasks.some((task) => task.item?.components));
   assert.equal(Boolean(quest), true);
   assert.equal(quest.tasks.some((task) => task.item?.components && Object.keys(task.item.components).length > 0), true);
-  assert.equal(viewer.rewardTables.length, 20);
+  assert.equal(viewer.rewardTables.length, 13);
   assert.equal(viewer.edges.some((edge) => edge.crossChapter), true);
   assert.equal(viewer.diagnostics.errors.length, 2);
 });

@@ -1,7 +1,7 @@
 {
 	id: "2662D162411067B9"
 	loot_size: 1
-	order_index: 10
+	order_index: 3
 	rewards: [
 		{
 			count: 2
@@ -52,30 +52,6 @@
 				id: "allthemodium:allthemodium_ingot"
 			}
 			weight: 0.5f
-		}
-		{ id: "1D5F033259F14AEA", item: { components: { "minecraft:stored_enchantments": { levels: { "tonsofenchants:enhanced_unbreaking": 3 } } }, count: 1, id: "minecraft:enchanted_book" } }
-		{
-			id: "7EFB9C3935C67D6C"
-			item: {
-				components: {
-					"minecraft:stored_enchantments": {
-						levels: {
-							"minecraft:mending": 1
-						}
-					}
-				}
-				count: 1
-				id: "minecraft:enchanted_book"
-			}
-			weight: 0.5f
-		}
-		{
-			id: "1C85D8105C30003A"
-			item: {
-				count: 1
-				id: "minecraft:enchanted_book"
-			}
-			weight: 0.05f
 		}
 		{
 			count: 3
@@ -169,7 +145,7 @@
 				count: 1
 				id: "mekanism:creative_fluid_tank"
 			}
-			weight: 0.05f
+			weight: 0.1f
 		}
 		{
 			id: "4B4FC019E1B2EB1E"
@@ -185,6 +161,38 @@
 			item: {
 				count: 1
 				id: "primogemcraft:stellar_jade"
+			}
+		}
+		{
+			count: 100
+			id: "56A3DA5B154E09FC"
+			item: {
+				count: 1
+				id: "mekanism:osmium_ore"
+			}
+		}
+		{
+			count: 100
+			id: "22AEA37C65047AA9"
+			item: {
+				count: 1
+				id: "minecraft:lapis_ore"
+			}
+		}
+		{
+			count: 100
+			id: "3EFB5D7BE159B7B1"
+			item: {
+				count: 1
+				id: "minecraft:redstone_ore"
+			}
+		}
+		{
+			count: 100
+			id: "75451F85485165D2"
+			item: {
+				count: 1
+				id: "mekanism:ingot_steel"
 			}
 		}
 	]

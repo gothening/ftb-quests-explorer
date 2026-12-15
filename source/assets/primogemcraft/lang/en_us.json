@@ -93,7 +93,6 @@
   "itemGroup.primogemcraft.equipment": "Primogem Equipment",
   "itemGroup.primogemcraft.blocks": "Primogem Blocks",
   "itemGroup.primogemcraft.curios": "Curios",
-
   "item.primogemcraft.primogem": "Primogem",
   "item.primogemcraft.primogem.tooltip.0": "§8Give him 20 Primogems and he'll help you...",
   "item.primogemcraft.mora": "Mora",
@@ -106,7 +105,6 @@
   "subtitles.primogemcraft.march_7th_puzzled": "ennnn？",
   "subtitles.primogemcraft.march_7th_startled": "Huh~",
   "item.primogemcraft.lucent_afterglow": "Lucent Afterglow",
-
   "item.primogemcraft.acquaint_fate": "Acquaint Fate",
   "item.primogemcraft.acquaint_fate.tooltip.0": "§7Hold right-click to use",
   "item.primogemcraft.acquaint_fate.tooltip.1": "§7Acquaint Fate cannot be enhanced and does not count toward pity",
@@ -117,7 +115,6 @@
   "item.primogemcraft.intertwined_fate.tooltip.2": "§7Hold §eShift§7 to view probabilities",
   "item.primogemcraft.intertwined_fate.tooltip.3": "§8Purple chance:%s",
   "item.primogemcraft.intertwined_fate.tooltip.4": "§8Gold chance:%s",
-
   "item.primogemcraft.wish_core": "Wish Core",
   "item.primogemcraft.ten_pull_wish_core": "Wish Core§c (Ten-Pull)",
   "message.primogemcraft.wish.transfer_unavailable": "Requires 10 unboosted Intertwined Fates, a charged Ten-Pull Wish Core, inventory space, and an empty cursor",
@@ -149,7 +146,6 @@
   "item.primogemcraft.colorful_sunglasses.tooltip.1": "§7Wear on your head or in an accessory slot",
   "item.primogemcraft.colorful_sunglasses.tooltip.2": "§eGreatly increases §7the \"gold\" rate of wishes",
   "item.primogemcraft.special_01_helmet": "Special 01",
-
   "item.primogemcraft.prithiva_topaz_gemstone": "§6Prithiva Topaz",
   "item.primogemcraft.prithiva_topaz_fragment": "§6Prithiva Topaz Fragment",
   "item.primogemcraft.prithiva_topaz_chunk": "§6Prithiva Topaz Block",
@@ -287,7 +283,6 @@
   "item.primogemcraft.take_the_journey.tooltip.0": "§bRight-click air§f§a or§f place it in a§b jukebox§f to play it",
   "item.primogemcraft.take_the_journey.tooltip.1": "§bPS: it sounds better in a jukebox!",
   "item.primogemcraft.take_the_journey.tooltip.2": "HOYO-MiX",
-
   "item.primogemcraft.netherite_ingot": "§fNetherite Ingot",
   "item.primogemcraft.netherite_ingot.tooltip.0": "§7Fine cracks remain on its surface",
   "item.primogemcraft.netherite_ingot.tooltip.1": "§7Perhaps it can be placed into a jukebox....",
@@ -301,7 +296,6 @@
   "item.primogemcraft.space_walk.desc": "HOYO-MiX",
   "item.primogemcraft.salty_moon.desc": "HOYO-MiX",
   "item.primogemcraft.take_the_journey.desc": "HOYO-MiX",
-
   "item.primogemcraft.true_galaxy_lotto": "§5'Curio'§bTrue Galaxy Lotto",
   "item.primogemcraft.true_galaxy_lotto.tooltip.0": "§aUnlimited uses",
   "item.primogemcraft.true_galaxy_lotto.tooltip.1": "§",
@@ -512,12 +506,10 @@
   "item.primogemcraft.shield_of_wealth_and_hope.description.handy": "§6 • Handy",
   "item.primogemcraft.shield_of_wealth_and_hope.description.handy_block": "§8  Consumes durability to withstand failed blocks",
   "item.primogemcraft.shield_of_wealth_and_hope.description.handy_cooldown": "§8  the cooldown then applied is reduced by §b%1$s§8 per level",
-
   "item.primogemcraft.dendro_core_spawn_egg": "Dendro Core Spawn Egg",
   "item.primogemcraft.abundance_blight_zombie_spawn_egg": "Abundance Blight Zombie Spawn Egg",
   "item.primogemcraft.xiao_lantern_spawn_egg": "Xiao Lantern Spawn Egg",
   "item.primogemcraft.herta_otherworld_branch_tower_spawn_egg": "Herta Otherworld Branch Tower Spawn Egg",
-
   "item.primogemcraft.shining_trapezohedron_die": "§5'Curio'§dShining Trapezohedron Die",
   "item.primogemcraft.shining_trapezohedron_die.tooltip.0": "§7Randomly converts the non-fusion curios in your",
   "item.primogemcraft.shining_trapezohedron_die.tooltip.1": "§7inventory other than itself",
@@ -532,7 +524,6 @@
   "item.primogemcraft.casket_of_inaccuracy.tooltip.2": "§fAdds §d1~30§f levels of §a random §5enchantment",
   "item.primogemcraft.damaged_casket_of_inaccuracy": "§5'Curio'§fCasket of Inaccuracy",
   "item.primogemcraft.damaged_casket_of_inaccuracy.tooltip.0": "§cDamaged!",
-
   "item.primogemcraft.gold_coin_of_discord": "§5『Curio』§eGold Coin of Discord",
   "item.primogemcraft.gold_coin_of_discord.tooltip.0": "§7Gain Cosmic Fragments over time",
   "item.primogemcraft.gold_coin_of_discord.tooltip.1": "§7Destroyed after a certain number of uses",
@@ -562,7 +553,6 @@
   "item.primogemcraft.void_candle_die.tooltip.0": "§6Draws a random enchantment from backpack items, and",
   "item.primogemcraft.void_candle_die.tooltip.1": "§eAdditionally restores 60% of a backpack curio's integrity",
   "item.primogemcraft.void_candle_die.tooltip.2": "§eOrdinary items also restore 60% durability",
-
   "item.primogemcraft.omniscient_capsule": "§5'Curio'§eOmniscient Capsule",
   "item.primogemcraft.omniscient_capsule.tooltip.0": "§7Drops double loot when breaking jars",
   "item.primogemcraft.flame_of_omniscience": "§5§l『Curio』§bFlame of Omniscience",
@@ -574,7 +564,6 @@
   "item.primogemcraft.enigmata_magnet_bag": "§5§l『Curio』§eEnigmata Magnet Bag",
   "item.primogemcraft.enigmata_magnet_bag.tooltip.0": "§7Same effect as the §eOmniscient Capsule§7, but",
   "item.primogemcraft.enigmata_magnet_bag.tooltip.1": "§7§lThe jar will additionally drop Cosmic Fragments",
-
   "item.primogemcraft.punklorde_mentality": "§5『Curio』§bPunklorde Mentality",
   "item.primogemcraft.punklorde_mentality.tooltip.0": "§9Active while carried",
   "item.primogemcraft.punklorde_mentality.tooltip.1": "§dTrigger conditions:",
@@ -589,7 +578,6 @@
   "item.primogemcraft.whimsical_fancies_machinery_crew.tooltip.1": "§7Saturation gain is also reduced by 80%",
   "item.primogemcraft.whimsical_fancies_machinery_crew.tooltip.2": "§8Placed foods are unaffected",
   "item.primogemcraft.whimsical_fancies_machinery_crew.tooltip.3": "§6Eat a §bCuckoo Clock Sandwich§6 to remove the negative effect",
-
   "item.primogemcraft.absolute_failure_prescription_zero": "§5§l'Curio'§fAbsolute Failure Prescription",
   "item.primogemcraft.absolute_failure_prescription_zero.tooltip.0": "§7Grants the negative effect",
   "item.primogemcraft.absolute_failure_prescription_zero.tooltip.1": "§7On effect start, deals void damage equal to 50% of",
@@ -599,7 +587,6 @@
   "item.primogemcraft.absolute_failure_prescription_one.tooltip.0": "§7Lowers various attributes",
   "item.primogemcraft.absolute_failure_prescription_two": "§5§l'Curio'§fAbsolute Failure Prescription",
   "item.primogemcraft.absolute_failure_prescription_two.tooltip.0": "§7Lowers various speed attributes",
-
   "item.primogemcraft.cosmic_big_lotto": "§5『Curio』§bCosmic Big Lotto",
   "item.primogemcraft.cosmic_big_lotto.tooltip.0": "§2Breaking blocks:",
   "item.primogemcraft.cosmic_big_lotto.tooltip.1": "§a - A small chance to gain a §5curio",
@@ -630,7 +617,6 @@
   "item.primogemcraft.diamond_lottery.tooltip.1": "§7But on success it grants diamonds",
   "item.primogemcraft.damaged_cosmic_big_lotto": "§5『Curio』§bCosmic Big Lotto",
   "item.primogemcraft.damaged_cosmic_big_lotto.tooltip.0": "§cDamaged!",
-
   "item.primogemcraft.fortune_glue": "§5『Curio』§fFortune Glue",
   "item.primogemcraft.fortune_glue.tooltip.0": "§7Grants a backpack item",
   "item.primogemcraft.fortune_glue.tooltip.1": "§7a random max-level enchantment",
@@ -651,7 +637,6 @@
   "item.primogemcraft.written_in_water.tooltip.3": "§c§lTeleporting cannot cross dimensions!",
   "item.primogemcraft.written_in_water.tooltip.4": "§eRecorded position:",
   "item.primogemcraft.written_in_water.tooltip.5": "§bx§f:%s§by§f:%s§bz§f:%s",
-
   "item.primogemcraft.enigmata_magnetism": "§5『Curio』§d'Enigmata' Magnetism",
   "item.primogemcraft.enigmata_magnetism.tooltip.0": "§7Attacking undead creatures has a chance to",
   "item.primogemcraft.enigmata_magnetism.tooltip.1": "§7reinforce them",
@@ -672,7 +657,6 @@
   "item.primogemcraft.radiant_gold_coin_of_discord.tooltip.2": "§6 But each trigger has a§l 35%§r§6 chance to perform",
   "item.primogemcraft.radiant_gold_coin_of_discord.tooltip.3": "§6 the§e§l Shining Trapezohedron Die§r§6",
   "item.primogemcraft.radiant_gold_coin_of_discord.tooltip.4": "§6 curio effect",
-
   "item.primogemcraft.messy_code": "§5『Curio』§fMessy Code",
   "item.primogemcraft.messy_code.tooltip.0": "§7Kill creatures to repair this code so it",
   "item.primogemcraft.messy_code.tooltip.1": "§7provides its full benefit",
@@ -745,7 +729,6 @@
   "item.primogemcraft.integrated_code.tooltip.6": "§5each player raises the stack cap by up to §b100%§5, allies or not",
   "item.primogemcraft.integrated_code.tooltip.7": "§5The maximum stack count is recalculated on every refresh",
   "item.primogemcraft.integrated_code.tooltip.8": "§c§lIncompatible with other code curios!",
-
   "item.primogemcraft.fruit_of_the_alien_tree": "§5『Curio』§6Fruit of the Alien Tree",
   "item.primogemcraft.fruit_of_the_alien_tree.tooltip.0": "§7When the player dies, grants a minute of extra life",
   "item.primogemcraft.fruit_of_the_alien_tree.tooltip.1": "§7Immune to 5 instances of damage during it",
@@ -842,7 +825,6 @@
   "item.primogemcraft.beacon_coloring_paste.tooltip.2": "§",
   "item.primogemcraft.beacon_coloring_paste.tooltip.3": "§8The chance of repeated triggers on a single piece of equipment gradually decreases",
   "item.primogemcraft.beacon_coloring_paste.tooltip.4": "§8Reduced to 10% of the current chance",
-
   "item.primogemcraft.thalan_toxi_flame": "§5『Curio』§9Thalan Toxi-Flame",
   "item.primogemcraft.thalan_toxi_flame.tooltip.0": "§7Loses 2 health every 30 seconds",
   "item.primogemcraft.thalan_toxi_flame.tooltip.1": "§7§lbut provides more speed",
@@ -887,14 +869,11 @@
   "item.primogemcraft.comic_book.tooltip.2": "§7Left-click to remove some buffs from creatures in range",
   "item.primogemcraft.comic_book.tooltip.3": "§7then lose durability",
   "item.primogemcraft.comic_book.tooltip.4": "§cWarning: Severely affects rendering performance!",
-
   "entity.primogemcraft.dendro_core": "§aDendro Core",
   "entity.primogemcraft.abundance_blight_zombie": "§eAbundance Blight Zombie",
   "entity.primogemcraft.xiao_lantern": "§eXiao Lantern",
   "entity.primogemcraft.herta_otherworld_branch_tower": "Herta Otherworld Branch Tower",
-
   "entity.minecraft.villager.primogemcraft.primogem_scholar": "Primogem Scholar",
-
   "block.primogemcraft.a_cake_for_you": "§6A Cake for You",
   "block.primogemcraft.a_cake_for_you.tooltip.0": "§7Eat up to 8 slices. Right-click with Mora to spend 1 Mora and restore a slice. Drops nothing when broken.",
   "block.primogemcraft.agnidus_agate_block": "§cAgnidus Agate Block",
@@ -1015,21 +994,17 @@
   "block.primogemcraft.xiao_lantern_launcher": "§6Xiao Lantern Launcher",
   "block.primogemcraft.xiao_lantern_launcher.tooltip.0": "§7Redstone-driven; after triggering ten times",
   "block.primogemcraft.xiao_lantern_launcher.tooltip.1": "§7it becomes a dropped item",
-
   "entity.primogemcraft.wish_entity": "Wish Entity",
-
   "wish.primogemcraft.banner.intertwined": "Intertwined Wish",
   "wish.primogemcraft.banner.acquaint": "Acquaint Wish",
   "wish.primogemcraft.capturing_radiance": "Capturing Radiance",
   "wish.primogemcraft.capturing_radiance.choice_hint": "Capturing Radiance keeps only one reward",
-
   "wish.primogemcraft.rarity.blue": "Blue Wish",
   "wish.primogemcraft.rarity.purple": "Purple Wish",
   "wish.primogemcraft.rarity.gold": "Golden Wish",
   "wish.primogemcraft.rarity_label.purple": "Purple",
   "wish.primogemcraft.rarity_label.gold": "Gold",
   "wish.primogemcraft.rarity_label.colorful": "Colorful",
-
   "message.primogemcraft.wish.core_no_material": "§cThere is no off-hand item available for Wish Filling",
   "message.primogemcraft.wish.core_full": "§cThe wish core already holds %s materials",
   "message.primogemcraft.wish.core_offhand_value": "§5Each off-hand item can provide %s§5 wish value",
@@ -1042,13 +1017,10 @@
   "message.primogemcraft.wish.nothing_to_resolve": "§8No wish entity of yours is nearby",
   "message.primogemcraft.wish.not_owner": "§cThis wish entity does not belong to you",
   "message.primogemcraft.wish.capturing_radiance_choice": "§dCapturing Radiance kept %s for you",
-
   "primogemcraft.configuration.capturing_radiance_chance": "§dCapturing Radiance trigger rate",
   "primogemcraft.configuration.capturing_radiance_chance.tooltip": "Percentage chance of Capturing Radiance when a wish yields gold, default 25",
-
   "config.primogemcraft.title": "Primogem Craft Settings",
   "config.primogemcraft.category.wish": "Wish",
-
   "gui.primogemcraft.choice.hint": "§7Click a card or press §e1~%s §7to decide",
   "gui.primogemcraft.choice.unavailable": "§cRequirements not met",
   "gui.primogemcraft.choice.reveal": "§7Click the empty space or press §eESC §7to collect every reward",
@@ -1101,10 +1073,8 @@
   "message.primogemcraft.otherworld_bankbook.empty": "§cThe bankbook holds no Cosmic Fragments!",
   "message.primogemcraft.otherworld_bankbook.paid": "§7The Otherworld Bankbook paid §a%s§7 Cosmic Fragments, §a%s§7 left",
   "message.primogemcraft.otherworld_bankbook.received": "§7The Otherworld Bankbook received §a%s§7 Cosmic Fragments, §a%s§7 left",
-
   "death.attack.continuous_damage": "%1$s was killed by continuous damage",
   "death.attack.continuous_damage.item": "%1$s was killed by continuous damage dealt by %2$s using %3$s",
-
   "subtitles.primogemcraft.wish_roll": "Wish begins",
   "subtitles.primogemcraft.wish_ten": "Ten-pull wish",
   "subtitles.primogemcraft.wish_blue": "Blue wish",
@@ -1119,7 +1089,6 @@
   "subtitles.primogemcraft.bomb_final_tick": "Beep beep beep",
   "subtitles.primogemcraft.bomb_defusing": "Defusing the bomb",
   "subtitles.primogemcraft.bomb_defused": "The bomb has been defused!",
-
   "message.primogemcraft.curio.broken": "%s§cBroken!",
   "message.primogemcraft.true_galaxy_lotto.curio_gained": "§5System;§aCurio obtained",
   "message.primogemcraft.true_galaxy_lotto.broken": "§5System: 'True' §bGalaxy Lotto §cis broken",
@@ -1172,7 +1141,6 @@
   "message.primogemcraft.curio.casket_of_inaccuracy.unavailable": "§5System: 'Curio'§eCasket of Inaccuracy§c can offer no help",
   "curios.identifier.primogemcraft_curio": "Curio",
   "curios.modifiers.primogemcraft_curio": "When worn as a Curio:",
-
   "rei.category.primogemcraft.conversion": "Converting",
   "rei.category.primogemcraft.wish": "Wish",
   "rei.category.primogemcraft.wish_materials": "Wish Filling",
@@ -1201,7 +1169,6 @@
   "prescription.primogemcraft.zero": "Zero",
   "prescription.primogemcraft.one": "One",
   "prescription.primogemcraft.two": "Two",
-
   "enchantment.primogemcraft.ambrosial_arbor_attachment": "Ambrosial Arbor Attachment",
   "enchantment.primogemcraft.ambrosial_arbor_attachment.desc": "§6Before durability loss destroys an item or disables elytra, restore 20% of maximum durability per enchantment level (up to 100%, at least 1 point or 2 for elytra), then reduce the enchantment by one level",
   "enchantment.primogemcraft.cosmic_fragment_mending": "Cosmic Fragment Mending",
@@ -1212,7 +1179,6 @@
   "enchantment.primogemcraft.fools_wrath.desc": "§8After attacking a target, there is a (main hand + off hand) enchantment level × 2% chance to deal magic damage to yourself equal to 200% of the target's current health",
   "enchantment.primogemcraft.the_hunt": "The Hunt",
   "enchantment.primogemcraft.the_hunt.desc": "§7Removes the target's Abundance effect. 25-second cooldown, reduced by 5 seconds per level. At level 5 or above, the effect is turned to your use, with a 300-second cooldown and an effect duration no longer than 300 seconds",
-
   "item.primogemcraft.space_time_prism": "§5§l'Curio'§b Space-Time Prism",
   "item.primogemcraft.space_time_prism.tooltip.0": "§7Wish Weapon refinement level +1",
   "item.primogemcraft.space_time_triangle": "§5§l'Curio'§b Space-Time Triangle",
@@ -1679,7 +1645,6 @@
   "primogemcraft.configuration.mystic_enhancement_ore_xp.tooltip": "Weapon experience granted by one Mystic Enhancement Ore, default 500",
   "primogemcraft.configuration.weapon_damage_multiplier": "§dWeapon enhancement damage multiplier",
   "primogemcraft.configuration.weapon_damage_multiplier.tooltip": "Attack bonus multiplier granted per enhancement level, also affects the Equilibrium Tablet bonus, default 9",
-
   "effect.primogemcraft.flight": "Flight",
   "effect.primogemcraft.damage_absorption_cooldown": "Damage Absorption Cooldown",
   "effect.primogemcraft.retaliation_cooldown": "Counter Cooldown",
@@ -1700,7 +1665,6 @@
   "effect.primogemcraft.lotto_punishment": "Lotto's Punishment",
   "effect.primogemcraft.trash_can_tenacity": "The Trash Can's Tenacity!",
   "effect.primogemcraft.abundance": "Abundance",
-
   "trim_material.primogemcraft.anemo": "Anemo Enhancement",
   "trim_material.primogemcraft.geo": "Geo Enhancement",
   "trim_material.primogemcraft.electro": "Electro Enhancement",
@@ -1711,7 +1675,6 @@
   "trim_pattern.primogemcraft.elemental_upgrade_ii": "Elemental Upgrade II",
   "trim_pattern.primogemcraft.elemental_upgrade_iii": "Elemental Upgrade III",
   "trim_pattern.primogemcraft.elemental_upgrade_iv": "Elemental Upgrade IV",
-
   "trim_material.primogemcraft.anemo.tooltip.0": "§",
   "trim_material.primogemcraft.anemo.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.anemo.tooltip.2": "2x Permanent Feather Falling",
@@ -1720,27 +1683,22 @@
   "trim_material.primogemcraft.anemo.tooltip.5": "§dHold Ctrl for details",
   "trim_material.primogemcraft.anemo.tooltip.6": "Configuration",
   "trim_material.primogemcraft.anemo.tooltip.7": "§7Potion effects can be configured with the Primogem Craft Anemo effect keybind",
-
   "trim_material.primogemcraft.geo.tooltip.0": "§",
   "trim_material.primogemcraft.geo.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.geo.tooltip.2": "2x Permanent Resistance",
   "trim_material.primogemcraft.geo.tooltip.3": "4x Periodic Damage Absorption",
-
   "trim_material.primogemcraft.electro.tooltip.0": "§",
   "trim_material.primogemcraft.electro.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.electro.tooltip.2": "2x High Resistance while under Magatama",
   "trim_material.primogemcraft.electro.tooltip.3": "4x Strength and Speed in rain or a thunderstorm",
-
   "trim_material.primogemcraft.dendro.tooltip.0": "§",
   "trim_material.primogemcraft.dendro.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.dendro.tooltip.2": "2x Periodic Saturation",
   "trim_material.primogemcraft.dendro.tooltip.3": "4x Greatly increased Max Health",
-
   "trim_material.primogemcraft.hydro.tooltip.0": "§",
   "trim_material.primogemcraft.hydro.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.hydro.tooltip.2": "2x Permanent Conduit Power",
   "trim_material.primogemcraft.hydro.tooltip.3": "4x Periodic healing",
-
   "trim_material.primogemcraft.pyro.tooltip.0": "§",
   "trim_material.primogemcraft.pyro.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.pyro.tooltip.2": "2x Permanent Fire Resistance",
@@ -1748,7 +1706,6 @@
   "trim_material.primogemcraft.pyro.tooltip.4": "§dHold Ctrl for details",
   "trim_material.primogemcraft.pyro.tooltip.5": "Scorch Counterattack",
   "trim_material.primogemcraft.pyro.tooltip.6": "§7When hit, deal Lava damage to the attacker equal to 10% of your health per level, but a higher level also means a longer cooldown (+2 seconds each)",
-
   "trim_material.primogemcraft.cryo.tooltip.0": "§",
   "trim_material.primogemcraft.cryo.tooltip.1": "§7Hold Shift to view set values",
   "trim_material.primogemcraft.cryo.tooltip.2": "2x Warm Powder Snow",
@@ -1758,21 +1715,16 @@
   "trim_material.primogemcraft.cryo.tooltip.6": "§7Immune to powder snow, and heals while inside it, scaled by the set value; leaving the snow damages players below level 3 and heals the others",
   "trim_material.primogemcraft.cryo.tooltip.7": "Powder Snow Backlash",
   "trim_material.primogemcraft.cryo.tooltip.8": "§7Attacking a player under this effect deals heavy persistent freeze damage to the attacker",
-
   "element.primogemcraft.anemo.mode.disable_slow_falling": "§cDisables §fSlow Falling",
   "element.primogemcraft.anemo.mode.disable_jump": "§cDisables §bJump Boost",
   "element.primogemcraft.anemo.mode.flight_only": "§cFlight only §9if met",
   "element.primogemcraft.anemo.mode.all": "§aAll enabled",
-
   "key.primogemcraft.anemo_effect": "Primogem Craft Anemo effect",
-
   "message.primogemcraft.element.anemo_mode": "§7Vayuda Turquoise effect  %s",
-
   "smithing_template.primogemcraft.blank": "§",
   "smithing_template.primogemcraft.applies": "§7Applies to:",
   "smithing_template.primogemcraft.materials": "§7Required materials:",
   "smithing_template.primogemcraft.set_value": "§7Armor set value:",
-
   "item.primogemcraft.mora_upgrade_smithing_template": "Smithing Template",
   "item.primogemcraft.mora_upgrade_smithing_template.tooltip.0": "§7Mora upgrade or Elemental Upgrade IV",
   "item.primogemcraft.mora_upgrade_smithing_template.tooltip.1": "§9 Armor or weapon",
@@ -1788,7 +1740,6 @@
   "item.primogemcraft.elemental_crystal_upgrade_smithing_template.tooltip.1": "§9 Armor or weapon",
   "item.primogemcraft.elemental_crystal_upgrade_smithing_template.tooltip.2": "§9 Elemental Metal Ingot",
   "item.primogemcraft.elemental_crystal_upgrade_smithing_template.tooltip.3": "§d x2.0",
-
   "item.primogemcraft.elemental_molten_bead.anemo": "§2Elemental Molten Bead",
   "item.primogemcraft.elemental_molten_bead.anemo.tooltip.0": "§2Anemo Elemental Molten Bead",
   "item.primogemcraft.elemental_molten_bead.anemo.tooltip.1": "§6Grants a set value equivalent to 8 points (the higher of it and trims, 10 with the Wax Seal)",
@@ -1818,14 +1769,12 @@
   "item.primogemcraft.elemental_molten_bead.cryo.tooltip.0": "§bCryo Elemental Molten Bead",
   "item.primogemcraft.elemental_molten_bead.cryo.tooltip.1": "§6Grants a set value equivalent to 8 points (the higher of it and trims, 10 with the Wax Seal)",
   "item.primogemcraft.elemental_molten_bead.cryo.tooltip.2": "§6Cryo attachment and frostbite healing",
-
   "item.primogemcraft.mora_prototype": "§eMora Prototype",
   "item.primogemcraft.mora_prototype.tooltip.0": "§dAdvanced forging material",
   "item.primogemcraft.mora_helmet": "§eMora Helmet",
   "item.primogemcraft.mora_chestplate": "§eMora Chestplate",
   "item.primogemcraft.mora_leggings": "§eMora Leggings",
   "item.primogemcraft.mora_boots": "§eMora Boots",
-
   "item.primogemcraft.vayuda_turquoise_pickaxe": "§aVayuda Turquoise Pickaxe",
   "item.primogemcraft.vayuda_turquoise_pickaxe.description.high_flight": "§eLaunch yourself high into the sky, Slow Falling for §b%1$s§e s, cooldown §b%2$s§e s",
   "item.primogemcraft.vayuda_turquoise_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -1838,7 +1787,6 @@
   "item.primogemcraft.vayuda_turquoise_shovel": "§aVayuda Turquoise Shovel",
   "item.primogemcraft.vayuda_turquoise_shovel.description.mining_speed": "§eMining gradually increases mining speed, resetting once the current Haste lasts longer than §b%1$s§e s",
   "item.primogemcraft.vayuda_turquoise_shovel.description.refinement": "§7Currently carrying the wax seal:",
-
   "item.primogemcraft.prithiva_topaz_pickaxe": "§6Prithiva Topaz Pickaxe",
   "item.primogemcraft.prithiva_topaz_pickaxe.description.transmute": "§eTurn stone into gold, success chance §b%1$s§e, cooldown §b%2$s§e s",
   "item.primogemcraft.prithiva_topaz_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -1851,10 +1799,8 @@
   "item.primogemcraft.prithiva_topaz_shovel": "§6Prithiva Topaz Shovel",
   "item.primogemcraft.prithiva_topaz_shovel.description.explosion": "§eCauses an explosion, power §b%1$s§e, cooldown §b%2$s§e s, costing 10~40 durability",
   "item.primogemcraft.prithiva_topaz_shovel.description.refinement": "§7Currently carrying the wax seal:",
-
   "message.primogemcraft.weapon.past_delay_increased": "§aEffect delay %1$s seconds!",
   "message.primogemcraft.weapon.past_delay_decreased": "§cEffect delay %1$s seconds!",
-
   "item.primogemcraft.vajrada_amethyst_pickaxe": "§dVajrada Amethyst Pickaxe",
   "item.primogemcraft.vajrada_amethyst_pickaxe.description.coal_transform": "§eChanges the form of coal, 50%% chance of success, consumes 10 durability, cooldown §b%1$s§e s",
   "item.primogemcraft.vajrada_amethyst_pickaxe.description.no_refinement": "§7Currently carrying the wax seal:",
@@ -1869,10 +1815,8 @@
   "item.primogemcraft.vajrada_amethyst_shovel.description.record": "§eRecords your position and health, and rewinds them when the effect ends, cooldown §b%1$s§e s",
   "item.primogemcraft.vajrada_amethyst_shovel.description.delay": "§eAdjusts the delay, from 10 to 40 seconds",
   "item.primogemcraft.vajrada_amethyst_shovel.description.no_refinement": "§7Currently carrying the wax seal:",
-
   "subtitles.primogemcraft.soil_shaping": "Soil shaped",
   "subtitles.primogemcraft.scam": "Scam",
-
   "item.primogemcraft.nagadus_emerald_pickaxe": "§aNagadus Emerald Pickaxe",
   "item.primogemcraft.nagadus_emerald_pickaxe.description.grass_core": "§eChance to spawn a Dendro Core when mining while standing in air or water: §b%1$s§e",
   "item.primogemcraft.nagadus_emerald_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -1886,7 +1830,6 @@
   "item.primogemcraft.nagadus_emerald_shovel.description.soil_state": "§eChanges the soil state, cooldown §b%1$s§e s",
   "item.primogemcraft.nagadus_emerald_shovel.description.loot": "§eChance to yield loot when breaking dirt: §b%1$s§e",
   "item.primogemcraft.nagadus_emerald_shovel.description.no_refinement": "§7Currently carrying the wax seal:",
-
   "item.primogemcraft.varunada_lazurite_pickaxe": "§b『Varunada Lazurite』 Pickaxe",
   "item.primogemcraft.varunada_lazurite_pickaxe.description.water": "§eGrants Haste and Water Breathing while in water, cooldown §b%1$s§e s, duration §b%2$s§e s",
   "item.primogemcraft.varunada_lazurite_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -1898,7 +1841,6 @@
   "item.primogemcraft.varunada_lazurite_shovel.description.sand": "§eTurns Clay into Sand",
   "item.primogemcraft.varunada_lazurite_shovel.description.failure": "§e25%% chance for the conversion to fail and destroy the block",
   "item.primogemcraft.varunada_lazurite_shovel.description.no_refinement": "§cUnaffected by refinement or the wax seal",
-
   "item.primogemcraft.agnidus_agate_pickaxe": "§c『Agnidus Agate』 Pickaxe",
   "item.primogemcraft.agnidus_agate_pickaxe.description.crystal_dust": "§eMining Nether Quartz Ore has a §b%1$s§e chance to drop Elemental Crystal Dust",
   "item.primogemcraft.agnidus_agate_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -1911,7 +1853,6 @@
   "item.primogemcraft.agnidus_agate_shovel": "§c『Agnidus Agate』Shovel",
   "item.primogemcraft.agnidus_agate_shovel.description.smelting": "§eCan smelt blocks for 1~4 times the yield, §b%1$s§e chance, cooldown §b%2$s§e s; the block is destroyed whether or not it triggers",
   "item.primogemcraft.agnidus_agate_shovel.description.refinement": "§7Currently carrying the wax seal:",
-
   "item.primogemcraft.shivada_jade_pickaxe": "§b『Shivada Jade』Pickaxe",
   "item.primogemcraft.shivada_jade_pickaxe.description.crystal": "§eMining an Elemental Crystal Block has a §b%1$s§e chance to convert it into the universal version, otherwise a 10%% chance to destroy it outright",
   "item.primogemcraft.shivada_jade_pickaxe.description.refinement": "§7Currently carrying the wax seal:",
@@ -2321,10 +2262,8 @@
   "advancements.primogemcraft.why_so_stinky.description": "Obtain a Stinky Solution",
   "advancements.primogemcraft.star_enchanting_method.title": "Star Enchanting Method",
   "advancements.primogemcraft.star_enchanting_method.description": "More Than Just Enchanting",
-
   "guidebook.category.primogemcraft.common": "Primogem Craft",
   "boss.desc.primogemcraft.abundance_blight_zombie": "Merciful Medicus",
-
   "item.elixir.action.primogemcraft.primogem": "Primogem",
   "item.elixir.action.primogemcraft.time_lag": "Time Lag",
   "item.elixir.action.primogemcraft.transmutation": "Transmutation",

@@ -151,6 +151,24 @@ export function resolveModelTexture(assetResolver, graph) {
   return null;
 }
 
+function resolveBlockModelDescriptor(assetResolver, graph) {
+  if (!graph?.models?.length) return null;
+  let elements = null;
+  for (const entry of graph.models) {
+    const candidate = entry.model?.elements;
+    if (Array.isArray(candidate) && candidate.length > 0) elements = candidate;
+  }
+  if (!elements) return null;
+  const namespace = graph.root?.namespace ?? "minecraft";
+  const textures = {};
+  for (const [key, ref] of Object.entries(graph.textures ?? {})) {
+    if (typeof ref !== "string") continue;
+    const resolved = resolveTextureRef(assetResolver, ref, graph.textures, namespace);
+    if (resolved) textures[key] = `${resolved.namespace}:${resolved.path}`;
+  }
+  return { elements, textures };
+}
+
 function directTexture(assetResolver, namespace, itemPath) {
   const stems = [itemPath];
   for (const prefix of ["c_", "chicken_"]) {
@@ -222,6 +240,7 @@ export function resolveItemIconDetailed(assetResolver, itemId) {
   const modelRef = definitionRef ?? parsed.path;
   const graph = resolveModelGraph(assetResolver, parsed.namespace, modelRef);
   if (graph) {
+    const blockModel = resolveBlockModelDescriptor(assetResolver, graph);
     const texture = resolveModelTexture(assetResolver, graph);
     if (texture) {
       return {
@@ -236,6 +255,7 @@ export function resolveItemIconDetailed(assetResolver, itemId) {
         texturePath: `${texture.namespace}:${texture.assetPath}`,
         texture: { namespace: texture.namespace, path: texture.assetPath },
         textureKey: texture.key,
+        blockModel,
         asset: texture.asset
       };
     }
@@ -253,6 +273,7 @@ export function resolveItemIconDetailed(assetResolver, itemId) {
         models: graph.models.map((entry) => ({ namespace: entry.namespace, path: entry.assetPath })),
         texturePath: `${parsed.namespace}:${fallback.path}`,
         texture: { namespace: parsed.namespace, path: fallback.path },
+        blockModel,
         asset: fallback.asset,
         reason: graph.builtin ? "builtin model has a direct texture" : "model has no usable texture"
       };
@@ -266,6 +287,7 @@ export function resolveItemIconDetailed(assetResolver, itemId) {
       modelPath: graph.root?.assetPath ?? null,
       modelPaths: graph.models.map((entry) => `${entry.namespace}:${entry.assetPath}`),
       models: graph.models.map((entry) => ({ namespace: entry.namespace, path: entry.assetPath })),
+      blockModel,
       reason: graph.builtin
         ? "builtin model requires runtime rendering"
         : "model has no static texture reference"

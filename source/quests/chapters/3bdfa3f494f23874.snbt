@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "3bdfa3f494f23874"
 	group: "7E18D2B281281CE2"
 	icon: {
@@ -12,8 +12,6 @@
 	id: "3BDFA3F494F23874"
 	images: [ ]
 	order_index: 0
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -27,6 +25,17 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "079E04420F7DF2ED"
+			preset: "goal"
+			rewards: [{
+				id: "17BD2BB507191447"
+				item: {
+					count: 1
+					id: "nomansland:warding_bandage"
+				}
+				type: "item"
+			}]
+			shape: "awt_hexagon"
+			size: 0.5d
 			tasks: [
 				{
 					advancement: "minecraft:story/root"
@@ -46,6 +55,7 @@
 			dependencies: ["471BD317E53B9858"]
 			entity_vis_size: 1.0f
 			id: "323ABABE7DE8E315"
+			preset: "goal"
 			rewards: [
 				{
 					count: 3
@@ -342,6 +352,7 @@
 			dependencies: ["079E04420F7DF2ED"]
 			entity_vis_size: 1.0f
 			id: "471BD317E53B9858"
+			preset: "goal"
 			rewards: [
 				{
 					count: 2
@@ -377,11 +388,13 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4FD3A7C398580722"
+			preset: "goal"
 			rewards: [{
-				id: "33DEE82E39DFDFF9"
+				count: 6
+				id: "65DBD49ABD63CAFE"
 				item: {
 					count: 1
-					id: "prefab:item_nether_gate"
+					id: "minecraft:obsidian"
 				}
 				type: "item"
 			}]
@@ -472,12 +485,10 @@
 				type: "item"
 			}]
 			tasks: [{
-				icon: {
-					id: "minecraft:nether_bricks"
-				}
-				id: "7DE0E563FC9350DC"
-				structure: "#minecraft:fortress"
-				type: "structure"
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "7F4684D42069275B"
+				type: "advancement"
 			}]
 			x: 1.5d
 			y: 0.0d
@@ -531,6 +542,7 @@
 					type: "item"
 				}
 			]
+			shape: "none"
 			size: 2.0d
 			tasks: [{
 				entity: "minecraft:wither"
@@ -764,6 +776,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "54D53F1A8D6C6C7D"
+			preset: "goal"
 			rewards: [{
 				count: 5
 				id: "29A5644433190EC7"
@@ -814,6 +827,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "18940A55C1B6AE47"
+			preset: "goal"
 			rewards: [{
 				id: "28EFEB630C13C95D"
 				item: {
@@ -1044,10 +1058,11 @@
 			}
 			id: "401CA85C0C08377E"
 			rewards: [{
-				id: "41756D9C272FECE8"
+				count: 12
+				id: "6832D1BBB06CB66A"
 				item: {
 					count: 1
-					id: "prefab:item_ender_gateway"
+					id: "minecraft:end_portal_frame"
 				}
 				type: "item"
 			}]
@@ -1071,6 +1086,7 @@
 			dependencies: ["1B3A62F5BD840B1C"]
 			entity_vis_size: 1.0f
 			id: "1567725CFF15C562"
+			preset: "goal"
 			rewards: [{
 				id: "79A9C2CB032646D4"
 				item: {
@@ -1206,10 +1222,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"109A8B00E223BF4A"
-				"612CD89A632B5531"
-			]
+			dependencies: ["109A8B00E223BF4A"]
 			entity_vis_size: 1.0f
 			id: "23D3F79D42794625"
 			rewards: [{
@@ -1345,7 +1358,8 @@
 					type: "item"
 				}
 			]
-			size: 1.0d
+			shape: "none"
+			size: 2.0d
 			tasks: [{
 				entity: "minecraft:warden"
 				entity_vis_idle_mode: "USE_GLOBAL"
@@ -1438,6 +1452,7 @@
 			dependencies: ["18940A55C1B6AE47"]
 			entity_vis_size: 1.0f
 			id: "7FBD1F822640A21B"
+			shape: "none"
 			size: 2.0d
 			tasks: [{
 				entity: "thetitansneo:zombie_titan_giant_minion"
@@ -1462,6 +1477,7 @@
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: false
 			id: "66BE66E1C8B8A289"
+			preset: "goal"
 			rewards: [{
 				count: 5
 				id: "0CE4DBDB715125C2"
@@ -2092,6 +2108,7 @@
 			dependencies: ["18940A55C1B6AE47"]
 			entity_vis_size: 1.0f
 			id: "1B3A62F5BD840B1C"
+			preset: "goal"
 			rewards: [{
 				count: 5
 				id: "46D45F9D7E67ED68"
@@ -2223,6 +2240,7 @@
 			entity_vis_size: 4.0f
 			icon_scale: 2.0d
 			id: "0117120B04424BA4"
+			preset: "normal"
 			rewards: [{
 				count: 5
 				id: "6A55E1CD1E2F7020"
@@ -2232,7 +2250,7 @@
 				}
 				type: "item"
 			}]
-			size: 2.0d
+			size: 4.0d
 			tasks: [{
 				entity: "minecraft:ender_dragon"
 				entity_vis_idle_mode: "USE_GLOBAL"
@@ -2420,7 +2438,7 @@
 				item: { count: 1, id: "allthemodium:unobtainium_sword" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 18.0d
 			y: -3.0d
 		}
 		{
@@ -2433,6 +2451,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "5B4515BAE23F4C01"
+			preset: "goal"
 			tasks: [{
 				biome: "minecraft:end_highlands"
 				id: "6B088004750CB255"
@@ -2599,10 +2618,10 @@
 			entity_vis_size: 1.0f
 			id: "3C0E7E4569F7C777"
 			rewards: [{
-				id: "6BA3CF8A55A4C8CA"
+				id: "67F397BCA40E9DCC"
 				item: {
 					count: 1
-					id: "avaritia:infinity_elytra"
+					id: "minecraft:elytra"
 				}
 				type: "item"
 			}]
@@ -2737,11 +2756,42 @@
 			optional: true
 			progression_mode: "flexible"
 			require_sequential_tasks: false
-			tasks: [{
-				id: "7CFC3B2E532084C4"
-				item: { count: 1, id: "minecraft:sculk_shrieker" }
+			rewards: [{
+				count: 5
+				id: "59AF2A1BACF0EBF9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
 				type: "item"
 			}]
+			tasks: [
+				{
+					id: "1B543309FBF779F5"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:wools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: {
+						id: "minecraft:sculk_shrieker"
+					}
+					id: "51096E55C9B96F7A"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:sculk_shrieker"
+					type: "observation"
+				}
+			]
 			x: 8.0d
 			y: 0.0d
 		}
@@ -2749,6 +2799,7 @@
 			dependencies: ["5B4515BAE23F4C01"]
 			entity_vis_size: 1.0f
 			id: "7F0DE5353E0E4D2B"
+			preset: "goal"
 			rewards: [{
 				id: "05A780D96E7B58CC"
 				item: {
@@ -2772,12 +2823,54 @@
 			dependencies: ["02CD8D2648254A4D"]
 			entity_vis_size: 1.0f
 			id: "5E2A6F836CAA0FEC"
+			rewards: [{
+				id: "021E5675FD64301A"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "089847368978D824"
 				item: { count: 1, id: "l2complements:force_field" }
 				type: "item"
 			}]
 			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3E0AA9E5219F3F3D"]
+			entity_vis_size: 1.0f
+			id: "31BB3251EC4AD2B8"
+			tasks: [{
+				id: "5070C9E0F2D3F73F"
+				item: { count: 1, id: "eplus:advanced_table" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7BAF4EE13658FA74"]
+			entity_vis_size: 1.0f
+			id: "292E005312ABF54A"
+			rewards: [{
+				count: 2
+				id: "2E239FCCE0D5E2C8"
+				item: {
+					count: 1
+					id: "create:creative_motor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "2479584185D1FD46"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: -7.0d
 			y: -4.0d
 		}
 	]

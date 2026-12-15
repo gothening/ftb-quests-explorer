@@ -1,0 +1,7 @@
+{
+  "block.welt_tech.redstone_generator": "Redstone Generator",
+  "gui.welt_tech.redstone_generator.active": "Active  %s FE/t",
+  "gui.welt_tech.redstone_generator.passive": "Passive  %s FE/t (%s)",
+  "gui.welt_tech.redstone_generator.total": "Total  %s FE/t",
+  "gui.welt_tech.redstone_generator.stored": "%s / %s FE"
+}

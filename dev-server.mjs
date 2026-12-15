@@ -21,7 +21,22 @@ import {
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
 const frontendRoot = path.join(projectRoot, "frontend");
 const sourceRoot = path.join(projectRoot, "src");
-const defaultQuestRoot = path.resolve(projectRoot, "..", "config", "ftbquests", "quests");
+const projectSourceRoot = path.join(projectRoot, "source");
+
+function hasQuestData(questRoot) {
+  return fs.existsSync(path.join(questRoot, "data.snbt"));
+}
+
+function findDefaultQuestRoot() {
+  if (process.env.FTBQ_QUEST_ROOT) return path.resolve(process.env.FTBQ_QUEST_ROOT);
+  const candidates = [
+    path.resolve(projectRoot, "..", "config", "ftbquests", "quests"),
+    path.join(projectSourceRoot, "quests")
+  ];
+  return candidates.find((candidate) => hasQuestData(candidate)) ?? candidates[0];
+}
+
+const defaultQuestRoot = findDefaultQuestRoot();
 const port = Number(process.env.PORT || 4173);
 const cache = new Map();
 
@@ -62,10 +77,9 @@ function resolveBook(inputPath, locale, refresh = false) {
   const book = loadQuestBook(root, { locale });
   const validation = validate(book);
   const instanceRoot = detectInstanceRoot(book.metadata.root);
-  const resolver = createResourceResolver(
-    instanceRoot,
-    "1.21.1"
-  );
+  const resolver = instanceRoot
+    ? createResourceResolver(instanceRoot, "1.21.1")
+    : createResourceResolver(projectSourceRoot, "1.21.1", { assetRoots: [projectSourceRoot] });
   const itemResolver = createItemResolver(resolver, {
     locale,
     fallbackLocale: book.data?.fallbackLocale ?? "en_us"
@@ -90,7 +104,7 @@ function detectInstanceRoot(questRoot) {
     if (parent === current) break;
     current = parent;
   }
-  return path.resolve(projectRoot, "..");
+  return null;
 }
 
 function binary(response, status, buffer, mime, source) {

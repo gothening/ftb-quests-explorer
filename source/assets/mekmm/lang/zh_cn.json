@@ -1,7 +1,6 @@
 {
   "constants.mekmm.more_machine": "通用机械：更多机器",
   "constants.mekmm.large_machine": "通用机械：大型机器",
-
   "item.mekmm.scrap": "废料",
   "item.mekmm.scrap_box": "废料盒",
   "item.mekmm.empty_crystal": "空晶体",
@@ -18,10 +17,8 @@
   "item.mekmm.raw_silver": "粗银",
   "item.mekmm.nugget_silver": "银粒",
   "item.mekmm.enriched_silver": "富集银",
-
   "block.mekanism.silver_ore": "银矿石",
   "block.mekanism.deepslate_silver_ore": "深层银矿石",
-
   "block.mekmm.basic_oxidizing_factory": "基础氧化工厂",
   "block.mekmm.advanced_oxidizing_factory": "高级氧化工厂",
   "block.mekmm.elite_oxidizing_factory": "精英氧化工厂",
@@ -184,7 +181,6 @@
   "block.mekmm.wireless_transmission_station": "无线传输站",
   "block.mekmm.author_doll": "LostMyself",
   "block.mekmm.modeler_doll": "TedXenon",
-
   "block.mekmm.basic_mid_chemical_tank": "基础中型化学品储罐",
   "block.mekmm.advanced_mid_chemical_tank": "高级中型化学品储罐",
   "block.mekmm.elite_mid_chemical_tank": "精英中型化学品储罐",
@@ -203,14 +199,12 @@
   "block.mekmm.large_gas_burning_generator": "大型燃气发电机",
   "block.mekmm.large_wind_generator": "大型风力发电机",
   "block.mekmm.solar_heat_generator": "太阳能热力发电机",
-
   "chemical.mekmm.nutritional_paste": "营养糊剂",
   "chemical.mekmm.nutrient_solution": "营养液",
   "chemical.mekmm.uu_matter": "UU物质",
   "chemical.mekmm.unstable_dimensional_gas": "不稳定维度气体",
   "chemical.mekmm.dirty_silver": "污浊银浆液",
   "chemical.mekmm.clean_silver": "纯净银浆液",
-
   "container.mekmm.basic_oxidizing_factory": "基础氧化工厂",
   "container.mekmm.advanced_oxidizing_factory": "高级氧化工厂",
   "container.mekmm.elite_oxidizing_factory": "精英氧化工厂",
@@ -367,7 +361,6 @@
   "container.mekmm.ambient_gas_collector": "环境气体收集器",
   "container.mekmm.wireless_charging_station": "无线充电站",
   "container.mekmm.wireless_transmission_station": "无线传输站",
-
   "container.mekmm.basic_mid_chemical_tank": "基础中型化学品储罐",
   "container.mekmm.advanced_mid_chemical_tank": "高级中型化学品储罐",
   "container.mekmm.elite_mid_chemical_tank": "精英中型化学品储罐",
@@ -386,11 +379,9 @@
   "container.mekmm.large_gas_burning_generator": "大型燃气发电机",
   "container.mekmm.large_wind_generator": "大型风力发电机",
   "container.mekmm.solar_heat_generator": "太阳能热力发电机",
-
   "charging.mekmm.equips": "装备栏充能",
   "charging.mekmm.inventory": "物品栏充能",
   "charging.mekmm.curios": "饰品栏充能",
-
   "factory.mekmm.recycling": "回收",
   "factory.mekmm.planting": "种植",
   "factory.mekmm.stamping": "压模",
@@ -407,10 +398,8 @@
   "factory.mekmm.liquifying": "液化",
   "factory.mekmm.pigment_extracting": "颜料提取",
   "factory.mekmm.painting": "上色",
-
   "large_wind_generator.mekmm.inactive": "机器未激活",
   "large_wind_generator.mekmm.same_block_nearby": "周围有相同的机器",
-
   "description.mekanism.silver_ore": "一种优秀的导电材料，比锡略多一点。",
   "description.mekmm.recycler": "一台销毁你不需要的东西的机器，如果有配方的话",
   "description.mekmm.planting_station": "一台可种植作物的高级机器",
@@ -426,10 +415,8 @@
   "description.mekmm.wireless_transmission_station": "一种可以无线传输五种物质类型的机器",
   "description.mekmm.author_doll": "一个有着作者皮肤的玩偶（只是装饰品）",
   "description.mekmm.modeler_doll": "一个有着模型师皮肤的玩偶（感谢所有为mekmm提供纹理和模型的人）",
-
   "tooltip.mekmm.is_blocking": "机器上方有阻挡物",
   "tooltip.mekmm.no_blocking": "机器上方无阻挡物",
-
   "gui.mekmm.configuration": "配置",
   "gui.mekmm.wts.energy_rate": "能量传输速率：%1$s/t",
   "gui.mekmm.wts.fluids_rate": "流体传输速率：%1$smb/t",
@@ -438,19 +425,14 @@
   "gui.mekmm.wts.heat_rate": "热量传输速率:%1$s/t",
   "gui.mekmm.solar_heat.coolant_conversion_rate": "冷却剂转化速度：%s",
   "gui.mekmm.solar_heat.reflector_damage": "反射镜损耗：%s/t",
-
   "button.mekmm.disconnect": "断开连接",
   "button.mekmm.highlight": "高亮位置",
-
   "transmitter.mekmm.config": "无线传输站配置",
-
   "list.mekmm.name": "名称：%1$s",
   "list.mekmm.pos": "位置：%1$s",
   "list.mekmm.direction": "方向：%1$s",
   "list.mekmm.type": "传输类型：%1$s",
-
   "view.mekmm.connection_information": "查看连接信息",
-
   "connector.mekmm.from": "从%1$s连接",
   "connector.mekmm.to": "连接到%1$s的%2$s方",
   "connector.mekmm.disconnect": "从%1$s的%2$s方断开连接",
@@ -460,13 +442,10 @@
   "connector.mekmm.cleared": "连接终止",
   "connector.mekmm.lose": "%1$s处没有方块，或该方块不是连接前的方块",
   "connector.mekmm.detail": "维度：%1$s；位置：%2$s",
-
   "general.item_replicator.recipes": "物品复制机配方",
   "general.fluid_replicator.recipes": "液体复制机配方",
   "general.chemical_replicator.recipes": "化学品复制机配方",
-
   "info.mekmm.jei.unstable_dimensional_gas": "使用环境气体收集器获取(%1$smb/t)，注意不要在机器上方放置方块。",
-
   "tag.item.c.ores.silver": "银矿石",
   "tag.item.c.raw_materials.silver": "粗银",
   "tag.item.c.ingots.silver": "银锭",
@@ -482,7 +461,6 @@
   "tag.block.c.ores.silver": "银矿石",
   "tag.block.c.storage_blocks.silver": "银块",
   "tag.block.c.storage_blocks.raw_silver": "粗银块",
-
   "configuration.mekmm.general.energy.max_transmission_rate": "最大能量传输速率",
   "configuration.mekmm.general.energy.max_transmission_rate.tooltip": "设置在无线传输时能量的最大输出速率（单位：J）",
   "configuration.mekmm.general.fluids.max_transmission_rate": "最大流体传输速率",
@@ -679,7 +657,6 @@
   "mekmm.configuration.section.mekanismmoremachine.generators.toml": "发电机配置",
   "mekmm.configuration.section.mekanismmoremachine.generators.toml.title": "通用机械：更多机器 - 发电机配置",
   "mekmm.configuration.title": "通用机械：更多机器配置",
-
   "configuration.mekanism.world.silver.top_level": "银生成设置",
   "configuration.mekanism.world.silver.top_level.button": "编辑银设置",
   "configuration.mekanism.world.silver.top_level.tooltip": "银矿生成设置。",
@@ -723,6 +700,5 @@
   "configuration.mekanism.world.silver.large.max": "最高锚点",
   "configuration.mekanism.world.silver.large.max.button": "编辑最高锚点",
   "configuration.mekanism.world.silver.large.max.tooltip": "大型银矿脉的最高（含）高度锚点，定义其可生成的最高Y坐标。",
-
   "fml.menu.mods.info.description.mekmm": "为通用机械添加更多机器和工厂"
 }

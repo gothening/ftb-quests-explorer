@@ -1,7 +1,7 @@
 {
 	always_invisible: true
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "630f5e84c837d76b"
 	group: "387494013EF92831"
 	icon: {
@@ -10,8 +10,6 @@
 	id: "630F5E84C837D76B"
 	images: [ ]
 	order_index: 4
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{

@@ -579,5 +579,8 @@
   "painting.nomansland.sun.author": "Farcr",
   "painting.nomansland.sun.title": "太阳",
   "painting.nomansland.white_eyes.author": "Probleyes",
-  "painting.nomansland.white_eyes.title": "苍白之眼"
+  "painting.nomansland.white_eyes.title": "苍白之眼",
+  "effect.nomansland.flammable.description": "极易被点燃；着火时受到燃烧伤害并蔓延火焰，水或雨会削弱该效果。",
+  "effect.nomansland.pacified.description": "中立生物停止敌对，敌对生物放弃攻击；部分生物无法被安抚。",
+  "effect.nomansland.stasis.description": "冻结目标使其无法行动或交互；高强度时免伤，受到其他伤害会解除并附带缓慢。"
 }

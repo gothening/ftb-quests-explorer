@@ -1,0 +1,501 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "2bbceb2efadb07e3"
+	group: "387494013EF92831"
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "2BBCEB2EFADB07E3"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "flame_chase_artifacts:as_written_by_whom"
+			}
+			id: "08F3566F22F4E4AA"
+			rewards: [{
+				id: "143FD28F261AED3D"
+				item: {
+					count: 1
+					id: "flame_chase_artifacts:as_written_by_whom"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "3F9E3A51590DC1DF"
+				item: { count: 1, id: "minecraft:writable_book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/permansor_terrae"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "003327B2F8FEC62C"
+			rewards: [{
+				id: "45D3532D1666F57E"
+				item: {
+					count: 1
+					id: "avaritia:infinity_shield"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:minecart"
+				}
+				id: "24EAC072A3FB5CA7"
+				stat: "minecraft:minecart_one_cm"
+				type: "stat"
+				value: 365000
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/lance_of_fury"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0C0F9AF9BA9DC863"
+			rewards: [{
+				id: "32DA0E71A147C9B9"
+				item: {
+					count: 1
+					id: "flame_chase_artifacts:firefly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:shield"
+				}
+				id: "5087D046C8D0D2CC"
+				stat: "twilightforest:tf_shields_broken"
+				type: "stat"
+				value: 600
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/coronal_radiance"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7CE32958C287E4F4"
+			rewards: [{
+				id: "7F1E5F6CE9753228"
+				item: {
+					count: 1
+					id: "avaritia:infinity_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:item/totem_of_undying"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2956CC7F6F9ABDAA"
+				stat: "minecraft:time_since_death"
+				type: "stat"
+				value: 500000
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/cerces"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "49DE3876E27A5BD1"
+			rewards: [
+				{
+					id: "78210A3A073D7711"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "apothic_attributes:strong_knowledge"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3D64217AF32FC482"
+					item: {
+						count: 1
+						id: "primogemcraft:heros_wit_reward"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"minecraft:stored_enchantments": {
+							levels: {
+								"primogemcraft:ambrosial_arbor_attachment": 5
+							}
+						}
+					}
+					id: "minecraft:enchanted_book"
+				}
+				id: "5A39FECDD9085FAE"
+				stat: "minecraft:enchant_item"
+				type: "stat"
+				value: 100
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/coin_of_whimsy"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "24CD413801A70130"
+			rewards: [
+				{
+					id: "2243505AF0278E23"
+					item: {
+						count: 1
+						id: "primogemcraft:splintered_galactic_mega_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1AE65537292132A3"
+					item: {
+						count: 1
+						id: "primogemcraft:fictional_gold_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:trapped_chest"
+				}
+				id: "7375373525178BB6"
+				stat: "minecraft:trigger_trapped_chest"
+				type: "stat"
+				value: 50
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/evernight"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5EC7FE101DFAE375"
+			rewards: [{
+				id: "74B5DDE044FBCCAC"
+				item: {
+					count: 1
+					id: "avaritia:infinity_chestplate"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "trailblazer:item/souvenir_coin"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0E89274F7A8DDF23"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 7200000
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/eye_of_twilight"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6C4A706E1430AB72"
+			rewards: [{
+				id: "515E94F880065A31"
+				item: {
+					count: 1
+					id: "avaritia:infinity_elytra"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:elytra"
+				}
+				id: "0629A3563AB13F96"
+				stat: "minecraft:fly_one_cm"
+				type: "stat"
+				value: 252000
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/mnestia"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "47B49B0137F80896"
+			rewards: [
+				{
+					id: "6A982344B57557C5"
+					item: {
+						count: 1
+						id: "primogemcraft:robe_of_the_beauty"
+					}
+					type: "item"
+				}
+				{
+					id: "4BCFC5E20A626341"
+					item: {
+						count: 1
+						id: "more_than_decoration:decor_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:music_disc_13"
+				}
+				id: "7D74B37CA29CD58C"
+				stat: "minecraft:play_record"
+				type: "stat"
+				value: 30
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/talanton"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "76E8042F09993ACB"
+			rewards: [{
+				id: "124F50BA7B02D5B9"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							mode: { }
+						}
+					}
+					count: 1
+					id: "avaritia:infinity_umbrella"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:chipped_anvil"
+				}
+				id: "5C3E074E3BD6708B"
+				stat: "minecraft:interact_with_anvil"
+				type: "stat"
+				value: 1000
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/hand_of_shadow"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1680C4ACB0FA3AE2"
+			rewards: [{
+				id: "756FAFCB3CA9615D"
+				item: {
+					count: 1
+					id: "projecte:soul_stone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "srps:textures/ui/ability_rules/entity_death.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1C7E47F8993A6448"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 100
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/janus"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "390C8AFAE76CBDCA"
+			rewards: [{
+				id: "1C52C44DAEB282E5"
+				item: {
+					count: 1
+					id: "artifacts:warp_drive"
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "ad_astra:space_station"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6C359C6F6A6EA88C"
+				stat: "waystones:waystone_activated"
+				type: "stat"
+				value: 50
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["08F3566F22F4E4AA"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "flame_chase_artifacts:item/titan/phagousa"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2846595E83F84331"
+			rewards: [
+				{
+					id: "6090FEAD3E3FFF44"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"tonsofenchants:swimmers_boots": 3
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+				{
+					id: "2DD9DC8493B73E78"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"minecraft:aqua_affinity": 1
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+				{
+					id: "2C55AC5A0BCA6AE9"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"tonsofenchants:water_breathing_ench": 1
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "quark:textures/attribute/swim_speed.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1C7CBBF1E409E298"
+				stat: "minecraft:walk_under_water_one_cm"
+				type: "stat"
+				value: 432000
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+	]
+}

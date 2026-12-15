@@ -10,9 +10,6 @@
 	id: "368C4CE56E4F20BC"
 	images: [ ]
 	order_index: 0
-	quest_enhance_chapter_background: "trailblazer:textures/quests/as_we_trailblaze.png"
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -21,19 +18,29 @@
 				id: "primogemcraft:stellar_jade"
 			}
 			id: "07443A3474907A5A"
-			rewards: [{
-				auto: "enabled"
-				exclude_from_claim_all: true
-				icon: {
-					components: {
-						"ftbquests:icon": "ftbteams:textures/accept.png"
+			rewards: [
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					icon: {
+						components: {
+							"ftbquests:icon": "ftbteams:textures/accept.png"
+						}
+						id: "ftbquests:custom_icon"
 					}
-					id: "ftbquests:custom_icon"
+					id: "107BB0CF20BD6E88"
+					table_id: 511758800198425150L
+					type: "all_table"
 				}
-				id: "107BB0CF20BD6E88"
-				table_id: 511758800198425150L
-				type: "all_table"
-			}]
+				{
+					id: "2F650C94CC4787EF"
+					item: {
+						count: 1
+						id: "trailblazer:express_special_blend_rustic_infusion"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			size: 4.0d
 			tasks: [{
@@ -73,7 +80,7 @@
 			entity_vis_size: 1.0f
 			icon: {
 				components: {
-					"ftbquests:icon": "ftblibrary:icons/player_gray"
+					"ftbquests:icon": "resourcefulconfig:textures/gui/sprites/clipboard.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -144,8 +151,27 @@
 			}
 			id: "53126FABD2445FDA"
 			tasks: [{
-				id: "30BE0A1CBDE1F0B9"
-				type: "checkmark"
+				ftbquestsentityvis_icon: {
+					enabled: 0b
+					entity: "minecraft:pig"
+					idle_mode: "USE_GLOBAL"
+					offset_x: 0.0f
+					offset_y: 0.0f
+					rotation: 0.0f
+					silhouette_mode: "NONE"
+					size: 1.0f
+					spin_mode: "USE_GLOBAL"
+					use_as_quest_icon: 0b
+					walk_mode: "USE_GLOBAL"
+				}
+				icon: {
+					components: {
+						"ftbquests:icon": "resourcefulconfig:cross"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "76837F3FCD1F94DB"
+				type: "custom"
 			}]
 			x: -7.0d
 			y: 1.0d
@@ -207,6 +233,12 @@
 		{
 			can_repeat: true
 			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/player_gray"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5BA541DB8FCC93A9"
 			optional: true
 			rewards: [{

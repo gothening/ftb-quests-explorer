@@ -168,6 +168,18 @@ export class FilesystemAssetResolver {
     }
     return null;
   }
+
+  resolveAll(namespace, resourcePath) {
+    const relative = path.join("assets", namespace, ...resourcePath.split("/"));
+    const results = [];
+    for (const root of this.roots) {
+      const target = path.resolve(root, relative);
+      if (!target.startsWith(path.resolve(root))) continue;
+      if (!fs.existsSync(target) || !fs.statSync(target).isFile()) continue;
+      results.push({ data: fs.readFileSync(target), mime: mimeForFile(target), source: target });
+    }
+    return results;
+  }
 }
 
 export class ModJarAssetResolver {
@@ -220,6 +232,22 @@ export class ModJarAssetResolver {
     } catch {
       return null;
     }
+  }
+
+  resolveAll(namespace, resourcePath) {
+    const entryName = `assets/${namespace}/${resourcePath}`;
+    const results = [];
+    for (const jarPath of this.jarPaths) {
+      try {
+        const archive = this.archive(jarPath);
+        if (!archive.load().has(entryName)) continue;
+        const data = archive.read(entryName);
+        if (data) results.push({ data, mime: mimeForFile(entryName), source: `${jarPath}!/${entryName}` });
+      } catch {
+        // A malformed archive is skipped; other jars can still resolve.
+      }
+    }
+    return results;
   }
 }
 
@@ -396,6 +424,34 @@ export class ResourceResolver {
     } catch {
       return null;
     }
+  }
+
+  // Lang files stack across vanilla assets, mod jars, resource packs and
+  // kubejs; merging by key keeps later layers (kubejs/packs) overriding
+  // earlier ones instead of a partial pack hiding the whole table.
+  readLanguageAsset(namespace, locale) {
+    const normalizedNamespace = String(namespace || "minecraft").toLowerCase();
+    const resourcePath = `lang/${String(locale || "").toLowerCase()}.json`;
+    const layers = [];
+    if (normalizedNamespace === "minecraft") {
+      const vanilla = this.minecraft.resolve(normalizedNamespace, resourcePath);
+      if (vanilla) layers.push(vanilla);
+    }
+    layers.push(...this.modJars.resolveAll(normalizedNamespace, resourcePath));
+    layers.push(...[...this.filesystem.resolveAll(normalizedNamespace, resourcePath)].reverse());
+    const merged = {};
+    let found = false;
+    for (const layer of layers) {
+      try {
+        const parsed = JSON.parse(layer.data.toString("utf8"));
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) continue;
+        Object.assign(merged, parsed);
+        found = true;
+      } catch {
+        // Ignore a malformed language layer.
+      }
+    }
+    return found ? merged : null;
   }
 
   resolveItemModel(namespace, modelPath, seen) {

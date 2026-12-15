@@ -3,7 +3,6 @@
   "spawn.spawn_eggs": "Spawn - Spawn Eggs",
   "item.spawn.spawn": "Spawn",
   "item.spawn.spawn_eggs": "Spawn Eggs",
-
   "subtitles.entity.spawn.fish.flop": "Fish flops",
   "subtitles.entity.spawn.fish.hurt": "Fish hurts",
   "subtitles.entity.spawn.fish.death": "Fish dies",
@@ -12,7 +11,6 @@
   "entity.spawn.bird_egg": "Egg",
   "spawn.personality.tooltip": "🎵 %1$s",
   "spawn.pigment_shifted.tooltip": "Pigment Shifted",
-
   "entity.spawn.angler_fish": "Angler Fish",
   "entity.spawn.angler_fish.description": "An aquatic ambient passive mob found in Deep Waters, where it attracts prey with its lure. Deflates on Land. Fits in a bucket.",
   "variant.spawn.angler_fish.olive": "Olive",
@@ -27,7 +25,6 @@
   "subtitles.entity.spawn.angler_fish.effect.deny": "Angler Fish tires",
   "advancements.spawn.interact_with_angler_fish.title": "Just Keep Swimming",
   "advancements.spawn.interact_with_angler_fish.description": "Give some glowy items to an Angler Fish to receive its blessing",
-
   "entity.spawn.tuna": "Tuna",
   "entity.spawn.tuna.description": "An aquatic passive mob that can be bred. Doesn't fit in a Bucket when grown up.",
   "variant.spawn.tuna.bluefin": "Bluefin",
@@ -54,7 +51,6 @@
   "subtitles.entity.spawn.tuna_egg.broken": "Tuna Egg breaks",
   "advancements.spawn.baby_mob_bucket.title": "Baby on Board",
   "advancements.spawn.baby_mob_bucket.description": "Collect a Tuna Egg or a Baby Sunfish with a Bucket",
-
   "entity.spawn.seahorse": "Seahorse",
   "entity.spawn.seahorse.description": "An aquatic ambient passive mob found in Reefs and Seagrass Meadows. Comes in many shapes, sizes and colors based on where its found. Fits into a Bucket.",
   "item.spawn.seahorse_spawn_egg": "Seahorse Spawn Egg",
@@ -94,7 +90,6 @@
   "item.spawn.music_disc_water_horse": "Music Disc",
   "lore.spawn.music_disc_water_horse": "A music disc that can be collected by killing a baby Drowned while it's riding a Seahorse, and can be played in a Jukebox. It's an uncommon find.",
   "item.spawn.music_disc_water_horse.desc": "Ninni - Water Horse",
-
   "entity.spawn.snail": "Snail",
   "entity.spawn.snail.description": "A passive mob found in forests that produces Mucus when wet. It has a shell that can be knocked off with Projectiles and retreated into for protection.",
   "variant.spawn.snail.podzol": "Podzol",
@@ -136,7 +131,6 @@
   "advancements.spawn.got_stuck_in_mucus.description": "Get stuck in a Snail's trail... Yuck",
   "advancements.spawn.went_through_ghostly_mucus.title": "Fst",
   "advancements.spawn.went_through_ghostly_mucus.description": "Pass through a Ghostly Mucus Block",
-
   "entity.spawn.hamster": "Hamster",
   "entity.spawn.hamster.description": "A passive mob found in open grassy areas that can be tamed with Sunflower Seeds. It collects items and stores them in its cheek pouches, which can be accessed by its owner. Territorial and energetic, cannot withstand extreme temperatures.",
   "block.spawn.dried_hamster": "Dried Hamster",
@@ -168,7 +162,6 @@
   "advancements.spawn.open_hamster_inventory.description": "Open the cheek pouch of a Tamed Hamster",
   "death.attack.dry_up": "%1$s couldn't withstand the heat",
   "death.attack.dry_up.player": "%1$s couldn't withstand the heat due to %2$s",
-
   "jei.spawn.block_recipe.anthill": "Anthill Rotting",
   "tooltip.spawn.loot_table": "Drops from: %s",
   "biome.spawn.ant_gardens": "Ant Gardens",
@@ -237,7 +230,6 @@
   "advancements.spawn.obtain_ant_farm.description": "Craft an Ant Farm to bring your Ant friends home",
   "advancements.spawn.hatch_ant.title": "An Ant's Life",
   "advancements.spawn.hatch_ant.description": "Hatch a pet Ant from an Ant Pupa",
-
   "biome.spawn.seagrass_meadow": "Seagrass Meadow",
   "block.spawn.algal_sand": "Algal Sand",
   "lore.spawn.algal_sand": "A block of sand with algae growing on top",
@@ -247,7 +239,6 @@
   "lore.spawn.big_sea_pickle": "A block that emits light when placed underwater.",
   "advancements.spawn.play_jukebox_in_seagrass_meadows.title": "Sound of Muffled Music",
   "advancements.spawn.play_jukebox_in_seagrass_meadows.description": "Make the Seagrass Meadows come alive with the sound of music from a Jukebox even though it's muffled",
-
   "entity.spawn.clam": "Clam",
   "entity.spawn.clam.description": "An aquatic ambient passive mob found in Oceans and Beaches. Can be collected by hand and with a Casting Net.",
   "item.spawn.clam_spawn_egg": "Clam Spawn Egg",
@@ -321,7 +312,6 @@
   "advancements.spawn.catch_with_net.description": "Catch a bunch of mobs with a Casting Net",
   "advancements.spawn.catch_16_mobs_with_net.title": "Catch of the Week",
   "advancements.spawn.catch_16_mobs_with_net.description": "Catch 16 mobs at once with a Casting Net",
-
   "entity.spawn.sea_cow": "Sea Cow",
   "entity.spawn.sea_cow.description": "A passive mob found in Seagrass Meadows that can be milked using a bucket. Grows Seagrass on its back and eats Tall Seagrass, occasionally finding Loot in it if fed before. Doesn't fit into a Bucket when grown up. Drops leather.",
   "variant.spawn.sea_cow.temperate": "Temperate",
@@ -353,7 +343,6 @@
   "subtitles.entity.spawn.flukeshroom.milk": "Flukeshroom gets milked",
   "subtitles.entity.spawn.flukeshroom.convert": "Flukeshroom transforms",
   "subtitles.item.spawn.bucket.fill_sea_cow": "Sea Cow captured",
-
   "entity.spawn.octopus": "Octopus",
   "entity.spawn.octopus.description": "An aquatic ambient mob rarely found in oceans. Can be captured in a multitude of items, including Casting Nets.",
   "variant.spawn.octopus.beetroot": "Beetroot",
@@ -390,7 +379,6 @@
   "subtitles.entity.spawn.octopus.slap": "Octopus slaps",
   "advancements.spawn.catch_octopus_in_nautilus_shell.title": "Back to Shell",
   "advancements.spawn.catch_octopus_in_nautilus_shell.description": "Give an Octopus its home back by Capturing it in a Nautilus Shell",
-
   "entity.spawn.herring": "Herring",
   "entity.spawn.herring.description": "An aquatic ambient passive mob found in Oceans schooling in big groups. Fits in a Bucket.",
   "variant.spawn.herring.blue": "Blue",
@@ -410,14 +398,12 @@
   "lore.spawn.herring_roll": "A roll made of Herring and Rice, restores saturation.",
   "item.spawn.canned_herring": "Canned Herring",
   "lore.spawn.canned_herring": "A bunch of herring slices crammed into a box. Can be eaten up to 8 times. Can be eaten fast.",
-
   "entity.spawn.pilot_fish": "Pilot Fish",
   "entity.spawn.pilot_fish.description": "An aquatic ambient passive mob found circling bigger mobs. Fits in a Bucket.",
   "variant.spawn.pilot_fish.zebra": "Zebra",
   "item.spawn.pilot_fish_spawn_egg": "Pilot Fish Spawn Egg",
   "item.spawn.pilot_fish_bucket": "Bucket of Pilot Fish",
   "lore.spawn.pilot_fish_bucket": "A bucket with a Pilot Fish inside.",
-
   "entity.spawn.blenny": "Blenny",
   "entity.spawn.blenny.description": "A really skittish aquatic ambient passive mob found in Tide Pools. Fits in a Bucket.",
   "variant.spawn.blenny.mimic": "Mimic",
@@ -427,7 +413,6 @@
   "item.spawn.blenny_spawn_egg": "Blenny Spawn Egg",
   "item.spawn.blenny_bucket": "Bucket of Blenny",
   "lore.spawn.blenny_bucket": "A bucket with a Blenny inside.",
-
   "entity.spawn.bluefish": "Bluefish",
   "entity.spawn.bluefish.description": "An aquatic ambient neutral mob found in Oceans and Cold Oceans. Can be thrown into a feeding frenzy if mobs nearby are hurt. Fits in a Bucket.",
   "variant.spawn.bluefish.blue": "Blue",
@@ -446,7 +431,6 @@
   "lore.spawn.bluefish_roll": "A roll made of Bluefish and Rice, restores saturation.",
   "subtitles.entity.spawn.bluefish.attack": "Bluefish bites",
   "subtitles.entity.spawn.bluefish.eat": "Bluefish seethes",
-
   "entity.spawn.sunfish": "Sunfish",
   "entity.spawn.sunfish.description": "An aquatic ambient passive mob that can be found in Oceans. It basks during the day and swims near the bottom at night. Doesn't fit in a Bucket when fully grown up.",
   "variant.spawn.sunfish.earl": "Earl",
@@ -458,7 +442,6 @@
   "lore.spawn.baby_sunfish_bucket": "A bucket with a young Sunfish inside.",
   "advancements.spawn.breed_sunfish.title": "Baby Boom!",
   "advancements.spawn.breed_sunfish.description": "Breed two Sunfish together",
-
   "biome.spawn.rocky_shore": "Rocky Shore",
   "biome.spawn.deep_warm_ocean": "Deep Warm Ocean",
   "block.spawn.short_windswept_grass": "Short Windswept Grass",
@@ -467,7 +450,6 @@
   "lore.spawn.tall_windswept_grass": "An overgrown windswept grass found in coastal regions. Makes wave crashing noises in beaches and Wind howling noises elsewhere.",
   "subtitles.block.spawn.windswept_grass.ambient_beach": "Waves crash",
   "subtitles.block.spawn.windswept_grass.ambient": "Wind howls",
-
   "block.spawn.red_algae": "Red Algae",
   "jade.instrument.spawnepiano": "Electronic Piano",
   "lore.spawn.red_algae": "A plant found in deep waters and coastal regions. Can be grown with Bone Meal.",
@@ -478,7 +460,6 @@
   "block.spawn.hazy_algae_block": "Hazy Algae Block",
   "lore.spawn.hazy_algae_block": "A block of Red Algae that produces sea smoke when underwater.",
   "subtitles.block.spawn.hazy_algae.bubble": "Trapped Air escapes",
-
   "block.spawn.reefstone": "Reefstone",
   "jade.instrument.spawnkalimba": "Kalimba",
   "lore.spawn.reefstone": "A common natural building block. Found in coastal regions and oceans.",
@@ -495,7 +476,6 @@
   "block.spawn.reefstone_tile_stairs": "Reefstone Tile Stairs",
   "block.spawn.reefstone_tile_slab": "Reefstone Tile Slab",
   "block.spawn.reefstone_tile_wall": "Reefstone Tile Wall",
-
   "block.spawn.thorn_coral_block": "Thorn Coral Block",
   "lore.spawn.thorn_coral_block": "A decorative block that dies out of water.",
   "block.spawn.thorn_coral": "Thorn Coral",
@@ -556,7 +536,6 @@
   "lore.spawn.dead_spike_coral": "A coral block that dried out from being placed out of water.",
   "block.spawn.dead_spike_coral_fan": "Dead Spike Coral Fan",
   "lore.spawn.dead_spike_coral_fan": "A coral block that dried out from being placed out of water.",
-
   "entity.spawn.stickbug": "Stickbug",
   "entity.spawn.stickbug.description": "A common crafting material made from Planks.",
   "variant.spawn.stickbug.oak": "Oak",
@@ -575,7 +554,6 @@
   "subtitles.entity.spawn.stickbug.step": "Stickbug scampers",
   "advancements.spawn.discover_stickbug.title": "That MUST be a Bug",
   "advancements.spawn.discover_stickbug.description": "Try to pick up a \"regular\" stick",
-
   "block.spawn.moray_crevice": "Moray Crevice",
   "lore.spawn.moray_crevice": "A block of Reefstone with a Moray Eel residing within. Catches Bucketable fish swimming in front of it unless Powered.",
   "subtitles.block.spawn.moray_crevice.ambient": "Moray Eel rumbles",
@@ -585,7 +563,6 @@
   "variant.spawn.moray_crevice.zebra": "Zebra",
   "variant.spawn.moray_crevice.ash": "Ash",
   "variant.spawn.moray_crevice.dragon": "Dragon",
-
   "block.spawn.spring_dragon_reeds": "Spring Dragon Reeds",
   "lore.spawn.spring_dragon_reeds": "A semi-aquatic plant that can be grown with Bone Meal. Attracts Green Dragonflies when half submerged in water.",
   "block.spawn.summer_dragon_reeds": "Summer Dragon Reeds",
@@ -595,7 +572,6 @@
   "block.spawn.winter_dragon_reeds": "Winter Dragon Reeds",
   "lore.spawn.winter_dragon_reeds": "A semi-aquatic plant that can be grown with Bone Meal. Attracts Blue Dragonflies when half submerged in water.",
   "subtitles.block.spawn.dragon_reeds.ambient": "Dragonfly buzzes",
-
   "entity.spawn.barracuda": "Barracuda",
   "entity.spawn.barracuda.description": "An aquatic ambient neutral mob found in deep Lukewarm and Warm Oceans. Can be caught in a Casting Net.",
   "variant.spawn.barracuda.scrap_metal": "Scrap Metal",
@@ -604,8 +580,6 @@
   "subtitles.entity.spawn.barracuda.attack": "Barracuda bites",
   "subtitles.entity.spawn.barracuda.pickup": "Barracuda collected",
   "subtitles.entity.spawn.barracuda.release": "Barracuda released",
-
-
   "biome.spawn.tropical_island": "Tropical Island",
   "biome.spawn.sandy_island": "Sandy Island",
   "biome.spawn.cold_island": "Cold Island",
@@ -617,7 +591,6 @@
   "commands.spawn.locate.island": "Cannot locate structure, locate biome with same Name instead",
   "commands.spawn.locate.redirect": "Cannot locate %1$s directly, that biome spawns within %2$s",
   "commands.spawn.locate.island_not_found": "Could not find %1$s nearby",
-
   "block.spawn.item_in_a_bottle": "Item In a Bottle",
   "lore.spawn.item_in_a_bottle": "A stranded bottle that yields an item when broken.",
   "block.spawn.barnacle": "Barnacle",
@@ -625,7 +598,6 @@
   "block.spawn.barnacle_cluster": "Barnacle Cluster",
   "lore.spawn.barnacle_cluster": "A block of Reefstone overgrown with barnacles. Spreads more barnacles if underwater and not clogged.",
   "subtitles.block.spawn.barnacle.note": "Barnacle whistles",
-
   "block.spawn.sea_urchin": "Sea Urchin",
   "lore.spawn.sea_urchin": "A sea floor dwelling prickly animal that dies out of water. Can carry an item on its head. Counts as stackable to 64 for a Bundle.",
   "block.spawn.dead_sea_urchin": "Dead Sea Urchin",
@@ -643,7 +615,6 @@
   "death.attack.sea_urchin.player": "%1$s was poked to death by a sea urchin whilst trying to hurt %2$s",
   "subtitles.block.spawn.sea_urchin.add_item": "Sea Urchin equips a hat",
   "subtitles.block.spawn.sea_urchin.remove_item": "Sea Urchin hat removed",
-
   "block.spawn.sea_star": "Sea Star",
   "lore.spawn.sea_star": "A sea floor dwelling animal that dies out of water. Counts as stackable to 64 for a Bundle.",
   "block.spawn.dead_sea_star": "Dead Sea Star",
@@ -654,7 +625,6 @@
   "variant.spawn.sea_star.grape": "Grape",
   "variant.spawn.sea_star.mint": "Mint",
   "variant.spawn.sea_star.chocolate": "Chocolate",
-
   "block.spawn.sea_bunny": "Sea Bunny",
   "lore.spawn.sea_bunny": "A sea floor dwelling animal found in Tide Pools. Counts as stackable to 64 for a Bundle.",
   "variant.spawn.sea_bunny.dotted": "Dotted",
@@ -663,12 +633,10 @@
   "variant.spawn.sea_bunny.splotched": "Splotched",
   "variant.spawn.sea_bunny.chorus": "Chorus",
   "variant.spawn.sea_bunny.pepper": "Pepper",
-
   "block.spawn.broad_grass": "Broad Grass",
   "lore.spawn.broad_grass": "A broad leaf plant found in tropical regions.",
   "block.spawn.tropical_wildflowers": "Tropical Wildflowers",
   "lore.spawn.tropical_wildflowers": "A flowerbed block found in Tropical Islands that can be grown with Bone Meal or crafted into Red dye.",
-
   "fieldguide.name.spawn.date_sapling": "Date Palm",
   "fieldguide.spawn.date_sapling.description": "Found in Tropical islands, date trees often sport date bunches, which are collected both in a traditional way and with the use of projectiles.",
   "block.spawn.date_log": "Date Log",
@@ -703,7 +671,6 @@
   "block.spawn.potted_date_sapling": "Potted Date Sapling",
   "item.spawn.date_raft": "Date Raft",
   "item.spawn.date_chest_raft": "Date Raft with Chest",
-
   "entity.spawn.coastal_crab": "Coastal Crab",
   "entity.spawn.coastal_crab.description": "A neutral mob found in coastal regions that can shoot Bubbles and bury itself. Fits in a Bucket.",
   "variant.spawn.coastal_crab.warm": "Warm",
@@ -735,7 +702,6 @@
   "subtitles.item.spawn.coastal_crab_claw.fill": "Coastal Crab Claw fills",
   "subtitles.item.spawn.coastal_crab_claw.shoot": "Coastal Crab Claw shoots",
   "subtitles.item.spawn.coastal_crab_claw.charge": "Coastal Crab Claw charges",
-
   "entity.spawn.spider_crab": "Spider Crab",
   "entity.spawn.spider_crab.description": "An aquatic hostile mob that spawns in Cold Oceans and can jump, climb walls and shoot frozen bubbles.",
   "variant.spawn.spider_crab.cold": "Cold",
@@ -746,7 +712,6 @@
   "subtitles.entity.spawn.spider_crab.hurt": "Spider Crab hurts",
   "subtitles.entity.spawn.spider_crab.idle": "Spider Crab hisses",
   "subtitles.entity.spawn.spider_crab.step": "Spider Crab steps",
-
   "entity.spawn.stranded": "Stranded",
   "entity.spawn.stranded.description": "An ambient passive mob that attacks hostiles that bump into it. Can be turned on and off by waxing.",
   "item.spawn.stranded_spawn_egg": "Stranded Spawn Egg",
@@ -757,7 +722,6 @@
   "subtitles.entity.spawn.stranded.step": "Stranded steps forward",
   "subtitles.entity.spawn.stranded.activate": "Stranded reactivated",
   "subtitles.entity.spawn.stranded.deactivate": "Stranded deactivated",
-
   "entity.spawn.barbed": "Barbed",
   "entity.spawn.barbed.description": "An aquatic neutral mob found in Warmer Oceans that only attacks players in water. Shoots exploding Barbs.",
   "entity.spawn.barb": "Barb",
@@ -780,7 +744,6 @@
   "item.spawn.music_disc_barbaric": "Music Disc",
   "lore.spawn.music_disc_barbaric": "A music disc that can be collected by getting a Barbed to kill a Creeper, and can be played in a Jukebox. It's an uncommon find.",
   "item.spawn.music_disc_barbaric.desc": "Ninni - Barbaric",
-
   "entity.spawn.iguana": "Iguana",
   "entity.spawn.iguana.description": "A passive mob found on Tropical Islands that can absorb sunrays and use them to cook items. Can be trusted from a young age by helping it shed.",
   "entity.spawn.sneezed_salt": "Sneezed Salt",
@@ -817,8 +780,6 @@
   "subtitles.entity.spawn.iguana.cook": "Items fizz",
   "subtitles.block.spawn.iguana_egg.crack": "Iguana Egg cracks",
   "subtitles.block.spawn.iguana_egg.hatch": "Iguana hatches",
-
-
   "entity.spawn.seal": "Seal",
   "entity.spawn.seal.description": "A passive mob found on Cold islands and in Frozen Oceans. Can hitch you a ride at the cost of live fish. Doesn't fit into a Bucket when grown up.",
   "variant.spawn.seal.gray": "Gray",
@@ -850,7 +811,6 @@
   "advancements.spawn.seal_clap.description": "Get one or more nearby seals to clap at you",
   "painting.spawn.clown.title": "Clown",
   "painting.spawn.clown.author": "Ninni",
-
   "entity.spawn.booby": "Booby",
   "entity.spawn.booby.description": "A passive mob found on Sandy Islands that performs mating dances and mates for life.",
   "variant.spawn.booby.blue_footed": "Blue Footed",
@@ -872,10 +832,9 @@
   "subtitles.entity.spawn.booby.eat": "Booby eats",
   "subtitles.entity.spawn.booby.step": "Booby struts",
   "subtitles.item.armor.spawn.blue_footed_boots.jump": "Leap",
-  "subtitles.item.armor.spawn.blue_footed_boots.equip" : "Blue Footed Boots flap",
+  "subtitles.item.armor.spawn.blue_footed_boots.equip": "Blue Footed Boots flap",
   "advancements.spawn.discover_booby.title": "My Eyes are up Here",
   "advancements.spawn.discover_booby.description": "Seriously. Quit staring.",
-
   "entity.spawn.dodo": "Dodo",
   "entity.spawn.dodo.description": "A passive defenseless mob found on Dodo islands that shoots harmless seeds at hostile mobs. It's incapable of breeding and swimming and oblivious to danger.",
   "entity.spawn.melon_seed": "Melon Seed",
@@ -911,7 +870,6 @@
   "subtitles.entity.spawn.dodo.bounce": "Dodo bounces",
   "subtitles.item.armor.spawn.dodo_translator.equip": "Dodo Translator bonks",
   "filled_map.spawn.dodo_island": "Lost Island Explorer Map",
-
   "painting.spawn.its_still_life.title": "It's Still Life",
   "painting.spawn.its_still_life.author": "Ninni",
   "item.spawn.fly_bottle": "Bottle of Flies",
@@ -932,7 +890,6 @@
   "subtitles.misc.spawn.fly.release": "Fly released",
   "subtitles.misc.spawn.fly.catch": "Fly caught",
   "subtitles.misc.spawn.fly.thrown": "Flies fly",
-
   "block.spawn.blasted_sand": "Blasted Sand",
   "lore.spawn.blasted_sand": "A black colored sand that can be found in volcanic areas, and smelted into Glass. It is affected by gravity.",
   "block.spawn.blasted_sandstone": "Blasted Sandstone",
@@ -976,7 +933,6 @@
   "block.spawn.unstable_heliostone": "Unstable Heliostone",
   "lore.spawn.unstable_heliostone": "A volcanic block shot out during eruptions. It can yield useful minerals.",
   "subtitles.block.spawn.heliostone.land": "Tephra lands",
-
   "entity.spawn.firekeeper": "Firekeeper",
   "entity.spawn.firekeeper.description": "A hostile mob made of molten rock and sunstone that can attack from long and close range.",
   "item.spawn.firekeeper_spawn_egg": "Firekeeper Spawn Egg",
@@ -993,23 +949,19 @@
   "death.attack.volcano_impact": "%1$s died on impact",
   "death.attack.volcano_impact.item": "%1$s died on impact whilst trying to hurt %2$s and avoiding %3$s",
   "death.attack.volcano_impact.player": "%1$s died on impact whilst trying to hurt %2$s",
-
   "painting.spawn.the_reptile.title": "The Reptile",
   "painting.spawn.the_reptile.author": "Ninni",
-
   "config.spawn.section.spawn_general": "General",
   "config.spawn.section.bucket_changes": "Bucket Changes",
   "config.spawn.section.vanilla_changes": "Vanilla Changes",
   "config.spawn.section.vanilla_additions": "Vanilla Additions",
   "config.spawn.section.aggression_additions": "Aggression Additions",
-
   "config.spawn.first_person_fly_opacity": "First Person Fly Opacity",
   "config.spawn.first_person_fly_opacity.tooltip": "Opacity of flies when in first person, leave 0 to disable.",
   "config.spawn.fly_particle_mode": "Fly Spawning",
   "config.spawn.fly_particle_mode.tooltip": "How fly particles spawn around entities. BATCH spawns them in groups, INDIVIDUAL spawns them one at a time.",
   "config.spawn.lighter_inland_water_for_tagged_biomes": "Lighter Inland Water for Tagged Biomes",
   "config.spawn.lighter_inland_water_for_tagged_biomes.tooltip": "Whether biomes in a tag (by default only Tide Pools) display lighter water above sea level. Can be turned off for performance reasons.",
-
   "config.spawn.add_onto_tabs": "Add Onto Tabs",
   "config.spawn.add_onto_tabs.tooltip": "Whether Spawn items are added to the Minecraft creative tabs.",
   "config.spawn.creative_tab": "Creative Tab",
@@ -1018,7 +970,6 @@
   "config.spawn.spawn_egg_tab.tooltip": "Whether Spawn Spawn Eggs are all found in a different tab and aren't present in the spawn tab.",
   "config.spawn.unbreakable_locked_chests": "Unbreakable Locked Chests",
   "config.spawn.unbreakable_locked_chests.tooltip": "Whether Chests locked by an octopus can't be broken by non-owner players. If enabled, they can still be broken with explosives.",
-
   "config.spawn.tinted_lily_pads": "Tinted Lily Pads",
   "config.spawn.tinted_lily_pads.tooltip": "Whether lily pads follow the color tint of the biome.",
   "config.spawn.sunflower_replacement": "Sunflower Replacement",

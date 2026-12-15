@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "32774c8bd3a4c086"
 	group: "512B54981EE0D939"
 	hide_quest_until_deps_complete: true
@@ -25,22 +25,12 @@
 			click_action: "none:"
 			height: 2.0d
 			id: "1E16C6AA1F877384"
-			image: "trailblazer:textures/quests/02.png"
+			image: "_trailblazer:textures/quests/ae2/02.png"
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.0d
 			x: 9.0d
 			y: 4.0d
-		}
-		{
-			click_action: "none:"
-			height: 10.0d
-			id: "1482796EFF682240"
-			image: "trailblazer:textures/quests/draconic_evolution/draconic_tier_8_setup.png"
-			rotation: 0.0d
-			width: 16.0d
-			x: -8.5d
-			y: -1.5d
 		}
 		{
 			alpha: 50
@@ -54,11 +44,59 @@
 			x: 12.5d
 			y: 0.0d
 		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font物品存储"
+			height: 0.4583333333333333d
+			id: "39EDB1B24C887DF7"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font流体存储"
+			height: 0.4583333333333333d
+			id: "7B812134A3C35D66"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font化学品存储"
+			height: 0.4583333333333333d
+			id: "13FF1B1709C354AA"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font能量存储"
+			height: 0.4583333333333333d
+			id: "51D9FE0918CA1F8D"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:8.0:37:kaleidoscope_chinesefood:couplet_font终端存储网络与自动化加工"
+			color: 5592575
+			height: 0.4583333333333333d
+			id: "22CBDB643531EB39"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 11.0d
+			y: -6.0d
+		}
 	]
 	order_index: 3
-	quest_enhance_chapter_quest_prerequisites: [4915186275933243418L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -891,8 +929,8 @@
 				item: { count: 1, id: "minecraft:chest" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -4.5d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["459AC76740555598"]
@@ -904,11 +942,11 @@
 				item: { count: 1, id: "mekanism:personal_chest" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.5d
+			x: 4.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["459AC76740555598"]
+			dependencies: ["732F79BF20937D4A"]
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: false
 			id: "64F5E4B19F9BC572"
@@ -917,7 +955,7 @@
 				item: { count: 1, id: "avaritia:compressed_chest" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 4.0d
 			y: -4.0d
 		}
 		{
@@ -930,8 +968,8 @@
 				item: { count: 1, id: "minecraft:ender_chest" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -4.5d
+			x: 3.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["64F5E4B19F9BC572"]
@@ -943,7 +981,7 @@
 				item: { count: 1, id: "avaritia:infinity_chest" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 5.0d
 			y: -4.0d
 		}
 		{
@@ -956,8 +994,8 @@
 				item: { count: 1, id: "draconicevolution:draconium_chest" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -5.5d
+			x: 3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["459AC76740555598"]
@@ -970,7 +1008,7 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: -3.5d
+			y: -6.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -986,7 +1024,7 @@
 				}
 				type: "item"
 			}]
-			size: 1.2d
+			size: 1.0d
 			tasks: [
 				{
 					id: "272D8C8D4D70616E"
@@ -1006,29 +1044,39 @@
 				}
 			]
 			x: 1.0d
-			y: -1.6d
+			y: -2.5d
 		}
 		{
+			dependencies: ["0ED523BD7CD9892E"]
 			entity_vis_size: 1.0f
 			id: "21E611856BB00270"
+			size: 1.0d
 			tasks: [{
 				id: "39FF9301C8A39F84"
 				item: { count: 1, id: "mekanism:qio_drive_base" }
 				type: "item"
 			}]
 			x: 2.0d
-			y: -1.5d
+			y: -2.5d
 		}
 		{
 			entity_vis_size: 1.0f
 			id: "2098180D531D9ECA"
+			rewards: [{
+				id: "400C468CA8D86DC7"
+				item: {
+					count: 1
+					id: "mekanism_extras:infinite_fluid_tank"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "2F82E8057B7ADFC6"
 				item: { count: 1, id: "mekanism:basic_fluid_tank" }
 				type: "item"
 			}]
 			x: 1.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1039,7 +1087,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1065,7 +1113,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["61F60AA60C394166"]
@@ -1079,18 +1127,34 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			entity_vis_size: 1.0f
 			id: "4291EEBAD9CA6A52"
+			rewards: [{
+				id: "5F6C51A6AC6F525F"
+				item: {
+					components: {
+						"mekanism:chemicals": {
+							chemical_tanks: [{
+								amount: 9223372036854775807L
+								id: "mekanism:water_vapor"
+							}]
+						}
+					}
+					count: 1
+					id: "mekanism:creative_chemical_tank"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "48FBC3041048137B"
 				item: { count: 1, id: "mekanism:basic_chemical_tank" }
 				type: "item"
 			}]
 			x: 1.0d
-			y: 1.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4291EEBAD9CA6A52"]
@@ -1104,7 +1168,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 1.0d
+			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1140,6 +1204,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["287E08BAD1B43917"]
 			entity_vis_size: 1.0f
 			id: "43F7168EF72BAA3A"
 			tasks: [{
@@ -1147,7 +1212,7 @@
 				item: { count: 1, id: "mekanism:basic_induction_provider" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
@@ -1173,8 +1238,8 @@
 				item: { count: 1, id: "minecraft:shulker_box" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -5.5d
+			x: 2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0E2F2F48D2F81BC3"]
@@ -1186,8 +1251,8 @@
 				item: { count: 1, id: "projecte:white_alchemical_bag" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -5.0d
+			x: 1.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459AC76740555598"]
@@ -1199,8 +1264,8 @@
 				item: { count: 1, id: "excessive_utilities:bag_of_holding" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -5.0d
+			x: 2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1A2A9C2D20BDDD39"]
@@ -1214,7 +1279,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["5651A7EC129BC584"]
@@ -1228,7 +1293,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 1.0d
+			y: 0.5d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1238,7 +1303,7 @@
 				item: { count: 1, id: "enderio:basic_capacitor_bank" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: 2.0d
 		}
 		{
@@ -1426,8 +1491,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.5d
+			x: 3.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3B7C61FDB1F14F6C"]
@@ -1438,8 +1503,8 @@
 				item: { count: 1, id: "beyonddimensions:shattered_space_time_crystallization" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -1.5d
+			x: 4.0d
+			y: -2.5d
 		}
 	]
 }

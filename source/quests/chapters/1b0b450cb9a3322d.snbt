@@ -9,9 +9,6 @@
 	id: "1B0B450CB9A3322D"
 	images: [ ]
 	order_index: 0
-	quest_enhance_chapter_quest_prerequisites: [2518064101940497705L]
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -25,6 +22,7 @@
 			}
 			id: "6AD1C9188DA92969"
 			shape: "none"
+			size: 4.0d
 			tasks: [
 				{
 					advancement: "minecraft:story/root"
@@ -37,8 +35,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.5d
-			y: -0.5d
+			x: -9.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6AD1C9188DA92969"]
@@ -55,7 +53,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "497C985CC678D2BE"
@@ -81,7 +79,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -121,7 +119,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "6642A1AC02E08416"
@@ -212,7 +210,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "5050F5A0141A3B2B"
@@ -503,7 +501,7 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "726AF9D0EF0D2DF9"
@@ -526,7 +524,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "5A8481546C8919CB"
@@ -585,7 +583,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -674,7 +672,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -1516,7 +1514,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -2267,6 +2265,7 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["6AD1C9188DA92969"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "ordertocook:order_machine"
@@ -2281,7 +2280,7 @@
 				}
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -2682,7 +2681,7 @@
 			dependencies: ["6AD1C9188DA92969"]
 			entity_vis_size: 1.0f
 			id: "55F6C1B532BBF94B"
-			shape: "rsquare"
+			shape: "awt_circle"
 			size: 2.0d
 			tasks: [{
 				id: "3CB7B4684A55A122"

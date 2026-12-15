@@ -53,13 +53,13 @@ test("resolves component-backed FTB Quests custom icons without treating them as
   assert.equal(resolved.itemId, "ftbquests:custom_icon");
   assert.equal(resolved.status, "resolved");
   assert.equal(resolved.sourceType, "component-icon");
-  assert.equal(resolved.texturePath, "minecraft:textures/block/iron_ore.png");
-  assert.equal(resolved.iconRef, "minecraft:block/iron_ore");
+  assert.equal(resolved.texturePath, "ftbteams:textures/accept.png");
+  assert.equal(resolved.iconRef, "ftbteams:textures/accept.png");
 });
 
 test("keeps a runtime-rendered item missing instead of inventing an approximate icon", () => {
   const { resolver } = resolverForSource();
-  const resolved = resolver.resolve("chicken_roost:c_amethystshard");
+  const resolved = resolver.resolve("mekanism:creative_energy_cube");
   assert.equal(resolved.status, "missing");
   assert.equal(resolved.reason, "builtin model requires runtime rendering");
   assert.equal(resolved.texturePath, null);

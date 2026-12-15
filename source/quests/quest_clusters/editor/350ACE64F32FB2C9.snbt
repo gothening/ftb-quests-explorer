@@ -1,0 +1,6 @@
+{
+	version: 1
+	chapter: "350ACE64F32FB2C9"
+	background: "touhou_little_maid:textures/advancements/backgrounds/stone.png"
+	prerequisites: ["07443A3474907A5A"]
+}

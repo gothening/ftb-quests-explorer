@@ -1,0 +1,9 @@
+{
+	version: 1
+	chapter: "2DE810FE1B840DBF"
+	prerequisites: ["44363FE04DE0481A"]
+	quests: [{
+		id: "67911E9D59BABBB9"
+		box_background: "chicken_roost:textures/bh_ru_logo.png"
+	}]
+}

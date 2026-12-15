@@ -178,6 +178,13 @@ function main() {
       const asset = liveResolver.resolveAsset(resolution.texture.namespace, resolution.texture.path);
       if (asset) writeAsset(assetRelativePath(resolution.texture.namespace, resolution.texture.path), asset, fileRecords);
     }
+    for (const ref of Object.values(resolution.blockModel?.textures ?? {})) {
+      const colon = ref.indexOf(":");
+      const textureNamespace = colon < 0 ? "minecraft" : ref.slice(0, colon);
+      const texturePath = colon < 0 ? ref : ref.slice(colon + 1);
+      const asset = liveResolver.resolveAsset(textureNamespace, texturePath);
+      if (asset) writeAsset(assetRelativePath(textureNamespace, texturePath), asset, fileRecords);
+    }
     itemManifest.push({
       itemId,
       namespace: resolution.namespace,
@@ -197,12 +204,18 @@ function main() {
     });
   }
 
-  const namespaces = [...new Set(itemIds.map((itemId) => itemId.split(":")[0] ?? "minecraft"))].sort();
+  const namespaces = [...new Set([
+    "minecraft",
+    "ftbquests",
+    ...itemIds.map((itemId) => itemId.split(":")[0] ?? "minecraft")
+  ])].sort();
   for (const namespace of namespaces) {
     for (const languageLocale of ["zh_cn", "en_us", "ja_jp", "zh_tw", "ko_kr", "ru_ru"]) {
       const languagePath = `lang/${languageLocale}.json`;
-      const asset = liveResolver.resolveAsset(namespace, languagePath);
-      if (asset) writeAsset(assetRelativePath(namespace, languagePath), asset, fileRecords);
+      const merged = liveResolver.readLanguageAsset(namespace, languageLocale);
+      if (!merged) continue;
+      const data = Buffer.from(`${JSON.stringify(merged, null, 2)}\n`, "utf8");
+      writeAsset(assetRelativePath(namespace, languagePath), { data }, fileRecords);
     }
   }
 

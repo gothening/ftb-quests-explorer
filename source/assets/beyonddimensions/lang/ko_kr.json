@@ -13,7 +13,6 @@
   "menu.title.beyonddimensions.restocker_menu": "네트워크 보충기",
   "menu.title.beyonddimensions.stock_emitter_menu": "재고 신호기",
   "menu.title.beyonddimensions.primary_net_switcher": "주 네트워크 전환기",
-
   "tooltip.beyonddimensions.network_open_key": "[%s] 키를 눌러 차원 네트워크 열기",
   "tooltip.item.unstable_space_time.long_data": "시공간 안정화 중, %s회의 안정화 주기 남음. 항상 휴대하십시오.",
   "tooltip.beyonddimensions.item.xp_exchange": "손에 들었을 때: 우클릭으로 설정 열기\n저장 GUI에서: 우클릭으로 XP 저장, 액체 경험치를 좌클릭해 XP 회수",
@@ -22,11 +21,9 @@
   "tooltip.jade.beyonddimensions.net.permission.none": "없음",
   "config.jade.plugin_beyonddimensions.net_info": "네트워크 정보",
   "config.jade.plugin_beyonddimensions.contents": "장치 내용물",
-
   "istack.beyonddimensions.storage_num.item": "저장됨: %s개",
   "istack.beyonddimensions.storage_num.fluid": "저장됨: %smB",
   "istack.beyonddimensions.storage_num.long_type": "저장됨: %s",
-
   "key.categories.beyonddimensions": "차원을 넘어",
   "key.beyonddimensions.open_gui": "차원 네트워크 열기",
   "key.beyonddimensions.open_terminal_quick_key": "인벤토리에서 터미널 빠르게 열기",
@@ -37,7 +34,6 @@
   "key.beyonddimensions.open_magnet_gui_key": "네트워크 자석 GUI 열기",
   "key.beyonddimensions.open_primary_net_switcher_key": "주 네트워크 전환기 열기",
   "key.beyonddimensions.cycle_primary_net_key": "주 네트워크 순환 전환",
-
   "item.beyonddimensions.net_creater": "차원 네트워크 생성기",
   "item.beyonddimensions.net_member_inviter": "구성원 연결기",
   "item.beyonddimensions.net_manager_inviter": "관리자 연결기",
@@ -79,13 +75,11 @@
   "msg.beyonddimensions.machine_config_card.too_large": "설정 데이터가 너무 큽니다(%s KiB, 상한 %s KiB). 복사하지 않았습니다. 슬롯에서 데이터가 큰 아이템을 빼 주세요",
   "msg.beyonddimensions.matter_compress_ball.too_large": "서버가 거부함: 이 레시피는 데이터가 너무 큰 압축 물질 구체를 만들어 세이브를 불러오지 못하게 될 수 있습니다",
   "item.beyonddimensions.warden_soul_tag_item": "영혼 표식기",
-
   "menu.title.beyonddimensions.xp_exchange_menu": "경험치 막대 설정",
   "menu.text.beyonddimensions.net.default_name": "네트워크 #%s",
   "menu.text.beyonddimensions.primary_net_switcher.permission.member": "구성원",
   "menu.text.beyonddimensions.primary_net_switcher.permission.manager": "관리자",
   "menu.text.beyonddimensions.primary_net_switcher.permission.owner": "소유자",
-
   "block.beyonddimensions.net_control": "네트워크 제어기",
   "block.beyonddimensions.net_interface": "네트워크 인터페이스",
   "block.beyonddimensions.net_pathway": "차원 네트워크 통로",
@@ -103,14 +97,10 @@
   "block.beyonddimensions.ars_source_pathway": "차원 마력원 통로",
   "block.beyonddimensions.mana_pool_pathway": "차원 마나 풀",
   "block.beyonddimensions.schematicannon_pathway": "청사진 인터페이스",
-
   "fluid_type.beyonddimensions.xp_fluid": "액체 경험치",
-
   "creativetab.beyonddimensions.items": "초차원 - 아이템",
   "creativetab.beyonddimensions.blocks": "초차원 - 블록",
-
   "beyonddimensions.message.insufficient_materials": "재료가 부족합니다",
-
   "msg.beyonddimensions.network_created": "당신은 우주에 균열을 만들었습니다...",
   "msg.beyonddimensions.item_net_bound": "아이템이 %d번 네트워크에 바인딩됨",
   "msg.beyonddimensions.item_net_unbound": "아이템이 %d번 네트워크에서 바인딩 해제됨",
@@ -124,12 +114,10 @@
   "msg.beyonddimensions.cant_delete_net": "네트워크 삭제 불가 – 소유자만 가능합니다",
   "msg.beyonddimensions.item_net_destroyed": "소속된 네트워크를 삭제했습니다",
   "msg.beyonddimensions.net_gift_done": "%s번 네트워크 병합 성공",
-
   "types.beyonddimensions.energytype.name": "FE",
   "types.beyonddimensions.warden_soul_type.name": "워든의 영혼",
   "types.beyonddimensions.source_type.name": "마력원",
   "types.beyonddimensions.mana_type.name": "보타니아 마나",
-
   "msg.beyonddimensions.magnet.close": "자석 비활성화됨",
   "msg.beyonddimensions.magnet.open": "자석 활성화됨",
   "msg.beyonddimensions.magnet.itemclose": "자석 아이템 흡수 비활성화됨",

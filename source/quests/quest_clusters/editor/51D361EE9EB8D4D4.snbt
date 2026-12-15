@@ -1,0 +1,6 @@
+{
+	version: 1
+	chapter: "51D361EE9EB8D4D4"
+	background: "minecraft:textures/map/map_background.png"
+	prerequisites: ["07443A3474907A5A"]
+}

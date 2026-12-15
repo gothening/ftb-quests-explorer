@@ -10,7 +10,7 @@
 		string_id: "seeds"
 	}
 	loot_size: 1
-	order_index: 14
+	order_index: 6
 	rewards: [
 		{
 			count: 64

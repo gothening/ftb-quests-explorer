@@ -1,0 +1,9 @@
+{
+	version: 1
+	chapter: "11E8274851B3960C"
+	background: "_trailblazer:textures/quests/quests_backgrounds/sky.png"
+	prerequisites: [
+		"7641C28434802B50"
+		"3C626E598CBB7E05"
+	]
+}

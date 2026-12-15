@@ -73,9 +73,7 @@
   "advancements.avaritia.singularity.title": "深刻な在庫不足に陥っている",
   "advancements.avaritia.star_fuel.desc": "星が輝くための燃料を手に入れる",
   "advancements.avaritia.star_fuel.title": "恒星エネルギー",
-
   "attribute.name.generic.walking_speed": "歩行速度",
-
   "block.avaritia.blaze_cube_block": "ブレイズキューブブロック",
   "block.avaritia.compressed_chest": "圧縮チェスト",
   "block.avaritia.compressed_crafting_table": "圧縮作業台",
@@ -105,7 +103,6 @@
   "block.avaritia.soul_farmland": "魂の耕地",
   "block.avaritia.star_fuel_block": "恒星の燃料ブロック",
   "block.avaritia.tesseract": "テッセラクト",
-
   "button.avaritia.side_config_button_1": "入出力の設定",
   "button.avaritia.side_config_button_2": "クリックで六面の設定画面を開く",
   "button.avaritia.lock_button_1": "レシピがロックされている",
@@ -114,7 +111,6 @@
   "button.avaritia.lock_button_4": "レシピがある場合にクリックでロックする",
   "button.avaritia.eject_button_1": "素材の回収",
   "button.avaritia.eject_button_2": "クリックすると全ての素材がインベントリに返却される",
-
   "config.avaritia.axe_chain_count": "斧連鎖数",
   "config.avaritia.axe_chain_count.tooltip": "インフィニティの斧：連鎖破壊可能数",
   "config.avaritia.blade_slash_damage": "ブレードスラッシュの攻撃力",
@@ -221,14 +217,12 @@
   "config.jade.plugin_avaritia.compressor": "圧縮機",
   "config.jade.plugin_avaritia.crafting_table": "Avaritiaクラフト",
   "config.jade.plugin_avaritia.extreme_smithing": "至高の鍛冶",
-
   "container.end_crafting_table": "エンドの作業台",
   "container.extreme_crafting_table": "至高の作業台",
   "container.nether_crafting_table": "ネザーの作業台",
   "container.sculk_crafting_table": "スカルクの作業台",
   "container.extreme_smithing": "至高の鍛冶台",
   "container.infinity_chest": "§6数量: %s / %s",
-
   "death.attack.infinity": "%1$sは%2$sによって消し飛ばされた",
   "death.attack.infinity.0": "%1$sは引き裂かれた",
   "death.attack.infinity.1": "%1$sは引き裂かれた",
@@ -241,17 +235,14 @@
   "death.attack.infinity.player.2": "%1$sは%2$sによって存在から抹消された",
   "death.attack.infinity.player.3": "%1$sは%2$sによってオーバーキルされた",
   "death.attack.infinity.player.4": "%1$sは%2$sによって殲滅された",
-
   "direction.avaritia.down": "下面",
   "direction.avaritia.east": "東面",
   "direction.avaritia.north": "北面",
   "direction.avaritia.south": "南面",
   "direction.avaritia.up": "上面",
   "direction.avaritia.west": "西面",
-
   "effect.avaritia.burning": "燃焼",
   "effect.avaritia.burning.description": "20ティック（1秒）毎に最大体力の5%に相当する火炎ダメージを与える。\n\nこのデバフはモブの体力を減少させ、水または粉雪の中に入ることで低減できる。\n\n体力減少効果は、衰弱や毒に似ている。",
-
   "emi.category.avaritia.compressor": "ニュートロニウム圧縮機",
   "emi.category.avaritia.end_crafting_table": "エンドのクラフト",
   "emi.category.avaritia.extreme_crafting_table": "至高のクラフト",
@@ -261,7 +252,6 @@
   "emi.tooltip.avaritia.neutron_collector": "小さなニュートロンの収集",
   "emi.tooltip.avaritia.neutron_pile": "ニュートロニウム収集機を起動してしばらく待つことで、微量のニュートロンを得られるであろう",
   "emi.tooltip.shapeless.recipe": "不定形レシピ",
-
   "gui.avaritia.addChannel.tip1": "「%d」を追加",
   "gui.avaritia.addChannel.tip2": "§a左クリック§r：個人用に追加",
   "gui.avaritia.addChannel.tip3": "§d左SHIFT§r + §a左クリック§r：公開用に追加",
@@ -329,7 +319,6 @@
   "gui.avaritia.view.all": "§a全て",
   "gui.avaritia.view.fluid": "§a流体",
   "gui.avaritia.view.item": "§aアイテム",
-
   "info.avaritia.channel.add_success": "チャンネルの追加に成功しました：%s %s %s",
   "info.avaritia.channel.load_error": "チャンネルの読み込みエラー！",
   "info.avaritia.channel.load_finish": "チャンネルの読み込みが完了しました！",
@@ -340,7 +329,6 @@
   "info.avaritia.infinity_chest.load_finish": "インフィニティチェストの読み込みが完了しました！",
   "info.avaritia.infinity_chest.load_success": "インフィニティチェストの読み込みに成功しました：%s %s %s",
   "info.avaritia.infinity_chest.save_success": "インフィニティチェストの保存に成功しました：%s %s %s",
-
   "item.avaritia.blaze_axe": "ブレイズの手斧",
   "item.avaritia.blaze_bow": "ブレイズの輝く弓",
   "item.avaritia.blaze_cube": "ブレイズキューブ",
@@ -399,10 +387,8 @@
   "item.avaritia.star_fuel": "恒星の燃料",
   "item.avaritia.ultimate_stew": "森羅万象のシチュー",
   "item.avaritia.upgrade_smithing_template": "アップグレードの鍛冶型",
-
   "itemGroup.tab.Infinity": "Re:Avaritia",
   "itemGroup.tab.Singularity": "Avaritia：シンギュラリティ",
-
   "jei.category.avaritia.compressor": "ニュートロニウム圧縮機",
   "jei.category.avaritia.end_crafting_table": "エンドのクラフト",
   "jei.category.avaritia.extreme_crafting_table": "至高のクラフト",
@@ -417,17 +403,13 @@
   "jei.tooltip.avaritia.neutron_pile": "ニュートロニウム収集機を起動してしばらく待つことで、微量のニュートロンを得られるであろう",
   "jei.tooltip.avaritia.refined_coal": "ブレイズの手斧で原木を切り倒すと得られるであろう...",
   "jei.tooltip.shapeless.recipe": "不定形レシピ",
-
   "key.avaritia.categories": "Avaritia キーバインド",
   "key.avaritia.config": "Avaritia 設定を開く",
   "key.avaritia.filter": "フィルタースクリーンを開く",
   "key.avaritia.neutron_ring": "ニュートロニウムのリングを開く",
-
   "rarity.cosmic.name": "コズミック",
   "rarity.legend.name": "レジェンド",
-
   "screen.avaritia.side_config.title": "搬入出設定",
-
   "singularity.avaritia.aluminum": "アルミニウム",
   "singularity.avaritia.amethyst_shard": "アメジストの欠片",
   "singularity.avaritia.blue_ice": "青氷",
@@ -457,10 +439,8 @@
   "singularity.avaritia.titanium": "チタン",
   "singularity.avaritia.uranium": "ウラン",
   "singularity.avaritia.zinc": "亜鉛",
-
   "title.avaritia.config.title": "Re:Avaritia",
   "title.avaritia.resourcepack": "Avaritia 旧リソースパック",
-
   "tooltip.armor.desc": "防御力",
   "tooltip.armor_toughness.desc": "防具強度",
   "tooltip.avaritia.active": "%sモード有効！",

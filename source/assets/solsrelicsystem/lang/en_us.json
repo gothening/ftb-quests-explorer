@@ -51,8 +51,7 @@
   "solsrelicsystem.anvil.locked": "This relic is locked!",
   "solsrelicsystem.dust.reroll_success": "Sub-stats rerolled! [R%d]",
   "solsrelicsystem.dust.reroll_kept_old": "Kept previous sub-stats.",
-  "solsrelicsystem.dust.pity_triggered": "★ Pity activated! Guaranteed max roll."
-  ,
+  "solsrelicsystem.dust.pity_triggered": "★ Pity activated! Guaranteed max roll.",
   "solsrelicsystem.label.main_stat": "Main Stat",
   "solsrelicsystem.label.sub_stats": "Sub-Stats",
   "solsrelicsystem.label.no_sub_stats": "No Sub-Stats",

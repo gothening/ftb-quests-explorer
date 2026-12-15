@@ -1,6 +1,7 @@
 {
+	autofocus_id: "7A03F6BC8C73804F"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "awt_diamond"
 	filename: "11e8274851b3960c"
 	group: "387494013EF92831"
 	icon: {
@@ -10,10 +11,7347 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "11E8274851B3960C"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "68D255B733799188"
+			image: "_trailblazer:textures/quests/quests_backgrounds/grassland.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.3d
+			y: 23.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "5D8341B5922E172D"
+			image: "_trailblazer:textures/quests/quests_backgrounds/shallow_water.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 36.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "305F2A476DF384A8"
+			image: "_trailblazer:textures/quests/quests_backgrounds/beach.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 33.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "510089A59D3B58B7"
+			image: "_trailblazer:textures/quests/quests_backgrounds/desert.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.3d
+			y: 27.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "6FB92F190ED555B8"
+			image: "_trailblazer:textures/quests/quests_backgrounds/deep_water.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 40.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "00FF4D8C22A77B8B"
+			image: "_trailblazer:textures/quests/quests_backgrounds/forest.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 45.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "46681A8E500D9614"
+			image: "_trailblazer:textures/quests/quests_backgrounds/rainforest.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 49.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "7120E054D4A56FF7"
+			image: "quark:block/bamboo_post_connect"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: 44.6d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "273E1866D9BA1337"
+			image: "_trailblazer:textures/quests/quests_backgrounds/savanna.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 53.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "6F168C118AFF02DC"
+			image: "_trailblazer:textures/quests/quests_backgrounds/mountain.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -11.0d
+			y: 57.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "1DC77A537FFACB88"
+			image: "_trailblazer:textures/quests/quests_backgrounds/swamp.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -11.0d
+			y: 61.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "20C102F750C8431B"
+			image: "_trailblazer:textures/quests/quests_backgrounds/snowfield.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -11.0d
+			y: 66.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font草地"
+			color: 5635925
+			height: 0.4583333333333333d
+			id: "67D0B0CF0DAC1898"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -29.8d
+			y: 23.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font沙漠"
+			color: 16755200
+			height: 0.4583333333333333d
+			id: "57A8977C9F152F55"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -29.8d
+			y: 27.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font沙滩"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "7EDEA70575D1B250"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 33.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font浅海"
+			color: 5636095
+			height: 0.4583333333333333d
+			id: "730E6AA88087B8CF"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 36.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font深海"
+			color: 43690
+			height: 0.4583333333333333d
+			id: "5C966454631C118A"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 40.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font森林"
+			color: 8388504
+			height: 0.4583333333333333d
+			id: "79EA0E41CBD2A366"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 45.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font丛林"
+			color: 43520
+			height: 0.4583333333333333d
+			id: "73BDDA295E4F3BDB"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 49.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font热带草原"
+			color: 43520
+			height: 0.4583333333333333d
+			id: "41FA3E59CBF332B3"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 53.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font山地"
+			color: 5592405
+			height: 0.4583333333333333d
+			id: "21618DA1DC950E11"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 57.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font沼泽"
+			color: 20992
+			height: 0.4583333333333333d
+			id: "44DD4634F5801AF5"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 61.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font雪原"
+			height: 0.4583333333333333d
+			id: "34258D62347285A4"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -30.0d
+			y: 66.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "14F452B5A78CD12C"
+			image: "_trailblazer:textures/quests/quests_backgrounds/beach.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.0d
+			x: -10.5d
+			y: 30.5d
+		}
+	]
 	order_index: 3
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "5E27EF49DA575E9C"
+			rewards: [{
+				id: "082F7136DE2A22EF"
+				item: {
+					count: 1
+					id: "primogemcraft:lucky_special_ticket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "awt:trailblaze/trailbiologist_1"
+				criterion: ""
+				id: "3AB1CA62C332C175"
+				type: "advancement"
+			}]
+			x: -11.8d
+			y: 18.5d
+		}
+		{
+			dependencies: ["5E27EF49DA575E9C"]
+			entity_vis_size: 1.0f
+			id: "7B6CE4BC428A5043"
+			rewards: [{
+				count: 2
+				id: "48EA721CF167CC69"
+				item: {
+					count: 1
+					id: "primogemcraft:lucky_special_ticket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "awt:trailblaze/trailbiologist_2"
+				criterion: ""
+				id: "3A51E8BEA8CC67B6"
+				type: "advancement"
+			}]
+			x: -10.3d
+			y: 18.5d
+		}
+		{
+			dependencies: ["7B6CE4BC428A5043"]
+			entity_vis_size: 1.0f
+			id: "2DA59FC138054861"
+			rewards: [{
+				count: 5
+				id: "5795F2DC50F98BB3"
+				item: {
+					count: 1
+					id: "primogemcraft:lucky_special_ticket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "awt:trailblaze/trailbiologist_3"
+				criterion: ""
+				id: "0FF4B3DC9CDF02E2"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 18.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07F0A0074A43E685"
+			rewards: [{
+				count: 5
+				id: "7651BBF192EE745B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/spyglass_at_parrot"
+				criterion: ""
+				id: "77C115BDE2533C45"
+				type: "advancement"
+			}]
+			x: -11.8d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "12DB62230BA65B52"
+			rewards: [{
+				count: 5
+				id: "2E8BC03FECDC4BB1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/spyglass_at_ghast"
+				criterion: ""
+				id: "55CDF04E6EF7E875"
+				type: "advancement"
+			}]
+			x: -10.3d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B10585D2A80522E"
+			rewards: [{
+				count: 5
+				id: "3EF70FCF50C0A836"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/spyglass_at_dragon"
+				criterion: ""
+				id: "62F4D484D927B6AB"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A03F6BC8C73804F"
+			rewards: [{
+				id: "79FAF3DD3AF4C9A8"
+				item: {
+					count: 1
+					id: "minecraft:cartography_table"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2929718652E1E1FF"
+				type: "checkmark"
+			}]
+			x: -10.3d
+			y: 17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62EB3F42CAEED1D3"
+			rewards: [{
+				count: 5
+				id: "615914433EC22AFA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "61FBC0CE89F4F349"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:bamboorat"
+				type: "observation"
+			}]
+			x: -21.0d
+			y: 45.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58F9E7E25D7CAD64"
+			rewards: [{
+				count: 5
+				id: "509143FAE0DF5E9E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "524144A0EB2B472D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:mouse"
+				type: "observation"
+			}]
+			x: -17.3d
+			y: 23.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "415C3046E8CDBAAA"
+			rewards: [{
+				count: 5
+				id: "5B14A2C2376E459A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "45E39CBC493DA7FB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:armadillo"
+				type: "observation"
+			}]
+			x: -18.8d
+			y: 27.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47C9182D68D73542"
+			rewards: [{
+				count: 5
+				id: "5A538B1D5EE7E55E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "46CF1D6C8A13859B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:bat"
+				type: "observation"
+			}]
+			x: -22.0d
+			y: 56.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "640982F75DD4F44D"
+			rewards: [{
+				count: 5
+				id: "783CB1C94E3CBE92"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6D1C938BE90B94B8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:camel"
+				type: "observation"
+			}]
+			x: -26.8d
+			y: 26.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6565589D96972E5E"
+			rewards: [{
+				count: 5
+				id: "4EDED04083B218B5"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "67945D99DFC52D2A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cat"
+				type: "observation"
+			}]
+			x: -4.800000000000001d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "73678BC802EB2958"
+			rewards: [{
+				count: 5
+				id: "7A6DF2A5B1A3214F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "40A7CC1F1AECE8FC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cow"
+				type: "observation"
+			}]
+			x: -12.8d
+			y: 23.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4192E8AE8048991D"
+			rewards: [{
+				count: 5
+				id: "544EECFEA8D99484"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "64865E530CFFA5E8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:dolphin"
+				type: "observation"
+			}]
+			x: -14.0d
+			y: 36.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E37454458A0A271"
+			rewards: [{
+				count: 5
+				id: "65537EC7FCFF1835"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "66B09896057FE951"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:donkey"
+				type: "observation"
+			}]
+			x: 3.599999999999998d
+			y: 22.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61C46F05EE0C6D4A"
+			rewards: [{
+				count: 5
+				id: "7A918B8518111D76"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7A42C6F7129D3A65"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:fox"
+				type: "observation"
+			}]
+			x: -26.0d
+			y: 45.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "547F7CEB91459F67"
+			rewards: [{
+				count: 5
+				id: "6EBFFE4E6ABF5F6D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "55BD0B7A30EFDACB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:goat"
+				type: "observation"
+			}]
+			x: -8.0d
+			y: 57.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "42FB102247BE8EF6"
+			rewards: [{
+				count: 5
+				id: "64E7E76CDA2AF5D1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "51EC7AA100F73265"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:horse"
+				type: "observation"
+			}]
+			x: -8.8d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "647C454196D72A49"
+			rewards: [{
+				count: 5
+				id: "6623770C72A28FB6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E9B97EA969B1F80"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:llama"
+				type: "observation"
+			}]
+			x: -21.8d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6D84A1120CC507B2"
+			rewards: [{
+				count: 5
+				id: "75880F76AD93F5F5"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "606765F1AC9E95E9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:mule"
+				type: "observation"
+			}]
+			x: -6.800000000000001d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "560701FF68827EA1"
+			rewards: [{
+				count: 5
+				id: "5143F690C70607EA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4495EB8A7B58FD19"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:ocelot"
+				type: "observation"
+			}]
+			x: -14.0d
+			y: 49.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5627BB16F1BDB945"
+			rewards: [{
+				count: 5
+				id: "4D23C2592CC444D2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6F1D8EE4939313B7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:panda"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 44.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "50D48ECDA95631E6"
+			rewards: [{
+				count: 5
+				id: "641C04079A24C698"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7682BF746ED00FBF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:pig"
+				type: "observation"
+			}]
+			x: -14.8d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5B2B8583F2692C2B"
+			rewards: [{
+				count: 5
+				id: "6404262BFA2C81DA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "41583E08382D21E5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:polar_bear"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 66.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B0A83F014CD1A53"
+			rewards: [{
+				count: 5
+				id: "464425A2C4907FE3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5C905EE820B84935"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:rabbit"
+				type: "observation"
+			}]
+			x: -9.2d
+			y: 26.8d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "669BD51127D2CF32"
+			rewards: [{
+				count: 5
+				id: "4C796279E2F9B0BB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "50087DF30BB577F6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:sheep"
+				type: "observation"
+			}]
+			x: -25.8d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64B1CDAEA204488B"
+			rewards: [{
+				count: 5
+				id: "52FB9B9A7EEB046B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "60710C766905E7AA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:wolf"
+				type: "observation"
+			}]
+			x: -15.0d
+			y: 45.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "745E0DD8C818F522"
+			rewards: [{
+				count: 5
+				id: "622776BC68C15376"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4EEF482341879A25"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:bear"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 44.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5214FA1BCACAC268"
+			rewards: [{
+				count: 5
+				id: "607B70C64244E81C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6AE583B7ED361B2D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:black_bear"
+				type: "observation"
+			}]
+			x: -17.0d
+			y: 44.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "52BEF685B770662E"
+			rewards: [{
+				count: 5
+				id: "6B369A7E689BD56A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "422AFFE6793E14A0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:boar"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 44.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "414934FC0697C3A7"
+			rewards: [{
+				count: 5
+				id: "5959ECC06F659A12"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "79AA21F051FA5501"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:capybara"
+				type: "observation"
+			}]
+			x: -27.0d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6315A5F0D1B88A0D"
+			rewards: [{
+				count: 5
+				id: "5DE8882DDAB1A77A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6787CBAFF8FF8565"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:deer"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: 44.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F226185E33F4B32"
+			rewards: [{
+				count: 5
+				id: "5F842B1FC61084B1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6F96C43019BE62E6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:elephant"
+				type: "observation"
+			}]
+			x: -3.0d
+			y: 53.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 2.0d
+			id: "63A605750F2ACA4F"
+			rewards: [{
+				count: 5
+				id: "6857D45428DAAE53"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4C1AD2C0D7875D17"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:giraffe"
+				type: "observation"
+			}]
+			x: -3.0d
+			y: 44.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.8d
+			id: "513631DBF593D62C"
+			rewards: [{
+				count: 5
+				id: "4D1480C37E761013"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6EF6B43B34817B24"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:hedgehog"
+				type: "observation"
+			}]
+			x: -3.8000000000000007d
+			y: 27.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "655DDC0D1F54EC21"
+			rewards: [{
+				count: 5
+				id: "5D2E63412DD214FB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "59EB0F1EB6774B05"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:hippo"
+				type: "observation"
+			}]
+			x: -24.0d
+			y: 60.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5DA4B7518ECF5230"
+			rewards: [{
+				count: 5
+				id: "5E017225070EDE12"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5C1409562E67B610"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:lion"
+				type: "observation"
+			}]
+			x: 2.1999999999999993d
+			y: 26.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "46C743CCCA307209"
+			rewards: [{
+				count: 5
+				id: "48EAD0B97D36E971"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "67F49063DB99DBCF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:mammoth"
+				type: "observation"
+			}]
+			x: -3.0d
+			y: 66.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "526C073DBD6ED047"
+			rewards: [{
+				count: 5
+				id: "7A9E2B56CFCAA46D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5088D34C8B5DAA54"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:mole"
+				type: "observation"
+			}]
+			x: -0.5d
+			y: 56.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "539BE413ADC26136"
+			rewards: [{
+				count: 5
+				id: "7D68B249F4E1BD65"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "673C828B4B21BCAF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:rat"
+				type: "observation"
+			}]
+			x: -16.6d
+			y: 23.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40C97525F6EACD93"
+			rewards: [{
+				count: 5
+				id: "5906D12AF3A3D525"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7C747D2D9A25D4FD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:rhino"
+				type: "observation"
+			}]
+			x: -27.0d
+			y: 53.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "63B9DD0273513668"
+			rewards: [{
+				count: 5
+				id: "72B9EE8F1CEA1F2D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "74044D986AB467C4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:tiger"
+				type: "observation"
+			}]
+			x: -19.0d
+			y: 44.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 2.0d
+			id: "411B4817E0083D29"
+			rewards: [{
+				count: 5
+				id: "5C38BA31C6DC2B34"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "41D9F1755BAD568A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:whale"
+				type: "observation"
+			}]
+			x: -8.5d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "682BEF26957108EC"
+			rewards: [{
+				count: 5
+				id: "7F0383E0CE51CE5B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4E44CF252BF00578"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:zebra"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: 53.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "799CD79C32F6B4BA"
+			rewards: [{
+				count: 5
+				id: "67783DDB7505D5A3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5412D62CBFF907EE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:hamster"
+				type: "observation"
+			}]
+			x: -1.5d
+			y: 45.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "487BBFA737F609D8"
+			rewards: [{
+				count: 5
+				id: "6D69F6157D233C3C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "60C008A27F811730"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:sea_cow"
+				type: "observation"
+			}]
+			x: -13.5d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68E78A1AABED49E3"
+			rewards: [{
+				count: 5
+				id: "657E4A419EDB79B7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.2d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4970A60AEBD2A8B8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:seal"
+				type: "observation"
+			}]
+			x: -14.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4D74FE62B4147553"
+			rewards: [{
+				count: 5
+				id: "6A0472E0BF444EEB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4896BEA2AB4ACBC2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:bighorn_sheep"
+				type: "observation"
+			}]
+			x: -18.0d
+			y: 49.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "709E8FC3AB596C12"
+			rewards: [{
+				count: 5
+				id: "7E1572EC92B5F271"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7A2E4A27FBE131C4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:boar"
+				type: "observation"
+			}]
+			x: -22.0d
+			y: 49.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 2.0d
+			id: "77B18E4D30CE14F5"
+			rewards: [{
+				count: 5
+				id: "638403656D89C069"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.2d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "504B57FF1FB985FC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:deer"
+				type: "observation"
+			}]
+			x: -9.6d
+			y: 44.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "450088D9ABDD6C7B"
+			rewards: [{
+				count: 5
+				id: "5F5AFA49F52179BC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "68DD228E03F4B4A6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:dwarf_rabbit"
+				type: "observation"
+			}]
+			x: -18.8d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "616723663C87A749"
+			rewards: [{
+				count: 5
+				id: "6609F838E8C9D0F7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5834983CC56500A5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:squirrel"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 49.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7C6F9988A2967B21"
+			rewards: [{
+				count: 5
+				id: "628FF2A316D0B826"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "58EE942494E17675"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:turkey"
+				type: "observation"
+			}]
+			x: 2.6999999999999993d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5DF20D032B54C856"
+			rewards: [{
+				count: 5
+				id: "577D75634D69FB9E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4519421165D1C27F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:chicken"
+				type: "observation"
+			}]
+			x: -10.8d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BDD15A2BBAA0187"
+			rewards: [{
+				count: 5
+				id: "4308929F351ADB3C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7419D6201B87339C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:parrot"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: 48.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47E6B35E2AFDF918"
+			rewards: [{
+				count: 5
+				id: "51C3D804C711022E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6DE1F01136D95976"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:bird"
+				type: "observation"
+			}]
+			x: -18.3d
+			y: 20.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6E1BE301FAC70992"
+			rewards: [{
+				count: 5
+				id: "6366A1A3AEA6D05C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7B8892DFEBEF79F6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:duck"
+				type: "observation"
+			}]
+			x: -23.3d
+			y: 23.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "70643E29A3D09ECB"
+			rewards: [{
+				count: 5
+				id: "732382DD35616DFF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6145A816A142B6FB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:ostrich"
+				type: "observation"
+			}]
+			x: -24.0d
+			y: 53.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "565CC415C013947B"
+			rewards: [{
+				count: 5
+				id: "755A228B7D07400D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "40EF7BBFA5763500"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:turkey"
+				type: "observation"
+			}]
+			x: -16.0d
+			y: 53.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47804194FB8B07D6"
+			rewards: [{
+				count: 5
+				id: "6C2A4C27D869FD23"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "42D25BF7326431D0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:vulture"
+				type: "observation"
+			}]
+			x: -22.8d
+			y: 20.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4441960F888D03DC"
+			rewards: [{
+				count: 5
+				id: "668F6B42A5EDA3A4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "625597871DF86893"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "nomansland:goose"
+				type: "observation"
+			}]
+			x: -3.3000000000000007d
+			y: 23.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "71999506E1D559D7"
+			rewards: [{
+				count: 5
+				id: "712604C7FD7D20A0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "572A42318EFD0475"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:booby"
+				type: "observation"
+			}]
+			x: 5.699999999999999d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F447C6DC60CCE7D"
+			rewards: [{
+				count: 5
+				id: "72D9C420840371FC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E5A2F285273EC8C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:dodo"
+				type: "observation"
+			}]
+			x: 6.699999999999999d
+			y: 23.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7462FFA9EDEDD773"
+			rewards: [{
+				count: 5
+				id: "52536FE35E7C11C0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4F3EE5E66EF5956B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:penguin"
+				type: "observation"
+			}]
+			x: -21.5d
+			y: 65.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E4295BDE51B1A57"
+			rewards: [{
+				count: 5
+				id: "5348AE879409E3AA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6F1A223C012EA71A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:raven"
+				type: "observation"
+			}]
+			x: -25.0d
+			y: 49.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "638ECB4A5108B908"
+			rewards: [{
+				count: 5
+				id: "5D36CF75A98031B2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "69E4D38DA9E966E1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "twilightforest:tiny_bird"
+				type: "observation"
+			}]
+			x: -5.800000000000001d
+			y: 19.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "45C2FC87A273035C"
+			rewards: [{
+				count: 5
+				id: "7E349FD742796F27"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E8372087AAC2817"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:turtle"
+				type: "observation"
+			}]
+			x: -23.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "56A90E079E21851F"
+			rewards: [{
+				count: 5
+				id: "415B4D6EAA4DE77B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.4d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4EA4D3281C373C6F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:turtle"
+				type: "observation"
+			}]
+			x: -17.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A82D5600CDDF7FD"
+			rewards: [{
+				count: 5
+				id: "48B1F453E8AF89D2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6F0AA5C6F587ECBD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:alligator"
+				type: "observation"
+			}]
+			x: -25.5d
+			y: 33.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B129DE9CC50DE2E"
+			rewards: [{
+				count: 5
+				id: "7D6B1D81E3F3AAEA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5568E2CFC60D9A4A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:komodo_dragon"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 60.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E7681115D4FFECD"
+			rewards: [{
+				count: 5
+				id: "59E96238907E75C8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "46E0B4477F8AFC8E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:lizard"
+				type: "observation"
+			}]
+			x: -12.8d
+			y: 27.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7CAF8374548FB3AE"
+			rewards: [{
+				count: 5
+				id: "5F1FAE797346CFB7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "65FB8A13D0093691"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:snake"
+				type: "observation"
+			}]
+			x: -16.5d
+			y: 61.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7215D7E2E00E65B5"
+			rewards: [{
+				count: 5
+				id: "504299318069CFED"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "450EEE82570648C3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:tortoise"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 56.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7B1B353E6F970E7C"
+			rewards: [{
+				count: 5
+				id: "5E00DDEC3EFFE7E1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7E8068EEB0122456"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "nomansland:tortoise"
+				type: "observation"
+			}]
+			x: 5.5d
+			y: 57.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66F3AA51E5F44079"
+			rewards: [{
+				count: 5
+				id: "4FB891275962143C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "540FD2A323A8ABCD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:iguana"
+				type: "observation"
+			}]
+			x: -12.5d
+			y: 49.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4CBC710EA957C3A6"
+			rewards: [{
+				count: 5
+				id: "7A8E34442DA52A2C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5A19D09A536BAAA7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:marine_iguana"
+				type: "observation"
+			}]
+			x: -20.0d
+			y: 41.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "541AF4BD3A7F3FA0"
+			rewards: [{
+				count: 5
+				id: "51B07FADED79DE9B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "42874D2E5A866FF2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:bullfrog"
+				type: "observation"
+			}]
+			x: -8.0d
+			y: 60.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "44C85FA7978DA9F5"
+			rewards: [{
+				count: 5
+				id: "572FB2CA3B09B196"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "76CB504EF7AB452A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:axolotl"
+				type: "observation"
+			}]
+			x: 3.0d
+			y: 61.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A5E4778BBAAFEC5"
+			rewards: [{
+				count: 5
+				id: "7B92E76087A78891"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7B5EF64C85642CAB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:frog"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: 61.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4F82AB8B1F238C72"
+			rewards: [{
+				count: 5
+				id: "75398CF9645E18E1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5DEE483E857767DE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:tadpole"
+				type: "observation"
+			}]
+			x: -5.0d
+			y: 61.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C04B0D214882F26"
+			rewards: [{
+				count: 5
+				id: "7924FF6316C1ACAA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "776B8489E14D48E6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:bass"
+				type: "observation"
+			}]
+			x: 0.3d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7D0A71BA51AEF12C"
+			rewards: [{
+				count: 5
+				id: "4FAC8BBF93437213"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "756A0FC630C39C34"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:bighead_carp"
+				type: "observation"
+			}]
+			x: -0.6d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6C348BB8A88E7878"
+			rewards: [{
+				count: 5
+				id: "6CDD7BF5FD078F5A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5C664E1DD75C2600"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:black_carp"
+				type: "observation"
+			}]
+			x: 2.4d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "565683E0090E56FD"
+			rewards: [{
+				count: 5
+				id: "779399060922DE03"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "765E76A006AD9159"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:black_fish"
+				type: "observation"
+			}]
+			x: 3.9d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72F2C6CBD965B3AB"
+			rewards: [{
+				count: 5
+				id: "52F9AAE5B4FDC4EC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "69F55F278DFB2C27"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:catfish"
+				type: "observation"
+			}]
+			x: 5.1d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "413240BEBD10BF88"
+			rewards: [{
+				count: 5
+				id: "6BF38533245ABD76"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7AF979C328D2D901"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:chinese_carp"
+				type: "observation"
+			}]
+			x: -26.4d
+			y: 37.199999999999996d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "485FFD275965CD0D"
+			rewards: [{
+				count: 5
+				id: "7A688EA19E5D8824"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E375FB3D377475B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:crucian_carp"
+				type: "observation"
+			}]
+			x: -6.8999999999999995d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5A89BCB61A3830E7"
+			rewards: [{
+				count: 5
+				id: "4376BB5F7C5CE109"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "70AAE4CFE1829B6A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:eel"
+				type: "observation"
+			}]
+			x: -5.3999999999999995d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F224AD7C8AB5D36"
+			rewards: [{
+				count: 5
+				id: "6609F4826C9E7F86"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5DEC01B121BA04A0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:goby"
+				type: "observation"
+			}]
+			x: -3.5d
+			y: 36.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7B94903C7692C3BE"
+			rewards: [{
+				count: 5
+				id: "5BB4B9F230456C67"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7FDD9508AC6FCE79"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:grass_carp"
+				type: "observation"
+			}]
+			x: -1.7999999999999998d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61EE60E83ED7AA8B"
+			rewards: [{
+				count: 5
+				id: "58AD020B9A666060"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4DF0730EE2E66850"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:loach"
+				type: "observation"
+			}]
+			x: -15.299999999999999d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5135E30D73081357"
+			rewards: [{
+				count: 5
+				id: "630687750946C7BA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "431B273357972C90"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:mandarin_fish"
+				type: "observation"
+			}]
+			x: -20.7d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "50D9E2262E47110B"
+			rewards: [{
+				count: 5
+				id: "4C8CF225F10D11FC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5955C269C781CA86"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:pleco"
+				type: "observation"
+			}]
+			x: -23.099999999999998d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "41744570D83C29DE"
+			rewards: [{
+				count: 5
+				id: "4AB5C31BD39F68B8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4715D552B38846F1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:rectum"
+				type: "observation"
+			}]
+			x: -11.1d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C2BEF0E2E1802F5"
+			rewards: [{
+				count: 5
+				id: "718B11A00B3614D9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5459D48B4D183BFB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:redfin"
+				type: "observation"
+			}]
+			x: -8.4d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F5ED5DF007D1BBF"
+			rewards: [{
+				count: 5
+				id: "65F396FBA55D25F2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "59751F5FC7D57631"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:silver_carp"
+				type: "observation"
+			}]
+			x: -21.599999999999998d
+			y: 36.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5AF76A99E0343618"
+			rewards: [{
+				count: 5
+				id: "55036DC1E29112FB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "69182A03F1C4DED5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:tench"
+				type: "observation"
+			}]
+			x: -20.099999999999998d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5D1E4F95CCFC107C"
+			rewards: [{
+				count: 5
+				id: "53B58EA6D1987233"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "43DB07EB741AF171"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:tilapia"
+				type: "observation"
+			}]
+			x: -18.9d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "405B32C005FDC33D"
+			rewards: [{
+				count: 5
+				id: "755FB3613FA4E318"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7EAEBD678874ABD9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:salmon"
+				type: "observation"
+			}]
+			x: -16.8d
+			y: 37.199999999999996d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A5629D2E0B37F15"
+			rewards: [{
+				count: 5
+				id: "658A58997889A547"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4D3776CEFE1476D4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:bass"
+				type: "observation"
+			}]
+			x: -25.799999999999997d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "562CA4250DE324F8"
+			rewards: [{
+				count: 5
+				id: "5F32016F82FF97B3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "76AA84C18740A531"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:catfish"
+				type: "observation"
+			}]
+			x: -24.599999999999998d
+			y: 36.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7DF6515E7F28AC01"
+			rewards: [{
+				count: 5
+				id: "4927A309F14B697A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5BB92771631A1312"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:piranha"
+				type: "observation"
+			}]
+			x: -23.7d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E539C833A5BCBAF"
+			rewards: [{
+				count: 5
+				id: "5DD8BD70C77A700D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6EE9F1C6EAF315FD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "nomansland:billhook_bass"
+				type: "observation"
+			}]
+			x: -22.5d
+			y: 36.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.5d
+			id: "40300433E2DAF8BD"
+			rewards: [{
+				count: 5
+				id: "6DE9D08B57E98D81"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4BD350A494C14A05"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:anglerfish"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.5d
+			id: "68F87FB1C10E19B0"
+			rewards: [{
+				count: 5
+				id: "76928E2C5589CD87"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5B3F7A32058DAC95"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:chinese_mackerel"
+				type: "observation"
+			}]
+			x: -25.0d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "7D9FE63C698A3465"
+			rewards: [{
+				count: 5
+				id: "4A760329FCB12025"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "44CE4C6BC2E8B929"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:grouper"
+				type: "observation"
+			}]
+			x: -23.5d
+			y: 39.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "50CAEE0F89CF00FA"
+			rewards: [{
+				count: 5
+				id: "6CB1915FFE16C14F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "70BD4E55BF9B2350"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:hairtail"
+				type: "observation"
+			}]
+			x: -3.5d
+			y: 41.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "5004C321E0100E1D"
+			rewards: [{
+				count: 5
+				id: "506BBB8EEF5F3858"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "657E8357E5A6EFD4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:japanese_halfbeak"
+				type: "observation"
+			}]
+			x: 1.5d
+			y: 41.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.5d
+			id: "62BD112C748ED62F"
+			rewards: [{
+				count: 5
+				id: "55EC1A5F36EE8A18"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7476A62646AA513E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:pacific_saury"
+				type: "observation"
+			}]
+			x: -26.75d
+			y: 40.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "7D4793D7E0EFE53B"
+			rewards: [{
+				count: 5
+				id: "655F93F5C76F5A49"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "77B23D776E70CC2A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:sardine"
+				type: "observation"
+			}]
+			x: -24.0d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "792CC733861F0D23"
+			rewards: [{
+				count: 5
+				id: "61B9C903818E2595"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7FCF78799F8150A4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:silvery_pomfret"
+				type: "observation"
+			}]
+			x: -22.5d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.5d
+			id: "774A67D3B07B4361"
+			rewards: [{
+				count: 5
+				id: "4374BFB25C8C33FC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "66A1802C506B589D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:swordfish"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "7E20E8296AC11189"
+			rewards: [{
+				count: 5
+				id: "71F82F4596695F38"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5706FCDE6BFC8A54"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:tuna"
+				type: "observation"
+			}]
+			x: -20.75d
+			y: 40.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "69E5EDF0B5C1D003"
+			rewards: [{
+				count: 5
+				id: "5F6F30CC73B13128"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "590E441BB54A861D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cod"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "6800CEA817E803F6"
+			rewards: [{
+				count: 5
+				id: "6CB73AF606AF471C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "795281108BF3E06B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:pufferfish"
+				type: "observation"
+			}]
+			x: -27.0d
+			y: 37.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "784CEE933919240F"
+			rewards: [{
+				count: 5
+				id: "6E2D4BA9C1C98797"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "540FB73BF6045ECD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:tropical_fish"
+				type: "observation"
+			}]
+			x: -20.5d
+			y: 39.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "70A33E61C01C8015"
+			rewards: [{
+				count: 5
+				id: "76DB52E81FF700FB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "753A12FE1C7750A6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:anglerfish"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "675E483037DA0272"
+			rewards: [{
+				count: 5
+				id: "43981C0C64F9A83F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7F01EA31EE567830"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:blobfish"
+				type: "observation"
+			}]
+			x: -15.0d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "6CBA4C27FCB35788"
+			rewards: [{
+				count: 5
+				id: "4EECA4A692E965AA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6EF12DDF31BB115A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:great_white_shark"
+				type: "observation"
+			}]
+			x: -19.0d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "7B79D2DF4609EB72"
+			rewards: [{
+				count: 5
+				id: "4485AE075BE5B1F8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "51AB894EDADBEAA3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:ray"
+				type: "observation"
+			}]
+			x: -18.0d
+			y: 41.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "6E7D050F2D7AA95B"
+			rewards: [{
+				count: 5
+				id: "47144A4093A5EBDC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "555A407CAE58C3C5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:angler_fish"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 41.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "4F6C2016D4D2CBA0"
+			rewards: [{
+				count: 5
+				id: "634F09F28CC3F140"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "555E5C3AF2D6DC33"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:barracuda"
+				type: "observation"
+			}]
+			x: -14.0d
+			y: 41.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "72F5A2DFBE19D1D1"
+			rewards: [{
+				count: 5
+				id: "443257059F303DEA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "692280B7A8503F19"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:blenny"
+				type: "observation"
+			}]
+			x: 4.5d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "5E4D797A31314F5A"
+			rewards: [{
+				count: 5
+				id: "4300B25CBEF77BDA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5D3D9C02C204D107"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:bluefish"
+				type: "observation"
+			}]
+			x: -10.5d
+			y: 39.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "4C945687A3948BBC"
+			rewards: [{
+				count: 5
+				id: "44547AA5B2F32D32"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5D89AE7D454D10A0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:herring"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "6FC28DB08D9A34AC"
+			rewards: [{
+				count: 5
+				id: "7B6A9E34E112405F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4190C76F3A46577E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:pilot_fish"
+				type: "observation"
+			}]
+			x: 5.5d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "79834E7DB2C107CC"
+			rewards: [{
+				count: 5
+				id: "637AAE7667811C49"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "699C934811E3E7E8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:seahorse"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 40.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4FAB5724A152BFEF"
+			rewards: [{
+				count: 5
+				id: "7F181BD7E79D75AB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.4d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "73F429868FF94CE3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:sunfish"
+				type: "observation"
+			}]
+			x: -16.5d
+			y: 40.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "7ADCCEE59CCA171B"
+			rewards: [{
+				count: 5
+				id: "718B57ADF5EAB063"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5C929D0A19019671"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:tuna"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65DABDB862F0348A"
+			rewards: [{
+				count: 5
+				id: "4E9BCC28B0DBB02B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "64CB4797598222E3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:brown_crab"
+				type: "observation"
+			}]
+			x: -16.0d
+			y: 37.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4812CA0BE8A1F3FC"
+			rewards: [{
+				count: 5
+				id: "682530F75C5E6F79"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "595864749C05E46C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:hairy_crab"
+				type: "observation"
+			}]
+			x: 4.25d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon_scale: 0.6d
+			id: "42FFDF03FC63EF48"
+			rewards: [{
+				count: 5
+				id: "6D814441541DCAB7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6B609D349F7A4BBA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:king_crab"
+				type: "observation"
+			}]
+			x: -9.6d
+			y: 36.8d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6CA6B2FBB4FD24B7"
+			rewards: [{
+				count: 5
+				id: "4792921471D388CA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6CE0D68BE92DC9B1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:lobster"
+				type: "observation"
+			}]
+			x: 3.3d
+			y: 37.199999999999996d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "77B6B64C4AB587F7"
+			rewards: [{
+				count: 5
+				id: "6BB40585D1321D99"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7A50881B585C0AC2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:mud_crab"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: 36.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54746F934DA68709"
+			rewards: [{
+				count: 5
+				id: "50DB67DE52840EE4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "503E5DB5E8BCEE6D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:prawn"
+				type: "observation"
+			}]
+			x: -6.25d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6EEC6579752375B8"
+			rewards: [{
+				count: 5
+				id: "53D10571C6FF65A4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "50ADF28999119AEE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:swimming_crab"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "693DAEB7D46CF394"
+			rewards: [{
+				count: 5
+				id: "676510AFF8BE690E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "549271A463A5BB38"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:bee"
+				type: "observation"
+			}]
+			x: -7.0d
+			y: 44.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "648078B003F1792C"
+			rewards: [{
+				count: 5
+				id: "6C9F7954B67DF996"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "73DA85ED73593E2B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:glow_squid"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "53E64EAACADA0395"
+			rewards: [{
+				count: 5
+				id: "47D26909FEFA3D2D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6C09B08A530A491E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:squid"
+				type: "observation"
+			}]
+			x: -18.0d
+			y: 36.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "52724E706755530D"
+			rewards: [{
+				count: 5
+				id: "4CA5E0FBC77ADAC0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4326597CBAD4282C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:ant"
+				type: "observation"
+			}]
+			x: -20.3d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54A3C39571F2F1F1"
+			rewards: [{
+				count: 5
+				id: "5D6F33CFF8F77395"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "49BF4DBCF9B8BDA4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:butterfly"
+				type: "observation"
+			}]
+			x: -2.8000000000000007d
+			y: 21.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54C4E9AE006BDF67"
+			rewards: [{
+				count: 5
+				id: "40AAAB4F75D4E732"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.4d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "75FE8519F285ED6D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:caterpillar"
+				type: "observation"
+			}]
+			x: 4.699999999999999d
+			y: 23.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6FD29AD556DBE4AA"
+			rewards: [{
+				count: 5
+				id: "7AC46DC860400C64"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "510D8CEFF89724FC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:clam"
+				type: "observation"
+			}]
+			x: 2.4d
+			y: 33.6d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "48C53338986EB3DA"
+			rewards: [{
+				count: 5
+				id: "691660617824D35D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "43D6E24ED5978A0F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:crab"
+				type: "observation"
+			}]
+			x: -7.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5224D645E985A715"
+			rewards: [{
+				count: 5
+				id: "4EE6A4215FA34D35"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7CEE0AD4E6381941"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:desert_scorpion"
+				type: "observation"
+			}]
+			x: -22.3d
+			y: 27.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "52647F7877B4F5AA"
+			rewards: [{
+				count: 5
+				id: "494B98095CD91949"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5058D4CE0C634C9B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:dragonfly"
+				type: "observation"
+			}]
+			x: 3.1999999999999993d
+			y: 20.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "411E96EE79DAA056"
+			rewards: [{
+				count: 5
+				id: "5F98774C45977DA8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "62684077A9404D46"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:firefly"
+				type: "observation"
+			}]
+			x: -14.8d
+			y: 21.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4454D49EFBF9D18B"
+			rewards: [{
+				count: 5
+				id: "7E9C54641ED14D87"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6B1303E47BE0DC32"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:giant_isopod"
+				type: "observation"
+			}]
+			x: -24.0d
+			y: 41.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6E01E45E3CCC687A"
+			rewards: [{
+				count: 5
+				id: "4F88AD39C6C1BBEB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "76B1DA3AB3D9CB47"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:jellyfish"
+				type: "observation"
+			}]
+			x: -16.5d
+			y: 36.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51188DD3EFB5BCDD"
+			rewards: [{
+				count: 5
+				id: "62D35A7CFA4E6A7D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "71C658D5A8FCFBFF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:jungle_scorpion"
+				type: "observation"
+			}]
+			x: -9.5d
+			y: 49.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4A4C963E11D37ED8"
+			rewards: [{
+				count: 5
+				id: "62FED4838F9D1B96"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4C5608F5D00186F9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:snail"
+				type: "observation"
+			}]
+			x: -19.0d
+			y: 61.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64C8DF4AF0881F03"
+			rewards: [{
+				count: 5
+				id: "50AADB38CDDABD1E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "788EEA218E8107A1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:starfish"
+				type: "observation"
+			}]
+			x: -6.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "59F77FFC7A9BD64E"
+			rewards: [{
+				count: 5
+				id: "706D106EF3CF7609"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "65D795E9F1F4417E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:ant"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 26.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6292E0E778F35339"
+			rewards: [{
+				count: 5
+				id: "732E0F4EDA4B36DE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "586608D6C9AC8D36"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:clam"
+				type: "observation"
+			}]
+			x: -13.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 0.5f
+			id: "7128A4CBCFE17278"
+			rewards: [{
+				count: 5
+				id: "665ADCAF778D80D7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "76A29FC349E317FA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:coastal_crab"
+				type: "observation"
+			}]
+			x: -11.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "41E8FF8460DCB87A"
+			rewards: [{
+				count: 5
+				id: "5E2C88101E4BEC48"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7F3EC061E51D0039"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:octopus"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5696EFCBF2E3972B"
+			rewards: [{
+				count: 5
+				id: "4B6B93B1C9E99FF4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E5EF8400F00108E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:snail"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: 60.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65099AB48AAB4BA0"
+			rewards: [{
+				count: 5
+				id: "6C31047B71EE494D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "77BB22EA8FF3D4E2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:stickbug"
+				type: "observation"
+			}]
+			x: -23.0d
+			y: 44.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7930843B1C1AC9A7"
+			rewards: [{
+				count: 5
+				id: "7C8B72DA52C6F961"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "469338B6E4D0C659"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "spawn:flukeshroom"
+				type: "observation"
+			}]
+			x: -26.5d
+			y: 40.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51D6FFF40D11CCE0"
+			rewards: [{
+				count: 5
+				id: "4CBB94908A31C7F1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5A7B68F11F094FB8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:quail"
+				type: "observation"
+			}]
+			x: 1.6999999999999993d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "502581B08E863B6B"
+			rewards: [{
+				count: 5
+				id: "5D73A68C61C0FA4F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "70B89939808B9C02"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:pigeon"
+				type: "observation"
+			}]
+			x: 0.6999999999999993d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "50E3D037104C066F"
+			rewards: [{
+				count: 5
+				id: "542A38C966F5714B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "452DA6B437CA65E1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:goose"
+				type: "observation"
+			}]
+			x: -0.3000000000000007d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4F0BDD97B73DD81C"
+			rewards: [{
+				count: 5
+				id: "6C4DE7301403B678"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "58281092B657914C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_argo:duck"
+				type: "observation"
+			}]
+			x: -1.3000000000000007d
+			y: 23.2d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5738855D8EFE7878"
+			rewards: [{
+				count: 5
+				id: "5BCC8257F6EC115D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5AB989A177B8E82F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:acorn_barnacle"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6871298842C4BF2B"
+			rewards: [{
+				count: 5
+				id: "7FFC8459434E1D38"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "62E424ACADD87D4A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:arctic_surf_clam"
+				type: "observation"
+			}]
+			x: -22.5d
+			y: 66.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B535E6645514D97"
+			rewards: [{
+				count: 5
+				id: "51ECA8876146313E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "569F1FBAA33C988B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:asiatic_hard_clam"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5130F12A22B114A6"
+			rewards: [{
+				count: 5
+				id: "445BECA6233EF4A5"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7A437195C0FCA568"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:bamboo_razor_clam"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: 33.44d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4D155614BAFB6740"
+			rewards: [{
+				count: 5
+				id: "655234119492FE7C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6353C2AEEC11BE6B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:bay_scallop"
+				type: "observation"
+			}]
+			x: 1.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62860331413B3667"
+			rewards: [{
+				count: 5
+				id: "6385C68EC2FDAF5B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "78E80095E8C09278"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:beadlet_anemone"
+				type: "observation"
+			}]
+			x: 5.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72270655A1ED999A"
+			rewards: [{
+				count: 5
+				id: "59A8D720D9F86F20"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "56A48DDBC24C8D5B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:blood_cockle"
+				type: "observation"
+			}]
+			x: -8.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "481E52FCB22E21B4"
+			rewards: [{
+				count: 5
+				id: "4C49FAAE9EAD3857"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "64B3E5ECC7C9DFEF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:blue_mussel"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68736F0ECE5BC7A7"
+			rewards: [{
+				count: 5
+				id: "7E9CD746EFC670CE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "755D5043644D2205"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:blue_swimming_crab"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: 33.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C2AA9D8AE07A667"
+			rewards: [{
+				count: 5
+				id: "440EE3E2B3D59F6D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5DF48F367E4DA3EA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:chinese_razor_clam"
+				type: "observation"
+			}]
+			x: -20.0d
+			y: 34.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "70307FF74EAD785E"
+			rewards: [{
+				count: 5
+				id: "62DDA522E2CC0313"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "76E0781D41EBA92B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:coconut_crab"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "75D48AFDE41FF507"
+			rewards: [{
+				count: 5
+				id: "41F04CD26E9D397F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5DD9BD3135DB3075"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:common_starfish"
+				type: "observation"
+			}]
+			x: -25.0d
+			y: 37.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43F22809212F43AD"
+			rewards: [{
+				count: 5
+				id: "4FCE609018184A11"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "55994ACF3C201AA0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:fida_oyster"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55BF69EAE09A702E"
+			rewards: [{
+				count: 5
+				id: "68F4EC00EA4ACBAD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "57C86FD151BA3889"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:fida_scallop"
+				type: "observation"
+			}]
+			x: -12.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4141405D545D5DCC"
+			rewards: [{
+				count: 5
+				id: "51BA37B10FC31B54"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "78FE76A18A8EE9D0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:fiddler_crab"
+				type: "observation"
+			}]
+			x: -21.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "52DEEAC8B2D136CB"
+			rewards: [{
+				count: 5
+				id: "427A2CE85DD31A5E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4D5260C4D4E73899"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:geoduck"
+				type: "observation"
+			}]
+			x: -20.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A571D90E17E1650"
+			rewards: [{
+				count: 5
+				id: "767737771C650AC2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4025C9C56DBD4651"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:giant_green_anemone"
+				type: "observation"
+			}]
+			x: -9.5d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "79C83F0041160102"
+			rewards: [{
+				count: 5
+				id: "6BBD543226B8197E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.5d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E39F4C498808E34"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:giant_tiger_prawn"
+				type: "observation"
+			}]
+			x: -19.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "458BFA5283182200"
+			rewards: [{
+				count: 5
+				id: "78DEDBA395BAA982"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "461F5BF6C7CA9F3A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:glass_sea_squirt"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C02542BE9A1A90F"
+			rewards: [{
+				count: 5
+				id: "7626EDFB95FBF087"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4C597008D119CD0D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:hermit_crab"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F54E13BA3800333"
+			rewards: [{
+				count: 5
+				id: "52747262DC858696"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4E023B4D512F9098"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:horse_dung_urchin"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7581112FCAAD868A"
+			rewards: [{
+				count: 5
+				id: "41B4D55BA47C4138"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6B0D5810A702407E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:japanese_mantis_shrimp"
+				type: "observation"
+			}]
+			x: -16.0d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "523400C9122429CF"
+			rewards: [{
+				count: 5
+				id: "6D045D452419A9AD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E9401F8C1CF9839"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:japanese_sea_cucumber"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65C19FD04758FB89"
+			rewards: [{
+				count: 5
+				id: "660EB39BF456B35B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4A07235B5EB2286D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:japanese_spiny_lobster"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "57C6CAE765C923E0"
+			rewards: [{
+				count: 5
+				id: "4CB68AC292F01702"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7B029040B7DD10EA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:kuruma_prawn"
+				type: "observation"
+			}]
+			x: -1.5d
+			y: 30.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "554276B045846C1E"
+			rewards: [{
+				count: 5
+				id: "7E2606E9A9E655BA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "476668D51931BE7E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:long_spined_urchin"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 30.69d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5289567A493B6E70"
+			rewards: [{
+				count: 5
+				id: "44D810B5F5A51B2D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7B164EA43815ED86"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:manila_clam"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 30.72d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6FB38FE323E14976"
+			rewards: [{
+				count: 5
+				id: "64A60DBD1CE79030"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "62B71E375BED1FB6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:northern_shrimp"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 66.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4420A8CEDD0AF2D1"
+			rewards: [{
+				count: 5
+				id: "51EA1212612125FC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "59437B008FD66B46"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:ornate_spiny_lobster"
+				type: "observation"
+			}]
+			x: -7.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "569628701B72ED2F"
+			rewards: [{
+				count: 5
+				id: "6196A512421AB5B1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "58A7DD7A79D9364A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:pacific_abalone"
+				type: "observation"
+			}]
+			x: -5.0d
+			y: 30.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "492F54EA0A066027"
+			rewards: [{
+				count: 5
+				id: "4BE8B376A93C5DFC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6B7FF9E2D19BB526"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:pacific_oyster"
+				type: "observation"
+			}]
+			x: -9.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43AB6D7566EF7F16"
+			rewards: [{
+				count: 5
+				id: "4761EBAD276A86A8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.6d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4D1B1A1EE8697BD1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:peacock_mantis_shrimp"
+				type: "observation"
+			}]
+			x: -15.5d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "465BC524D705829E"
+			rewards: [{
+				count: 5
+				id: "624E19EB72ADAD0A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "47FA7975DDC06D52"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:plumose_anemone"
+				type: "observation"
+			}]
+			x: -27.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51876C5EA4409C08"
+			rewards: [{
+				count: 5
+				id: "59B6EFB0EB20FA55"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "401E5F241A0FC516"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:purple_sea_urchin"
+				type: "observation"
+			}]
+			x: -21.5d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5DBB7DB7BFF9CEFE"
+			rewards: [{
+				count: 5
+				id: "52B7D47E67D56A41"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4B601BD9378FB746"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:red_sea_squirt"
+				type: "observation"
+			}]
+			x: -24.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6C0C8E138475EB82"
+			rewards: [{
+				count: 5
+				id: "4A8A58AF9BE0F21C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4226BA79BC7BBCCA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:red_sea_urchin"
+				type: "observation"
+			}]
+			x: -11.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "76F4F8A009CA8391"
+			rewards: [{
+				count: 5
+				id: "79FB0FFC55F9F700"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7134903BD3072050"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:sea_pineapple"
+				type: "observation"
+			}]
+			x: -13.0d
+			y: 30.15d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "479FF175F8A8EFA1"
+			rewards: [{
+				count: 5
+				id: "77395B8C2B69F61B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "57148110E4207D47"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:sea_whelk"
+				type: "observation"
+			}]
+			x: -8.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "761774CC704CA95C"
+			rewards: [{
+				count: 5
+				id: "5E6CB9163A4C17F0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5BE443C7418B64EF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:slate_pencil_urchin"
+				type: "observation"
+			}]
+			x: -14.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51EFFDA76D262681"
+			rewards: [{
+				count: 5
+				id: "4DB69FE8DBFE541B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "5C754AA3BA956C14"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:slipper_lobster"
+				type: "observation"
+			}]
+			x: -20.5d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E4A536DED7FA258"
+			rewards: [{
+				count: 5
+				id: "47DA5AA3B1BAC57C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6C21837C1F54EE11"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:snakelocks_anemone"
+				type: "observation"
+			}]
+			x: -25.5d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4E91AE3FEDA2C879"
+			rewards: [{
+				count: 5
+				id: "68EEB2EC16CD7D2A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7505FE47D614C80F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:snow_crab"
+				type: "observation"
+			}]
+			x: -19.0d
+			y: 30.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "627BE6F9059FDA92"
+			rewards: [{
+				count: 5
+				id: "4EBBCBE95ED75480"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4527FAFD53D16DB8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:stalked_sea_squirt"
+				type: "observation"
+			}]
+			x: -3.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "56ABA693DC7E3F0B"
+			rewards: [{
+				count: 5
+				id: "654AAC2AF84C830E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "69BFEE4D66BB4927"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:strawberry_anemone"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 33.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "620DF634B00D303B"
+			rewards: [{
+				count: 5
+				id: "6E511903A01A6E63"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "439D023C92DA702A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:variegated_abalone"
+				type: "observation"
+			}]
+			x: -10.4d
+			y: 34.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4F62AC8F2B960173"
+			rewards: [{
+				count: 5
+				id: "784F0CC626F7CE5F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6E12F1B3B2A67718"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:white_hard_clam"
+				type: "observation"
+			}]
+			x: -10.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "794BE4BDAC7133E0"
+			rewards: [{
+				count: 5
+				id: "5F3E7371B0D82C37"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "559675FFA737F474"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:whiteleg_shrimp"
+				type: "observation"
+			}]
+			x: -23.0d
+			y: 31.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65523B78682DDDF9"
+			rewards: [{
+				count: 5
+				id: "4D3756D337EFE804"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "715F235EF39A022C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "flavor_immersed_daily_mari:yesso_scallop"
+				type: "observation"
+			}]
+			x: -17.0d
+			y: 30.5d
+		}
+	]
 }

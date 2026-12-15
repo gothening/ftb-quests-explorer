@@ -1,5 +1,5 @@
 {
-  "constants.mekanism_extras.mod_name":"通用机械：扩展",
+  "constants.mekanism_extras.mod_name": "通用机械：扩展",
   "pack.mekanism_extras.pack_name": "MekE: 停止闪烁！",
   "pack.mekanism_extras.pack_description": "让寰宇和无限的物品和方块的闪烁停止下来",
   "item.mekanism_extras.qio_drive_collapse": "坍缩QIO驱动器",
@@ -9,14 +9,14 @@
   "item.mekanism_extras.upgrade_stack": "堆叠升级",
   "item.mekanism_extras.upgrade_ionic_membrane": "离子膜升级",
   "item.mekanism_extras.upgrade_creative": "创造升级",
-  "item.mekanism_extras.absolute_tier_installer":"绝对工厂安装器",
-  "item.mekanism_extras.supreme_tier_installer":"至尊工厂安装器",
-  "item.mekanism_extras.cosmic_tier_installer":"寰宇支配工厂安装器",
-  "item.mekanism_extras.infinite_tier_installer":"悖论无限工厂安装器",
-  "item.mekanism_extras.absolute_control_circuit":"绝对控制电路",
-  "item.mekanism_extras.supreme_control_circuit":"至尊控制电路",
-  "item.mekanism_extras.cosmic_control_circuit":"寰宇支配控制电路",
-  "item.mekanism_extras.infinite_control_circuit":"悖论无限控制电路",
+  "item.mekanism_extras.absolute_tier_installer": "绝对工厂安装器",
+  "item.mekanism_extras.supreme_tier_installer": "至尊工厂安装器",
+  "item.mekanism_extras.cosmic_tier_installer": "寰宇支配工厂安装器",
+  "item.mekanism_extras.infinite_tier_installer": "悖论无限工厂安装器",
+  "item.mekanism_extras.absolute_control_circuit": "绝对控制电路",
+  "item.mekanism_extras.supreme_control_circuit": "至尊控制电路",
+  "item.mekanism_extras.cosmic_control_circuit": "寰宇支配控制电路",
+  "item.mekanism_extras.infinite_control_circuit": "悖论无限控制电路",
   "item.mekanism_extras.alloy_radiance": "辐光合金",
   "item.mekanism_extras.alloy_thermonuclear": "热核合金",
   "item.mekanism_extras.alloy_shining": "闪耀合金",
@@ -43,7 +43,6 @@
   "item.mekanism_extras.naquadah_hohlraum": "硅岩黑体辐射腔",
   "item.mekanism_extras.polonium_containing_solution_bucket": "液态含钋溶液桶",
   "item.mekanism_extras.polonium-208_bucket": "液态钋-208桶",
-
   "block.mekanism_extras.block_naquadah": "硅岩块",
   "block.mekanism_extras.block_raw_naquadah": "粗硅岩块",
   "block.mekanism_extras.naquadah_ore": "硅岩矿",
@@ -148,7 +147,6 @@
   "block.mekanism_extras.lead_coated_laser_focus_matrix": "铅涂层激光聚焦矩阵",
   "block.mekanism_extras.polonium_containing_solution": "含钋溶液",
   "block.mekanism_extras.polonium-208": "液态钋-208",
-
   "chemical.mekanism_extras.molten_thermonuclear": "熔融热核",
   "chemical.mekanism_extras.naquadah_hexafluoride": "六氟化硅岩",
   "chemical.mekanism_extras.fluorinated_naquadah_uranium_fuel": "含氟硅岩铀燃料",
@@ -157,16 +155,13 @@
   "chemical.mekanism_extras.rich_uranium_fuel": "富铀燃料",
   "chemical.mekanism_extras.polonium_containing_steam": "含钋蒸汽",
   "chemical.mekanism_extras.polonium-208": "钋-208",
-
   "chemical.mekanism_extras.radiance": "辐光",
   "chemical.mekanism_extras.thermonuclear": "热核",
   "chemical.mekanism_extras.shining": "闪耀",
   "chemical.mekanism_extras.spectrum": "光谱",
   "chemical.mekanism_extras.lead": "铅",
-
   "chemical.mekanism_extras.dirty_naquadah": "污浊硅岩浆液",
   "chemical.mekanism_extras.clean_naquadah": "纯净硅岩浆液",
-
   "container.mekanism_extras.absolute_smelting_factory": "绝对熔炼工厂",
   "container.mekanism_extras.supreme_smelting_factory": "至尊熔炼工厂",
   "container.mekanism_extras.cosmic_smelting_factory": "寰宇支配熔炼工厂",
@@ -217,10 +212,8 @@
   "container.mekanism_extras.cosmic_chemical_tank": "寰宇支配化学品储罐",
   "container.mekanism_extras.infinite_chemical_tank": "悖论无限化学品储罐",
   "container.mekanism_extras.naquadah_reactor_logic_adapter": "硅岩反应堆逻辑适配器",
-
   "gui.mekanism_extras.upgrades.stack": "并行：%1$sx",
   "gui.mekanism_extras.energy_consumption": "能耗：%1$s",
-
   "reactor.mekanism_extras.naquadah_reactor": "硅岩反应堆",
   "reactor.mekanism_extras.stats.pcs_production": "含钋蒸汽产出：%1$s mB/t",
   "description.mekanism_extras.naquadah_reactor_casing": "能用于硅岩反应堆的防辐射外壳",
@@ -228,14 +221,12 @@
   "description.mekanism_extras.naquadah_reactor_controller": "整个硅岩反应堆结构的控制方块",
   "description.mekanism_extras.lead_coated_laser_focus_matrix": "与激光聚焦矩阵相比它可以防辐射。",
   "description.mekanism_extras.lead_coated_glass": "可以防止反应堆释放辐射的强化玻璃。",
-
   "upgrade.mekanism_extras.stack": "堆叠",
   "upgrade.mekanism_extras.stack.description": "增加机器工作的并行数。",
   "upgrade.mekanism_extras.ionic_membrane": "离子膜",
   "upgrade.mekanism_extras.ionic_membrane.description": "可以从流体中过滤出离子。",
   "upgrade.mekanism_extras.creative": "创造",
   "upgrade.mekanism_extras.creative.description": "机器工作不再消耗能量，同时合成在瞬间完成。",
-
   "tag.item.mekanism_extras.alloys": "高阶合金",
   "tag.item.mekanism_extras.alloys.radiance": "辐光合金",
   "tag.item.mekanism_extras.alloys.thermonuclear": "热核合金",
@@ -245,18 +236,15 @@
   "tag.item.c.alloys.supreme": "至尊合金",
   "tag.item.c.alloys.cosmic": "寰宇支配合金",
   "tag.item.c.alloys.infinite": "悖论无限合金",
-
   "tag.item.mekanism_extras.enriched": "富集",
   "tag.item.mekanism_extras.enriched.radiance": "富集辐光",
   "tag.item.mekanism_extras.enriched.thermonuclear": "富集热核",
   "tag.item.mekanism_extras.enriched.shining": "富集闪耀",
   "tag.item.mekanism_extras.enriched.spectrum": "富集光谱",
-
   "tag.item.c.circuits.absolute": "绝对电路",
   "tag.item.c.circuits.supreme": "至尊电路",
   "tag.item.c.circuits.cosmic": "寰宇支配电路",
   "tag.item.c.circuits.infinite": "悖论无限电路",
-
   "tag.item.c.dusts.radiance": "辐光粉",
   "tag.item.c.dusts.naquadah": "硅岩粉",
   "tag.item.c.ingots.naquadah": "硅岩锭",
@@ -268,27 +256,22 @@
   "tag.item.c.dirty_dusts.naquadah": "污浊硅岩粉",
   "tag.item.c.shards.naquadah": "硅岩碎片",
   "tag.item.c.ores.naquadah": "硅岩矿石",
-
   "tag.item.c.buckets.fluorinated_naquadah_uranium_fuel": "液态含氟硅岩铀燃料桶",
   "tag.item.c.buckets.naquadah_hexafluoride": "液态六氟化硅岩桶",
   "tag.item.c.buckets.polonium-208": "液态钋-208桶",
   "tag.item.c.buckets.polonium_containing_solution": "液态含钋溶液桶",
   "tag.item.c.buckets.rich_naquadah_fuel": "液态富硅岩燃料桶",
   "tag.item.c.buckets.rich_uranium_fuel": "液态富铀燃料桶",
-
   "tag.block.c.storage_blocks.naquadah": "硅岩块",
   "tag.block.c.storage_blocks.raw_naquadah": "粗硅岩块",
   "tag.block.c.ores.naquadah": "硅岩矿石",
-
   "tag.fluid.c.fluorinated_naquadah_uranium_fuel": "含氟硅岩铀燃料",
   "tag.fluid.c.naquadah_hexafluoride": "六氟化硅岩",
   "tag.fluid.c.polonium-208": "钋-208",
   "tag.fluid.c.polonium_containing_solution": "含钋溶液",
   "tag.fluid.c.rich_naquadah_fuel": "富硅岩燃料",
   "tag.fluid.c.rich_uranium_fuel": "富铀燃料",
-
   "matrix.mekanism_extras.reinforced_induction_matrix": "增强感应矩阵",
-
   "advancements.mekanism_extras.radiance_alloy.title": "身在辐中不知辐",
   "advancements.mekanism_extras.radiance_alloy.description": "原子合金并非最强",
   "advancements.mekanism_extras.thermonuclear_alloy.title": "比肩恒星的温度",
@@ -311,11 +294,9 @@
   "advancements.mekanism_extras.ionic_membrane_upgrade.description": "让水泵只会抽取阳离子或阴离子，这河里吗？",
   "advancements.mekanism_extras.creative_upgrade.title": "你居然获得了它？",
   "advancements.mekanism_extras.creative_upgrade.description": "如果整合包没有添加合成表的话，你小子是不是开创了！",
-
   "info.mekanism_extras.jei.rich_naquadah_fuel": "液态富硅岩燃料可以用带离子膜升级的先进电动泵抽取六氟化硅岩获得。",
   "info.mekanism_extras.jei.rich_uranium_fuel": "液态富铀燃料可以用带离子膜升级的先进电动泵抽取六氟化铀获得。",
   "info.mekanism_extras.jei.polonium_containing_solution": "当向硅岩反应堆注入冷却剂时产生的蒸气会捕捉反应堆中不会衰变的钋-208，由此产生含钋蒸汽。",
-
   "configuration.mekanism.world.naquadah.top_level": "硅岩生成设置",
   "configuration.mekanism.world.naquadah.top_level.button": "编辑硅岩设置",
   "configuration.mekanism.world.naquadah.top_level.tooltip": "硅岩矿生成设置",
@@ -359,18 +340,15 @@
   "configuration.mekanism.world.naquadah.middle.per_chunk.tooltip": "一个区块中中等硅岩矿脉的生成概率。",
   "configuration.mekanism.world.naquadah.middle.shape": "分布形状",
   "configuration.mekanism.world.naquadah.middle.shape.tooltip": "中等硅岩矿脉的分布形状。",
-
-  "mekanism_extras.configuration.section.mekanism.extras.general.toml":"常规配置",
+  "mekanism_extras.configuration.section.mekanism.extras.general.toml": "常规配置",
   "mekanism_extras.configuration.section.mekanism.extras.general.toml.title": "通用机械：扩展 - 常规配置",
   "configuration.mekanism_extras.general.pump.heavy_water": "重水抽取量",
   "configuration.mekanism_extras.general.pump.heavy_water.tooltip": "装有过滤升级的先进电动泵从水中抽取的到重水的数量",
-
   "mekanism_extras.configuration.section.mekanism.extras.machine.storage.toml": "存储配置",
   "mekanism_extras.configuration.section.mekanism.extras.machine.storage.toml.title": "通用机械：扩展 - 存储配置",
   "configuration.mekanism_extras.storage.advanced_electric_pump.energy": "高级电动泵能量存储",
   "configuration.mekanism_extras.storage.advanced_electric_pump.energy.tooltip": "高级电动泵的基准能量储量（单位：J）",
-
-  "mekanism_extras.configuration.section.mekanism.extras.tiers.toml":"等级配置",
+  "mekanism_extras.configuration.section.mekanism.extras.tiers.toml": "等级配置",
   "mekanism_extras.configuration.section.mekanism.extras.tiers.toml.title": "通用机械：扩展 - 等级配置",
   "configuration.mekanism_extras.tier.qio": "QIO驱动器",
   "configuration.mekanism_extras.tier.qio.button": "编辑QIO驱动器设置",
@@ -570,14 +548,12 @@
   "configuration.mekanism_extras.tier.conductor.infinite.conduction.tooltip": "悖论无限热导线缆的热导值。",
   "configuration.mekanism_extras.tier.conductor.infinite.capacity.tooltip": "悖论无限热导线缆的热容。",
   "configuration.mekanism_extras.tier.conductor.infinite.insulation.tooltip": "悖论无限热导线缆的热阻值。",
-
   "mekanism_extras.configuration.section.mekanism.extras.machine.usage.toml": "消耗配置",
   "mekanism_extras.configuration.section.mekanism.extras.machine.usage.toml.title": "通用机械：扩展 - 消耗配置",
   "configuration.mekanism_extras.usage.advanced_electric_pump.energy": "高级电动泵能量消耗",
   "configuration.mekanism_extras.usage.advanced_electric_pump.energy.tooltip": "高级电动泵每次抽取消耗的能量（单位：J）",
-
-  "mekanism_extras.configuration.section.mekanism.extras.generators.toml":"发电机配置",
-  "mekanism_extras.configuration.section.mekanism.extras.generators.toml.title":"通用机械：扩展 - 发电机配置",
+  "mekanism_extras.configuration.section.mekanism.extras.generators.toml": "发电机配置",
+  "mekanism_extras.configuration.section.mekanism.extras.generators.toml.title": "通用机械：扩展 - 发电机配置",
   "configuration.mekanism_extras.server.hohlraum": "硅岩黑体辐射腔",
   "configuration.mekanism_extras.server.hohlraum.button": "编辑硅岩黑体辐射腔",
   "configuration.mekanism_extras.server.hohlraum.tooltip": "配置硅岩黑体辐射腔的设置",
@@ -604,11 +580,8 @@
   "configuration.mekanism_extras.server.reactor.thermocouple_efficiency.tooltip": "从外壳散失的热量中转化为焦耳的比例",
   "configuration.mekanism_extras.server.reactor.water_heating_ratio": "水加热比率",
   "configuration.mekanism_extras.server.reactor.water_heating_ratio.tooltip": "在使用水冷却时，从外壳散失到水中的热量比例。这将影响最大热量和蒸汽生成",
-
   "mekanism_extras.configuration.title": "通用机械：扩展配置",
-
   "fml.menu.mods.info.description.mekanism_extras": "将\"Mekanism-Evolution\"移植到更高的版本并添加了一些其他的东西",
-
   "block.mekanism_extras.absolute_oxidizing_factory": "绝对氧化工厂",
   "block.mekanism_extras.supreme_oxidizing_factory": "至尊氧化工厂",
   "block.mekanism_extras.cosmic_oxidizing_factory": "寰宇支配氧化工厂",
@@ -673,7 +646,6 @@
   "block.mekanism_extras.supreme_replicating_factory": "至尊复制工厂",
   "block.mekanism_extras.cosmic_replicating_factory": "寰宇支配复制工厂",
   "block.mekanism_extras.infinite_replicating_factory": "悖论无限复制工厂",
-
   "container.mekanism_extras.absolute_oxidizing_factory": "绝对氧化工厂",
   "container.mekanism_extras.supreme_oxidizing_factory": "至尊氧化工厂",
   "container.mekanism_extras.cosmic_oxidizing_factory": "寰宇支配氧化工厂",
