@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:02:22.095Z",
+  "generatedAt": "2026-12-16T02:42:46.292Z",
   "minecraftVersion": "1.21.1",
   "ftbQuestsVersion": "2101.1.39",
   "sourceInstance": "[开拓者日志]As We Trailblaze 0.0.7",
@@ -13,6 +13,12 @@
       "kind": "asset"
     },
     {
+      "path": "assets/_trailblazer/textures/quests/draconic_evolution/draconic_fusion_setup.png",
+      "bytes": 106586,
+      "sha256": "a7046e3e77dde0183f716aead8b9febf13e736f6d5677edca4926f8d13f1b59a",
+      "kind": "asset"
+    },
+    {
       "path": "assets/_trailblazer/textures/quests/mekanism_process/21.png",
       "bytes": 462576,
       "sha256": "8d537a13c0d4dddb2381c6690edbfe62d703428804351d820185e86ef7cf6781",
@@ -22,6 +28,30 @@
       "path": "assets/_trailblazer/textures/quests/mekanism_process/24.png",
       "bytes": 269267,
       "sha256": "9051276faf2a0dd262c4057fdf0219bfaf3ce79bf28d3243d2222bcdfbd7580d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/mekanism_process/fission_reactor_open.png",
+      "bytes": 67788,
+      "sha256": "159819a6ab4acb327dd250ac0527f45b3d2a6e2333fa48764155cba355e92fc4",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/mekanism_process/fusion_reactor.png",
+      "bytes": 241408,
+      "sha256": "63b15b577413933ed8a658a7264636fcd7374f49cd6ca3281fa313fdeca9eb5d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/mekanism_process/sps_supercritical.png",
+      "bytes": 196862,
+      "sha256": "bcf6d2af7c25838ef4b2e5e2e03eb927789f4ea41a30ae13d3ed847e53300971",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/mobs/wither_summon.png",
+      "bytes": 59543,
+      "sha256": "0cd1a8c8008be3417a2ad6bc3e6e5d6b5a92485d1991b5e47872c3a99467d1d3",
       "kind": "asset"
     },
     {
@@ -91,6 +121,42 @@
       "kind": "asset"
     },
     {
+      "path": "assets/_trailblazer/textures/quests/structure_intro/beacon_pyramid.png",
+      "bytes": 271964,
+      "sha256": "4530af195487fbb84fcd5d8ebc8ecaac147e3771d2c3affa03f2ee89d030bf71",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/structure_intro/desert_pyramid.png",
+      "bytes": 158808,
+      "sha256": "12f2487170335d51f672c426b9a994ff157c4d9b8d0c75edfe2d28880dcfa0a1",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/structure_intro/junglepyramid.png",
+      "bytes": 1066080,
+      "sha256": "0004ebedad26b47ad4fd76907dfef072794d77af9a905c3880ff7f036dae6723",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/structure_intro/mansion.png",
+      "bytes": 1350660,
+      "sha256": "fe95094f8fae189e08782f3004a445d6208965fb8b39501ab6b0742a9740ebf3",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/structure_intro/minecraft_ancient_city.png",
+      "bytes": 1067570,
+      "sha256": "333f062c2a290d389a2aa454c88d1cb7d00f1ceab673ec10f402982938f2c1f7",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/title_and_chapter/danheng.png",
+      "bytes": 310408,
+      "sha256": "18f0179e58c2c281b285a370fe4f6ebddab8277c3abaedc039f779740b82953d",
+      "kind": "asset"
+    },
+    {
       "path": "assets/_trailblazer/textures/quests/title_and_chapter/earlygame.png",
       "bytes": 217898,
       "sha256": "e51ac659976f9311805f2c10eeb2f56405f70a94baf91ecfbe0502e2c61d7982",
@@ -103,15 +169,39 @@
       "kind": "asset"
     },
     {
+      "path": "assets/_trailblazer/textures/quests/title_and_chapter/himeko_jizi.png",
+      "bytes": 1376843,
+      "sha256": "52a242ce47809e60aee071142f5350d439f9a8028870e0cecd626ca2230b1833",
+      "kind": "asset"
+    },
+    {
       "path": "assets/_trailblazer/textures/quests/title_and_chapter/lategame.png",
       "bytes": 224069,
       "sha256": "b189f25a35e5d44e8e89db748974380eebd10277c57b23abc1136f6aceb5b1a6",
       "kind": "asset"
     },
     {
+      "path": "assets/_trailblazer/textures/quests/title_and_chapter/march7th_sanyueqi.png",
+      "bytes": 1248287,
+      "sha256": "beecf48389d49204c75001445061699e0251eeae31076cad4f3f0fbd2619674c",
+      "kind": "asset"
+    },
+    {
       "path": "assets/_trailblazer/textures/quests/title_and_chapter/midgame.png",
       "bytes": 204306,
       "sha256": "a4a564e056b856f01cdae2a2e3b1968c604425f2349d36a88769d75aa608586a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/title_and_chapter/screwllum_luosigumu.png",
+      "bytes": 1065118,
+      "sha256": "3ee333e27fa3239dc3dd4331050a09c093ac9361f35e03650d8cc6e5c41f70c1",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/_trailblazer/textures/quests/title_and_chapter/silverwolf_yinlang.png",
+      "bytes": 2260466,
+      "sha256": "88def2ceedabc457b47aaadf2bde4eab91e54ad016506915665ab83fa07180a2",
       "kind": "asset"
     },
     {
@@ -508,6 +598,12 @@
       "path": "assets/ad_astra/textures/item/space_suit.png",
       "bytes": 32445,
       "sha256": "99d797de561f1a969136ab815d4400e3841edf3b57a46b37843465d907057d90",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ad_astra/textures/space_station.png",
+      "bytes": 1786,
+      "sha256": "d3c6b1f5ece62f017e7b53f16ff6dc4b8ba10f4e8ef0f08a89a7c4b1975a4ca1",
       "kind": "asset"
     },
     {
@@ -6547,6 +6643,12 @@
       "kind": "asset"
     },
     {
+      "path": "assets/curios/textures/gui/curios/button_highlighted.png",
+      "bytes": 207,
+      "sha256": "5d25adeebf0a57890050f08d6f8bea6c3d3eac7afab79552bb378187ce095cbb",
+      "kind": "asset"
+    },
+    {
       "path": "assets/customnetherportals/textures/block/nether_portal.png",
       "bytes": 8945,
       "sha256": "83f7f02814cf0dcf2b7ddd7be5c4ef03ab50e279bbca4acdcab5cd1d11a694f7",
@@ -7390,6 +7492,12 @@
       "path": "assets/enderio/textures/block/machine_top.png",
       "bytes": 655,
       "sha256": "124abfcb3d6e559b85b733346d62de21621fb01549c06b2ec922a53a85394dfd",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/enderio/textures/block/nutrient_distillation_still.png",
+      "bytes": 9463,
+      "sha256": "e21fddcf462b145539919128ff151158b3cac1d3c306b85bc7d93d6c3e6a78f5",
       "kind": "asset"
     },
     {
@@ -12890,14 +12998,14 @@
     },
     {
       "path": "assets/flavor_immersed_daily_mari/lang/en_us.json",
-      "bytes": 39513,
-      "sha256": "1e41a416dcf5d46167dc4e6cfbff009456a05da8050a8f4184b5959b48877ee8",
+      "bytes": 60417,
+      "sha256": "8dd156b194f8cc0fce2d9a5d710948d0e4d1a6306776e84f1b2bdf1456304152",
       "kind": "asset"
     },
     {
       "path": "assets/flavor_immersed_daily_mari/lang/zh_cn.json",
-      "bytes": 36236,
-      "sha256": "f759fcf3b31c152a8e735b4cbe58a63b7ba8af6e44cdb34c9c9f365d179addfb",
+      "bytes": 57155,
+      "sha256": "743181dc99cacba3abdff34dbcdda2974a0681f3c64293de0c37d125779fb264",
       "kind": "asset"
     },
     {
@@ -17803,15 +17911,231 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/icons/player_gray.png",
+      "bytes": 1620,
+      "sha256": "a9474312d318188749e491ce588bb670e8388f9e4936ceb111e1686543044b61",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/allay.json",
+      "bytes": 168,
+      "sha256": "356ef5c8ed0e8e2b483b1e64ba7796cedfd3e7a240832a1bb795e371df76da4a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/blaze.json",
+      "bytes": 168,
+      "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/bogged.png",
+      "bytes": 1517,
+      "sha256": "b4f963a83965a425d4bbfb0515aee693622adde13d42998f3f53b3e2aecbe19e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/breeze.json",
+      "bytes": 169,
+      "sha256": "b649c78819e525f75732f0441613f35028222459b42e63ebcf2d4588c67c3ea0",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/cave_spider.json",
+      "bytes": 170,
+      "sha256": "e955d5d2c7706efcf88ddd574245b171d2f30dbbfdf6637f8af31c447bf236b8",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/creeper.json",
+      "bytes": 168,
+      "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/drowned.png",
+      "bytes": 319,
+      "sha256": "1e39f346ca0105d0e8d96f5089672a841ee0ef1655380da2192f9d3c064ad19f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/elder_guardian.json",
+      "bytes": 172,
+      "sha256": "ba9a170ae6d42f3b27ed7522a6b415298d414fcb99a8603737479e8151dbd433",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/ender_dragon.png",
+      "bytes": 510,
+      "sha256": "3d26ed28e5369515610c7536274e72a6300ed6ef43b147912741637ef62b6bfa",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/enderman.png",
+      "bytes": 177,
+      "sha256": "66eb543948454105687c61b20aa6069065cf1812fa1bc816250f9e5627e7db83",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/evoker.json",
+      "bytes": 169,
+      "sha256": "eda34e168c48aed4d94b6f5877bd2010cee244bb4f87c2262ac370ae7ca1d98c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/ghast.json",
+      "bytes": 172,
+      "sha256": "d423b56349c46dbc61ec9ce15dbf5bbc3b2632b64822191296d71e006345e7ff",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/guardian.json",
+      "bytes": 172,
+      "sha256": "ba9a170ae6d42f3b27ed7522a6b415298d414fcb99a8603737479e8151dbd433",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/husk.json",
+      "bytes": 168,
+      "sha256": "5c58b596d22b4019ccc83e86eff8397b440bfd110150d15372c9a62e27b9ac1c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/magma_cube.json",
+      "bytes": 528,
+      "sha256": "3dd95ec764cfe97e23ae465e35ba8c3a0bc5a1a3d3061cc1560a87136354235d",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/phantom.png",
       "bytes": 232,
       "sha256": "7057d195fe4a51defc699ab5947a4eaab5a956405183ccf434f489ffe4f8ba64",
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/piglin_brute.json",
+      "bytes": 169,
+      "sha256": "8ad3c41ad0f4ae8f8492b17e55bf25981caac52370d8e1b2be14a46f1a559294",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/pillager.json",
+      "bytes": 169,
+      "sha256": "ea971472ddd57ef40ee310900d1555b49973b2b671d6066f6bf341a38e359261",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/ravager.json",
+      "bytes": 174,
+      "sha256": "09ef6f52f99553fe6b2d88785f0b072076b7fffd12d58908547eb07e9350605d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/shulker.png",
+      "bytes": 598,
+      "sha256": "fe0379fdbbe75ac33aa69eba218fa721ca04d6e55048e3cf8c935fc3bb857ef7",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/skeleton.json",
+      "bytes": 168,
+      "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/slime.png",
+      "bytes": 337,
+      "sha256": "150c422e42e8d7554acc1283fce812eced69f38965166aea8b58b0dd0c2781d5",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/spider.json",
+      "bytes": 170,
+      "sha256": "e955d5d2c7706efcf88ddd574245b171d2f30dbbfdf6637f8af31c447bf236b8",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/stray.json",
+      "bytes": 168,
+      "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/trader_llama.png",
+      "bytes": 207,
+      "sha256": "4009ace91ef4a96f26ef543d2da7575faa155d90f6d911c181123b765c9cbf01",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/villager.json",
+      "bytes": 169,
+      "sha256": "ea971472ddd57ef40ee310900d1555b49973b2b671d6066f6bf341a38e359261",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/vindicator.json",
+      "bytes": 169,
+      "sha256": "ea971472ddd57ef40ee310900d1555b49973b2b671d6066f6bf341a38e359261",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/wandering_trader.json",
+      "bytes": 170,
+      "sha256": "f4236961cda6830723b8ba78e31222b08e298f6be45f9da9de81655cfe224576",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/warden.json",
+      "bytes": 174,
+      "sha256": "06d079645b33d328b2da5df0b2dbea885b52206c87da41895f355ba43409f0cc",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/witch.json",
+      "bytes": 170,
+      "sha256": "d6893459252462e101b759b7fd73b53b4f6dffd367a0ea10cf2eee03782bb908",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/wither_skeleton.json",
+      "bytes": 168,
+      "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/wither.json",
+      "bytes": 169,
+      "sha256": "4ef41e0f693b5ec70bba5f9213f5d76207f4076f8f7dfc3a8ba8711cf1f5ce1a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/zombie.json",
+      "bytes": 168,
+      "sha256": "5c58b596d22b4019ccc83e86eff8397b440bfd110150d15372c9a62e27b9ac1c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/zombified_piglin.png",
+      "bytes": 393,
+      "sha256": "8771532256d17f805009c785631ecb78ea51099922c6c492f182ebcb95976597",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/normal.png",
+      "bytes": 163,
+      "sha256": "c1f94b80ba6d480182cae75ae1b047dc26cefb837fb2be7a923024e13a596c3a",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/gui/background_squares.png",
       "bytes": 27608,
       "sha256": "7fe6209f6634824e23d5745b104c77c85e22c2042e61cefb48237b30189e5421",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/icons/bin.png",
+      "bytes": 1962,
+      "sha256": "322ac496b6d6b7d40bd345a6f5e4a0b00b43314bc66cd17d80b38bf7976b4325",
       "kind": "asset"
     },
     {
@@ -17860,12 +18184,6 @@
       "path": "assets/ftbquests/models/item/book.json",
       "bytes": 84,
       "sha256": "13a476794a9bf8501f94814315320c866afe1888c43b6c5aa08861328b8b1295",
-      "kind": "asset"
-    },
-    {
-      "path": "assets/ftbquests/models/item/custom_icon.json",
-      "bytes": 88,
-      "sha256": "904bd1246177d444ddb8752033dab0d07611c2605aa6a960f2dc0ada08a4da78",
       "kind": "asset"
     },
     {
@@ -18136,6 +18454,12 @@
       "path": "assets/ftbteams/textures/accept.png",
       "bytes": 1480,
       "sha256": "a1f14ac391667f37e6733a8371a6cfdaf022081d5b026688aad8f18354202947",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftbteams/textures/teams.png",
+      "bytes": 1750,
+      "sha256": "378935697884a43dc4b04ac1d70246507a815aae0283f16a9f4cfb9e180ff3e0",
       "kind": "asset"
     },
     {
@@ -25519,15 +25843,75 @@
       "kind": "asset"
     },
     {
+      "path": "assets/mekanismelements/textures/item/ammonia_bucket.png",
+      "bytes": 229,
+      "sha256": "4906d28b2c0686c54b372373547ecabaec93130cab46c62c3d9a2f5940945696",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/beryllium_bucket.png",
+      "bytes": 234,
+      "sha256": "7bd2496186e3fe87321677ee31b65718a5a57894455844a98cc1c01ac42a0e82",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/bromine_bucket.png",
+      "bytes": 223,
+      "sha256": "a72f6acd72c242a16ca3c72cc009826158ed1371b24f20f19b03b53225f69478",
+      "kind": "asset"
+    },
+    {
       "path": "assets/mekanismelements/textures/item/dust_calcium_oxide.png",
       "bytes": 248,
       "sha256": "4e2ef9010fa2aa2c53897d7c387db0ebdfaf8d889b8625726fddd4ed2f087148",
       "kind": "asset"
     },
     {
+      "path": "assets/mekanismelements/textures/item/helium_bucket.png",
+      "bytes": 1978,
+      "sha256": "2398511d8e95e37038ed15a58f03b86709a659561529e0f954ab6d62eaea8592",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/iodine_bucket.png",
+      "bytes": 228,
+      "sha256": "2c608181d8f99384a768819da38c577b540c9f4bfd8342c98e2d599c7a295762",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/nitrogen_bucket.png",
+      "bytes": 228,
+      "sha256": "bd76e8417d004f21315b27982e034997067dc84555593d388f1b4151d2579f3e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/potassium_hydroxide_bucket.png",
+      "bytes": 226,
+      "sha256": "a30de35d652a41ffebf097ce8d6b5cb26a09f36c832148ecf8f3b472afbf1102",
+      "kind": "asset"
+    },
+    {
       "path": "assets/mekanismelements/textures/item/powder_high_quality_concrete.png",
       "bytes": 228,
       "sha256": "6a075015079e5ed22846907a406880a651079ea2dc1e49b71a1a89ca7ecdc0a3",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/strontium_bucket.png",
+      "bytes": 2109,
+      "sha256": "3d8d89cc868364af648e27eb9482968f03da3362c97ea12d6a2a71f593ae5611",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/xenon_bucket.png",
+      "bytes": 227,
+      "sha256": "f4a1815643dadeee4250577c6154880ac0df3a5f5c5f28d91ab83c073e08ea49",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/mekanismelements/textures/item/yttrium_bucket.png",
+      "bytes": 2107,
+      "sha256": "1b0b2cd5f6e3733cd0f2923e0e29495fedf6811870114b0ec90a9bdc4ca28754",
       "kind": "asset"
     },
     {
@@ -29923,9 +30307,159 @@
       "kind": "asset"
     },
     {
+      "path": "assets/minecraft/textures/entity/allay/allay.png",
+      "bytes": 409,
+      "sha256": "0cf5bbd580b1cf1817452450b88c8cf63a665b9430b65f48659873743c7a09bf",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/banner/creeper.png",
+      "bytes": 1068,
+      "sha256": "06bb1239b9177415efe831a6ff76e53578486780f63e42b1a14207c1b1fd23cf",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/blaze.png",
+      "bytes": 368,
+      "sha256": "55ecacf801ffd66ed3e48c646e0cf6dff75e5970c87369c67637053ac2fad99f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/breeze/breeze.png",
+      "bytes": 377,
+      "sha256": "170ddaf1ceb5c9f408e63d36ba5591793653ee82952152ff7599ea0749b0d017",
+      "kind": "asset"
+    },
+    {
       "path": "assets/minecraft/textures/entity/decorated_pot/decorated_pot_side.png",
       "bytes": 186,
       "sha256": "06484ec7b3220d0587bd1bac0ee9e9c68f3e281df34ab1dcc76fe889ff62e938",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/ghast/ghast.png",
+      "bytes": 506,
+      "sha256": "d64b740f378d404e5e34edda367cb4d2e86313b9ea9754f1c7e90ef0e56ea5a9",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/guardian_elder.png",
+      "bytes": 1088,
+      "sha256": "748e70ae6efdd4ded9eabc0570c887dd51dbb763f0b01674dc3f31d01983f0ef",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/guardian.png",
+      "bytes": 1114,
+      "sha256": "5e739df96ef9a3c13b0be0878fc2b17ea04ddb3fd3b1e844cf04e032abcc2e41",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/illager/evoker.png",
+      "bytes": 828,
+      "sha256": "baad89a4314f42e237b5e217739f77679e25db09cbe9b3b71df93c3e207f5404",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/illager/pillager.png",
+      "bytes": 785,
+      "sha256": "d0caa8ff640eaa502d4641ed857b927d6a58e150fd2e7721f97a4619dfd68c1c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/illager/ravager.png",
+      "bytes": 2421,
+      "sha256": "6a8ed064088ae0607611ab50b6d20f7f29c90c9d742961349e1c9ea3b865bbac",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/illager/vindicator.png",
+      "bytes": 865,
+      "sha256": "a82d0f7012c464b9421708bd9b4fc1d742c8149512c3be47a315bc67466d0618",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/piglin/piglin_brute.png",
+      "bytes": 1132,
+      "sha256": "d14fe8f62449f4eb36a67f57691faa659dbff39e1573e8c9e4161e0e833a21bc",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/skeleton.png",
+      "bytes": 518,
+      "sha256": "66524aa68d4e94fd3117df9b6e40cb48da5526e24a7f079c2c4852bca0d1c20e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/stray.png",
+      "bytes": 439,
+      "sha256": "75ab5d481962e25846ce0a83f5b80718f5b8a140066f2818b0f30ecdd7371c5d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/wither_skeleton.png",
+      "bytes": 565,
+      "sha256": "96e57241fa2f1414619eee8074991534ac83b6239b33875ce1fbc7e4b86f60a7",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/slime/magmacube.png",
+      "bytes": 772,
+      "sha256": "5f25bfb01e93c7004c2d9d780534215464fe644f8f26cb7eb0570238b5a43910",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/spider/cave_spider.png",
+      "bytes": 648,
+      "sha256": "02386867edcf8af7d4a205360800991ab6be475dc4c80752c9145efb2699a8ac",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/spider/spider.png",
+      "bytes": 646,
+      "sha256": "12771d3524ad137812b2a94d52b6943401c5e0a942baa6946e783e822c46c554",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/villager/villager.png",
+      "bytes": 841,
+      "sha256": "dca7cc3e7184572764faac9f4e517efbb47c0b0783ffa0c561a99afc7e3b77b9",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/wandering_trader.png",
+      "bytes": 890,
+      "sha256": "cdb39102044e3bf4f15adceec509117848fb191752baaf0c643db1280e62d343",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden.png",
+      "bytes": 1773,
+      "sha256": "244f0c7c645afc0b480deb07cb4bf1e37494ca865008853a02e45f40705d459c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/witch.png",
+      "bytes": 1092,
+      "sha256": "d42d8dd0f1dbafcce3535304180b0f6d22c6277cb551cf190aaa54e18ef5282a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/wither/wither.png",
+      "bytes": 780,
+      "sha256": "3ce19a51b824f38dfc8a3040eb2204bda59054bcf2ee43275f620c81e4faa47a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/husk.png",
+      "bytes": 759,
+      "sha256": "0a4249ec6ba5aac74c5128c6753386c56abd451216da5396beab7c65e99c0181",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "bytes": 774,
+      "sha256": "1c879744424077ab6f7d8b13b015dfc9d5e0efee6c70696de5c2ee588f4f563a",
       "kind": "asset"
     },
     {
@@ -33247,6 +33781,12 @@
       "kind": "asset"
     },
     {
+      "path": "assets/oritech/textures/item/still_naphtha_bucket.png",
+      "bytes": 5668,
+      "sha256": "fdcea8db0aa65670259efbe2649321947f4da657e1609ea01d95981c82ba7f0a",
+      "kind": "asset"
+    },
+    {
       "path": "assets/oritech/textures/item/still_oil_bucket.png",
       "bytes": 5480,
       "sha256": "5967324588ee1385f85d4a9e837392d03aafc3b54999d1819b821d3d3b552990",
@@ -35794,6 +36334,12 @@
       "path": "assets/refurbished_furniture/textures/item/vegetable_pizza_slice.png",
       "bytes": 353,
       "sha256": "a077ee80b175203484adfa37c91a2f3be46020d5be986f273c18df2bd6162c22",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/resourcefulconfig/textures/cross.png",
+      "bytes": 192,
+      "sha256": "c28ef97c470930bdf4050d010f3a965c83e7801ac93c85747f2368ff380239b2",
       "kind": "asset"
     },
     {
@@ -41107,15 +41653,33 @@
       "kind": "asset"
     },
     {
+      "path": "assets/twilightforest/textures/map/decorations/large_hollow_hill.png",
+      "bytes": 181,
+      "sha256": "2031acaee3300aff0f140b730638110ccccbf8f4edc9d1cdfd2d53140a72ba62",
+      "kind": "asset"
+    },
+    {
       "path": "assets/twilightforest/textures/map/decorations/lich_tower.png",
       "bytes": 285,
       "sha256": "216494b8b6cbdf7fed8d7778b72a192cae33fcb2e30a1b4d9066dc382f48cc0f",
       "kind": "asset"
     },
     {
+      "path": "assets/twilightforest/textures/map/decorations/medium_hollow_hill.png",
+      "bytes": 178,
+      "sha256": "c663ef15caddd15b5a707118a127fa884e0ec07c35d167e7d4ca7dddbf0d30bf",
+      "kind": "asset"
+    },
+    {
       "path": "assets/twilightforest/textures/map/decorations/naga_courtyard.png",
       "bytes": 234,
       "sha256": "128f8f7cbf565c48d6cfcfcf51b6032bb85b52c936d2b009985dd145d7b5c524",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/twilightforest/textures/map/decorations/small_hollow_hill.png",
+      "bytes": 163,
+      "sha256": "735cccbb9c0084ca08270600f385361f768d60fe12097772ecda2508f422de02",
       "kind": "asset"
     },
     {
@@ -41732,8 +42296,8 @@
     },
     {
       "path": "quests/chapters/7b0037de7acb254d.snbt",
-      "bytes": 280023,
-      "sha256": "9fce03aff51efe4aad797b4fc48d4fdaf65e4dc4fb5fc6c7062349ad3e739bca",
+      "bytes": 309970,
+      "sha256": "f440fcaec064c1ab79d4304ccb4c96488f6aaee88fc66fbb7b46b2e6c0a130af",
       "kind": "quest"
     },
     {
@@ -41762,14 +42326,14 @@
     },
     {
       "path": "quests/lang/zh_cn.snbt",
-      "bytes": 228726,
-      "sha256": "5e8a559e4f1f17a3c8c9fb50f53287ed471716c38640ceb380f8052615434f41",
+      "bytes": 230554,
+      "sha256": "1294a74906a3ebcab5259f3a895e7b38efc73c183078d7aeda7814b9d813e27d",
       "kind": "quest"
     },
     {
       "path": "quests/quest_clusters/7B0037DE7ACB254D.snbt",
-      "bytes": 25838,
-      "sha256": "8127dd12522d2c33d8a125e682ded0f8aa35450fba1bd841a7657870816a68c5",
+      "bytes": 24612,
+      "sha256": "5434c55bde6229006696725d33950888aea724af7a64538637581f9389ed5cbd",
       "kind": "quest"
     },
     {
@@ -42016,18 +42580,18 @@
   "statistics": {
     "snbtFiles": 75,
     "chapters": 30,
-    "quests": 2939,
+    "quests": 2929,
     "tasks": 3524,
     "rewards": 1981,
     "questLinks": 11,
     "rewardTables": 13,
-    "translations": 1965
+    "translations": 1947
   },
   "assets": {
     "items": 2963,
-    "resolved": 2902,
-    "missing": 61,
+    "resolved": 2904,
+    "missing": 59,
     "invalid": 0,
-    "files": 6926
+    "files": 7020
   }
 }

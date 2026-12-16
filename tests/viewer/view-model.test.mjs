@@ -13,12 +13,12 @@ test("builds a read-only view model from the live quest book", () => {
   const viewer = model();
   assert.equal(viewer.readonly, true);
   assert.equal(viewer.metadata.counts.chapters, 30);
-  assert.equal(viewer.metadata.counts.quests, 2939);
+  assert.equal(viewer.metadata.counts.quests, 2929);
   assert.equal(viewer.metadata.counts.tasks, 3524);
   assert.equal(viewer.metadata.counts.rewards, 1981);
   assert.equal(viewer.metadata.counts.questLinks, 11);
   assert.equal(viewer.metadata.counts.rewardTables, 13);
-  assert.equal(viewer.metadata.counts.translations, 1965);
+  assert.equal(viewer.metadata.counts.translations, 1947);
 });
 
 test("keeps chapter groups, translated chapters, and detail data", () => {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:02:22.095Z",
+  "generatedAt": "2026-12-16T02:42:46.292Z",
   "sourceInstance": "[开拓者日志]As We Trailblaze 0.0.7",
   "items": [
     {
@@ -17505,8 +17505,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:abalone_chicken_stew",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/abalone_chicken_stew.json",
       "modelPaths": [
@@ -17525,8 +17525,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:abalone_sashimi",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/abalone_sashimi.json",
       "modelPaths": [
@@ -17545,8 +17545,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:barnacle_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/barnacle_soup.json",
       "modelPaths": [
@@ -17565,8 +17565,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:black_pepper_shrimp",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/black_pepper_shrimp.json",
       "modelPaths": [
@@ -17585,8 +17585,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:braised_sea_squirt",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/braised_sea_squirt.json",
       "modelPaths": [
@@ -17605,8 +17605,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/buddha_jumps_over_wall.json",
       "modelPaths": [
@@ -17625,8 +17625,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:butter_grilled_prawn",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/butter_grilled_prawn.json",
       "modelPaths": [
@@ -17645,8 +17645,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:cheese_baked_lobster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/cheese_baked_lobster.json",
       "modelPaths": [
@@ -17665,8 +17665,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:cheese_baked_oyster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/cheese_baked_oyster.json",
       "modelPaths": [
@@ -17685,8 +17685,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:clam_chowder",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/clam_chowder.json",
       "modelPaths": [
@@ -17705,8 +17705,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:clam_tofu_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/clam_tofu_soup.json",
       "modelPaths": [
@@ -17725,8 +17725,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:coastal_cheese",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/coastal_cheese.json",
       "modelPaths": [
@@ -17745,8 +17745,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:coconut_crab_curry",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/coconut_crab_curry.json",
       "modelPaths": [
@@ -17765,8 +17765,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:cold_fern_salad",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/cold_fern_salad.json",
       "modelPaths": [
@@ -17785,8 +17785,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:crab_cakes",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/crab_cakes.json",
       "modelPaths": [
@@ -17805,8 +17805,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:creamy_seafood_pasta",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/creamy_seafood_pasta.json",
       "modelPaths": [
@@ -17825,8 +17825,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:crispy_fiddler_crab",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/crispy_fiddler_crab.json",
       "modelPaths": [
@@ -17845,8 +17845,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:flash_fried_razor_clam",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/flash_fried_razor_clam.json",
       "modelPaths": [
@@ -17865,8 +17865,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:garlic_fern",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/garlic_fern.json",
       "modelPaths": [
@@ -17885,8 +17885,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:ginger_scallion_crab",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/ginger_scallion_crab.json",
       "modelPaths": [
@@ -17905,8 +17905,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:golden_leather_fern",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/golden_leather_fern.json",
       "modelPaths": [
@@ -17925,8 +17925,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:grilled_garlic_scallop",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/grilled_garlic_scallop.json",
       "modelPaths": [
@@ -17945,8 +17945,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:grilled_sea_urchin",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/grilled_sea_urchin.json",
       "modelPaths": [
@@ -17965,8 +17965,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:lemon_butter_shrimp",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/lemon_butter_shrimp.json",
       "modelPaths": [
@@ -17985,8 +17985,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:lobster_bisque",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/lobster_bisque.json",
       "modelPaths": [
@@ -18005,8 +18005,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:lobster_roll",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/lobster_roll.json",
       "modelPaths": [
@@ -18025,8 +18025,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/mantis_shrimp_tempura.json",
       "modelPaths": [
@@ -18045,8 +18045,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:mussels_in_white_sauce",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/mussels_in_white_sauce.json",
       "modelPaths": [
@@ -18065,8 +18065,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_agar_seaweed",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_agar_seaweed.json",
       "modelPaths": [
@@ -18085,8 +18085,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_arctic_surf_clam.json",
       "modelPaths": [
@@ -18105,8 +18105,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_asiatic_hard_clam.json",
       "modelPaths": [
@@ -18125,8 +18125,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_bay_scallop",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_bay_scallop.json",
       "modelPaths": [
@@ -18145,8 +18145,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_blood_cockle",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_blood_cockle.json",
       "modelPaths": [
@@ -18165,8 +18165,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_blue_mussel",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_blue_mussel.json",
       "modelPaths": [
@@ -18185,8 +18185,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_blue_swimming_crab.json",
       "modelPaths": [
@@ -18205,8 +18205,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_chinese_razor_clam.json",
       "modelPaths": [
@@ -18225,8 +18225,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_chondrus",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_chondrus.json",
       "modelPaths": [
@@ -18245,8 +18245,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_funori",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_funori.json",
       "modelPaths": [
@@ -18265,8 +18265,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_geoduck",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_geoduck.json",
       "modelPaths": [
@@ -18285,8 +18285,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_giant_tiger_prawn.json",
       "modelPaths": [
@@ -18305,8 +18305,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_green_laver",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_green_laver.json",
       "modelPaths": [
@@ -18325,8 +18325,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_green_tide_algae",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_green_tide_algae.json",
       "modelPaths": [
@@ -18345,8 +18345,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_japanese_spiny_lobster.json",
       "modelPaths": [
@@ -18365,8 +18365,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_kuruma_prawn",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_kuruma_prawn.json",
       "modelPaths": [
@@ -18385,8 +18385,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_laver",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_laver.json",
       "modelPaths": [
@@ -18405,8 +18405,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_northern_shrimp",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_northern_shrimp.json",
       "modelPaths": [
@@ -18425,8 +18425,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_ornate_spiny_lobster.json",
       "modelPaths": [
@@ -18445,8 +18445,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_pacific_oyster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_pacific_oyster.json",
       "modelPaths": [
@@ -18465,8 +18465,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_petalonia",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_petalonia.json",
       "modelPaths": [
@@ -18485,8 +18485,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_purple_sea_urchin.json",
       "modelPaths": [
@@ -18505,8 +18505,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_red_sea_urchin",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_red_sea_urchin.json",
       "modelPaths": [
@@ -18525,8 +18525,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_sea_lettuce",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_sea_lettuce.json",
       "modelPaths": [
@@ -18545,8 +18545,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_sea_pineapple",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_sea_pineapple.json",
       "modelPaths": [
@@ -18565,8 +18565,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_sea_whelk",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_sea_whelk.json",
       "modelPaths": [
@@ -18585,8 +18585,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_slipper_lobster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_slipper_lobster.json",
       "modelPaths": [
@@ -18605,8 +18605,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_snow_crab",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_snow_crab.json",
       "modelPaths": [
@@ -18625,8 +18625,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_thunberg_sargassum",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_thunberg_sargassum.json",
       "modelPaths": [
@@ -18645,8 +18645,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_variegated_abalone",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_variegated_abalone.json",
       "modelPaths": [
@@ -18665,8 +18665,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_white_hard_clam",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_white_hard_clam.json",
       "modelPaths": [
@@ -18685,8 +18685,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_whiteleg_shrimp.json",
       "modelPaths": [
@@ -18705,8 +18705,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:raw_yesso_scallop",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/raw_yesso_scallop.json",
       "modelPaths": [
@@ -18725,8 +18725,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:salt_grilled_prawn",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/salt_grilled_prawn.json",
       "modelPaths": [
@@ -18745,8 +18745,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/salt_pepper_mantis_shrimp.json",
       "modelPaths": [
@@ -18765,8 +18765,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_anemone_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_anemone_soup.json",
       "modelPaths": [
@@ -18785,8 +18785,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_anemone_tempura",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_anemone_tempura.json",
       "modelPaths": [
@@ -18805,8 +18805,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_squirt_rice",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_squirt_rice.json",
       "modelPaths": [
@@ -18825,8 +18825,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_squirt_salad",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_squirt_salad.json",
       "modelPaths": [
@@ -18845,8 +18845,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_squirt_sashimi",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_squirt_sashimi.json",
       "modelPaths": [
@@ -18865,8 +18865,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_urchin_rice",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_urchin_rice.json",
       "modelPaths": [
@@ -18885,8 +18885,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_urchin_steamed_egg.json",
       "modelPaths": [
@@ -18905,8 +18905,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sea_urchin_sushi",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_urchin_sushi.json",
       "modelPaths": [
@@ -18925,8 +18925,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_congee",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_congee.json",
       "modelPaths": [
@@ -18945,8 +18945,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_miso_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_miso_soup.json",
       "modelPaths": [
@@ -18965,8 +18965,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_mushroom_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_mushroom_soup.json",
       "modelPaths": [
@@ -18985,8 +18985,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_pancake",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_pancake.json",
       "modelPaths": [
@@ -19005,8 +19005,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_pizza",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_pizza.json",
       "modelPaths": [
@@ -19025,8 +19025,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_tempura",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_tempura.json",
       "modelPaths": [
@@ -19045,8 +19045,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seafood_udon",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seafood_udon.json",
       "modelPaths": [
@@ -19065,8 +19065,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/seaweed_egg_drop_soup.json",
       "modelPaths": [
@@ -19085,8 +19085,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:spanish_seafood_rice",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/spanish_seafood_rice.json",
       "modelPaths": [
@@ -19105,8 +19105,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:spicy_sea_cucumber",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/spicy_sea_cucumber.json",
       "modelPaths": [
@@ -19125,8 +19125,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:steamed_abalone",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/steamed_abalone.json",
       "modelPaths": [
@@ -19145,8 +19145,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:steamed_barnacle",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/steamed_barnacle.json",
       "modelPaths": [
@@ -19165,8 +19165,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:steamed_garlic_oyster",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/steamed_garlic_oyster.json",
       "modelPaths": [
@@ -19185,8 +19185,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:steamed_sea_pineapple",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/steamed_sea_pineapple.json",
       "modelPaths": [
@@ -19205,8 +19205,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/stir_fried_fern_with_pork.json",
       "modelPaths": [
@@ -19225,8 +19225,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/stir_fried_sea_anemone.json",
       "modelPaths": [
@@ -19245,8 +19245,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/sweet_shrimp_sushi.json",
       "modelPaths": [
@@ -19265,8 +19265,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:typhoon_shelter_crab",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/typhoon_shelter_crab.json",
       "modelPaths": [
@@ -19285,8 +19285,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:unbaked_seafood_pizza",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/unbaked_seafood_pizza.json",
       "modelPaths": [
@@ -19305,8 +19305,8 @@
     {
       "itemId": "flavor_immersed_daily_mari:white_miso",
       "namespace": "flavor_immersed_daily_mari",
-      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
-      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261214v5.jar",
+      "sourceMod": "[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
+      "provenance": "jar:[烟火南山：碧海听潮生]flavor_immersed_daily_mari-1.21.1-20261215v3.jar",
       "resourceType": "model",
       "modelPath": "models/item/white_miso.json",
       "modelPaths": [
@@ -25497,8 +25497,8 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "component-icon",
       "modelPath": null,
       "modelPaths": [],
@@ -25529,8 +25529,8 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "ad_astra",
-      "sourceMod": null,
-      "provenance": "resource-pack-or-unknown",
+      "sourceMod": "adastra-1.21.1-1.16.26-neoforge.jar",
+      "provenance": "jar:adastra-1.21.1-1.16.26-neoforge.jar",
       "resourceType": "component-icon",
       "modelPath": null,
       "modelPaths": [],
@@ -25538,8 +25538,8 @@
       "displayName": null,
       "nameSource": "component",
       "iconRef": "ad_astra:space_station",
-      "status": "missing",
-      "reason": "component icon asset not found",
+      "status": "resolved",
+      "reason": null,
       "license": "unresolved-license"
     },
     {
@@ -25561,8 +25561,8 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "resourcefulconfig",
-      "sourceMod": null,
-      "provenance": "resource-pack-or-unknown",
+      "sourceMod": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "provenance": "jar:resourcefulconfig-neoforge-1.21-3.0.11.jar",
       "resourceType": "component-icon",
       "modelPath": null,
       "modelPaths": [],
@@ -25570,8 +25570,8 @@
       "displayName": null,
       "nameSource": "component",
       "iconRef": "resourcefulconfig:cross",
-      "status": "missing",
-      "reason": "component icon asset not found",
+      "status": "resolved",
+      "reason": null,
       "license": "unresolved-license"
     },
     {
@@ -25689,8 +25689,8 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "component-icon",
       "modelPath": null,
       "modelPaths": [],
@@ -25913,21 +25913,18 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "ftbquests",
-      "sourceMod": "minecraft",
-      "provenance": "jar:minecraft",
-      "resourceType": "model",
-      "modelPath": "models/item/custom_icon.json",
-      "modelPaths": [
-        "ftbquests:models/item/custom_icon.json"
-      ],
-      "texturePath": "minecraft:textures/item/painting.png",
-      "displayName": "自定义图标",
-      "nameSource": "language",
-      "translationKey": "item.ftbquests.custom_icon",
-      "iconRef": null,
+      "sourceMod": "ftb-library-neoforge-2101.1.41.jar",
+      "provenance": "jar:ftb-library-neoforge-2101.1.41.jar",
+      "resourceType": "component-entity-face",
+      "modelPath": null,
+      "modelPaths": [],
+      "texturePath": "ftblibrary:textures/faces/normal.png",
+      "displayName": null,
+      "nameSource": "component",
+      "iconRef": "ftblibrary:textures/faces/normal.png",
       "status": "resolved",
-      "reason": null,
-      "license": "minecraft-eula"
+      "reason": "no face texture for entity; using normal.png",
+      "license": "unresolved-license"
     },
     {
       "itemId": "ftbquests:custom_icon",
@@ -26188,8 +26185,8 @@
     {
       "itemId": "ftbquests:custom_icon",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "component-icon",
       "modelPath": null,
       "modelPaths": [],
@@ -51453,8 +51450,8 @@
     {
       "itemId": "trailblazer:abundance_of_luck",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/abundance_of_luck.json",
       "modelPaths": [
@@ -51473,8 +51470,8 @@
     {
       "itemId": "trailblazer:adventurers_certificate",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/adventurers_certificate.json",
       "modelPaths": [
@@ -51493,8 +51490,8 @@
     {
       "itemId": "trailblazer:aeon_balloon",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/aeon_balloon.json",
       "modelPaths": [
@@ -51513,8 +51510,8 @@
     {
       "itemId": "trailblazer:alfalfa_salad",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/alfalfa_salad.json",
       "modelPaths": [
@@ -51533,8 +51530,8 @@
     {
       "itemId": "trailblazer:all_good_potion",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/all_good_potion.json",
       "modelPaths": [
@@ -51553,8 +51550,8 @@
     {
       "itemId": "trailblazer:amber_huadiao_wine",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/amber_huadiao_wine.json",
       "modelPaths": [
@@ -51573,8 +51570,8 @@
     {
       "itemId": "trailblazer:amber_lord_jumps_over_the_wall",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/amber_lord_jumps_over_the_wall.json",
       "modelPaths": [
@@ -51593,8 +51590,8 @@
     {
       "itemId": "trailblazer:ambergris_of_abundance",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/ambergris_of_abundance.json",
       "modelPaths": [
@@ -51613,8 +51610,8 @@
     {
       "itemId": "trailblazer:ancient_part",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/ancient_part.json",
       "modelPaths": [
@@ -51633,8 +51630,8 @@
     {
       "itemId": "trailblazer:anti_meme_toy_box",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/anti_meme_toy_box.json",
       "modelPaths": [
@@ -51653,8 +51650,8 @@
     {
       "itemId": "trailblazer:antimatter_field_generator",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/antimatter_field_generator.json",
       "modelPaths": [
@@ -51673,8 +51670,8 @@
     {
       "itemId": "trailblazer:arma_correctional_body_wash",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/arma_correctional_body_wash.json",
       "modelPaths": [
@@ -51693,8 +51690,8 @@
     {
       "itemId": "trailblazer:arma_sanctus_medicus_tonic",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/arma_sanctus_medicus_tonic.json",
       "modelPaths": [
@@ -51713,8 +51710,8 @@
     {
       "itemId": "trailblazer:artifexs_module",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/artifexs_module.json",
       "modelPaths": [
@@ -51733,8 +51730,8 @@
     {
       "itemId": "trailblazer:asdanas_white_oak",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/asdanas_white_oak.json",
       "modelPaths": [
@@ -51753,8 +51750,8 @@
     {
       "itemId": "trailblazer:astral_express_game_disk",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/astral_express_game_disk.json",
       "modelPaths": [
@@ -51773,8 +51770,8 @@
     {
       "itemId": "trailblazer:at_least_we_gather_for_now",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/at_least_we_gather_for_now.json",
       "modelPaths": [
@@ -51793,8 +51790,8 @@
     {
       "itemId": "trailblazer:authentic_sousa_juice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/authentic_sousa_juice.json",
       "modelPaths": [
@@ -51813,8 +51810,8 @@
     {
       "itemId": "trailblazer:automatic_wooden_dummy",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/automatic_wooden_dummy.json",
       "modelPaths": [
@@ -51833,8 +51830,8 @@
     {
       "itemId": "trailblazer:badge_battle_robe",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/badge_battle_robe.json",
       "modelPaths": [
@@ -51853,8 +51850,8 @@
     {
       "itemId": "trailblazer:banasocial_etiquette",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/banasocial_etiquette.json",
       "modelPaths": [
@@ -51873,8 +51870,8 @@
     {
       "itemId": "trailblazer:berrypheasant_skewers",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/berrypheasant_skewers.json",
       "modelPaths": [
@@ -51893,8 +51890,8 @@
     {
       "itemId": "trailblazer:bestial_remnant",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bestial_remnant.json",
       "modelPaths": [
@@ -51913,8 +51910,8 @@
     {
       "itemId": "trailblazer:boneflute_of_fish_calling",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/boneflute_of_fish_calling.json",
       "modelPaths": [
@@ -51933,8 +51930,8 @@
     {
       "itemId": "trailblazer:bottled_quantum_ghost",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bottled_quantum_ghost.json",
       "modelPaths": [
@@ -51953,8 +51950,8 @@
     {
       "itemId": "trailblazer:bottled_soda",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bottled_soda.json",
       "modelPaths": [
@@ -51973,8 +51970,8 @@
     {
       "itemId": "trailblazer:bough_of_thought",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bough_of_thought.json",
       "modelPaths": [
@@ -51993,8 +51990,8 @@
     {
       "itemId": "trailblazer:bright_future",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bright_future.json",
       "modelPaths": [
@@ -52013,8 +52010,8 @@
     {
       "itemId": "trailblazer:broken_dreams",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/broken_dreams.json",
       "modelPaths": [
@@ -52033,8 +52030,8 @@
     {
       "itemId": "trailblazer:broken_strings_roar",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/broken_strings_roar.json",
       "modelPaths": [
@@ -52053,8 +52050,8 @@
     {
       "itemId": "trailblazer:bustling_ambience",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/bustling_ambience.json",
       "modelPaths": [
@@ -52073,8 +52070,8 @@
     {
       "itemId": "trailblazer:chefs_certificate",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/chefs_certificate.json",
       "modelPaths": [
@@ -52093,8 +52090,8 @@
     {
       "itemId": "trailblazer:childrens_fragrant_orange_pills",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/childrens_fragrant_orange_pills.json",
       "modelPaths": [
@@ -52113,8 +52110,8 @@
     {
       "itemId": "trailblazer:chrysos_heir_dolium",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/chrysos_heir_dolium.json",
       "modelPaths": [
@@ -52133,8 +52130,8 @@
     {
       "itemId": "trailblazer:classic_soulglad",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/classic_soulglad.json",
       "modelPaths": [
@@ -52153,8 +52150,8 @@
     {
       "itemId": "trailblazer:clockie_pizza_single_slice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/clockie_pizza_single_slice.json",
       "modelPaths": [
@@ -52173,8 +52170,8 @@
     {
       "itemId": "trailblazer:clockie_pizza_whole",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/clockie_pizza_whole.json",
       "modelPaths": [
@@ -52193,8 +52190,8 @@
     {
       "itemId": "trailblazer:cold_joke",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/cold_joke.json",
       "modelPaths": [
@@ -52213,8 +52210,8 @@
     {
       "itemId": "trailblazer:comfort_food",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/comfort_food.json",
       "modelPaths": [
@@ -52233,8 +52230,8 @@
     {
       "itemId": "trailblazer:confounding",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/confounding.json",
       "modelPaths": [
@@ -52253,8 +52250,8 @@
     {
       "itemId": "trailblazer:conscience",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/conscience.json",
       "modelPaths": [
@@ -52273,8 +52270,8 @@
     {
       "itemId": "trailblazer:core_of_ice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/core_of_ice.json",
       "modelPaths": [
@@ -52293,8 +52290,8 @@
     {
       "itemId": "trailblazer:cosmic_fried_rice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/cosmic_fried_rice.json",
       "modelPaths": [
@@ -52313,8 +52310,8 @@
     {
       "itemId": "trailblazer:crystal_lizard_satay",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/crystal_lizard_satay.json",
       "modelPaths": [
@@ -52333,8 +52330,8 @@
     {
       "itemId": "trailblazer:daring_wager",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/daring_wager.json",
       "modelPaths": [
@@ -52353,8 +52350,8 @@
     {
       "itemId": "trailblazer:dazzling_ninja_provisions",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dazzling_ninja_provisions.json",
       "modelPaths": [
@@ -52373,8 +52370,8 @@
     {
       "itemId": "trailblazer:deep_fried_flying_sea_anemone",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/deep_fried_flying_sea_anemone.json",
       "modelPaths": [
@@ -52393,8 +52390,8 @@
     {
       "itemId": "trailblazer:deep_fried_honey_curd",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/deep_fried_honey_curd.json",
       "modelPaths": [
@@ -52413,8 +52410,8 @@
     {
       "itemId": "trailblazer:deep_fried_rock_crab",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/deep_fried_rock_crab.json",
       "modelPaths": [
@@ -52433,8 +52430,8 @@
     {
       "itemId": "trailblazer:delicious_bean_cake",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/delicious_bean_cake.json",
       "modelPaths": [
@@ -52453,8 +52450,8 @@
     {
       "itemId": "trailblazer:delicious_shumai",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/delicious_shumai.json",
       "modelPaths": [
@@ -52473,8 +52470,8 @@
     {
       "itemId": "trailblazer:delusion_blocks",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/delusion_blocks.json",
       "modelPaths": [
@@ -52493,8 +52490,8 @@
     {
       "itemId": "trailblazer:diet_fried_rice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/diet_fried_rice.json",
       "modelPaths": [
@@ -52513,8 +52510,8 @@
     {
       "itemId": "trailblazer:diggertron_1_1_replica_model",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/diggertron_1_1_replica_model.json",
       "modelPaths": [
@@ -52533,8 +52530,8 @@
     {
       "itemId": "trailblazer:discarded_ingenium_parts",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/discarded_ingenium_parts.json",
       "modelPaths": [
@@ -52553,8 +52550,8 @@
     {
       "itemId": "trailblazer:disposable_kinetic_arm",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/disposable_kinetic_arm.json",
       "modelPaths": [
@@ -52573,8 +52570,8 @@
     {
       "itemId": "trailblazer:disposable_kinetic_cannon",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/disposable_kinetic_cannon.json",
       "modelPaths": [
@@ -52593,8 +52590,8 @@
     {
       "itemId": "trailblazer:disposable_shield",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/disposable_shield.json",
       "modelPaths": [
@@ -52613,8 +52610,8 @@
     {
       "itemId": "trailblazer:distinctive_tattered_feather",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/distinctive_tattered_feather.json",
       "modelPaths": [
@@ -52633,8 +52630,8 @@
     {
       "itemId": "trailblazer:domesticated_comedic_angel",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/domesticated_comedic_angel.json",
       "modelPaths": [
@@ -52653,8 +52650,8 @@
     {
       "itemId": "trailblazer:dragon_scale_coral",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dragon_scale_coral.json",
       "modelPaths": [
@@ -52673,8 +52670,8 @@
     {
       "itemId": "trailblazer:dream_collection_component",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dream_collection_component.json",
       "modelPaths": [
@@ -52693,8 +52690,8 @@
     {
       "itemId": "trailblazer:dream_syrup",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dream_syrup.json",
       "modelPaths": [
@@ -52713,8 +52710,8 @@
     {
       "itemId": "trailblazer:dreamlight_mixed_sweets",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dreamlight_mixed_sweets.json",
       "modelPaths": [
@@ -52733,8 +52730,8 @@
     {
       "itemId": "trailblazer:dreamville_special",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dreamville_special.json",
       "modelPaths": [
@@ -52753,8 +52750,8 @@
     {
       "itemId": "trailblazer:dreamy_cone_three_flavors",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dreamy_cone_three_flavors.json",
       "modelPaths": [
@@ -52773,8 +52770,8 @@
     {
       "itemId": "trailblazer:dried_bread",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dried_bread.json",
       "modelPaths": [
@@ -52793,8 +52790,8 @@
     {
       "itemId": "trailblazer:dried_sagelore_fruit",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dried_sagelore_fruit.json",
       "modelPaths": [
@@ -52813,8 +52810,8 @@
     {
       "itemId": "trailblazer:dromas_steak",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dromas_steak.json",
       "modelPaths": [
@@ -52833,8 +52830,8 @@
     {
       "itemId": "trailblazer:dry_emergency_light",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dry_emergency_light.json",
       "modelPaths": [
@@ -52853,8 +52850,8 @@
     {
       "itemId": "trailblazer:duelists_plume",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/duelists_plume.json",
       "modelPaths": [
@@ -52873,8 +52870,8 @@
     {
       "itemId": "trailblazer:dust_of_alacrity",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/dust_of_alacrity.json",
       "modelPaths": [
@@ -52893,8 +52890,8 @@
     {
       "itemId": "trailblazer:earth_crystal_ore",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/earth_crystal_ore.json",
       "modelPaths": [
@@ -52913,8 +52910,8 @@
     {
       "itemId": "trailblazer:embrace_the_mistakenana",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/embrace_the_mistakenana.json",
       "modelPaths": [
@@ -52933,8 +52930,8 @@
     {
       "itemId": "trailblazer:enemys_scandal",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enemys_scandal.json",
       "modelPaths": [
@@ -52953,8 +52950,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_fire",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_fire.json",
       "modelPaths": [
@@ -52973,8 +52970,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_ice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_ice.json",
       "modelPaths": [
@@ -52993,8 +52990,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_imaginary",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_imaginary.json",
       "modelPaths": [
@@ -53013,8 +53010,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_lightning",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_lightning.json",
       "modelPaths": [
@@ -53033,8 +53030,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_physical",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_physical.json",
       "modelPaths": [
@@ -53053,8 +53050,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_quantum",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_quantum.json",
       "modelPaths": [
@@ -53073,8 +53070,8 @@
     {
       "itemId": "trailblazer:enhancement_paste_wind",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/enhancement_paste_wind.json",
       "modelPaths": [
@@ -53093,8 +53090,8 @@
     {
       "itemId": "trailblazer:eternal_endurance",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/eternal_endurance.json",
       "modelPaths": [
@@ -53113,8 +53110,8 @@
     {
       "itemId": "trailblazer:ethereal_omen",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/ethereal_omen.json",
       "modelPaths": [
@@ -53133,8 +53130,8 @@
     {
       "itemId": "trailblazer:everlasting_hatred",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/everlasting_hatred.json",
       "modelPaths": [
@@ -53153,8 +53150,8 @@
     {
       "itemId": "trailblazer:express_special_blend_rustic_infusion",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/express_special_blend_rustic_infusion.json",
       "modelPaths": [
@@ -53173,8 +53170,8 @@
     {
       "itemId": "trailblazer:extinguished_core",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/extinguished_core.json",
       "modelPaths": [
@@ -53193,8 +53190,8 @@
     {
       "itemId": "trailblazer:extra_sodium_sausage",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/extra_sodium_sausage.json",
       "modelPaths": [
@@ -53213,8 +53210,8 @@
     {
       "itemId": "trailblazer:extract_of_medicinal_herbs",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/extract_of_medicinal_herbs.json",
       "modelPaths": [
@@ -53233,8 +53230,8 @@
     {
       "itemId": "trailblazer:eye_of_lightning",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/eye_of_lightning.json",
       "modelPaths": [
@@ -53253,8 +53250,8 @@
     {
       "itemId": "trailblazer:fear_stomped_flesh",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/fear_stomped_flesh.json",
       "modelPaths": [
@@ -53273,8 +53270,8 @@
     {
       "itemId": "trailblazer:feather_of_flame",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/feather_of_flame.json",
       "modelPaths": [
@@ -53293,8 +53290,8 @@
     {
       "itemId": "trailblazer:fighter_jet_lucky_plaque",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/fighter_jet_lucky_plaque.json",
       "modelPaths": [
@@ -53313,8 +53310,8 @@
     {
       "itemId": "trailblazer:five_grain_jade_elixir",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/five_grain_jade_elixir.json",
       "modelPaths": [
@@ -53333,8 +53330,8 @@
     {
       "itemId": "trailblazer:flaming_chili_sauce",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/flaming_chili_sauce.json",
       "modelPaths": [
@@ -53353,8 +53350,8 @@
     {
       "itemId": "trailblazer:flaming_potent_tea",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/flaming_potent_tea.json",
       "modelPaths": [
@@ -53373,8 +53370,8 @@
     {
       "itemId": "trailblazer:fleeting_happiness",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/fleeting_happiness.json",
       "modelPaths": [
@@ -53393,8 +53390,8 @@
     {
       "itemId": "trailblazer:floatdisc_burger",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/floatdisc_burger.json",
       "modelPaths": [
@@ -53413,8 +53410,8 @@
     {
       "itemId": "trailblazer:flying_sword_model",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/flying_sword_model.json",
       "modelPaths": [
@@ -53433,8 +53430,8 @@
     {
       "itemId": "trailblazer:fresh_seed_of_dawn",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/fresh_seed_of_dawn.json",
       "modelPaths": [
@@ -53453,8 +53450,8 @@
     {
       "itemId": "trailblazer:frostweave_salmon_bread",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/frostweave_salmon_bread.json",
       "modelPaths": [
@@ -53473,8 +53470,8 @@
     {
       "itemId": "trailblazer:fruitwood_grilled_shantak_moa_drumettes",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/fruitwood_grilled_shantak_moa_drumettes.json",
       "modelPaths": [
@@ -53493,8 +53490,8 @@
     {
       "itemId": "trailblazer:full_auto_dreampaint_spray",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/full_auto_dreampaint_spray.json",
       "modelPaths": [
@@ -53513,8 +53510,8 @@
     {
       "itemId": "trailblazer:golden_honeycake",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/golden_honeycake.json",
       "modelPaths": [
@@ -53533,8 +53530,8 @@
     {
       "itemId": "trailblazer:golden_slumbernana",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/golden_slumbernana.json",
       "modelPaths": [
@@ -53553,8 +53550,8 @@
     {
       "itemId": "trailblazer:gown_of_extermination",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/gown_of_extermination.json",
       "modelPaths": [
@@ -53573,8 +53570,8 @@
     {
       "itemId": "trailblazer:grande_rejuvepill",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/grande_rejuvepill.json",
       "modelPaths": [
@@ -53593,8 +53590,8 @@
     {
       "itemId": "trailblazer:greatsword_of_kremnos",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/greatsword_of_kremnos.json",
       "modelPaths": [
@@ -53613,8 +53610,8 @@
     {
       "itemId": "trailblazer:grudge_notebook",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/grudge_notebook.json",
       "modelPaths": [
@@ -53633,8 +53630,8 @@
     {
       "itemId": "trailblazer:halovian_winged_burger",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/halovian_winged_burger.json",
       "modelPaths": [
@@ -53653,8 +53650,8 @@
     {
       "itemId": "trailblazer:hard_chip_of_nihility",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/hard_chip_of_nihility.json",
       "modelPaths": [
@@ -53673,8 +53670,8 @@
     {
       "itemId": "trailblazer:healing_spray",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/healing_spray.json",
       "modelPaths": [
@@ -53693,8 +53690,8 @@
     {
       "itemId": "trailblazer:health_detox_pill",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/health_detox_pill.json",
       "modelPaths": [
@@ -53713,8 +53710,8 @@
     {
       "itemId": "trailblazer:hello_and_goodbye",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/hello_and_goodbye.json",
       "modelPaths": [
@@ -53733,8 +53730,8 @@
     {
       "itemId": "trailblazer:high_tech_protective_gear",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/high_tech_protective_gear.json",
       "modelPaths": [
@@ -53753,8 +53750,8 @@
     {
       "itemId": "trailblazer:hollow_bird_toy",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/hollow_bird_toy.json",
       "modelPaths": [
@@ -53773,8 +53770,8 @@
     {
       "itemId": "trailblazer:hundred_layer_sundae_zero_calories",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/hundred_layer_sundae_zero_calories.json",
       "modelPaths": [
@@ -53793,8 +53790,8 @@
     {
       "itemId": "trailblazer:hypnotic_hammer",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/hypnotic_hammer.json",
       "modelPaths": [
@@ -53813,8 +53810,8 @@
     {
       "itemId": "trailblazer:immortal_scionette",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/immortal_scionette.json",
       "modelPaths": [
@@ -53833,8 +53830,8 @@
     {
       "itemId": "trailblazer:immortals_delight",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/immortals_delight.json",
       "modelPaths": [
@@ -53853,8 +53850,8 @@
     {
       "itemId": "trailblazer:inferior_protective_gear",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/inferior_protective_gear.json",
       "modelPaths": [
@@ -53873,8 +53870,8 @@
     {
       "itemId": "trailblazer:interdimensional_leaf",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/interdimensional_leaf.json",
       "modelPaths": [
@@ -53893,8 +53890,8 @@
     {
       "itemId": "trailblazer:interstellar_braised_beast",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/interstellar_braised_beast.json",
       "modelPaths": [
@@ -53913,8 +53910,8 @@
     {
       "itemId": "trailblazer:invincible_steak",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/invincible_steak.json",
       "modelPaths": [
@@ -53933,8 +53930,8 @@
     {
       "itemId": "trailblazer:izumo_miso",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/izumo_miso.json",
       "modelPaths": [
@@ -53953,8 +53950,8 @@
     {
       "itemId": "trailblazer:jade_abacus_unit",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/jade_abacus_unit.json",
       "modelPaths": [
@@ -53973,8 +53970,8 @@
     {
       "itemId": "trailblazer:jade_marrow_diffusion",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/jade_marrow_diffusion.json",
       "modelPaths": [
@@ -53993,8 +53990,8 @@
     {
       "itemId": "trailblazer:jim_roger_bread_soda",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/jim_roger_bread_soda.json",
       "modelPaths": [
@@ -54013,8 +54010,8 @@
     {
       "itemId": "trailblazer:kapo_kali",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/kapo_kali.json",
       "modelPaths": [
@@ -54033,8 +54030,8 @@
     {
       "itemId": "trailblazer:knights_of_loose_change",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/knights_of_loose_change.json",
       "modelPaths": [
@@ -54053,8 +54050,8 @@
     {
       "itemId": "trailblazer:kremnos_shield",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/kremnos_shield.json",
       "modelPaths": [
@@ -54073,8 +54070,8 @@
     {
       "itemId": "trailblazer:laudatory_press_release",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/laudatory_press_release.json",
       "modelPaths": [
@@ -54093,8 +54090,8 @@
     {
       "itemId": "trailblazer:leaf_of_imaginary",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/leaf_of_imaginary.json",
       "modelPaths": [
@@ -54113,8 +54110,8 @@
     {
       "itemId": "trailblazer:life_transmitter",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/life_transmitter.json",
       "modelPaths": [
@@ -54133,8 +54130,8 @@
     {
       "itemId": "trailblazer:lighthouse_movable_action_model",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/lighthouse_movable_action_model.json",
       "modelPaths": [
@@ -54153,8 +54150,8 @@
     {
       "itemId": "trailblazer:longevity_pill_of_cruelty",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/longevity_pill_of_cruelty.json",
       "modelPaths": [
@@ -54173,8 +54170,8 @@
     {
       "itemId": "trailblazer:master_thiefs_tentacle",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/master_thiefs_tentacle.json",
       "modelPaths": [
@@ -54193,8 +54190,8 @@
     {
       "itemId": "trailblazer:mechanical_cube",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mechanical_cube.json",
       "modelPaths": [
@@ -54213,8 +54210,8 @@
     {
       "itemId": "trailblazer:mechanical_parts",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mechanical_parts.json",
       "modelPaths": [
@@ -54233,8 +54230,8 @@
     {
       "itemId": "trailblazer:meteoric_alloy",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/meteoric_alloy.json",
       "modelPaths": [
@@ -54253,8 +54250,8 @@
     {
       "itemId": "trailblazer:mineshroom",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mineshroom.json",
       "modelPaths": [
@@ -54273,8 +54270,8 @@
     {
       "itemId": "trailblazer:momentary_freedom",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/momentary_freedom.json",
       "modelPaths": [
@@ -54293,8 +54290,8 @@
     {
       "itemId": "trailblazer:monarchs_maneuver",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/monarchs_maneuver.json",
       "modelPaths": [
@@ -54313,8 +54310,8 @@
     {
       "itemId": "trailblazer:mr_herrings_lemon_tart",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mr_herrings_lemon_tart.json",
       "modelPaths": [
@@ -54333,8 +54330,8 @@
     {
       "itemId": "trailblazer:mung_bean_soda",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mung_bean_soda.json",
       "modelPaths": [
@@ -54353,8 +54350,8 @@
     {
       "itemId": "trailblazer:mung_bean_soda_sukiyaki",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mung_bean_soda_sukiyaki.json",
       "modelPaths": [
@@ -54373,8 +54370,8 @@
     {
       "itemId": "trailblazer:murderers_gaze",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/murderers_gaze.json",
       "modelPaths": [
@@ -54393,8 +54390,8 @@
     {
       "itemId": "trailblazer:mythus_knots",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/mythus_knots.json",
       "modelPaths": [
@@ -54413,8 +54410,8 @@
     {
       "itemId": "trailblazer:newspaper",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/newspaper.json",
       "modelPaths": [
@@ -54433,8 +54430,8 @@
     {
       "itemId": "trailblazer:nickname_bananapie",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/nickname_bananapie.json",
       "modelPaths": [
@@ -54453,8 +54450,8 @@
     {
       "itemId": "trailblazer:northern_helm",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/northern_helm.json",
       "modelPaths": [
@@ -54473,8 +54470,8 @@
     {
       "itemId": "trailblazer:oak_cake_rolls",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/oak_cake_rolls.json",
       "modelPaths": [
@@ -54493,8 +54490,8 @@
     {
       "itemId": "trailblazer:oceanic_tri_flavored_ice_cream",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/oceanic_tri_flavored_ice_cream.json",
       "modelPaths": [
@@ -54513,8 +54510,8 @@
     {
       "itemId": "trailblazer:odd_gummy_candy",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/odd_gummy_candy.json",
       "modelPaths": [
@@ -54533,8 +54530,8 @@
     {
       "itemId": "trailblazer:old_molar",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/old_molar.json",
       "modelPaths": [
@@ -54553,8 +54550,8 @@
     {
       "itemId": "trailblazer:origami_cake",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/origami_cake.json",
       "modelPaths": [
@@ -54573,8 +54570,8 @@
     {
       "itemId": "trailblazer:origami_family_bucket",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/origami_family_bucket.json",
       "modelPaths": [
@@ -54593,8 +54590,8 @@
     {
       "itemId": "trailblazer:oronyx_slate",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/oronyx_slate.json",
       "modelPaths": [
@@ -54613,8 +54610,8 @@
     {
       "itemId": "trailblazer:phase_flame",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/phase_flame.json",
       "modelPaths": [
@@ -54633,8 +54630,8 @@
     {
       "itemId": "trailblazer:pika_white_grape_soda",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/pika_white_grape_soda.json",
       "modelPaths": [
@@ -54653,8 +54650,8 @@
     {
       "itemId": "trailblazer:polychromatic_sourness",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/polychromatic_sourness.json",
       "modelPaths": [
@@ -54673,8 +54670,8 @@
     {
       "itemId": "trailblazer:pom_poms_fried_fowl",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/pom_poms_fried_fowl.json",
       "modelPaths": [
@@ -54693,8 +54690,8 @@
     {
       "itemId": "trailblazer:potato_fries_sundae",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/potato_fries_sundae.json",
       "modelPaths": [
@@ -54713,8 +54710,8 @@
     {
       "itemId": "trailblazer:prayer_machine",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/prayer_machine.json",
       "modelPaths": [
@@ -54733,8 +54730,8 @@
     {
       "itemId": "trailblazer:proof_of_trust",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/proof_of_trust.json",
       "modelPaths": [
@@ -54753,8 +54750,8 @@
     {
       "itemId": "trailblazer:puffergoat_belly_bliss",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/puffergoat_belly_bliss.json",
       "modelPaths": [
@@ -54773,8 +54770,8 @@
     {
       "itemId": "trailblazer:punitive_food",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/punitive_food.json",
       "modelPaths": [
@@ -54793,8 +54790,8 @@
     {
       "itemId": "trailblazer:quantum_ripples",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/quantum_ripples.json",
       "modelPaths": [
@@ -54813,8 +54810,8 @@
     {
       "itemId": "trailblazer:redsoil_feed",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/redsoil_feed.json",
       "modelPaths": [
@@ -54833,8 +54830,8 @@
     {
       "itemId": "trailblazer:reduce_bananxiety",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/reduce_bananxiety.json",
       "modelPaths": [
@@ -54853,8 +54850,8 @@
     {
       "itemId": "trailblazer:rejuvenation_pellet",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/rejuvenation_pellet.json",
       "modelPaths": [
@@ -54873,8 +54870,8 @@
     {
       "itemId": "trailblazer:rice_plant_panicle",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/rice_plant_panicle.json",
       "modelPaths": [
@@ -54893,8 +54890,8 @@
     {
       "itemId": "trailblazer:rough_brew_ambrosia",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/rough_brew_ambrosia.json",
       "modelPaths": [
@@ -54913,8 +54910,8 @@
     {
       "itemId": "trailblazer:ruby_potion",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/ruby_potion.json",
       "modelPaths": [
@@ -54933,8 +54930,8 @@
     {
       "itemId": "trailblazer:rusty_gear",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/rusty_gear.json",
       "modelPaths": [
@@ -54953,8 +54950,8 @@
     {
       "itemId": "trailblazer:rye_bread_soda_iceberg",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/rye_bread_soda_iceberg.json",
       "modelPaths": [
@@ -54973,8 +54970,8 @@
     {
       "itemId": "trailblazer:scalegorge_spring_water",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/scalegorge_spring_water.json",
       "modelPaths": [
@@ -54993,8 +54990,8 @@
     {
       "itemId": "trailblazer:scare_box",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/scare_box.json",
       "modelPaths": [
@@ -55013,8 +55010,8 @@
     {
       "itemId": "trailblazer:sea_monsters_touch",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sea_monsters_touch.json",
       "modelPaths": [
@@ -55033,8 +55030,8 @@
     {
       "itemId": "trailblazer:self_sufficer",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/self_sufficer.json",
       "modelPaths": [
@@ -55053,8 +55050,8 @@
     {
       "itemId": "trailblazer:short_rejuvepill",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/short_rejuvepill.json",
       "modelPaths": [
@@ -55073,8 +55070,8 @@
     {
       "itemId": "trailblazer:signature_chili_oil_beef_offal_stew",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/signature_chili_oil_beef_offal_stew.json",
       "modelPaths": [
@@ -55093,8 +55090,8 @@
     {
       "itemId": "trailblazer:silk_spindle",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/silk_spindle.json",
       "modelPaths": [
@@ -55113,8 +55110,8 @@
     {
       "itemId": "trailblazer:silvermane_badge",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/silvermane_badge.json",
       "modelPaths": [
@@ -55133,8 +55130,8 @@
     {
       "itemId": "trailblazer:simple_first_aid_device",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/simple_first_aid_device.json",
       "modelPaths": [
@@ -55153,8 +55150,8 @@
     {
       "itemId": "trailblazer:simple_protective_gear",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/simple_protective_gear.json",
       "modelPaths": [
@@ -55173,8 +55170,8 @@
     {
       "itemId": "trailblazer:sliced_cake_stargazer",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sliced_cake_stargazer.json",
       "modelPaths": [
@@ -55193,8 +55190,8 @@
     {
       "itemId": "trailblazer:slime_of_harmony",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/slime_of_harmony.json",
       "modelPaths": [
@@ -55213,8 +55210,8 @@
     {
       "itemId": "trailblazer:snapper_jam_appetizer",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/snapper_jam_appetizer.json",
       "modelPaths": [
@@ -55233,8 +55230,8 @@
     {
       "itemId": "trailblazer:snow_plains_combo_stew",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/snow_plains_combo_stew.json",
       "modelPaths": [
@@ -55253,8 +55250,8 @@
     {
       "itemId": "trailblazer:songlotus_cake",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/songlotus_cake.json",
       "modelPaths": [
@@ -55273,8 +55270,8 @@
     {
       "itemId": "trailblazer:soundless_satisfaction",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/soundless_satisfaction.json",
       "modelPaths": [
@@ -55293,8 +55290,8 @@
     {
       "itemId": "trailblazer:sour_dreams_soft_candy",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sour_dreams_soft_candy.json",
       "modelPaths": [
@@ -55313,8 +55310,8 @@
     {
       "itemId": "trailblazer:sparkles_unlimited_edition_collectible_figure",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sparkles_unlimited_edition_collectible_figure.json",
       "modelPaths": [
@@ -55333,8 +55330,8 @@
     {
       "itemId": "trailblazer:sparxie_unlimited_edition_collectible_plushie",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sparxie_unlimited_edition_collectible_plushie.json",
       "modelPaths": [
@@ -55353,8 +55350,8 @@
     {
       "itemId": "trailblazer:speeding_jet_surfboard",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/speeding_jet_surfboard.json",
       "modelPaths": [
@@ -55373,8 +55370,8 @@
     {
       "itemId": "trailblazer:spine_marrow_sparking_blade",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/spine_marrow_sparking_blade.json",
       "modelPaths": [
@@ -55393,8 +55390,8 @@
     {
       "itemId": "trailblazer:star_rail_pass",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/star_rail_pass.json",
       "modelPaths": [
@@ -55413,8 +55410,8 @@
     {
       "itemId": "trailblazer:star_rail_special_pass",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/star_rail_special_pass.json",
       "modelPaths": [
@@ -55433,8 +55430,8 @@
     {
       "itemId": "trailblazer:startaro_bubble",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/startaro_bubble.json",
       "modelPaths": [
@@ -55453,8 +55450,8 @@
     {
       "itemId": "trailblazer:steamed_puffergoat_milk",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/steamed_puffergoat_milk.json",
       "modelPaths": [
@@ -55473,8 +55470,8 @@
     {
       "itemId": "trailblazer:steel_coil",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/steel_coil.json",
       "modelPaths": [
@@ -55493,8 +55490,8 @@
     {
       "itemId": "trailblazer:steelclaw_dagger",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/steelclaw_dagger.json",
       "modelPaths": [
@@ -55513,8 +55510,8 @@
     {
       "itemId": "trailblazer:stone_from_the_everwinter_monument",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/stone_from_the_everwinter_monument.json",
       "modelPaths": [
@@ -55533,8 +55530,8 @@
     {
       "itemId": "trailblazer:stone_grilled_olm",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/stone_grilled_olm.json",
       "modelPaths": [
@@ -55553,8 +55550,8 @@
     {
       "itemId": "trailblazer:stone_of_the_hunt",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/stone_of_the_hunt.json",
       "modelPaths": [
@@ -55573,8 +55570,8 @@
     {
       "itemId": "trailblazer:stone_roasted_meat_skewer",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/stone_roasted_meat_skewer.json",
       "modelPaths": [
@@ -55593,8 +55590,8 @@
     {
       "itemId": "trailblazer:strange_matter_of_destruction",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/strange_matter_of_destruction.json",
       "modelPaths": [
@@ -55613,8 +55610,8 @@
     {
       "itemId": "trailblazer:sugarball_fried_viscorpi",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sugarball_fried_viscorpi.json",
       "modelPaths": [
@@ -55633,8 +55630,8 @@
     {
       "itemId": "trailblazer:suncake",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/suncake.json",
       "modelPaths": [
@@ -55653,8 +55650,8 @@
     {
       "itemId": "trailblazer:super_livestream_matrix",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/super_livestream_matrix.json",
       "modelPaths": [
@@ -55673,8 +55670,8 @@
     {
       "itemId": "trailblazer:sweet_dreams_holographic_ticket",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sweet_dreams_holographic_ticket.json",
       "modelPaths": [
@@ -55693,8 +55690,8 @@
     {
       "itemId": "trailblazer:sweet_dreams_soda",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sweet_dreams_soda.json",
       "modelPaths": [
@@ -55713,8 +55710,8 @@
     {
       "itemId": "trailblazer:sword_in_the_stone",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/sword_in_the_stone.json",
       "modelPaths": [
@@ -55733,8 +55730,8 @@
     {
       "itemId": "trailblazer:take_your_life_3000",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/take_your_life_3000.json",
       "modelPaths": [
@@ -55753,8 +55750,8 @@
     {
       "itemId": "trailblazer:tasty_field_nutrient_bar",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tasty_field_nutrient_bar.json",
       "modelPaths": [
@@ -55773,8 +55770,8 @@
     {
       "itemId": "trailblazer:tatters_of_thought",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tatters_of_thought.json",
       "modelPaths": [
@@ -55793,8 +55790,8 @@
     {
       "itemId": "trailblazer:tear_crystal_of_glorious_death",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tear_crystal_of_glorious_death.json",
       "modelPaths": [
@@ -55813,8 +55810,8 @@
     {
       "itemId": "trailblazer:ten_lords_revival_dust",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/ten_lords_revival_dust.json",
       "modelPaths": [
@@ -55833,8 +55830,8 @@
     {
       "itemId": "trailblazer:the_cloud_of_doubt",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_cloud_of_doubt.json",
       "modelPaths": [
@@ -55853,8 +55850,8 @@
     {
       "itemId": "trailblazer:the_fluffy_multi_functional_fan_glowstick",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_fluffy_multi_functional_fan_glowstick.json",
       "modelPaths": [
@@ -55873,8 +55870,8 @@
     {
       "itemId": "trailblazer:the_moment_before_death",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_moment_before_death.json",
       "modelPaths": [
@@ -55893,8 +55890,8 @@
     {
       "itemId": "trailblazer:the_moment_of_betrayal",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_moment_of_betrayal.json",
       "modelPaths": [
@@ -55913,8 +55910,8 @@
     {
       "itemId": "trailblazer:the_sound_and_the_fury",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_sound_and_the_fury.json",
       "modelPaths": [
@@ -55933,8 +55930,8 @@
     {
       "itemId": "trailblazer:the_swimsuit",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/the_swimsuit.json",
       "modelPaths": [
@@ -55953,8 +55950,8 @@
     {
       "itemId": "trailblazer:thermal_gel",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/thermal_gel.json",
       "modelPaths": [
@@ -55973,8 +55970,8 @@
     {
       "itemId": "trailblazer:thiefs_instinct",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/thiefs_instinct.json",
       "modelPaths": [
@@ -55993,8 +55990,8 @@
     {
       "itemId": "trailblazer:thundering_appetites",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/thundering_appetites.json",
       "modelPaths": [
@@ -56013,8 +56010,8 @@
     {
       "itemId": "trailblazer:tian_dong",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tian_dong.json",
       "modelPaths": [
@@ -56033,8 +56030,8 @@
     {
       "itemId": "trailblazer:topological_acceleration_band",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/topological_acceleration_band.json",
       "modelPaths": [
@@ -56053,8 +56050,8 @@
     {
       "itemId": "trailblazer:trailblaze_record",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/trailblaze_record.json",
       "modelPaths": [
@@ -56073,8 +56070,8 @@
     {
       "itemId": "trailblazer:tranquil_duster",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tranquil_duster.json",
       "modelPaths": [
@@ -56093,8 +56090,8 @@
     {
       "itemId": "trailblazer:tranquility",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tranquility.json",
       "modelPaths": [
@@ -56113,8 +56110,8 @@
     {
       "itemId": "trailblazer:trash_sparkling_water",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/trash_sparkling_water.json",
       "modelPaths": [
@@ -56133,8 +56130,8 @@
     {
       "itemId": "trailblazer:trick_snack",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/trick_snack.json",
       "modelPaths": [
@@ -56153,8 +56150,8 @@
     {
       "itemId": "trailblazer:tuskpir_wrap",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/tuskpir_wrap.json",
       "modelPaths": [
@@ -56173,8 +56170,8 @@
     {
       "itemId": "trailblazer:unsolvable_cube",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/unsolvable_cube.json",
       "modelPaths": [
@@ -56193,8 +56190,8 @@
     {
       "itemId": "trailblazer:veil_bundle",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/veil_bundle.json",
       "modelPaths": [
@@ -56213,8 +56210,8 @@
     {
       "itemId": "trailblazer:vibrant_zest_core",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/vibrant_zest_core.json",
       "modelPaths": [
@@ -56233,8 +56230,8 @@
     {
       "itemId": "trailblazer:vomit_inducing_agent",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/vomit_inducing_agent.json",
       "modelPaths": [
@@ -56253,8 +56250,8 @@
     {
       "itemId": "trailblazer:vortex_of_wind",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/vortex_of_wind.json",
       "modelPaths": [
@@ -56273,8 +56270,8 @@
     {
       "itemId": "trailblazer:weary",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/weary.json",
       "modelPaths": [
@@ -56293,8 +56290,8 @@
     {
       "itemId": "trailblazer:whimsy_wax",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/whimsy_wax.json",
       "modelPaths": [
@@ -56313,8 +56310,8 @@
     {
       "itemId": "trailblazer:wild_balaclava",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/wild_balaclava.json",
       "modelPaths": [
@@ -56333,8 +56330,8 @@
     {
       "itemId": "trailblazer:wild_herb_soup",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/wild_herb_soup.json",
       "modelPaths": [
@@ -56353,8 +56350,8 @@
     {
       "itemId": "trailblazer:wrathful_gauntlets",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/wrathful_gauntlets.json",
       "modelPaths": [
@@ -56373,8 +56370,8 @@
     {
       "itemId": "trailblazer:wrench_drenched_salad",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/wrench_drenched_salad.json",
       "modelPaths": [
@@ -56393,8 +56390,8 @@
     {
       "itemId": "trailblazer:yucky_fried_rice",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/yucky_fried_rice.json",
       "modelPaths": [
@@ -56413,8 +56410,8 @@
     {
       "itemId": "trailblazer:zagreus_premium_bread_crisps",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/zagreus_premium_bread_crisps.json",
       "modelPaths": [
@@ -56433,8 +56430,8 @@
     {
       "itemId": "trailblazer:zagreus_premium_honey_curd",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/zagreus_premium_honey_curd.json",
       "modelPaths": [
@@ -56453,8 +56450,8 @@
     {
       "itemId": "trailblazer:zagreus_premium_red_beans",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/zagreus_premium_red_beans.json",
       "modelPaths": [
@@ -56473,8 +56470,8 @@
     {
       "itemId": "trailblazer:zagreus_premium_viscorpus",
       "namespace": "trailblazer",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/zagreus_premium_viscorpus.json",
       "modelPaths": [
@@ -59291,8 +59288,8 @@
     {
       "itemId": "welt_tech:redstone_generator",
       "namespace": "welt_tech",
-      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
-      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.3.jar",
+      "sourceMod": "[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
+      "provenance": "jar:[开拓者日志专用MOD]trailblazer_core-0.10.4.jar",
       "resourceType": "model",
       "modelPath": "models/item/redstone_generator.json",
       "modelPaths": [

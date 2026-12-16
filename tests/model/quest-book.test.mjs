@@ -56,7 +56,7 @@ test("loads the full real quest directory with global indexes", () => {
   assert.equal(book.chapters.length, 30);
   assert.equal(book.chapterGroups.length, 5);
   assert.equal(book.rewardTables.length, 13);
-  assert.equal(book.quests.length, 2939);
+  assert.equal(book.quests.length, 2929);
   assert.equal(book.tasks.length, 3524);
   assert.equal(book.rewards.length, 1981);
   assert.equal(book.questLinks.length, 11);

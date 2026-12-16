@@ -1,3 +1,6 @@
+import { assetUrl, entityFaceFor } from "./resource-url.js";
+import { parseFtbComponent } from "./ftb-text-components.js";
+
 const LEGACY_COLORS = {
   "0": "#000000",
   "1": "#0000AA",
@@ -72,6 +75,23 @@ function legacyStateFromCode(state, code) {
   return next;
 }
 
+function renderFtbComponent(component) {
+  if (component.type === "pagebreak") return '<hr class="ftbq-pagebreak">';
+  if (component.type === "image") {
+    const fit = component.fit ? "contain" : "fill";
+    const click = component.clickAction
+      ? ` class="mc-clickable" data-click-action="${escapeHtml(component.clickAction)}" data-click-value="${escapeHtml(component.ref)}"`
+      : "";
+    return `<span class="mc-image mc-align-${component.align}"><img src="${escapeHtml(assetUrl(component.ref))}" alt="" style="width:${component.width}px;height:${component.height}px;object-fit:${fit}"${click}></span>`;
+  }
+  if (component.type === "entity") {
+    const face = entityFaceFor(component.entityId);
+    const src = face?.ref ? assetUrl(face.ref) : "";
+    return `<img class="mc-entity-face mc-align-${component.align}" data-entity-face="${escapeHtml(component.entityId)}" src="${escapeHtml(src)}" alt="" style="width:${component.width}px;height:${component.height}px">`;
+  }
+  return "";
+}
+
 function renderLegacyLine(line) {
   const source = String(line ?? "");
   let state = { ...EMPTY_STYLE };
@@ -86,6 +106,15 @@ function renderLegacyLine(line) {
 
   for (let index = 0; index < source.length;) {
     const char = source[index];
+    if (char === "{") {
+      const parsed = parseFtbComponent(source, index);
+      if (parsed) {
+        flush();
+        output += renderFtbComponent(parsed.component);
+        index = parsed.end;
+        continue;
+      }
+    }
     if ((char === "§" || char === "&") && index + 1 < source.length) {
       if (source[index + 1] === "#" && /^[0-9a-fA-F]{6}/.test(source.slice(index + 2, index + 8))) {
         flush();

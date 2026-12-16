@@ -14,6 +14,7 @@ import {
 import {
   assetUrl,
   chapterIconUrl,
+  configureEntityFaces,
   configureResourceUrls,
   itemIconUrl,
   questIconUrl,
@@ -33,6 +34,11 @@ import {
   prepareBlockIcons,
   registerBlockModels
 } from "./src/viewer/block-model-renderer.js";
+import {
+  entityFaceDataUrl,
+  prepareEntityFaces,
+  registerEntityFaces
+} from "./src/viewer/entity-face-renderer.js";
 
 const el = {};
 const collapsedGroups = new Set();
@@ -233,6 +239,9 @@ function attachViewerState(payload) {
   viewerState = new ViewerState(payload);
   registerBlockModels(payload);
   prepareBlockIcons(() => refreshBlockIcons());
+  registerEntityFaces(payload);
+  configureEntityFaces(payload.entityFaces);
+  prepareEntityFaces(() => refreshFaceIcons());
   viewerState.subscribe((state, reason) => {
     if (reason === "viewport") applyTransform();
     else if (reason === "search") renderSearchResults();
@@ -350,6 +359,7 @@ function renderAll() {
   renderDiagnostics();
   renderRewardDialog();
   refreshBlockIcons();
+  refreshFaceIcons();
   if (!viewerState.__initialFitDone) {
     viewerState.__initialFitDone = true;
     focusQuestView();
@@ -374,6 +384,19 @@ function itemIconSrc(itemId, iconRef) {
 function refreshBlockIcons() {
   for (const img of document.querySelectorAll("img[data-block-item]")) {
     const dataUrl = blockIconDataUrl(img.dataset.blockItem);
+    if (dataUrl && !img.src.startsWith("data:")) img.src = dataUrl;
+  }
+}
+
+function entityFaceAttr(source) {
+  const face = source?.entityFace ?? source?.resolution?.entityFace ?? source;
+  const entityId = face?.entityId ?? null;
+  return entityId ? ` data-entity-face="${escapeHtml(entityId)}"` : "";
+}
+
+function refreshFaceIcons() {
+  for (const img of document.querySelectorAll("img[data-entity-face]")) {
+    const dataUrl = entityFaceDataUrl(img.dataset.entityFace);
     if (dataUrl && !img.src.startsWith("data:")) img.src = dataUrl;
   }
 }
@@ -428,7 +451,7 @@ function renderChapterPanel() {
       button.className = `ftbq-chapter-button${chapter.id === viewerState.currentChapterId ? " active" : ""}`;
       button.dataset.chapterId = chapter.id;
       button.innerHTML = `
-        <img class="ftbq-chapter-icon" src="${escapeHtml(chapterIconUrl(chapter))}"${blockItemAttr(chapter.icon)} alt="">
+        <img class="ftbq-chapter-icon" src="${escapeHtml(chapterIconUrl(chapter))}"${blockItemAttr(chapter.icon)}${entityFaceAttr(chapter.icon)} alt="">
         <span class="ftbq-chapter-title"></span>
         <span class="ftbq-chapter-count">${chapter.questCount}</span>
       `;
@@ -573,7 +596,7 @@ function renderQuestNodes(quests) {
       <span class="ftbq-shape-layer ftbq-shape-base" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "shape"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "shape"))}')"></span>
       <span class="ftbq-shape-layer ftbq-shape-background" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "background"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "background"))}')"></span>
       <span class="ftbq-shape-layer ftbq-shape-outline" style="mask-image:url('${escapeHtml(shapeAsset(shapeName, "outline"))}');-webkit-mask-image:url('${escapeHtml(shapeAsset(shapeName, "outline"))}')"></span>
-      <img class="ftbq-quest-icon" src="${escapeHtml(questIconUrl(quest))}"${blockItemAttr(quest.icon)} alt="" style="width:${iconSize}px;height:${iconSize}px">
+      <img class="ftbq-quest-icon" src="${escapeHtml(questIconUrl(quest))}"${blockItemAttr(quest.icon)}${entityFaceAttr(quest.icon)} alt="" style="width:${iconSize}px;height:${iconSize}px">
       ${missing || hidden ? `<img class="ftbq-status-icon" src="${escapeHtml(assetUrl("ftbquests:textures/gui/quest_locked.png"))}" alt="">` : ""}
       ${quest.settings?.optional ? '<span class="ftbq-optional-badge">*</span>' : ""}
     `;
@@ -684,6 +707,7 @@ function handleTooltipOver(event) {
       ${data.item ? `<div class="tooltip-item">${escapeHtml(data.item)}</div>` : ""}
       ${iconDiagnostics ? diagnostics : ""}
     `;
+    refreshFaceIcons();
     const viewportRect = el.questViewport.getBoundingClientRect();
     el.tooltip.style.left = `${Math.max(0, Math.min(viewportRect.width - 220, event.clientX - viewportRect.left + 12))}px`;
     el.tooltip.style.top = `${Math.max(0, Math.min(viewportRect.height - 80, event.clientY - viewportRect.top + 12))}px`;
@@ -706,6 +730,9 @@ function renderViewQuestPanel() {
 
   el.viewQuestPanel.hidden = false;
   el.viewQuestIcon.src = questIconUrl(quest);
+  const questFace = quest.icon?.resolution?.entityFace ?? null;
+  if (questFace?.entityId) el.viewQuestIcon.dataset.entityFace = questFace.entityId;
+  else delete el.viewQuestIcon.dataset.entityFace;
   if (hasBlockModel(quest.icon?.id) && !quest.icon?.resolution?.iconRef) {
     el.viewQuestIcon.dataset.blockItem = quest.icon.id;
     const blockData = blockIconDataUrl(quest.icon.id);
@@ -776,6 +803,7 @@ function renderViewQuestPanel() {
 
   if (referenceMenuType) renderReferenceMenu(quest, referenceMenuType);
   refreshBlockIcons();
+  refreshFaceIcons();
 }
 
 function renderReferenceMenu(quest, type) {
@@ -812,7 +840,7 @@ function renderTaskButton(task) {
   };
   return `
     <button type="button" class="ftbq-task-button" data-task-id="${escapeHtml(task.id)}" data-tooltip="${tooltipJson(tooltip)}">
-      <img src="${escapeHtml(taskIconUrl(task))}"${blockItemAttr(task.icon ?? task.item)} alt="">
+      <img src="${escapeHtml(taskIconUrl(task))}"${blockItemAttr(task.icon ?? task.item)}${entityFaceAttr(task.entityFace ?? task.icon ?? task.item)} alt="">
       ${count != null && count !== 1 ? `<span class="ftbq-item-count">${escapeHtml(String(count))}</span>` : ""}
       ${task.optional ? '<span class="ftbq-optional-task">*</span>' : ""}
     </button>
@@ -836,7 +864,7 @@ function renderRewardButton(reward) {
       data-reward-id="${escapeHtml(reward.id)}"
       ${reward.rewardTableId ? `data-reward-table-id="${escapeHtml(reward.rewardTableId)}"` : ""}
       data-tooltip="${tooltipJson(tooltip)}">
-      <img src="${escapeHtml(rewardIconUrl(reward))}"${blockItemAttr(reward.icon ?? reward.item)} alt="">
+      <img src="${escapeHtml(rewardIconUrl(reward))}"${blockItemAttr(reward.icon ?? reward.item)}${entityFaceAttr(reward.entityFace ?? reward.icon ?? reward.item)} alt="">
       ${count != null && count !== 1 ? `<span class="ftbq-item-count">${escapeHtml(String(count))}</span>` : ""}
     </button>
   `;

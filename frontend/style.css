@@ -927,3 +927,41 @@ input[type="text"] {
   object-fit: cover;
   object-position: left top;
 }
+
+.mc-image {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 100%;
+}
+
+.mc-image img {
+  display: inline-block;
+  max-width: 100%;
+  image-rendering: pixelated;
+}
+
+.mc-image.mc-align-center,
+.mc-entity-face.mc-align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mc-image.mc-align-right,
+.mc-entity-face.mc-align-right {
+  display: block;
+  margin-left: auto;
+}
+
+.mc-entity-face {
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.ftbq-pagebreak {
+  border: 0;
+  border-top: 1px solid var(--ftbq-border);
+  margin: 8px 0;
+}

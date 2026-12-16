@@ -48,7 +48,6 @@
 	quest.005777DE44247E6C.quest_desc: ["对着土地&b右键&r一次就能翻好周围&6 3×3的耕地 &r,地势&6高低差一格&r也能带到,一并&6清除杂草&r"]
 	quest.00A33F106D7E21C0.quest_desc: ["第一个&b钢制机壳&r的制作标志着工业的雏形。或许灌注&6虚空框架&r是个好主意，但在掌握&6铝的加工&r，也就是&6粉碎矿石&r的工艺之后，用&6钢&r与&6铝&r合成机壳则成为不二之选"]
 	quest.00AD7CDE5D4B03DB.quest_subtitle: "默认不生成老鼠"
-	quest.00C4195D779F08FE.title: "肉类狂欢"
 	quest.0117120B04424BA4.quest_desc: [
 		"&b末影龙&r是&6末地的守卫&r，击败它才能&b解放末地&r。周围的高塔上还存在若干&b末地水晶&r，&6每 1 颗水晶&r为龙&6提供8%减伤&r （上限 40%）。部分水晶为&b守护水晶&r，在&6柱底发光圆环&r战立&6 3 秒后破盾&r。"
 		""
@@ -59,7 +58,6 @@
 		"传送门四角放&b末地水晶&r重生。每次击杀给予&6相同奖励&r，包括&b龙蛋&r。但难度会提升1级，每级&6 +25% 血、+10% 伤害&r，最多5级；"
 	]
 	quest.01A62CB556F2E38F.quest_desc: ["伤害强力的武器"]
-	quest.01AB8B8A77E583B7.title: "海鲜必吃"
 	quest.01BF317DD3169148.quest_desc: ["迷宫隐藏房间探索获得。"]
 	quest.01BF317DD3169148.quest_subtitle: "我的神镐？"
 	quest.01EA328E0CFEB38D.quest_desc: ["&b量子缠绕态奇点&r用于在两个&b量子网络桥&r之间建立连接，将一对&6量子缠绕态奇点&r中的各一个分别放入两端的&6量子网络桥&r的&bME量子链接仓&r中即可建立远程连接。"]
@@ -107,12 +105,8 @@
 	]
 	quest.04298E46AA40D5FF.quest_desc: ["&e家人们发现宝藏好物了&r，这东西右键可以&6升级&r我的大多数机器，&6提高并行数量&r"]
 	quest.04298E46AA40D5FF.title: "工厂"
-	quest.0429C638BB9483F9.quest_desc: ["&b三月七&r：卤鸭全套、卤鹌鹑蛋、酱驴肉、红烧鲍鱼，一锅卤水什么都能进去。"]
-	quest.0429C638BB9483F9.title: "一锅卤水"
 	quest.04B11F84A5B277F1.quest_desc: ["向四周铺开四十八格的丛林聚落，竹楼连着竹楼，爬上最高的那座就能看清全貌。"]
 	quest.04B11F84A5B277F1.title: "丛林聚落"
-	quest.052210D800B495BF.quest_desc: ["&b三月七&r：鲈、鲢、鲤、鲫、鳜、鲶、泥鳅……河塘里能捞的都在这一网。"]
-	quest.052210D800B495BF.title: "河塘鲜味"
 	quest.0570A8D0AB556324.quest_desc: [
 		"用于将&6钻石装备&r升级成&b下界合金装备&r，能在&4下界&r的&6猪灵堡垒&r等结构中找到。"
 		""
@@ -121,8 +115,6 @@
 		"&b锻造模板&r可以让盔甲更好看，&6探索获得&r。而&b锻造台&r是&6装备下一步升级&r的重要道具"
 	]
 	quest.0570A8D0AB556324.title: "下界合金升级"
-	quest.0587D95A97F28AE9.quest_desc: ["&b三月七&r：带鱼、鳗鱼、鲅鱼、秋刀鱼，还有一条完整的金枪鱼。"]
-	quest.0587D95A97F28AE9.title: "深海鱼获"
 	quest.0587FFAE2694DE1B.quest_desc: [
 		"用于&6无线访问网络&r，绑定&b无线终端&r后手持&6无线终端&r即可在一定范围内访问网络。"
 		""
@@ -427,6 +419,7 @@
 	quest.0FA273BA457E35AC.quest_subtitle: "烧矿获得"
 	quest.0FA273BA457E35AC.title: "铝"
 	quest.0FAFDAE4C2F409EC.quest_desc: ["更强大的&6合成CPU&r，几乎&6无限制地运行合成&r任务，可用于构成&b量子计算机&r。"]
+	quest.0FD68020EDA72F6E.title: "[FIDM] 虾蛄天妇罗"
 	quest.1033D0A5C7681D82.quest_desc: [""]
 	quest.1033D0A5C7681D82.quest_subtitle: ".熔岩&e64FE/t,&r，生物质&e140FE/t&r 燃烧&6熔岩&r/&6生物质&r的发电机"
 	quest.105098DBE12BAC2A.quest_desc: ["&b监守者&r是&6深暗之域&r的强大敌对生物，生命值高达&6500点&r。它靠&6振动与气味&r追踪玩家，能发出&6穿墙音波&r，攻击&6无视附魔&r；&b近战&r更为凶猛、几乎没有装备能抵抗其&6近战伤害&r，因此要尽可能不在它的&6近战攻击范围&r内。"]
@@ -469,6 +462,7 @@
 		"在&6精华提取机&r中放入对应等级的鸡则可&6提取鸡的精华&r，用于制作不同等级的&b鸡饲料&r。"
 	]
 	quest.11CB96507D16CF66.title: "养鸡进阶"
+	quest.11D012B75DA30995.title: "[FIDM] 海鲜粥"
 	quest.11ED7F2CD7FA34B8.quest_desc: ["二十格见方、四十一格高的石堡，楼梯一直通到塔顶，能俯瞰整片地形。"]
 	quest.11ED7F2CD7FA34B8.title: "卡斯蒂略城堡"
 	quest.122977DB95E9CD46.quest_desc: ["利用&6氧&r与&6木材&r反应生成&b硫粉&r不失为一种量产的方式"]
@@ -482,6 +476,7 @@
 		""
 		"&b样板管理终端&r用于查看&6已编写的样板&r"
 	]
+	quest.128D608995515F17.title: "[FIDM] 黄油柠檬虾"
 	quest.12A5D0FC4053C711.quest_desc: ["在水中提升&650%攻击伤害&r和&620%攻击速度&r，并且对&6水生生物&r和&6怕水生物&r额外&6提升100%伤害&r（乘算）"]
 	quest.12F2731509402725.quest_desc: ["用&6刷子&r刷&b可疑的粘土&r获得，后者只在&6古城&r生成。"]
 	quest.1312C75E374EBC94.quest_desc: ["&6食草鱼&r用&b草饵&r、&6食肉鱼&r用&b肉饵&r、&6食腐鱼&r用&b腐饵&r、&6活体鱼&r用&b蚯蚓&r、&6杂食鱼&r不挑饵，这些都可以在&6钓鱼手册&r中查到"]
@@ -528,6 +523,7 @@
 		"按住&bshift&r后&b右键&r任何动物，就可以把它们&6抱在怀里&r，想带去哪就去哪"
 	]
 	quest.15164F73E6B331EF.title: "畜牧业"
+	quest.153AA0152426E1AF.title: "[FIDM] 红烧海鞘"
 	quest.155B7CBF9DB281F9.quest_desc: ["根据以上材料建造好&6空间站&r，就能看到停泊的&b星穹列车&r了&6，列车成员&r都在列车上等着呢！"]
 	quest.155B7CBF9DB281F9.quest_subtitle: ".&z愿此行，终抵群星"
 	quest.155B7CBF9DB281F9.title: "与列车相会"
@@ -557,8 +553,6 @@
 	quest.1680C4ACB0FA3AE2.quest_subtitle: "拥抱新生吧！"
 	quest.1680C4ACB0FA3AE2.title: "追寻「死亡」的足迹"
 	quest.16E99FBC1C199E44.title: "机械管道"
-	quest.16EA881BF84AF555.quest_desc: ["&b三月七&r：烤鸭从鸭头到鸭屁股一件不落，再加上烤鹅烤鸽子烤鹌鹑。"]
-	quest.16EA881BF84AF555.title: "烤禽拼盘"
 	quest.16FCF82B943CCEA1.quest_desc: ["&b立牌&r可以修改&6菜单&r，还是卖自己的拿手菜最好，&6菜单&r日渐丰富后可以&6升级店铺&r以获取&6更多更好的订单&r。"]
 	quest.1754C5BD8ECA7C81.quest_desc: [""]
 	quest.1754C5BD8ECA7C81.quest_subtitle: "&6核废料&r转化获得"
@@ -663,6 +657,7 @@
 	quest.1A4920F3C2C718D3.quest_subtitle: "&6铟&r与&6中子素尘埃&r对撞获得"
 	quest.1A8651D4BAB1F11E.quest_desc: ["占地四十八格的庄园，主楼、侧厅、花园连成一片，房间多到记不住路。"]
 	quest.1A8651D4BAB1F11E.title: "庄园"
+	quest.1A9A978C12927820.title: "[FIDM] 龙虾浓汤"
 	quest.1AFC14437591F589.quest_desc: [
 		"&b鸡窝&r：禽类在里面&6下蛋&r。蛋会收进&6鸡窝&r里; 把蛋挪进&b孵化&r格,便能自行孵化。"
 		"&b牧场食槽&r：放&6对应饲料&r或&6清水&r，把&6禽畜&r安顿在栏里,记得常来添食添水。"
@@ -675,6 +670,7 @@
 	quest.1B4073C386BFDCB5.quest_subtitle: "杀鸡也能用牛刀"
 	quest.1B4073C386BFDCB5.title: "宰杀动物"
 	quest.1B40CAA270D50528.quest_desc: ["用&6中子源球&r实现更便捷的&6中子活化&r机器。"]
+	quest.1BA996AD35F697A3.title: "[FIDM] 未烤海鲜披萨"
 	quest.1BE9A5200C7E02B3.quest_subtitle: "深海的加赠"
 	quest.1BF88E02DFB41F27.quest_desc: [""]
 	quest.1BF88E02DFB41F27.quest_subtitle: "&6石砖&r的成分之一"
@@ -753,6 +749,7 @@
 	quest.1F3414BD8C65AEBF.title: "生存"
 	quest.1F3CF774C3263412.quest_desc: ["离心&6幽匿块&r可以获得&b经验汁&r，转化出&b自在松石矿&r和&b附魔之瓶&r，加工&6幽匿块&r得到的&6生物乙醇&r也可以用于&b生物能发电机&r发电"]
 	quest.1F46C5BE06A5C706.title: "炸物"
+	quest.1F4C493C669E880D.title: "[FIDM] 凉拌海鞘"
 	quest.1F583CDC78737812.quest_desc: ["为&6权杖&r的效果带来增益"]
 	quest.1FA881EB5126CB98.quest_subtitle: "在&6冶金灌注机&r中用煤炭灌注铁"
 	quest.1FE91CFD79D103D6.quest_desc: ["古老的&6深海&r中埋藏这样一座&6神殿&r...击败盘踞其中的&b远古守卫者&r, 打开顶端的&b宝库&r，获得传说中的&b三叉戟&r"]
@@ -762,6 +759,7 @@
 	quest.200E3BAC591A288B.title: "锕系"
 	quest.203E3ADBF9C22E23.quest_desc: ["&b升级卡&r可以&6改变设备和机器的行为&r,例如&6提高它们的速度&r、&6增加过滤器容量&r、&6启用红石控制&r等。"]
 	quest.203E3ADBF9C22E23.title: "升级卡"
+	quest.2041BADBCBB5F56C.title: "[FIDM] 生紫贻贝"
 	quest.206EFB413D836500.quest_desc: [""]
 	quest.20764EF962711C23.quest_desc: ["制作&6更&r&6高级扩展网络&r的必备材料"]
 	quest.2098180D531D9ECA.title: "流体储罐"
@@ -795,6 +793,7 @@
 	]
 	quest.225FAC031F04A42A.quest_desc: ["&b缫丝&r必须用&6装水的木盆&r:先手持&6纯净水&r右键&6木盆&r,把水装满。然后手持&b蚕茧&r右键这只装着水的木盆,每摞&6蚕茧&r会得到等量的&b丝绸&r与&b生蚕蛹&r。"]
 	quest.22CBBBA4D09E3D9F.quest_desc: ["似乎是更现代化的&6压模机器&r..."]
+	quest.22D9D0B308042BDE.title: "[FIDM] 海鲜煎饼"
 	quest.22F1F5F59DD38D29.quest_desc: [
 		"进食会&e直接回复血量&r，因此要多备一些食物："
 		""
@@ -901,6 +900,7 @@
 	quest.25753FE21E12E0C5.quest_subtitle: "可思索"
 	quest.25B3F9BB92274A60.quest_desc: ["是不是混进去了什么奇怪的配方（？"]
 	quest.25B3F9BB92274A60.quest_subtitle: "嬗变&6氙&r或&6摩拉&r与&6中子素尘埃&r对撞获得"
+	quest.25EE5C5AE6735164.title: "[FIDM] 佛跳墙"
 	quest.26298DC4D0CFDC68.quest_desc: ["女巫的乡间别墅，地下室摆满坩埚与药瓶。"]
 	quest.26298DC4D0CFDC68.title: "女巫别墅"
 	quest.26450384D63851CD.quest_desc: [
@@ -944,6 +944,7 @@
 		"&b山羊&r在陡壁上跳来跳去，山体里偶尔露出&b煤炭与铁&r；往上爬要盯着脚下，滑一次就是十几格。"
 	]
 	quest.27E2BA637F6D914D.title: "冰封山峰"
+	quest.27E459353F61B499.title: "[FIDM] 海岸奶酪"
 	quest.27F135CAF313B574.quest_desc: ["2个&b粉碎轮&r&6转向相反&r时可用于磨碎物品。"]
 	quest.28045A9591CC7612.quest_desc: ["深色橡木搭的道场，室内铺着榻榻米，兵器架靠墙摆着。"]
 	quest.28045A9591CC7612.title: "道场"
@@ -954,6 +955,7 @@
 	]
 	quest.2812302F6B9BA002.title: "丛林神庙"
 	quest.28372092490E8680.quest_subtitle: "生命恢复"
+	quest.2837322AD431987B.title: "[FIDM] 生斑节对虾"
 	quest.287E08BAD1B43917.title: "感应元件"
 	quest.2898A3DBD2FE8E24.quest_desc: [""]
 	quest.2898A3DBD2FE8E24.quest_subtitle: "溶解&6凋灵骷髅头颅&r获得"
@@ -1143,6 +1145,7 @@
 	quest.31BB3251EC4AD2B8.quest_desc: ["可以&b自定义附魔&r的附魔台，&6不需要消耗青金石&r即可附魔"]
 	quest.323ABABE7DE8E315.quest_desc: ["非常坚硬的方块，只有&6钻石级别&r以上的镐才能开采，可以用&6铁块&r和&6下界岩&r合成，当&b石头&r被闪电劈中后，就会转化为&b下界岩&r。"]
 	quest.3245FB5708D691D3.title: "第二层"
+	quest.32461F18932CFE41.title: "[FIDM] 生缢蛏"
 	quest.3250779FE65666EA.quest_desc: ["&6运输动物&r的工具"]
 	quest.3250779FE65666EA.title: "运输动物"
 	quest.326FCE9A8054EECB.quest_desc: [
@@ -1294,6 +1297,7 @@
 	]
 	quest.38CF41D10424E8AB.quest_subtitle: "英雄啊，再创村庄的荣光"
 	quest.38CF41D10424E8AB.title: "村庄浩劫"
+	quest.38D1C554E3B3520E.title: "[FIDM] 海鲜乌冬面"
 	quest.38D923049DE70BC5.quest_desc: [""]
 	quest.38D923049DE70BC5.quest_subtitle: "&6铯粉&r与&6中子素尘埃&r对撞而得"
 	quest.390C8AFAE76CBDCA.quest_subtitle: "来个锚点开一开"
@@ -1355,6 +1359,7 @@
 	quest.3BADBF1CBFEF6D54.quest_desc: ["哇，好亮眼的合金！"]
 	quest.3BCB7855C7FE4F58.title: "绑定女仆"
 	quest.3BD8012CAD0AF67B.title: "二级战斗神殿"
+	quest.3BE2E65E7ADD4CCB.title: "[FIDM] 浒苔（食材）"
 	quest.3C076A32878C875C.quest_desc: [""]
 	quest.3C076A32878C875C.quest_subtitle: "介绍已经够详细了吧"
 	quest.3C0E7E4569F7C777.quest_subtitle: "都玩到这了，还要依靠鞘翅飞吗"
@@ -1387,8 +1392,6 @@
 	quest.3D2F9BCBD1E9F042.quest_subtitle: "一箭穿云"
 	quest.3D39ACA718005CFE.quest_desc: ["将&b压印器&r兼容&6机械加工&r的机器"]
 	quest.3D4046C3B5F09437.title: "焦黑矿井"
-	quest.3D519325C52CD8B3.quest_desc: ["&b三月七&r：骆驼、驴、狗、羊驼、兔子、鳖，加上一副完整的动物下水。"]
-	quest.3D519325C52CD8B3.title: "山野肉食"
 	quest.3D97C1121B08DED3.quest_desc: ["&6高级材料&r，原需颇为复杂的加工，但有&6流体通用动力工厂&r，加工并不算难事。"]
 	quest.3DF8D983371C2295.title: "Greenhand！"
 	quest.3E07FA0DA532032A.quest_desc: ["通过接收大量能量使&b硅岩黑体辐射腔&r中的&6硅岩铀燃料&r发生&6重核聚变反应&r，产出巨量&6能量、热量&r和&b含钋蒸汽&r的&6硅岩反应堆&r。建造起来比&6聚变反应堆&r大了一圈"]
@@ -1430,6 +1433,7 @@
 	]
 	quest.40300433E2DAF8BD.title: "鮟鱇鱼"
 	quest.405B32C005FDC33D.title: "鲑鱼"
+	quest.40629473E8EA7FD4.title: "[FIDM] 生琵琶虾"
 	quest.407D0616FDEAC2D6.quest_desc: [
 		"&b货币战争饰品&r一共可以&6穿三件&r"
 		""
@@ -1451,6 +1455,7 @@
 		"可以用&6三个火炬浆果&r来充能。"
 	]
 	quest.40C97525F6EACD93.title: "犀牛"
+	quest.40CA57C620369C23.title: "[FIDM] 黄油烤虾"
 	quest.40D4B1778DD62C79.quest_desc: [
 		"&b风袭沙砾丘陵&r的地表几乎全是&6沙砾与裸岩&r，草木稀疏，山坡被雨水冲出深沟。"
 		""
@@ -1463,10 +1468,12 @@
 	quest.411E96EE79DAA056.title: "萤火虫"
 	quest.413240BEBD10BF88.title: "中华鲤鱼"
 	quest.4141405D545D5DCC.title: "招潮蟹"
+	quest.414266EDC783EEA2.title: "[FIDM] 海葵天妇罗"
 	quest.414934FC0697C3A7.title: "水豚"
 	quest.415C3046E8CDBAAA.title: "犰狳"
 	quest.41744570D83C29DE.title: "长江鮰鱼"
 	quest.4192E8AE8048991D.title: "海豚"
+	quest.41BA2058A1D1FF1C.title: "[FIDM] 香辣海参"
 	quest.41E8FF8460DCB87A.title: "章鱼"
 	quest.420A96A0D96A9057.quest_subtitle: "试炼刷怪笼不是必出钥匙，建议多打几个"
 	quest.422AB4FBE0B639F5.quest_desc: [
@@ -1508,6 +1515,7 @@
 	]
 	quest.43895104D4958CD4.title: "荆棘城堡"
 	quest.43AB6D7566EF7F16.title: "雀尾螳螂虾"
+	quest.43B4B8C6778EB6F9.title: "[FIDM] 海鲜天妇罗"
 	quest.43BE8A7E0ACE3BC8.quest_desc: ["专门用于接&6外卖订单&r的手机，适合兼职"]
 	quest.43C10026A232E1EF.quest_desc: ["让宠物在窝附近自由活动;哨子一响,游荡中的宠物便转为跟随。"]
 	quest.43F22809212F43AD.title: "乳山生蚝"
@@ -1739,6 +1747,7 @@
 		"&b青蛙&r蹲在浅滩上叫，夜里偶尔能遇到从泥水里爬出的&b沼骸&r。"
 	]
 	quest.4AA2E392DAC42D37.title: "黑河"
+	quest.4AFC2EC58D324CE2.title: "[FIDM] 芝士焗生蚝"
 	quest.4B020B5AA12371CA.quest_desc: [
 		"作业元件，可以&6粉碎矿石&r等作进一步加工。有的&6岩石类矿物&r能够被粉碎为对应的&6粉碎粗矿与矿粒&r。用&b粉碎轮&r&6粉碎&r一些矿石后再&6洗涤&r有概率得到副产物。"
 		""
@@ -1761,6 +1770,7 @@
 	quest.4BA103C1FB039709.quest_desc: ["&b葱郁河溪&r是温暖地区的河流，水清见底，两岸长满蕨类、灌木和高草。水里有&b鲑鱼&r、&b热带鱼&r，偶尔还能看到&b海豚&r游过。钓鱼和取水都方便，沿河找遗迹也比在密林里瞎转高效。两岸的草丛里常藏着野花，水浅的地方可以直接蹚过去。"]
 	quest.4BA103C1FB039709.title: "葱郁河溪"
 	quest.4BA28CB8425D7D79.quest_desc: ["虽说是&6石磨&r，但是也能&6研磨矿石&r。"]
+	quest.4BBD1A32A7C7FCA9.title: "[FIDM] 龙虾卷"
 	quest.4BD8594452561867.quest_subtitle: "对一个方块使用,它会计算你看向的方块与前述方块之间的距离(三个坐标轴相加),最多48格。"
 	quest.4BDD15A2BBAA0187.title: "鹦鹉"
 	quest.4C2AA9D8AE07A667.title: "缢蛏"
@@ -1770,6 +1780,7 @@
 	quest.4C95895E69830054.quest_subtitle: "嬗变&6铱&r获得"
 	quest.4CBC710EA957C3A6.title: "海鬣蜥"
 	quest.4CECBEBF4FCA0A98.quest_subtitle: "抗性提升IV, 急迫IV，抗火，力量X"
+	quest.4CFCA47C8B7792FF.title: "[FIDM] 蒜香烤扇贝"
 	quest.4D155614BAFB6740.title: "海湾扇贝"
 	quest.4D656BA842D06F7F.title: "风蚀恶地"
 	quest.4D74FE62B4147553.title: "大角绵羊"
@@ -1918,6 +1929,7 @@
 	quest.547F7CEB91459F67.title: "山羊"
 	quest.548717D3BB767C43.title: "末地远古城市"
 	quest.54A3C39571F2F1F1.title: "蝴蝶"
+	quest.54BBEA4F1AAE3A74.title: "[FIDM] 生杂色鲍"
 	quest.54C4E9AE006BDF67.title: "毛毛虫"
 	quest.54D53F1A8D6C6C7D.quest_desc: [
 		"群系地表覆盖大量&6幽匿块和幽匿脉络&r，偶尔生成&6幽匿感测体、幽匿催发体和幽匿尖啸体&r，不像是什么好地方。"
@@ -2029,9 +2041,11 @@
 		""
 		"哦不对我都是用电的"
 	]
+	quest.5804A186FEE2124E.title: "[FIDM] 海萝（食材）"
 	quest.5813553378DC04F1.quest_desc: ["&6下界要塞&r里会自然刷新&6凋灵骷髅&r、&6烈焰人&r等生物，楼梯间常常种植&6灵魂沙和地狱疣&r，走廊拐角有概率找到&6战利品箱子&r。"]
 	quest.5813553378DC04F1.quest_subtitle: "指南针 搜索【下界要塞】即可"
 	quest.5813553378DC04F1.title: "下界要塞"
+	quest.583F869A7C2CF66D.title: "[FIDM] 烤海胆"
 	quest.585771DEBD7468DB.quest_desc: ["一碰就碎的神剑"]
 	quest.585771DEBD7468DB.quest_subtitle: "不可打上无法破坏标签"
 	quest.585AD960E2220A6A.quest_desc: [
@@ -2107,6 +2121,8 @@
 	quest.59E6D88CD19998C4.quest_desc: ["一个包含&b试炼刷怪笼&r和&b宝库&r的地下结构。"]
 	quest.59E6D88CD19998C4.title: "试炼密室"
 	quest.59F77FFC7A9BD64E.title: "蚂蚁"
+	quest.5A058ADFCD4ADAF7.title: "[FIDM] 生锦绣龙虾"
+	quest.5A58696093E91E7C.title: "[FIDM] 生虾夷扇贝"
 	quest.5A5E2EA88F371AC8.quest_desc: ["古卷可以提供更强力的附魔"]
 	quest.5A7971FAE18F8711.title: "箱柜"
 	quest.5A872F3EFFB0EC16.title: "向日葵平原"
@@ -2131,6 +2147,7 @@
 	quest.5B4515BAE23F4C01.title: "末影高地"
 	quest.5B505F3C3DA8B93B.title: "雪原"
 	quest.5B631EB7EA05776C.quest_desc: ["进阶装备材料"]
+	quest.5B6699D307480D7D.title: "[FIDM] 清蒸藤壶"
 	quest.5B791844DF89BAFB.quest_desc: ["灾厄村民的哨塔，二十五格高，窗口朝四面开着。"]
 	quest.5B791844DF89BAFB.title: "灾厄塔"
 	quest.5BA541DB8FCC93A9.title: "自杀标记"
@@ -2161,6 +2178,7 @@
 		"&6龙息&r可以将其转化为&b滞留药水&r"
 	]
 	quest.5C554954510BEE68.quest_desc: ["可以随身携带的箱子。"]
+	quest.5C75F4BDA272468A.title: "[FIDM] 避风塘炒蟹"
 	quest.5C9FFD4938487CD1.quest_desc: [""]
 	quest.5C9FFD4938487CD1.quest_subtitle: "&6用尽的核废料混合物&r转化获得"
 	quest.5CD153FB51DDA626.quest_desc: [
@@ -2197,8 +2215,6 @@
 	]
 	quest.5D1E4F95CCFC107C.title: "非洲鲫鱼"
 	quest.5D8DF7A4BD0E1703.quest_desc: ["可以通过&6锇或其他物质&r实现&6压缩&r功能，比如&b将木炭块压缩为钻石&r"]
-	quest.5D9CEFCF7D00EBB1.quest_desc: ["&b三月七&r：河鱼最省事的吃法就是架火烤，连鮰鱼都能整条上架。"]
-	quest.5D9CEFCF7D00EBB1.title: "炭火河鱼"
 	quest.5DA4B7518ECF5230.title: "狮子"
 	quest.5DA7FA3D2C192C3D.quest_desc: ["一本辞典。"]
 	quest.5DB3192B38A18269.quest_desc: [""]
@@ -2252,6 +2268,7 @@
 	quest.5F37F34D4F22B532.title: "樱花树林"
 	quest.5F447C6DC60CCE7D.title: "渡渡鸟"
 	quest.5F5ED5DF007D1BBF.title: "白鲢"
+	quest.5F660055CC5BC996.title: "[FIDM] 蛤蜊豆腐汤"
 	quest.5F8E72C49D3735A7.quest_desc: [
 		"&6海神装备&r在水下时&6增加护甲，盔甲韧性，移动速度，和游泳速度&r。"
 		""
@@ -2400,6 +2417,7 @@
 	quest.67484233F13A5F9C.quest_desc: ["&bATM模板&r可以将&6下界合金装备&r升级成更具备&6攻击力与实用性&r的武器与工具"]
 	quest.675E483037DA0272.title: "水滴鱼"
 	quest.6772C02BC3DEF6A8.title: "僵尸征服者"
+	quest.6788E3E409EA4782.title: "[FIDM] 石莼（食材）"
 	quest.67911E9D59BABBB9.quest_desc: ["用&6部分资源&r右键一只&6鸡&r就可以将其转化为一只&b资源鸡&r！"]
 	quest.67911E9D59BABBB9.title: "鸡棒"
 	quest.67ADB06469EFA7C5.quest_desc: [
@@ -2429,6 +2447,7 @@
 	quest.68736F0ECE5BC7A7.title: "远海梭子蟹（花蟹）"
 	quest.6885E214FB225DDE.quest_subtitle: "农业炸药"
 	quest.689926C5D182D2A7.quest_desc: ["那天我晾干面包，发现干面包硬的能打人"]
+	quest.68D03BEB04FFE993.title: "[FIDM] 生紫海胆"
 	quest.68E78A1AABED49E3.title: "海豹"
 	quest.68F87FB1C10E19B0.title: "鲅鱼"
 	quest.6902EDC9875AE0FB.quest_desc: ["&6氰化钾&r溶解&6凝灰岩&r或&6砂岩&r获取&b硼&r"]
@@ -2453,8 +2472,7 @@
 	quest.6B47E08C26D66D57.quest_subtitle: "高级农场里可以选刷怪塔"
 	quest.6B6147939FCA1762.quest_desc: ["和&6末影箱&r有点像，不过更大，性能也更强"]
 	quest.6B6147939FCA1762.quest_subtitle: ".&e6*9=54格"
-	quest.6B921F27DF8E09F3.quest_desc: ["&b三月七&r：小龙虾、对虾、皮皮虾、帝王蟹、大闸蟹、梭子蟹，一路到鲍鱼扇贝。"]
-	quest.6B921F27DF8E09F3.title: "虾兵蟹将"
+	quest.6BB201FFBE590406.title: "[FIDM] 芝士焗龙虾"
 	quest.6BC4C10669E545BF.quest_subtitle: "是兄弟就来砍我"
 	quest.6BE0924E3B205DFB.quest_desc: ["使用时放置一台&b收割机&r。右键&6驾驶&r,收割机会&6自动收割周围7×7&r范围内的成熟作物&6并补种&r，同时&6拾取掉落物&r收入自身容器，可&b潜行右键&r或骑乘时直接打开。"]
 	quest.6C04EE9972ECBEDA.quest_desc: ["手持&b捕虫网&r破坏&6草、蕨&r等植被，可能捕捉到&6蜜蜂、蝉、蝗虫、蚕&r。在昆虫培育箱里放入&6饲料、载体、父代&r后就会产出子代了。任意昆虫的 &6卵&r 或 &6成虫&r都可以直接合成&b高蛋白聚合物&r。"]
@@ -2505,14 +2523,13 @@
 		"&b护盾权杖&r：生成可抵挡伤害的&6护盾&r。"
 	]
 	quest.6DFFEAE326787E90.title: "巫妖权杖"
+	quest.6E0057847460C188.title: "[FIDM] 清蒸鲍鱼"
 	quest.6E01E45E3CCC687A.title: "水母"
 	quest.6E1BE301FAC70992.title: "鸭子"
 	quest.6E2F1FF1F79134F2.quest_desc: ["一整座被遗弃的城镇，街道上长满了草。"]
 	quest.6E2F1FF1F79134F2.title: "废墟城镇"
 	quest.6E2FB73BDEABBD74.quest_desc: ["&b炼金遗迹&r是埋在地下的&6炼金术士工坊&r，走廊两侧摆着装满材料的陶罐。这里没有日夜，只有幽暗的烛火。翻找&b可疑的沙砾&r和陶罐，能挖到炼金配方与古代工具，偶尔还会撞见守着遗迹的&b沼骸&r。遗迹里没有光源，记得自己带。"]
 	quest.6E2FB73BDEABBD74.title: "炼金遗迹"
-	quest.6E671E59D031995F.quest_desc: ["&b三月七&r：鱿鱼三吃、海蜇、海参、海胆、海肠，还有鱼头鱼籽鱼泡这些边角精华。"]
-	quest.6E671E59D031995F.title: "海味珍馐"
 	quest.6E7AA0573D125AB3.quest_subtitle: "戴在头上,收获农作物时有概率让 &b时运+1"
 	quest.6E7D050F2D7AA95B.title: "鮟鱇鱼"
 	quest.6EEC6579752375B8.title: "三疣梭子蟹"
@@ -2525,6 +2542,7 @@
 	quest.6F48414C4C010006.title: "忘却之庭 第 6 层·首通"
 	quest.6F48414C4C010007.title: "忘却之庭 第 7 层·首通"
 	quest.6F48414C4C010008.title: "忘却之庭 第 8 层·首通"
+	quest.6F6E655773AEB1FB.title: "[FIDM] 蟹肉饼"
 	quest.6F918F7C362BDD84.quest_desc: ["别忘了鹿"]
 	quest.6FB38FE323E14976.title: "北极虾"
 	quest.6FBA640FE9B59FA9.quest_desc: [""]
@@ -2570,7 +2588,9 @@
 	quest.714AA728425D702F.title: "地下纪念碑"
 	quest.71701E2DA2647448.quest_desc: ["掠夺者头目的宅邸，门前挂着战利品。"]
 	quest.71701E2DA2647448.title: "掠夺者庄园"
+	quest.7183C267FF5124C6.title: "[FIDM] 盐烤对虾"
 	quest.718E21049D9912A9.quest_desc: ["拿着空&6灵魂瓶&r右键&6末影人&r可以得到&b末影人的灵魂&r。将&b电动刷怪笼&r与&b装有末影人的灵魂瓶&r绑定（过程还需要些经验），提供&6电容&r通电后选择捕获模式就会得到源源不断的&6末影人灵魂&r。"]
+	quest.718FC9933489564F.title: "[FIDM] 黑椒虾仁"
 	quest.719433533580F326.quest_desc: ["用&b绞肉机&r绞&6肉&r可以得到&6肉馅&r。"]
 	quest.71999506E1D559D7.title: "鲣鸟"
 	quest.71FC5FFD453E1100.quest_desc: ["凝聚宇宙光谱的&6合金&r，似乎已接近寰宇之尽头..."]
@@ -2584,11 +2604,13 @@
 	quest.72CE46124C8778F7.quest_desc: [""]
 	quest.72F2C6CBD965B3AB.title: "八须鲶"
 	quest.72F5A2DFBE19D1D1.title: "鳚鱼"
+	quest.7316516BF6072A61.title: "[FIDM] 生北极虾"
 	quest.7325EE3355A93AEE.quest_desc: ["吃剩的&b脏餐盘&r需要在&b洗碗机&r里洗过后才能使用"]
 	quest.73294696781B3D62.quest_desc: ["&b无人洞穴&r是在地表之下铺开的溶洞网络，钟乳石、暗河和开阔的洞厅连在一起。上层还能照到一点光，越往下越黑。矿工最熟悉这里：煤、铁、铜都容易找，运气好还能撞见地下湖。洞顶的钟乳石会往下滴水，声音很清楚。"]
 	quest.73294696781B3D62.title: "无人洞穴"
 	quest.732F79BF20937D4A.quest_desc: ["所有末影箱&6共享内容&r，因此，不失为一种&6跨空间存储&r的选择"]
 	quest.732F79BF20937D4A.quest_subtitle: ".&e3*9=27格"
+	quest.733FE2DB0F3211EB.title: "[FIDM] 炒海葵"
 	quest.73678BC802EB2958.title: "牛"
 	quest.73C4EAD7FC743883.quest_desc: ["传统的&6磨粉工具&r"]
 	quest.740AA5AC261A4F82.quest_desc: ["&b无限粉&r是在&6深板岩或基岩上自然熄灭的火&r余下的灰烬。直接把&6深板岩&r扔进&6火&r里也就机会转化获得，是前期工业的&6重要原料&r"]
@@ -2649,6 +2671,7 @@
 	quest.7641C28434802B50.quest_subtitle: "解锁丹恒探索线"
 	quest.7641C28434802B50.title: "探索"
 	quest.7650FD8BE7B25404.title: "莲藕"
+	quest.76658272B7FADD78.title: "[FIDM] 鲍鱼炖鸡"
 	quest.7670B0C20E49ECEE.quest_desc: ["使用&b EMC&r实现一定物质&6等价转化&r的机器"]
 	quest.76A6BEF471A1E09D.quest_desc: [""]
 	quest.76A6BEF471A1E09D.quest_subtitle: "溶解&6石英&r获得"
@@ -2688,6 +2711,7 @@
 	quest.784CEE933919240F.title: "热带鱼"
 	quest.785EF58F42228609.title: "蘑菇村落"
 	quest.78D44652A420ACC9.quest_desc: ["由&6华丽物质和黑曜石制作&r，当&b家装核心&r被放置在住宅区域内时，&6住宅内的&r&6任何方块将不会被破坏&r。"]
+	quest.790B9929C12AD518.title: "[FIDM] 生日本龙虾"
 	quest.792CC733861F0D23.title: "银鲳"
 	quest.7930843B1C1AC9A7.title: "海菇"
 	quest.794BE4BDAC7133E0.title: "南美白对虾"
@@ -2773,6 +2797,7 @@
 	]
 	quest.7AE51D1D68BA7A85.quest_subtitle: "获取飞行道具的支线"
 	quest.7AE51D1D68BA7A85.title: "前往暮色森林"
+	quest.7AF79C64A41C8CA3.title: "[FIDM] 生血蚶"
 	quest.7AFA9F43E4C06A60.quest_desc: [
 		"{image:_trailblazer:textures/quests/draconic_evolution/draconic_fusion_setup.png width:199 height:73 align:center fit:true click_action:none:}"
 		"&b聚合核心&r是与&6龙之研究&r的重要机器，要想让它运作起来，还需要&b若干聚合注入器&r并为其供电。之后，放入对应物品，装置便会&6吸收能量转化为更强大的物品&r"
@@ -2924,12 +2949,15 @@
 	quest.83BF71B6DFE0308A.title: "奶与果饮"
 	quest.83D7D85514F08439.quest_desc: ["&b三月七&r：鳗鱼饭、海肠捞饭、寿司、鸭血粉丝汤、鸽子汤，主食和汤羹齐了。"]
 	quest.83D7D85514F08439.title: "一饭一汤"
+	quest.8436230E7815C946.title: "[FIDM] 凉拌蕨菜"
+	quest.8670BCD5647CF4FA.title: "[FIDM] 石花菜（食材）"
 	quest.881E2D7924153BDC.quest_desc: [
 		"&b石岸&r是海陆之间少见的&6裸岩地带&r，地表由&b石头、安山岩和沙砾&r拼成，几乎没有植被。"
 		""
 		"崖壁被浪&6掏成陡坎&r，落脚处全是碎石；崖下的浅水里能看到&b海带与鱼群&r，退潮时最好走。"
 	]
 	quest.881E2D7924153BDC.title: "石岸"
+	quest.885ACEB4C62CEE27.title: "[FIDM] 蒜蓉炒蕨菜"
 	quest.88739407C635A985.quest_desc: ["&b寒冷岛屿&r是寒冷海域里的小岛，岸线由礁石和碎冰组成，岛上是稀疏的针叶林。&b蜘蛛蟹&r在石缝间爬动，夜里会刷出&b溺尸&r。地方不大，但胜在安静，适合做一个远离大陆的据点。岛周围的海水冷得刺骨，掉下去很危险。"]
 	quest.88739407C635A985.title: "寒冷岛屿"
 	quest.899203DECA02A5CF.quest_desc: [
@@ -2938,6 +2966,7 @@
 		"&b狼、狐狸与兔子&r在雪地上留下成串脚印；伐木时留意脚下，雪层下面可能是坑或者水。"
 	]
 	quest.899203DECA02A5CF.title: "积雪的针叶林"
+	quest.8A85833FAAB00ADF.title: "[FIDM] 奶油海鲜意面"
 	quest.8B664341859C63D7.quest_desc: [
 		"&b稀疏丛林&r是丛林与草原的过渡，&6丛林树零星分布&r，空地长满高草。"
 		""
@@ -2946,6 +2975,7 @@
 	quest.8B664341859C63D7.title: "稀疏丛林"
 	quest.8B79CEA459060491.quest_desc: ["&b热带沙滩&r是温暖海域的沙滩，沙子细白，近岸的水清得能看见珊瑚和&b热带鱼&r。&b海龟&r会爬上沙滩产卵，&b海豚&r常在浅水区游动。风景是全部沙滩里最好的，适合度假式建家。椰树和灌木沿着岸线长了一排，沙子可以烧成玻璃。"]
 	quest.8B79CEA459060491.title: "热带沙滩"
+	quest.8EA91662136A32CF.title: "[FIDM] 海鲜菌菇汤"
 	quest.8EAA87526EB04B9A.quest_desc: [
 		"&b热带高原&r是热带草原抬升后的台地，边缘是陡峭的&6砂岩崖&r，顶上铺着金合欢与高草。"
 		""
@@ -2960,8 +2990,11 @@
 	quest.8F0142C1472D0BDE.title: "向日葵平原"
 	quest.8F9107C1AAD3D95B.quest_desc: ["&b寒林&r是偏冷的针叶林，云杉笔直地长到很高的地方，地面铺着松针和苔藓。狼、狐狸和兔子在林间活动，冬天会积一层薄雪。木材管够，视野也不差，适合把据点建在林缘，伐木和打猎都方便。云杉木材又直又长，砍起来很省事。"]
 	quest.8F9107C1AAD3D95B.title: "寒林"
+	quest.901FE03ECD2E3C56.title: "[FIDM] 香酥招潮蟹"
 	quest.920722AB0B9B6844.quest_desc: ["&b幻霞&r是一片只在&6梦境会面点&r里出现的群系，天空、雾和水面全是纯粹的黑色，安静得没有一点声音。这里不会刷怪，也没有可采的资源，更像一段被保存下来的记忆。能找到它本身就是运气，进去走一圈再出来吧。"]
 	quest.920722AB0B9B6844.title: "幻霞"
+	quest.93647A34C8EE9B40.title: "[FIDM] 角叉菜（食材）"
+	quest.940853F9735642EA.title: "[FIDM] 海胆蒸蛋"
 	quest.956506C20D412491.quest_desc: [
 		"&b沙漠&r中的大部分是由沙子构成的&6平原和丘陵&r，上面点缀着一些&6仙人掌和枯萎的灌木&r，很难见到&6河流和湖泊&r。"
 		""
@@ -2970,6 +3003,9 @@
 		"显然这里&6不会下雨&r。丹恒说沙漠可能挖到&b化石&r，我倒要看看。"
 	]
 	quest.956506C20D412491.title: "沙漠"
+	quest.95C1512D5744F33B.title: "[FIDM] 爆炒蛏子"
+	quest.961D58BD54E5FA95.title: "[FIDM] 生赤海胆"
+	quest.970FEDBE841F4AA9.title: "[FIDM] 蛤蜊浓汤"
 	quest.9864B33761EA094C.quest_desc: ["&b热带岛屿&r是暖海中的热带小岛，沙滩、椰林和珊瑚礁围成一圈，水色是标准的宣传画蓝。&b热带鱼&r在礁石间穿梭，夜里会有&b溺尸&r上岸。风景一流，适合把家安在这里。岛中央有淡水池，可以直接取水，岛上的沙子烧成玻璃很划算。"]
 	quest.9864B33761EA094C.title: "热带岛屿"
 	quest.9A5596DCA30878A2.quest_desc: [
@@ -2980,6 +3016,7 @@
 	quest.9A5596DCA30878A2.title: "雪原"
 	quest.9C8290FEFA67C266.quest_desc: ["&b杂石平原&r是开阔的草原，草地里散落着石块和小片裸岩，视野一直能看到很远。&b马&r、&b驴&r和牛羊在这里吃草，适合放牧和跑马。地势平，建家方便，缺点是遮挡少，夜里容易被围。石头可以就地取材，不用专门下矿。"]
 	quest.9C8290FEFA67C266.title: "杂石平原"
+	quest.9C9353BBCE5AF2DD.title: "[FIDM] 椒盐虾蛄"
 	quest.9CB4F3D78DF98B24.quest_desc: [
 		"&b草甸&r坐落在&6山地的高处&r，是一片开阔的&b花海草原&r，&6蒲公英、滨菊与矢车菊&r铺满地面。"
 		""
@@ -2996,6 +3033,7 @@
 	quest.9FF6DBFEABA2BECF.title: "尖峭山峰"
 	quest.A0197FC7FB80B42E.quest_desc: ["&b河流&r是陆地之间蜿蜒的水道，两岸多是&6沙子、黏土和沙砾&r。顺着河走能省下不少赶路时间，也方便钓鱼和取水。河底偶尔埋着&b沉船&r或&b海底废墟&r，值得下水看看。黏土挖回去烧成&b红砖&r，盖房子正好用。渡河前先看清流向，别被冲走。"]
 	quest.A0197FC7FB80B42E.title: "河流"
+	quest.A04576A8E3770138.title: "[FIDM] 生海湾扇贝"
 	quest.A0B80B2427A5944C.quest_desc: ["&b三月七&r：枫树汁熬成糖浆，梨和松子顺手就能采。甜口的东西最治愈了！"]
 	quest.A0B80B2427A5944C.title: "枫糖与果香"
 	quest.A19D54608B7B62D8.quest_desc: [
@@ -3012,14 +3050,20 @@
 		"&b山羊与兔子&r在这里出没，坡下就是雪林与针叶林；雪层下面藏着&6细雪&r，踩空会整个人陷进去。"
 	]
 	quest.AB057EABFA034D81.title: "积雪山坡"
+	quest.AB782B3BE1DAEE9B.title: "[FIDM] 白味噌"
 	quest.AC3E5EC0C249A676.quest_desc: [
 		"&b冷水海洋&r的水色偏深蓝，海底是沙砾与海草，&b鳕鱼与鲑鱼&r成群游动，偶尔还能看到&b鱿鱼&r。"
 		""
 		"这里没有珊瑚，也没有暖水鱼群；想钓鳕鱼来这片海最稳，记得带&6水下呼吸&r再下潜。"
 	]
 	quest.AC3E5EC0C249A676.title: "冷水海洋"
+	quest.AC6F3EABA77AB209.title: "[FIDM] 西班牙海鲜饭"
+	quest.AC82B428DAA61BF7.title: "[FIDM] 生日本囊对虾"
 	quest.AD2014AFDA0BF335.quest_desc: ["&b深色针叶林&r是云杉林的阴暗变种，树距更密，地面几乎照不到阳光，蘑菇和蕨类铺满林下。狼和兔子在这里出没，刷怪率比普通针叶林高。木头和蘑菇都不缺，适合需要大量木材的人常驻。林下蘑菇成片，顺手就能采一篮。"]
 	quest.AD2014AFDA0BF335.title: "深色针叶林"
+	quest.AD6748B4A3F9D805.title: "[FIDM] 海胆寿司"
+	quest.AE01B01D7333FDCF.title: "[FIDM] 甜虾寿司"
+	quest.AFE7003A82A6B921.title: "[FIDM] 海胆盖饭"
 	quest.B1C3A2714E5126FD.quest_desc: [
 		"&b繁花森林&r的花比普通森林密得多，&6郁金香、铃兰、绒球葱、虞美人&r铺满林间空地，&b蜜蜂&r绕着花丛飞。"
 		""
@@ -3030,6 +3074,7 @@
 	quest.B4F67DB107B14EDE.title: "飞禽入馔"
 	quest.B54598D9821C769E.quest_desc: ["&b三月七&r：沙丁、秋刀、带鱼段、鲳鱼、石斑，海鱼烤起来油脂更足。"]
 	quest.B54598D9821C769E.title: "海边烤鱼"
+	quest.B8465BCB7E38BD46.title: "[FIDM] 藤壶汤"
 	quest.B8DD08748512554A.quest_desc: ["&b火山岛屿&r是火山活动形成的小岛，地表是黑色的玄武岩和火山灰，偶尔能看见岩浆从裂缝里透出红光。周围海水温暖，&b热带鱼&r照样成群。岛上资源贫瘠，来一趟主要是看风景。火山灰踩上去很松，走起来费劲。"]
 	quest.B8DD08748512554A.title: "火山岛屿"
 	quest.B9C64F1B0E0500AC.quest_desc: ["一座规模庞大的石砌城堡，塔楼与城墙连成一体。"]
@@ -3056,6 +3101,7 @@
 		"&b犰狳与狼&r会在这里出没，陶瓦与金矿照样能挖；站到高处还能看到整片红色台地。"
 	]
 	quest.C492740FA667A6E6.title: "疏林恶地"
+	quest.C4E29DF494F250C7.title: "[FIDM] 海鞘刺身"
 	quest.C59064C6D33008C9.quest_desc: ["&b原始森林边际&r是古林里的一片空地，四周被高耸的树干围住，头顶终于能看见天空。阳光照进来，草和花长得比林下好，动物也爱在这里停留。适合当临时营地，砍树和辨方向都方便。空地上偶尔能看到倒下的巨木。"]
 	quest.C59064C6D33008C9.title: "原始森林边际"
 	quest.C5AB6BA0DAEB5485.quest_desc: ["四十八格见方、半沉在泥水里的神庙，台阶一路向下，越往里水越深。"]
@@ -3080,12 +3126,20 @@
 	quest.C82E78D015F6E904.title: "丛林"
 	quest.C8E38CD164B54DAE.quest_desc: ["四十一格宽的城堡，拱廊和塔楼连成一体，中庭摆着石桌。"]
 	quest.C8E38CD164B54DAE.title: "加泰罗尼亚城堡"
+	quest.C9BBADEA1000E3D8.title: "[FIDM] 蒜蓉生蚝"
 	quest.CA744C76DB90048D.quest_desc: ["&b裸岩山峰&r是高海拔的裸岩地带，山顶常年覆着&6雪&r，山腰裸露着石头与沙砾。这里会生成&b山羊&r，它们能在几乎垂直的崖壁上跳跃。爬上去视野极好，但小心摔下来。山上不长树，出发前记得带够吃的。山体里也有常见的矿石。"]
 	quest.CA744C76DB90048D.title: "裸岩山峰"
+	quest.CC12D51D4E20D077.title: "[FIDM] 海鞘拌饭"
 	quest.CF4C2D162266AE47.quest_desc: ["&b冻河&r是寒冷群系里的河流，水面结着一层&6冰&r，冰下仍有水在流。破开冰面就能钓鱼，也能沿着冰面快速通行。两岸常是&b积雪的沙滩&r和针叶林，走起来安静得只剩踩雪声。冰面很滑，冲刺时小心刹不住。冰下的鱼照样咬钩。"]
 	quest.CF4C2D162266AE47.title: "冻河"
+	quest.CF70CEF7FC7C2DEC.title: "[FIDM] 生雪蟹"
+	quest.D0941460F995AFF3.title: "[FIDM] 海葵汤"
+	quest.D16D03EC6FFBE4C2.title: "[FIDM] 生海螺"
 	quest.D18B4451A726A884.quest_desc: ["&b三月七&r：金枪鱼、鲱鱼、扁鲹、鮟鱇，海里游的都在这儿了，生熟两吃。"]
 	quest.D18B4451A726A884.title: "远洋鱼获"
+	quest.D19B8C7A8F0CC859.title: "[FIDM] 海鲜披萨"
+	quest.D2446EFCEED745DB.title: "[FIDM] 白汁贻贝"
+	quest.D2EFFDB366355BD0.title: "[FIDM] 紫菜（食材）"
 	quest.D3B1AED05E1CF3B4.quest_desc: [
 		"&b针叶林&r是一个&6寒冷且繁茂&r的生物群系。与森林中的橡树和白桦树相比，只有&b云杉&r可以在&6针叶林&r中生长。"
 		""
@@ -3108,6 +3162,7 @@
 		"这里&6不生草木&r，也少有生物停留，攀上峰顶便能俯瞰整片山地与远处的海岸线。"
 	]
 	quest.D55E30FF3A350926.title: "裸岩山峰"
+	quest.D7B19E0B3866F52D.title: "[FIDM] 生文蛤"
 	quest.D7D446E573D15111.quest_desc: ["&b潮池&r是潮间带留下的小水洼，退潮后一洼一洼地分布在礁石之间，里面困着&b热带鱼&r和&b鲑鱼&r。水很浅，随手就能捞。潮池边缘常能看到海星和贝壳，适合慢慢逛。水洼不深，弯腰就能看清里面的东西，别把鱼全捞走。"]
 	quest.D7D446E573D15111.title: "潮池"
 	quest.D800281033E3BBDD.quest_desc: [
@@ -3130,12 +3185,19 @@
 	quest.D8D213BD9480286A.title: "原始白桦森林"
 	quest.D9E93A400710D30D.quest_desc: ["&b渡渡鸟岛屿&r是一座与世隔绝的小岛，&b渡渡鸟&r在沙滩和草地上成群走动，完全不怕人。岛上还有海龟和热带鱼，食物不缺。这种鸟别处见不到，来都来了，抓一只回去养也不错。岛不大，绕一圈用不了几分钟，记得留几只别抓光。"]
 	quest.D9E93A400710D30D.title: "渡渡鸟岛屿"
+	quest.DA0AEF1EC73DFBBF.title: "[FIDM] 卤蕨"
 	quest.DA336989498DC90F.quest_desc: ["东方帆装的海盗船，帆上打着补丁。"]
 	quest.DA336989498DC90F.title: "海盗戎克船"
 	quest.DAC5C9B8589E729F.quest_desc: ["三十六格拉开的游牧营地，帐篷围成一圈，篝火还在烧。"]
 	quest.DAC5C9B8589E729F.title: "游牧营地"
 	quest.DAD0050BD6F3ECB3.quest_desc: ["深色石砖砌成的要塞，内部走廊幽深。"]
 	quest.DAD0050BD6F3ECB3.title: "黑暗要塞"
+	quest.DC180F3DBAA33020.title: "[FIDM] 生海菠萝（真海鞘）"
+	quest.DD1824C921F3F9A2.title: "[FIDM] 椰子蟹咖喱"
+	quest.DEB97288E64B05E1.title: "[FIDM] 葱姜炒蟹"
+	quest.DF87DA351B278A7F.title: "[FIDM] 蕨菜炒肉丝"
+	quest.DFAEA8308ABFCCA0.title: "[FIDM] 海鲜味噌汤"
+	quest.E07D88D690A0F0EF.title: "[FIDM] 生太平洋牡蛎（生蚝）"
 	quest.E17F4713875D674C.quest_desc: [
 		"&b原始松木针叶林&r的松树&6高大笔直&r，地面铺着&6灰化土与粗土&r，蕨类成片。"
 		""
@@ -3164,6 +3226,9 @@
 	quest.E5283C11AB7BE3AC.title: "暖水海洋"
 	quest.E61DF71CE49BFCB0.quest_desc: ["&b石岸&r是陡峭的海岸线，由&6石头、沙砾&r堆成，浪直接拍在岩壁上。地形崎岖、不好落脚，却是找&b海底废墟&r和&b沉船&r的好地方——它们常常就沉在岸边的浅水里。攀爬时注意别掉进海里，退潮也救不了你。脚下的碎石踩上去哗啦作响。"]
 	quest.E61DF71CE49BFCB0.title: "石岸"
+	quest.E7BDF96712F384AE.title: "[FIDM] 生象拔蚌"
+	quest.E8206AA63AB4E7B2.title: "[FIDM] 生远海梭子蟹（花蟹）"
+	quest.EB8021171807B5AF.title: "[FIDM] 紫菜蛋花汤"
 	quest.EDBFF178E3DC0660.quest_desc: [
 		"&b风蚀恶地&r是恶地被风削出的&6尖塔与土柱&r，红橙条纹的陶瓦层层叠叠，走起来像迷宫。"
 		""
@@ -3172,16 +3237,21 @@
 	quest.EDBFF178E3DC0660.title: "风蚀恶地"
 	quest.EE6A41B3AFF0F0EC.quest_desc: ["&b秋叶林&r是温带的落叶林，树冠从橙到红层层铺开，风一吹落满一地。林子里狼、狐狸和兔子都不怕人，食物很好找。颜色最漂亮的时候是清晨，光线从红叶间漏下来，适合拍照，也适合搭一间木屋住下。落叶铺满地面，走路会沙沙作响。"]
 	quest.EE6A41B3AFF0F0EC.title: "秋叶林"
+	quest.EF7398BB2A0FF54A.title: "[FIDM] 清蒸海菠萝"
 	quest.F20D1CB2F258B18F.quest_desc: ["&b三月七&r：生蚝、扇贝、蛏子、海螺、海胆，连着壳往火上一放。"]
 	quest.F20D1CB2F258B18F.title: "烤贝与烤蟹"
 	quest.F3A8E51C62388B60.quest_desc: ["&b三月七&r：驼峰、驴肉、狗肉、羊驼肉，配上知了猴、蚂蚱和蚕蛹。"]
 	quest.F3A8E51C62388B60.title: "烤肉与虫宴"
+	quest.F49A134D1FD6C2B8.title: "[FIDM] 生南美白对虾"
 	quest.F50F55AF6825270C.quest_desc: ["地下空洞里堆着白骨与灵魂沙。"]
 	quest.F50F55AF6825270C.title: "凋灵洞穴"
+	quest.F54C462D630A24A9.title: "[FIDM] 生白蛤（白色硬壳蛤）"
+	quest.F5DA1EB3D216A89E.title: "[FIDM] 礁膜（食材）"
 	quest.F5E066038559D101.quest_desc: ["&b三月七&r：无人之境的林子里，鹿、马、蛙和钩嘴鲈都不缺。&6生的熟的&r都算数，别浪费。"]
 	quest.F5E066038559D101.title: "林间猎获"
 	quest.F5E0BCD70BA0BFA0.quest_desc: ["沼泽深处的毒巢，连空气都是绿的。"]
 	quest.F5E0BCD70BA0BFA0.title: "剧毒巢穴"
+	quest.F7DEB57524474526.title: "[FIDM] 鲍鱼刺身"
 	quest.F845A008B5517488.quest_desc: [
 		"&b红树林沼泽&r的浅水里长着&6红树&r，粗壮的根系泡在水中，泥巴踩上去会下陷。"
 		""
@@ -3190,6 +3260,8 @@
 	quest.F845A008B5517488.title: "红树林沼泽"
 	quest.F98140FDE30AE658.quest_desc: ["&b泥沼&r是一片常年积水的低地，泥炭、枯木和浮萍铺满地面，走上去会往下陷。&b史莱姆&r在这里特别多，夜里还有&b沼骸&r。泥炭可以挖来当燃料，浮萍下偶尔藏着好东西，但别在夜里久留。泥炭层很厚，挖开下面还是泥。"]
 	quest.F98140FDE30AE658.title: "泥沼"
+	quest.F9A606FBD12DA481.title: "[FIDM] 生北极贝（北极绵蛤）"
+	quest.FA312C86C7B6B7E3.title: "[FIDM] 鼠尾藻（食材）"
 	quest.FA8F7D6D29F1F52D.quest_desc: ["&b三月七&r：五种蛋、水煮大虾，加上清蒸蟹和清蒸石斑，吃的就是原味。"]
 	quest.FA8F7D6D29F1F52D.title: "水煮清蒸"
 	quest.FAF2E2655CE46FD5.quest_desc: [
@@ -3200,6 +3272,7 @@
 	quest.FAF2E2655CE46FD5.title: "竹林"
 	quest.FD6CF6902A67FC40.quest_desc: ["&b平原&r是最常见的地形：一望无际的&6草地&r，散落着橡树，偶尔有村庄和马群。地势平缓、资源好找，开局在这里落脚最省心；缺点是风景单调，夜里会有&b僵尸&r成片刷新。平原也是少数能刷出&b马&r的地形，驯一匹代步很划算。"]
 	quest.FD6CF6902A67FC40.title: "平原"
+	quest.FFF888BD6BFFC0EB.title: "[FIDM] 鹅肠菜（食材）"
 	reward.00A07950A251CDCA.title: "那天下雨了"
 	reward.07A7F64FC6A02E81.title: "无限石油"
 	reward.16498976568FBA3C.title: "允许流动熔岩转化为熔岩源"
@@ -3334,95 +3407,4 @@
 	task.7AE6F61276BFB5CD.title: "木板"
 	task.7BD243403E6C323C.title: "天际驰骋者"
 	task.7F992ABCB7A14704.title: "发现三叉戟试炼神殿"
-	quest.0FD68020EDA72F6E.title: "[FIDM] 虾蛄天妇罗"
-	quest.11D012B75DA30995.title: "[FIDM] 海鲜粥"
-	quest.128D608995515F17.title: "[FIDM] 黄油柠檬虾"
-	quest.153AA0152426E1AF.title: "[FIDM] 红烧海鞘"
-	quest.1A9A978C12927820.title: "[FIDM] 龙虾浓汤"
-	quest.1BA996AD35F697A3.title: "[FIDM] 未烤海鲜披萨"
-	quest.1F4C493C669E880D.title: "[FIDM] 凉拌海鞘"
-	quest.2041BADBCBB5F56C.title: "[FIDM] 生紫贻贝"
-	quest.22D9D0B308042BDE.title: "[FIDM] 海鲜煎饼"
-	quest.25EE5C5AE6735164.title: "[FIDM] 佛跳墙"
-	quest.27E459353F61B499.title: "[FIDM] 海岸奶酪"
-	quest.2837322AD431987B.title: "[FIDM] 生斑节对虾"
-	quest.32461F18932CFE41.title: "[FIDM] 生缢蛏"
-	quest.38D1C554E3B3520E.title: "[FIDM] 海鲜乌冬面"
-	quest.3BE2E65E7ADD4CCB.title: "[FIDM] 浒苔（食材）"
-	quest.40629473E8EA7FD4.title: "[FIDM] 生琵琶虾"
-	quest.40CA57C620369C23.title: "[FIDM] 黄油烤虾"
-	quest.414266EDC783EEA2.title: "[FIDM] 海葵天妇罗"
-	quest.41BA2058A1D1FF1C.title: "[FIDM] 香辣海参"
-	quest.43B4B8C6778EB6F9.title: "[FIDM] 海鲜天妇罗"
-	quest.4AFC2EC58D324CE2.title: "[FIDM] 芝士焗生蚝"
-	quest.4BBD1A32A7C7FCA9.title: "[FIDM] 龙虾卷"
-	quest.4CFCA47C8B7792FF.title: "[FIDM] 蒜香烤扇贝"
-	quest.54BBEA4F1AAE3A74.title: "[FIDM] 生杂色鲍"
-	quest.5804A186FEE2124E.title: "[FIDM] 海萝（食材）"
-	quest.583F869A7C2CF66D.title: "[FIDM] 烤海胆"
-	quest.5A058ADFCD4ADAF7.title: "[FIDM] 生锦绣龙虾"
-	quest.5A58696093E91E7C.title: "[FIDM] 生虾夷扇贝"
-	quest.5B6699D307480D7D.title: "[FIDM] 清蒸藤壶"
-	quest.5C75F4BDA272468A.title: "[FIDM] 避风塘炒蟹"
-	quest.5F660055CC5BC996.title: "[FIDM] 蛤蜊豆腐汤"
-	quest.6788E3E409EA4782.title: "[FIDM] 石莼（食材）"
-	quest.68D03BEB04FFE993.title: "[FIDM] 生紫海胆"
-	quest.6BB201FFBE590406.title: "[FIDM] 芝士焗龙虾"
-	quest.6E0057847460C188.title: "[FIDM] 清蒸鲍鱼"
-	quest.6F6E655773AEB1FB.title: "[FIDM] 蟹肉饼"
-	quest.7183C267FF5124C6.title: "[FIDM] 盐烤对虾"
-	quest.718FC9933489564F.title: "[FIDM] 黑椒虾仁"
-	quest.7316516BF6072A61.title: "[FIDM] 生北极虾"
-	quest.733FE2DB0F3211EB.title: "[FIDM] 炒海葵"
-	quest.76658272B7FADD78.title: "[FIDM] 鲍鱼炖鸡"
-	quest.790B9929C12AD518.title: "[FIDM] 生日本龙虾"
-	quest.7AF79C64A41C8CA3.title: "[FIDM] 生血蚶"
-	quest.8436230E7815C946.title: "[FIDM] 凉拌蕨菜"
-	quest.8670BCD5647CF4FA.title: "[FIDM] 石花菜（食材）"
-	quest.885ACEB4C62CEE27.title: "[FIDM] 蒜蓉炒蕨菜"
-	quest.8A85833FAAB00ADF.title: "[FIDM] 奶油海鲜意面"
-	quest.8EA91662136A32CF.title: "[FIDM] 海鲜菌菇汤"
-	quest.901FE03ECD2E3C56.title: "[FIDM] 香酥招潮蟹"
-	quest.93647A34C8EE9B40.title: "[FIDM] 角叉菜（食材）"
-	quest.940853F9735642EA.title: "[FIDM] 海胆蒸蛋"
-	quest.95C1512D5744F33B.title: "[FIDM] 爆炒蛏子"
-	quest.961D58BD54E5FA95.title: "[FIDM] 生赤海胆"
-	quest.970FEDBE841F4AA9.title: "[FIDM] 蛤蜊浓汤"
-	quest.9C9353BBCE5AF2DD.title: "[FIDM] 椒盐虾蛄"
-	quest.A04576A8E3770138.title: "[FIDM] 生海湾扇贝"
-	quest.AB782B3BE1DAEE9B.title: "[FIDM] 白味噌"
-	quest.AC6F3EABA77AB209.title: "[FIDM] 西班牙海鲜饭"
-	quest.AC82B428DAA61BF7.title: "[FIDM] 生日本囊对虾"
-	quest.AD6748B4A3F9D805.title: "[FIDM] 海胆寿司"
-	quest.AE01B01D7333FDCF.title: "[FIDM] 甜虾寿司"
-	quest.AFE7003A82A6B921.title: "[FIDM] 海胆盖饭"
-	quest.B8465BCB7E38BD46.title: "[FIDM] 藤壶汤"
-	quest.C4E29DF494F250C7.title: "[FIDM] 海鞘刺身"
-	quest.C9BBADEA1000E3D8.title: "[FIDM] 蒜蓉生蚝"
-	quest.CC12D51D4E20D077.title: "[FIDM] 海鞘拌饭"
-	quest.CF70CEF7FC7C2DEC.title: "[FIDM] 生雪蟹"
-	quest.D0941460F995AFF3.title: "[FIDM] 海葵汤"
-	quest.D16D03EC6FFBE4C2.title: "[FIDM] 生海螺"
-	quest.D19B8C7A8F0CC859.title: "[FIDM] 海鲜披萨"
-	quest.D2446EFCEED745DB.title: "[FIDM] 白汁贻贝"
-	quest.D2EFFDB366355BD0.title: "[FIDM] 紫菜（食材）"
-	quest.D7B19E0B3866F52D.title: "[FIDM] 生文蛤"
-	quest.DA0AEF1EC73DFBBF.title: "[FIDM] 卤蕨"
-	quest.DC180F3DBAA33020.title: "[FIDM] 生海菠萝（真海鞘）"
-	quest.DD1824C921F3F9A2.title: "[FIDM] 椰子蟹咖喱"
-	quest.DEB97288E64B05E1.title: "[FIDM] 葱姜炒蟹"
-	quest.DF87DA351B278A7F.title: "[FIDM] 蕨菜炒肉丝"
-	quest.DFAEA8308ABFCCA0.title: "[FIDM] 海鲜味噌汤"
-	quest.E07D88D690A0F0EF.title: "[FIDM] 生太平洋牡蛎（生蚝）"
-	quest.E7BDF96712F384AE.title: "[FIDM] 生象拔蚌"
-	quest.E8206AA63AB4E7B2.title: "[FIDM] 生远海梭子蟹（花蟹）"
-	quest.EB8021171807B5AF.title: "[FIDM] 紫菜蛋花汤"
-	quest.EF7398BB2A0FF54A.title: "[FIDM] 清蒸海菠萝"
-	quest.F49A134D1FD6C2B8.title: "[FIDM] 生南美白对虾"
-	quest.F54C462D630A24A9.title: "[FIDM] 生白蛤（白色硬壳蛤）"
-	quest.F5DA1EB3D216A89E.title: "[FIDM] 礁膜（食材）"
-	quest.F7DEB57524474526.title: "[FIDM] 鲍鱼刺身"
-	quest.F9A606FBD12DA481.title: "[FIDM] 生北极贝（北极绵蛤）"
-	quest.FA312C86C7B6B7E3.title: "[FIDM] 鼠尾藻（食材）"
-	quest.FFF888BD6BFFC0EB.title: "[FIDM] 鹅肠菜（食材）"
 }

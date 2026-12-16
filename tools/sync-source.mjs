@@ -133,12 +133,12 @@ function main() {
 
   const book = loadQuestBook(questRoot, { locale });
   const validation = validate(book);
-  const baseModel = buildViewerModel(book, validation, { locale });
   const liveResolver = createResourceResolver(instanceRoot, "1.21.1");
   const itemResolver = createItemResolver(liveResolver, {
     locale,
     fallbackLocale: book.data?.fallbackLocale ?? fallbackLocale
   });
+  const baseModel = buildViewerModel(book, validation, { locale, itemResolver });
 
   for (const ref of collectAssetRefs(baseModel)) {
     const asset = ref.kind === "item"
@@ -162,6 +162,17 @@ function main() {
       ? parsed.path
       : `textures/${parsed.path}`;
     writeAsset(assetRelativePath(parsed.namespace, normalizedPath.toLowerCase().endsWith(".png") ? normalizedPath : `${normalizedPath}.png`), asset, fileRecords);
+  }
+
+  // FTB Library face JSON configs drive the mob-texture slice lookup during
+  // offline builds, so keep them next to the synced face/texture assets.
+  for (const entityId of Object.keys(baseModel.entityFaces ?? {})) {
+    const colon = entityId.indexOf(":");
+    const entityNamespace = colon < 0 ? "minecraft" : entityId.slice(0, colon);
+    const entityPath = colon < 0 ? entityId : entityId.slice(colon + 1);
+    const faceJsonPath = `textures/faces/${entityNamespace}/${entityPath}.json`;
+    const faceAsset = liveResolver.resolveAsset("ftblibrary", faceJsonPath);
+    if (faceAsset) writeAsset(assetRelativePath("ftblibrary", faceJsonPath), faceAsset, fileRecords);
   }
 
   const itemRecords = allItems(book);

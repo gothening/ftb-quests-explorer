@@ -357,7 +357,15 @@ export class ResourceResolver {
     } else if (resourcePath.startsWith("icons/")) {
       resourcePath = `textures/${resourcePath}`;
     }
-    return this.resolveAsset(parsed.namespace, asPngPath(resourcePath));
+    const direct = this.resolveAsset(parsed.namespace, asPngPath(resourcePath));
+    if (direct) return direct;
+    // Some mods ship custom icon art under gui/sprites/ while the quest data
+    // still references it as textures/<name>.png.
+    if (resourcePath.startsWith("textures/") && !resourcePath.startsWith("textures/gui/sprites/")) {
+      const spritePath = `textures/gui/sprites/${resourcePath.slice("textures/".length)}`;
+      return this.resolveAsset(parsed.namespace, asPngPath(spritePath));
+    }
+    return null;
   }
 
   resolveItemIcon(itemId) {
@@ -408,6 +416,27 @@ export class ResourceResolver {
       : resourcePath.startsWith("textures/block/") ? 1 : 2);
     const [best] = [...candidates].sort((left, right) => (rank(left) - rank(right))
       || (left.length - right.length)
+      || left.localeCompare(right));
+    return { path: best };
+  }
+
+  // Entity textures live in nested folders (textures/entity/spider/cave_spider.png)
+  // and vanilla ones sit in the client jar, which is not part of the mod jar index.
+  findEntityTexture(namespace, stem) {
+    const candidates = (this.textureStemIndex().get(`${namespace}:${stem}`) ?? [])
+      .filter((resourcePath) => resourcePath.startsWith("textures/entity/"));
+    if (namespace === "minecraft" && this.minecraft.clientResolver) {
+      for (const key of this.minecraft.clientResolver.buildIndex().keys()) {
+        const colon = key.indexOf(":");
+        if (key.slice(0, colon) !== "minecraft") continue;
+        const resourcePath = key.slice(colon + 1);
+        if (resourcePath.startsWith("textures/entity/") && resourcePath.endsWith(`/${stem}.png`)) {
+          candidates.push(resourcePath);
+        }
+      }
+    }
+    if (candidates.length === 0) return null;
+    const [best] = [...new Set(candidates)].sort((left, right) => (left.length - right.length)
       || left.localeCompare(right));
     return { path: best };
   }

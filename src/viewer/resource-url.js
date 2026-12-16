@@ -1,7 +1,10 @@
+import { collectTextComponentRefs } from "./ftb-text-components.js";
+
 const runtime = {
   mode: "local",
   baseUrl: "",
   assetMap: new Map(),
+  entityFaces: new Map(),
   missing: "assets/missing.png"
 };
 
@@ -66,6 +69,14 @@ export function configureResourceUrls(options = {}) {
   runtime.missing = options.missing ?? "assets/missing.png";
 }
 
+export function configureEntityFaces(faces = {}) {
+  runtime.entityFaces = new Map(Object.entries(faces ?? {}));
+}
+
+export function entityFaceFor(entityId) {
+  return runtime.entityFaces.get(entityId) ?? null;
+}
+
 export function getResourceMode() {
   return runtime.mode;
 }
@@ -95,6 +106,8 @@ export function taskIconRef(task) {
   }
   if (task?.icon?.id) return { kind: "item", ref: task.icon.id };
   if (task?.item?.id) return { kind: "item", ref: task.item.id };
+  if (task?.fluidIcon?.ref) return { kind: "image", ref: task.fluidIcon.ref };
+  if (task?.entityFace?.ref) return { kind: "image", ref: task.entityFace.ref };
   return { kind: "image", ref: TASK_FALLBACKS[task?.type] ?? "ftbquests:textures/gui/info.png" };
 }
 
@@ -168,6 +181,17 @@ export function collectAssetRefs(model) {
       addImage(ref);
     }
   };
+  const addTextRefs = (textValue) => {
+    const { images, entities } = collectTextComponentRefs(textValue);
+    for (const ref of images) addImage(ref);
+    for (const entityId of entities) {
+      const face = model.entityFaces?.[entityId];
+      if (face?.ref) addImage(face.ref);
+    }
+  };
+  for (const face of Object.values(model.entityFaces ?? {})) {
+    if (face?.ref) addImage(face.ref);
+  }
 
   for (const ref of [
     "ftblibrary:textures/gui/background_squares.png",
@@ -208,17 +232,22 @@ export function collectAssetRefs(model) {
     const icon = questIconRef(quest);
     add(icon.kind, icon.ref);
     addBlockTextures(quest.icon);
+    addTextRefs(quest.title);
+    addTextRefs(quest.subtitle);
+    addTextRefs(quest.description);
     for (const task of quest.tasks) {
       const taskAsset = taskIconRef(task);
       add(taskAsset.kind, taskAsset.ref);
       addBlockTextures(task.icon);
       addBlockTextures(task.item);
+      addTextRefs(task.title);
     }
     for (const reward of quest.rewards) {
       const rewardAsset = rewardIconRef(reward);
       add(rewardAsset.kind, rewardAsset.ref);
       addBlockTextures(reward.icon);
       addBlockTextures(reward.item);
+      addTextRefs(reward.title);
     }
   }
   for (const rewardTable of model.rewardTables) {

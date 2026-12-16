@@ -70,3 +70,31 @@ test("renders a resolved JSON translation component", () => {
   });
   assert.equal(html.includes("Fallback value"), true);
 });
+
+test("renders FTB Library embedded image and pagebreak components", () => {
+  const html = renderMinecraftText({
+    resolvedText: {
+      raw: "before {image:ftblibrary:icons/bin width:32 height:32 align:left click_action:none:} {image:_trailblazer:textures/quests/danheng.png width:200 height:100 fit:true} {@pagebreak} after",
+      plainText: "before after"
+    }
+  });
+  assert.equal(html.includes("class=\"mc-image mc-align-left\""), true);
+  assert.equal(html.includes("width:32px;height:32px;object-fit:fill"), true);
+  assert.equal(html.includes("width:200px;height:100px;object-fit:contain"), true);
+  assert.equal(html.includes("api/asset?ref=ftblibrary%3Atextures%2Ficons%2Fbin.png"), true);
+  assert.equal(html.includes("<hr class=\"ftbq-pagebreak\">"), true);
+  assert.equal(html.includes("{image:"), false);
+});
+
+test("renders entity components as entity face images and keeps unknown braces as text", () => {
+  const html = renderMinecraftText({
+    resolvedText: {
+      raw: "{entity:minecraft:allay ent_size:0.3 width:100 height:80 align:center} and {unknown:value}",
+      plainText: "and"
+    }
+  });
+  assert.equal(html.includes("data-entity-face=\"minecraft:allay\""), true);
+  assert.equal(html.includes("class=\"mc-entity-face mc-align-center\""), true);
+  assert.equal(html.includes("width:100px;height:80px"), true);
+  assert.equal(html.includes("{unknown:value}"), true);
+});

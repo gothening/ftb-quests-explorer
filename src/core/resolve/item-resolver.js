@@ -5,8 +5,9 @@ import {
   createItemNameResolver
 } from "./item-name-resolver.js";
 import { nodeToJs } from "../parser/snbt.js";
+import { resolveEntityFace } from "./entity-resolver.js";
 
-function normalizeImageRef(ref) {
+export function normalizeImageRef(ref) {
   const value = String(ref ?? "").trim();
   if (!value) return null;
   const colon = value.indexOf(":");
@@ -42,6 +43,48 @@ export class ItemResolver {
 
   customIcon(itemOrId) {
     if (!itemOrId || typeof itemOrId !== "object") return null;
+    const entityId = nodeToJs(itemOrId.getComponent?.("ftbquests:entity_face"));
+    if (typeof entityId === "string" && entityId.trim()) {
+      const face = resolveEntityFace(this.assetResolver, entityId.trim());
+      if (face) {
+        return {
+          itemId: itemOrId.id,
+          namespace: "ftbquests",
+          itemPath: "custom_icon",
+          displayName: null,
+          nameSource: "component",
+          status: face.ref ? "resolved" : "missing",
+          reason: face.status === "resolved" ? null : face.reason ?? null,
+          sourceType: "component-entity-face",
+          sourceMod: sourceModFromAsset(face.asset?.source),
+          sourceAsset: face.asset?.source ?? null,
+          modelPath: null,
+          modelPaths: [],
+          models: [],
+          texturePath: face.ref ?? null,
+          texture: face.ref
+            ? {
+              namespace: face.ref.slice(0, face.ref.indexOf(":")),
+              path: face.ref.slice(face.ref.indexOf(":") + 1)
+            }
+            : null,
+          textureKey: "ftbquests:entity_face",
+          iconRef: face.ref ?? null,
+          entityFace: face.ref
+            ? {
+              entityId: face.entityId,
+              status: face.status,
+              kind: face.kind,
+              ref: face.ref,
+              slice: face.slice ?? null,
+              sourceType: face.sourceType ?? null,
+              reason: face.reason ?? null
+            }
+            : null,
+          asset: face.asset ?? null
+        };
+      }
+    }
     const node = itemOrId.getComponent?.("ftbquests:icon");
     const ref = nodeToJs(node);
     if (typeof ref !== "string" || !ref.trim()) return null;

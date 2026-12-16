@@ -78,7 +78,7 @@ test("full real QuestBook can be loaded and serialized without count loss", () =
     parseSnbt(text)
   ]);
   assert.equal(reparsed.length, 75);
-  assert.equal(book.quests.length, 2939);
+  assert.equal(book.quests.length, 2929);
   assert.equal(book.tasks.length, 3524);
   assert.equal(book.rewards.length, 1981);
 });

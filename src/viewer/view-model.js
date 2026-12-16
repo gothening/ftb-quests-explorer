@@ -12,6 +12,33 @@ import { nodeToJs, serializeSnbt } from "../core/parser/snbt.js";
 import {
   TextValue
 } from "../core/model/translation.js";
+import { resolveEntityFace } from "../core/resolve/entity-resolver.js";
+import { resolveFluidIcon } from "../core/resolve/fluid-resolver.js";
+import { collectTextComponentRefs } from "./ftb-text-components.js";
+
+function publicEntityFace(face) {
+  if (!face) return null;
+  return {
+    entityId: face.entityId,
+    status: face.status,
+    kind: face.kind,
+    ref: face.ref ?? null,
+    slice: face.slice ?? null,
+    sourceType: face.sourceType ?? null,
+    reason: face.reason ?? null
+  };
+}
+
+function publicFluidIcon(fluid) {
+  if (!fluid) return null;
+  return {
+    fluidId: fluid.fluidId,
+    status: fluid.status,
+    sourceType: fluid.sourceType ?? null,
+    ref: fluid.ref ?? null,
+    reason: fluid.reason ?? null
+  };
+}
 
 function textToJson(text) {
   if (!text) return null;
@@ -115,7 +142,8 @@ function itemToJson(item, itemResolver = null) {
       texture: resolved.texture,
       textureKey: resolved.textureKey,
       blockModel: resolved.blockModel ?? null,
-      iconRef: resolved.iconRef ?? null
+      iconRef: resolved.iconRef ?? null,
+      entityFace: publicEntityFace(resolved.entityFace)
     }
     : null;
   return {
@@ -188,6 +216,15 @@ function rewardToJson(reward, book, itemResolver = null) {
 
 function taskToJson(task, book, itemResolver = null) {
   const item = itemToJson(task.item, itemResolver);
+  const raw = task.raw ? nodeToJs(task.raw) : null;
+  const assetResolver = itemResolver?.assetResolver ?? null;
+  const taskType = String(task.type ?? "").toLowerCase();
+  const entityFace = taskType === "kill" && typeof raw?.entity === "string" && assetResolver
+    ? publicEntityFace(resolveEntityFace(assetResolver, raw.entity))
+    : null;
+  const fluidIcon = taskType === "fluid" && typeof raw?.fluid?.id === "string" && assetResolver
+    ? publicFluidIcon(resolveFluidIcon(assetResolver, raw.fluid.id))
+    : null;
   return {
     id: task.id,
     type: task.type,
@@ -198,6 +235,8 @@ function taskToJson(task, book, itemResolver = null) {
     title: textToJson(task.title),
     item,
     icon: itemToJson(task.icon, itemResolver),
+    entityFace,
+    fluidIcon,
     data: mapNodesToObjects(task.raw),
     raw: rawToJson(task.raw),
     rawSnbt: task.raw ? serializeSnbt(task.raw) : null,
@@ -429,6 +468,62 @@ export function buildViewerModel(book, validation, options = {}) {
     }))
   }));
 
+  const assetResolver = itemResolver?.assetResolver ?? options.assetResolver ?? null;
+  const entityIds = new Set();
+  const addFace = (face) => {
+    if (face?.entityId) entityIds.add(face.entityId);
+  };
+  const addTextEntities = (textValue) => {
+    for (const id of collectTextComponentRefs(textValue).entities) entityIds.add(id);
+  };
+  for (const task of tasks) {
+    addFace(task.entityFace);
+    addFace(task.icon?.resolution?.entityFace);
+    addFace(task.item?.resolution?.entityFace);
+    addTextEntities(task.title);
+  }
+  for (const reward of rewards) {
+    addFace(reward.icon?.resolution?.entityFace);
+    addFace(reward.item?.resolution?.entityFace);
+    addTextEntities(reward.title);
+  }
+  for (const table of rewardTables) {
+    addTextEntities(table.title);
+    for (const entry of table.entries) {
+      addFace(entry.reward?.icon?.resolution?.entityFace);
+      addFace(entry.reward?.item?.resolution?.entityFace);
+    }
+  }
+  for (const quest of quests) {
+    addFace(quest.icon?.resolution?.entityFace);
+    addTextEntities(quest.title);
+    addTextEntities(quest.subtitle);
+    addTextEntities(quest.description);
+    for (const task of quest.tasks) {
+      addFace(task.entityFace);
+      addFace(task.icon?.resolution?.entityFace);
+      addFace(task.item?.resolution?.entityFace);
+      addTextEntities(task.title);
+    }
+    for (const reward of quest.rewards) {
+      addFace(reward.icon?.resolution?.entityFace);
+      addFace(reward.item?.resolution?.entityFace);
+      addTextEntities(reward.title);
+    }
+  }
+  for (const chapter of chapters) {
+    addFace(chapter.icon?.resolution?.entityFace);
+    addTextEntities(chapter.title);
+    addTextEntities(chapter.subtitle);
+  }
+  const entityFaces = {};
+  if (assetResolver) {
+    for (const entityId of [...entityIds].sort()) {
+      const face = publicEntityFace(resolveEntityFace(assetResolver, entityId));
+      if (face?.ref) entityFaces[entityId] = face;
+    }
+  }
+
   return {
     readonly: true,
     metadata: {
@@ -455,6 +550,7 @@ export function buildViewerModel(book, validation, options = {}) {
     images,
     edges,
     translations,
+    entityFaces,
     diagnostics: validation.toJSON()
   };
 }

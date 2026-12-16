@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:10:53.108Z",
+  "generatedAt": "2026-12-16T02:43:28.859Z",
   "dataVersion": 13,
   "ftbQuestsVersion": "2101.1.39",
   "minecraftVersion": "1.21.1",
@@ -8,17 +8,17 @@
   "locale": "zh_cn",
   "snbtFiles": 75,
   "chapters": 30,
-  "quests": 2939,
+  "quests": 2929,
   "tasks": 3524,
   "rewards": 1981,
   "questLinks": 11,
   "rewardTables": 13,
-  "translations": 1965,
-  "assets": 3786,
+  "translations": 1947,
+  "assets": 3854,
   "itemResolution": {
     "items": 2962,
-    "resolved": 2902,
-    "missing": 60,
+    "resolved": 2904,
+    "missing": 58,
     "invalid": 0
   },
   "validation": {
