@@ -1,4 +1,5 @@
 import { collectTextComponentRefs } from "./ftb-text-components.js";
+import { ENTITY_MODELS } from "./entity-models.js";
 
 const runtime = {
   mode: "local",
@@ -189,8 +190,9 @@ export function collectAssetRefs(model) {
       if (face?.ref) addImage(face.ref);
     }
   };
-  for (const face of Object.values(model.entityFaces ?? {})) {
+  for (const [entityId, face] of Object.entries(model.entityFaces ?? {})) {
     if (face?.ref) addImage(face.ref);
+    for (const layer of ENTITY_MODELS.entities[entityId]?.layers ?? []) addImage(layer.texture);
   }
 
   for (const ref of [

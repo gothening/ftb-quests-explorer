@@ -17,6 +17,34 @@ function numberProperty(properties, key, fallback) {
   return Number.isFinite(value) && value > 0 ? value : fallback;
 }
 
+const OVERRIDE_MODES = new Set(["USE_GLOBAL", "FORCE_ON", "FORCE_OFF"]);
+
+function floatProperty(properties, key, fallback) {
+  if (!(key in properties)) return fallback;
+  const value = Number.parseFloat(properties[key]);
+  return Number.isFinite(value) ? value : fallback;
+}
+
+function overrideMode(value) {
+  return OVERRIDE_MODES.has(value) ? value : "USE_GLOBAL";
+}
+
+// Mirrors EntityComponent.decodeNbt: URL-safe base64 without padding. The web
+// viewer only carries the NBT string (entity variants are not rendered).
+function decodeNbt(encoded) {
+  if (!encoded) return "";
+  try {
+    const normalized = encoded.replace(/-/g, "+").replace(/_/g, "/");
+    const padded = normalized + "===".slice((normalized.length + 3) % 4);
+    if (typeof Buffer !== "undefined") return Buffer.from(padded, "base64").toString("utf8");
+    const binary = atob(padded);
+    const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
+  } catch {
+    return encoded;
+  }
+}
+
 function parseComponent(inner) {
   const trimmed = inner.trim();
   if (trimmed === "@pagebreak") return { type: "pagebreak" };
@@ -55,7 +83,15 @@ function parseComponent(inner) {
     width,
     height,
     align,
-    size: Number(properties.ent_size) || null
+    size: floatProperty(properties, "ent_size", 1),
+    offsetX: floatProperty(properties, "off_x", 0),
+    offsetY: floatProperty(properties, "off_y", 0),
+    rotation: floatProperty(properties, "rot", 0),
+    spinMode: overrideMode(properties.spin),
+    idleMode: overrideMode(properties.idle),
+    walkMode: overrideMode(properties.walk),
+    silhouette: properties.silhouette === "true",
+    nbt: decodeNbt(properties.nbt)
   };
 }
 

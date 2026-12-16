@@ -29,6 +29,57 @@ function publicEntityFace(face) {
   };
 }
 
+const OVERRIDE_MODES = new Set(["USE_GLOBAL", "FORCE_ON", "FORCE_OFF"]);
+const SILHOUETTE_MODES = new Set(["NONE", "UNTIL_AVAILABLE", "UNTIL_COMPLETED"]);
+
+function finiteNumber(value, fallback) {
+  const number = Number(value);
+  return Number.isFinite(number) ? number : fallback;
+}
+
+function entityMode(value, allowed, fallback) {
+  const name = String(value ?? "").toUpperCase();
+  return allowed.has(name) ? name : fallback;
+}
+
+// Mirrors the ftbquestsentityvis per-task kill/observation visual options
+// (entity_vis_* fields written by KillTaskMixin / ObservationTaskMixin).
+function publicEntityOptions(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  if (!Object.keys(raw).some((key) => key.startsWith("entity_vis_"))) return null;
+  return {
+    size: finiteNumber(raw.entity_vis_size, 1),
+    offsetX: finiteNumber(raw.entity_vis_offset_x, 0),
+    offsetY: finiteNumber(raw.entity_vis_offset_y, 0),
+    rotation: finiteNumber(raw.entity_vis_rotation, 0),
+    spinMode: entityMode(raw.entity_vis_spin_mode, OVERRIDE_MODES, "USE_GLOBAL"),
+    idleMode: entityMode(raw.entity_vis_idle_mode, OVERRIDE_MODES, "USE_GLOBAL"),
+    walkMode: entityMode(raw.entity_vis_walk_mode, OVERRIDE_MODES, "USE_GLOBAL"),
+    silhouetteMode: entityMode(raw.entity_vis_silhouette_mode, SILHOUETTE_MODES, "NONE"),
+    useAsQuestIcon: raw.entity_vis_use_as_quest_icon === true,
+    nbt: typeof raw.entity_vis_nbt === "string" ? raw.entity_vis_nbt : ""
+  };
+}
+
+// KillTask getAltIcon() uses `entity`; ObservationTask getAltIcon() uses
+// `to_observe` only when observation_type is entity_type (block/other tasks
+// keep their normal icon).
+function taskEntityId(taskType, raw) {
+  if (!raw || typeof raw !== "object") return null;
+  if (taskType === "kill" && typeof raw.entity === "string") {
+    return raw.entity.trim() || null;
+  }
+  if (
+    taskType === "observation"
+    && String(raw.observation_type ?? "").toLowerCase() === "entity_type"
+    && typeof raw.to_observe === "string"
+  ) {
+    const entityId = raw.to_observe.trim();
+    return entityId && !entityId.startsWith("#") ? entityId : null;
+  }
+  return null;
+}
+
 function publicFluidIcon(fluid) {
   if (!fluid) return null;
   return {
@@ -219,9 +270,11 @@ function taskToJson(task, book, itemResolver = null) {
   const raw = task.raw ? nodeToJs(task.raw) : null;
   const assetResolver = itemResolver?.assetResolver ?? null;
   const taskType = String(task.type ?? "").toLowerCase();
-  const entityFace = taskType === "kill" && typeof raw?.entity === "string" && assetResolver
-    ? publicEntityFace(resolveEntityFace(assetResolver, raw.entity))
+  const entityId = taskEntityId(taskType, raw);
+  const entityFace = entityId && assetResolver
+    ? publicEntityFace(resolveEntityFace(assetResolver, entityId))
     : null;
+  const entityOptions = entityId ? publicEntityOptions(raw) : null;
   const fluidIcon = taskType === "fluid" && typeof raw?.fluid?.id === "string" && assetResolver
     ? publicFluidIcon(resolveFluidIcon(assetResolver, raw.fluid.id))
     : null;
@@ -236,6 +289,7 @@ function taskToJson(task, book, itemResolver = null) {
     item,
     icon: itemToJson(task.icon, itemResolver),
     entityFace,
+    entityOptions,
     fluidIcon,
     data: mapNodesToObjects(task.raw),
     raw: rawToJson(task.raw),

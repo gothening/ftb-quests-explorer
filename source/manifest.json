@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:42:46.292Z",
+  "generatedAt": "2026-12-16T09:38:05.215Z",
   "minecraftVersion": "1.21.1",
   "ftbQuestsVersion": "2101.1.39",
   "sourceInstance": "[开拓者日志]As We Trailblaze 0.0.7",
@@ -17923,6 +17923,30 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/armadillo.json",
+      "bytes": 172,
+      "sha256": "139716bf8c6af5a22a571d49cb01f8ea4437d6a6c8eadba5d9e90106aa15cbc6",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/axolotl.png",
+      "bytes": 414,
+      "sha256": "11e3b6aaa8b1a86c0d6fe0474bbe94f43e84d159b63f4d550d60b22a38ddc644",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/bat.png",
+      "bytes": 298,
+      "sha256": "e8108059a3880b30b1a6522945a8ff2abe5ab283375f3fcb094832ef4e179e6d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/bee.json",
+      "bytes": 169,
+      "sha256": "4c247dcb3bb72e7dd8cde19e9117963abfa1ce0d4223ae69d954f2699d0922f4",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/blaze.json",
       "bytes": 168,
       "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
@@ -17941,15 +17965,63 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/camel.png",
+      "bytes": 1487,
+      "sha256": "8d694166f8527d5c41a856be3df6be57dacc86628b53c547fa10d8f38a8d8e55",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/cat.png",
+      "bytes": 186,
+      "sha256": "234db1512e94beac93c2d7aa0f1798a95cdd75b1ea805712cb7e20c1e5ec8fa8",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/cave_spider.json",
       "bytes": 170,
       "sha256": "e955d5d2c7706efcf88ddd574245b171d2f30dbbfdf6637f8af31c447bf236b8",
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/chicken.png",
+      "bytes": 203,
+      "sha256": "9263cb20c45af8016008093cf86930fe3f55a0a1b43e260c97d9e1eec1c7c9c5",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/cod.json",
+      "bytes": 155,
+      "sha256": "b6483d5f2e6629ab086429e6f116972d38f5c7d6c249c81364666dccf0b31048",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/cod.png",
+      "bytes": 269,
+      "sha256": "a8649dd6453928fc3de1882b5260f7651b6d76ba507540086597bc79fafb31af",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/cow.json",
+      "bytes": 168,
+      "sha256": "5284e38f012e59b3f79fc7c199f3b60657514de1a5edb989d89e152c04961d85",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/creeper.json",
       "bytes": 168,
       "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/dolphin.png",
+      "bytes": 183,
+      "sha256": "171604cb1770caf2e4a2349874ab605ac49c3417ad5037fc48493c7953b1565e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/donkey.png",
+      "bytes": 210,
+      "sha256": "15c499b9bdcb2be8cc4341dd849043be200e32019a6ff586febae7c3ed34f4ea",
       "kind": "asset"
     },
     {
@@ -17983,9 +18055,33 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/fox.png",
+      "bytes": 229,
+      "sha256": "4f98b05aa88903f96dfa7ccacfaaba49aedc3809ccdd230765d6d169ce55654d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/frog.png",
+      "bytes": 393,
+      "sha256": "a3a9d2f9093337e2c2a2cb3add576084b89ab50d9be00da2184c5670be4d7b05",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/ghast.json",
       "bytes": 172,
       "sha256": "d423b56349c46dbc61ec9ce15dbf5bbc3b2632b64822191296d71e006345e7ff",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/glow_squid.png",
+      "bytes": 6280,
+      "sha256": "3214262e27a65bc9d34c7a7c21f880893f3ca4680813f9dc23cd7c46f2c1de4b",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/goat.png",
+      "bytes": 498,
+      "sha256": "59840a30bb3ac7bd9d36f582cbc029cf9ec8b9e0a5a8c6e6c496dfea24093ef4",
       "kind": "asset"
     },
     {
@@ -17995,9 +18091,21 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/horse.png",
+      "bytes": 252,
+      "sha256": "01d641df92794b79c64085cba0c5642dd05be2777d2c1e5eb38974367739937e",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/husk.json",
       "bytes": 168,
       "sha256": "5c58b596d22b4019ccc83e86eff8397b440bfd110150d15372c9a62e27b9ac1c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/llama.png",
+      "bytes": 207,
+      "sha256": "4009ace91ef4a96f26ef543d2da7575faa155d90f6d911c181123b765c9cbf01",
       "kind": "asset"
     },
     {
@@ -18007,9 +18115,39 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/mule.png",
+      "bytes": 346,
+      "sha256": "e391edfc24a3649f66d2ecb3235f86cc7f373ef4d04bf85b7e1465e710f22f85",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/ocelot.json",
+      "bytes": 168,
+      "sha256": "4198cf62f20d2cb2d9db710a8fae0ffe926891ba95eba644ef04d1d962ff5214",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/panda.json",
+      "bytes": 377,
+      "sha256": "0d716a0f868b86e05682befec6d17421ff415271cc6b5185dda2aa9b31210c98",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/parrot.png",
+      "bytes": 281,
+      "sha256": "dec8dd9217a549fbfc1260f9f58e9a0e0cb38fee1129e4926a83cff0f46658f5",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/phantom.png",
       "bytes": 232,
       "sha256": "7057d195fe4a51defc699ab5947a4eaab5a956405183ccf434f489ffe4f8ba64",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/pig.json",
+      "bytes": 358,
+      "sha256": "e6524aaeaaf6de8fb7ba47bdcd654eeb3680caf4bd1f485ac4b0d58054277a08",
       "kind": "asset"
     },
     {
@@ -18025,9 +18163,45 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/polar_bear.json",
+      "bytes": 169,
+      "sha256": "b4df493487b9c1358b0543ce56d59f1b9a38dbb15685883d40df7c358fdf1225",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/pufferfish.json",
+      "bytes": 196,
+      "sha256": "e372d0b3496f6d0647227a5cf642121ff1e85658c40aab4edf03aa546947bc28",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/rabbit.png",
+      "bytes": 309,
+      "sha256": "6286929f28c4c411ed13179e5241e26557d5bd0d18df8f9fdd559a38ae864ec8",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/ravager.json",
       "bytes": 174,
       "sha256": "09ef6f52f99553fe6b2d88785f0b072076b7fffd12d58908547eb07e9350605d",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/salmon.json",
+      "bytes": 93,
+      "sha256": "2efbe2bbd0aa05d36e869e8b9b8d92eebd78dccee9a54f8b4d9dcb354fba96ae",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/salmon.png",
+      "bytes": 314,
+      "sha256": "5ffa99502aa9ea36c58c24d94567544c1dc82ad6f0b0a13280d27496fe23f4bd",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/sheep.json",
+      "bytes": 168,
+      "sha256": "a25d9d43987b52b6890e53e8279dbe6593f50a8f2c9b885eae97f58cbfb65892",
       "kind": "asset"
     },
     {
@@ -18055,15 +18229,51 @@
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/squid.png",
+      "bytes": 339,
+      "sha256": "90769f8ce81927f1749ce83d3dfcdab6907ba8fba08ff67e53f5a65d146dc324",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/stray.json",
       "bytes": 168,
       "sha256": "42995e4158b90aabe9f748f2db0ae84a3be4402941028352408e2a91383e164f",
       "kind": "asset"
     },
     {
+      "path": "assets/ftblibrary/textures/faces/minecraft/tadpole.png",
+      "bytes": 213,
+      "sha256": "fcbcbed3c86337b6df6b4f9fdf23148bdd2c587f3db4bf0b052e23027a0ca788",
+      "kind": "asset"
+    },
+    {
       "path": "assets/ftblibrary/textures/faces/minecraft/trader_llama.png",
       "bytes": 207,
       "sha256": "4009ace91ef4a96f26ef543d2da7575faa155d90f6d911c181123b765c9cbf01",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/tropical_fish.json",
+      "bytes": 100,
+      "sha256": "51086dcaf8c03cfbe11856609c18ce28015dcf057d6e6f205b4a45b85a6cdd7a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/tropical_fish.png",
+      "bytes": 346,
+      "sha256": "5f4cc995c7872f44b6919ed4bd34bcd782a96696ce8ba9f4c2dffa4073637f2e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/turtle.json",
+      "bytes": 170,
+      "sha256": "b1b805a71073040ea5f72dfedd04ea0f5e7d9d0330434af975ec74c091cdac17",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/turtle.png",
+      "bytes": 285,
+      "sha256": "6c8da5a5efcc03c2638ee0020baa6a74887b3872b187bfc5746d12c8595478a4",
       "kind": "asset"
     },
     {
@@ -18106,6 +18316,12 @@
       "path": "assets/ftblibrary/textures/faces/minecraft/wither.json",
       "bytes": 169,
       "sha256": "4ef41e0f693b5ec70bba5f9213f5d76207f4076f8f7dfc3a8ba8711cf1f5ce1a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/ftblibrary/textures/faces/minecraft/wolf.png",
+      "bytes": 334,
+      "sha256": "4b8cdd086d0c490d932a711a1361392d65dfa9e2eefdf8f90dc3b938daad114f",
       "kind": "asset"
     },
     {
@@ -30313,9 +30529,27 @@
       "kind": "asset"
     },
     {
+      "path": "assets/minecraft/textures/entity/armadillo.png",
+      "bytes": 944,
+      "sha256": "c1b75948d5cabfca0659497e44f7a578403c60b30145b86b65ac388e7d1e2279",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/armorstand/wood.png",
+      "bytes": 870,
+      "sha256": "f35653a7918d5ee948e1772d7036a275ad5fa594c78afe83d04fcac0d0c99dbf",
+      "kind": "asset"
+    },
+    {
       "path": "assets/minecraft/textures/entity/banner/creeper.png",
       "bytes": 1068,
       "sha256": "06bb1239b9177415efe831a6ff76e53578486780f63e42b1a14207c1b1fd23cf",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/bee/bee.png",
+      "bytes": 422,
+      "sha256": "254ee6e34f909e84dd3591b690dc9457841c2ca0b7121a87d23e66edcae87250",
       "kind": "asset"
     },
     {
@@ -30331,9 +30565,45 @@
       "kind": "asset"
     },
     {
+      "path": "assets/minecraft/textures/entity/cat/ocelot.png",
+      "bytes": 565,
+      "sha256": "96e8f5fbe5b482a4bdf9aa50a63572b4c2fb73a2d5249e1ff4947266acc2d4e9",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/cow/cow.png",
+      "bytes": 866,
+      "sha256": "47ae8e77011e8b86a64047388a60bd8cfc9bd071301d6072a554c2134065996a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/creeper/creeper.png",
+      "bytes": 2835,
+      "sha256": "a98947a543623cedca72016e06aa24dc34807251ff8e2433be158c86a977c9e9",
+      "kind": "asset"
+    },
+    {
       "path": "assets/minecraft/textures/entity/decorated_pot/decorated_pot_side.png",
       "bytes": 186,
       "sha256": "06484ec7b3220d0587bd1bac0ee9e9c68f3e281df34ab1dcc76fe889ff62e938",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderdragon/dragon.png",
+      "bytes": 4555,
+      "sha256": "a7d5bc7b373bfee01a5ec721914fd9f584dde5f7977303c63e857c48f99c42bf",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderman/enderman.png",
+      "bytes": 334,
+      "sha256": "ac2a712566f11083a7e7f44ca904088662157144d35e764002be04fc9c34d50c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/fish/pufferfish.png",
+      "bytes": 535,
+      "sha256": "67977a7c6fbfb69fcd52842ce261cd60ca5ecb627e7d832c47eee4ffd94bd789",
       "kind": "asset"
     },
     {
@@ -30379,15 +30649,81 @@
       "kind": "asset"
     },
     {
+      "path": "assets/minecraft/textures/entity/llama/creamy.png",
+      "bytes": 1055,
+      "sha256": "3fc197a08628e657ec4021ee8d2b93b11e62fe20b17ac31fa8d5e2114adfa664",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/llama/decor/trader_llama.png",
+      "bytes": 335,
+      "sha256": "72b60c7a736ee26a643b36d9ede8c84bdc2ec7c958b257bf8caad5fb5a5c8744",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/panda/panda.png",
+      "bytes": 858,
+      "sha256": "f830d6d3480a0178f4cd2438f5efabec84124fa69f09e9e5645fcc69a972df8a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/phantom.png",
+      "bytes": 672,
+      "sha256": "085d1106c0a2a94c72e16b9115fdb1820d0b0ea7e2b42ffb369fbd857b67e118",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/pig/pig.png",
+      "bytes": 567,
+      "sha256": "8dd8df187e9f0014d39fa1eddd7f96e1dcefdb88c9d019d4b16c3fefe8603305",
+      "kind": "asset"
+    },
+    {
       "path": "assets/minecraft/textures/entity/piglin/piglin_brute.png",
       "bytes": 1132,
       "sha256": "d14fe8f62449f4eb36a67f57691faa659dbff39e1573e8c9e4161e0e833a21bc",
       "kind": "asset"
     },
     {
+      "path": "assets/minecraft/textures/entity/piglin/zombified_piglin.png",
+      "bytes": 1105,
+      "sha256": "6b2b623bd785c1df394841628f21970fba439181cc05b92ff5d3e2927d4670f4",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/sheep/sheep.png",
+      "bytes": 665,
+      "sha256": "a2a0c932e5cce63fb47e61731d35a99423a74c536bbed6555b04bfef3e241080",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/shulker/shulker.png",
+      "bytes": 1442,
+      "sha256": "17801bf0cacc73e7f21027d222818cac87a620bf6517a5d7974e618943b6d831",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/bogged_overlay.png",
+      "bytes": 576,
+      "sha256": "1acf5b13b0e5bb9928140b1b4250699d535e41765852eeee4d10723a5bd3d71c",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/bogged.png",
+      "bytes": 820,
+      "sha256": "ca3b2f30c6ba53b0c6f88a37e6527e65b11e2c3ab453331d8d1dbefcf065f39f",
+      "kind": "asset"
+    },
+    {
       "path": "assets/minecraft/textures/entity/skeleton/skeleton.png",
       "bytes": 518,
       "sha256": "66524aa68d4e94fd3117df9b6e40cb48da5526e24a7f079c2c4852bca0d1c20e",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/stray_overlay.png",
+      "bytes": 718,
+      "sha256": "feb0b28b90d11b9c7967a6f4438baff575cd07affb8fc99762f39d52d4e71136",
       "kind": "asset"
     },
     {
@@ -30406,6 +30742,12 @@
       "path": "assets/minecraft/textures/entity/slime/magmacube.png",
       "bytes": 772,
       "sha256": "5f25bfb01e93c7004c2d9d780534215464fe644f8f26cb7eb0570238b5a43910",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/slime/slime.png",
+      "bytes": 314,
+      "sha256": "c724fc4eb07da3e2e10cc4b269d554bfb19271a560e2dbd4b74f71fae050f955",
       "kind": "asset"
     },
     {
@@ -30448,6 +30790,18 @@
       "path": "assets/minecraft/textures/entity/wither/wither.png",
       "bytes": 780,
       "sha256": "3ce19a51b824f38dfc8a3040eb2204bda59054bcf2ee43275f620c81e4faa47a",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/drowned_outer_layer.png",
+      "bytes": 938,
+      "sha256": "c493c87f6a01f5a53cc86250ff3d1ce488c3014e2ee9adf5b5290e20ee6bf3d4",
+      "kind": "asset"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/drowned.png",
+      "bytes": 453,
+      "sha256": "c0553689bf1cdef2eca01f88cc7fcd1ccee47f702ba320ad5dfa6619c34fb778",
       "kind": "asset"
     },
     {
@@ -42592,6 +42946,6 @@
     "resolved": 2904,
     "missing": 59,
     "invalid": 0,
-    "files": 7020
+    "files": 7079
   }
 }

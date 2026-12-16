@@ -22,7 +22,8 @@
     "audit:icons": "node tools/icon-audit.mjs",
     "audit": "node tools/audit-snbt.mjs ..\\config\\ftbquests\\quests --out tools\\audit-summary.json",
     "roundtrip": "node tools/roundtrip-check.mjs ..\\config\\ftbquests\\quests",
-    "verify": "node tools/phase1-verify.mjs ..\\config\\ftbquests\\quests"
+    "verify": "node tools/phase1-verify.mjs ..\\config\\ftbquests\\quests",
+    "extract:entity-models": "node tools/extract-entity-models.mjs"
   },
   "devDependencies": {
     "playwright": "^1.63.0"

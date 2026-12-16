@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:43:28.859Z",
+  "generatedAt": "2026-12-16T09:39:15.736Z",
   "dataVersion": 13,
   "ftbQuestsVersion": "2101.1.39",
   "minecraftVersion": "1.21.1",
@@ -14,7 +14,7 @@
   "questLinks": 11,
   "rewardTables": 13,
   "translations": 1947,
-  "assets": 3854,
+  "assets": 3900,
   "itemResolution": {
     "items": 2962,
     "resolved": 2904,

@@ -960,6 +960,12 @@ input[type="text"] {
   image-rendering: pixelated;
 }
 
+/* 3D entity renders are already shaded bitmaps, so keep them smooth when the
+   icon is downscaled into a task button or quest node. */
+.mc-entity-face.mc-entity-model {
+  image-rendering: auto;
+}
+
 .ftbq-pagebreak {
   border: 0;
   border-top: 1px solid var(--ftbq-border);

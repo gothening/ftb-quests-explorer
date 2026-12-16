@@ -1,5 +1,6 @@
 import { assetUrl, entityFaceFor } from "./resource-url.js";
 import { parseFtbComponent } from "./ftb-text-components.js";
+import { hasEntityModel } from "./entity-model-renderer.js";
 
 const LEGACY_COLORS = {
   "0": "#000000",
@@ -86,8 +87,27 @@ function renderFtbComponent(component) {
   }
   if (component.type === "entity") {
     const face = entityFaceFor(component.entityId);
-    const src = face?.ref ? assetUrl(face.ref) : "";
-    return `<img class="mc-entity-face mc-align-${component.align}" data-entity-face="${escapeHtml(component.entityId)}" src="${escapeHtml(src)}" alt="" style="width:${component.width}px;height:${component.height}px">`;
+    const hasModel = hasEntityModel(component.entityId);
+    const placeholderRef = hasModel
+      ? (face?.kind === "image" ? face.ref : null)
+      : face?.ref;
+    const src = placeholderRef ? assetUrl(placeholderRef) : "";
+    const classes = `mc-entity-face mc-align-${component.align}${hasModel ? " mc-entity-model" : ""}`;
+    const modelAttributes = hasModel
+      ? [
+        ` data-entity-model="${escapeHtml(component.entityId)}"`,
+        ` data-entity-options="${escapeHtml(JSON.stringify({
+          size: component.size,
+          offsetX: component.offsetX,
+          offsetY: component.offsetY,
+          rotation: component.rotation,
+          silhouette: component.silhouette
+        }))}"`,
+        ` data-entity-width="${Math.min(512, Math.max(64, Math.round(component.width * 2)))}"`,
+        ` data-entity-height="${Math.min(512, Math.max(64, Math.round(component.height * 2)))}"`
+      ].join("")
+      : "";
+    return `<img class="${classes}" data-entity-face="${escapeHtml(component.entityId)}"${modelAttributes} src="${escapeHtml(src)}" alt="" style="width:${component.width}px;height:${component.height}px">`;
   }
   return "";
 }

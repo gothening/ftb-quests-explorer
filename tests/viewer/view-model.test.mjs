@@ -40,6 +40,19 @@ test("view model exposes tasks, rewards, reward tables, and cross-chapter edges"
   assert.equal(viewer.diagnostics.errors.length, 2);
 });
 
+test("exposes entity visualisation options for kill and entity observation tasks", () => {
+  const viewer = model();
+  const kill = viewer.tasks.filter((task) => task.type === "kill");
+  assert.equal(kill.length, 58);
+  assert.equal(kill.every((task) => task.entityOptions?.size === 1), true);
+  assert.equal(kill.every((task) => task.entityOptions?.silhouetteMode === "NONE"), true);
+  assert.equal(kill.every((task) => task.entityOptions?.useAsQuestIcon === false), true);
+  const observation = viewer.tasks.filter((task) => task.type === "observation");
+  assert.equal(observation.length, 211);
+  assert.equal(observation.filter((task) => task.entityOptions).length, 207);
+  assert.equal(observation.filter((task) => !task.entityOptions && task.icon?.id).length, 4);
+});
+
 test("unknown task type remains visible in the view model", () => {
   const viewer = model();
   const unknown = viewer.tasks.find((task) => task.type === "forge_energy");

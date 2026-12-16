@@ -39,6 +39,13 @@ import {
   prepareEntityFaces,
   registerEntityFaces
 } from "./src/viewer/entity-face-renderer.js";
+import {
+  ensureEntityModel,
+  entityModelDataUrl,
+  hasEntityModel,
+  prepareEntityModels,
+  registerEntityModels
+} from "./src/viewer/entity-model-renderer.js";
 
 const el = {};
 const collapsedGroups = new Set();
@@ -242,6 +249,8 @@ function attachViewerState(payload) {
   registerEntityFaces(payload);
   configureEntityFaces(payload.entityFaces);
   prepareEntityFaces(() => refreshFaceIcons());
+  registerEntityModels(payload);
+  prepareEntityModels(() => refreshEntityModelIcons());
   viewerState.subscribe((state, reason) => {
     if (reason === "viewport") applyTransform();
     else if (reason === "search") renderSearchResults();
@@ -360,6 +369,7 @@ function renderAll() {
   renderRewardDialog();
   refreshBlockIcons();
   refreshFaceIcons();
+  refreshEntityModelIcons();
   if (!viewerState.__initialFitDone) {
     viewerState.__initialFitDone = true;
     focusQuestView();
@@ -388,16 +398,62 @@ function refreshBlockIcons() {
   }
 }
 
-function entityFaceAttr(source) {
+function entityRenderOptions(options) {
+  const size = Number(options?.size ?? 1);
+  const silhouette = options?.silhouette
+    ?? (options?.silhouetteMode ? options.silhouetteMode !== "NONE" : false);
+  return JSON.stringify({
+    size: Number.isFinite(size) && size > 0 ? size : 1,
+    offsetX: Number(options?.offsetX ?? 0) || 0,
+    offsetY: Number(options?.offsetY ?? 0) || 0,
+    rotation: Number(options?.rotation ?? 0) || 0,
+    silhouette: Boolean(silhouette)
+  });
+}
+
+function entityFaceAttr(source, options = null) {
   const face = source?.entityFace ?? source?.resolution?.entityFace ?? source;
   const entityId = face?.entityId ?? null;
-  return entityId ? ` data-entity-face="${escapeHtml(entityId)}"` : "";
+  if (!entityId) return "";
+  const escapedId = escapeHtml(entityId);
+  let attributes = ` data-entity-face="${escapedId}"`;
+  if (hasEntityModel(entityId)) {
+    attributes += ` data-entity-model="${escapedId}" data-entity-options="${escapeHtml(entityRenderOptions(options))}"`;
+  }
+  return attributes;
 }
 
 function refreshFaceIcons() {
   for (const img of document.querySelectorAll("img[data-entity-face]")) {
     const dataUrl = entityFaceDataUrl(img.dataset.entityFace);
     if (dataUrl && !img.src.startsWith("data:")) img.src = dataUrl;
+  }
+}
+
+function parseEntityOptions(value) {
+  if (!value) return null;
+  try {
+    return JSON.parse(value);
+  } catch {
+    return null;
+  }
+}
+
+function refreshEntityModelIcons() {
+  for (const img of document.querySelectorAll("img[data-entity-model]")) {
+    const entityId = img.dataset.entityModel;
+    const options = parseEntityOptions(img.dataset.entityOptions);
+    const width = Number(img.dataset.entityWidth) || 128;
+    const height = Number(img.dataset.entityHeight) || 128;
+    const dataUrl = entityModelDataUrl(entityId, options, width, height);
+    if (dataUrl) {
+      if (img.src !== dataUrl) img.src = dataUrl;
+      continue;
+    }
+    ensureEntityModel(entityId, options, width, height, () => {
+      const ready = entityModelDataUrl(entityId, options, width, height);
+      if (ready && img.isConnected) img.src = ready;
+    });
   }
 }
 
@@ -708,6 +764,7 @@ function handleTooltipOver(event) {
       ${iconDiagnostics ? diagnostics : ""}
     `;
     refreshFaceIcons();
+    refreshEntityModelIcons();
     const viewportRect = el.questViewport.getBoundingClientRect();
     el.tooltip.style.left = `${Math.max(0, Math.min(viewportRect.width - 220, event.clientX - viewportRect.left + 12))}px`;
     el.tooltip.style.top = `${Math.max(0, Math.min(viewportRect.height - 80, event.clientY - viewportRect.top + 12))}px`;
@@ -733,6 +790,13 @@ function renderViewQuestPanel() {
   const questFace = quest.icon?.resolution?.entityFace ?? null;
   if (questFace?.entityId) el.viewQuestIcon.dataset.entityFace = questFace.entityId;
   else delete el.viewQuestIcon.dataset.entityFace;
+  if (questFace?.entityId && hasEntityModel(questFace.entityId)) {
+    el.viewQuestIcon.dataset.entityModel = questFace.entityId;
+    el.viewQuestIcon.dataset.entityOptions = entityRenderOptions(null);
+  } else {
+    delete el.viewQuestIcon.dataset.entityModel;
+    delete el.viewQuestIcon.dataset.entityOptions;
+  }
   if (hasBlockModel(quest.icon?.id) && !quest.icon?.resolution?.iconRef) {
     el.viewQuestIcon.dataset.blockItem = quest.icon.id;
     const blockData = blockIconDataUrl(quest.icon.id);
@@ -804,6 +868,7 @@ function renderViewQuestPanel() {
   if (referenceMenuType) renderReferenceMenu(quest, referenceMenuType);
   refreshBlockIcons();
   refreshFaceIcons();
+  refreshEntityModelIcons();
 }
 
 function renderReferenceMenu(quest, type) {
@@ -840,7 +905,7 @@ function renderTaskButton(task) {
   };
   return `
     <button type="button" class="ftbq-task-button" data-task-id="${escapeHtml(task.id)}" data-tooltip="${tooltipJson(tooltip)}">
-      <img src="${escapeHtml(taskIconUrl(task))}"${blockItemAttr(task.icon ?? task.item)}${entityFaceAttr(task.entityFace ?? task.icon ?? task.item)} alt="">
+      <img src="${escapeHtml(taskIconUrl(task))}"${blockItemAttr(task.icon ?? task.item)}${entityFaceAttr(task.entityFace ?? task.icon ?? task.item, task.entityOptions)} alt="">
       ${count != null && count !== 1 ? `<span class="ftbq-item-count">${escapeHtml(String(count))}</span>` : ""}
       ${task.optional ? '<span class="ftbq-optional-task">*</span>' : ""}
     </button>
