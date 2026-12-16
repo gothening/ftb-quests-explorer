@@ -18,12 +18,18 @@ const LIGHT = (() => {
   return vector.map((value) => value / length);
 })();
 
+const MAX_PARALLEL_TEXTURES = 6;
+const MAX_RENDER_ATTEMPTS = 3;
+const RETRY_DELAY_MS = 900;
 const registry = new Set();
 const dataUrls = new Map();
 const failed = new Set();
 const pending = new Map();
 const textureCache = new Map();
+const textureQueue = [];
+const inFlightImages = new Set();
 const shadeCache = new WeakMap();
+let activeTextures = 0;
 
 function finiteOr(value, fallback) {
   const number = Number(value);
@@ -244,6 +250,31 @@ export function drawEntityMesh(context, mesh, images, options = {}) {
   context.restore();
 }
 
+function pumpTextureQueue() {
+  while (activeTextures < MAX_PARALLEL_TEXTURES && textureQueue.length > 0) {
+    const task = textureQueue.shift();
+    activeTextures++;
+    const image = new Image();
+    // Keep the detached Image object alive until it settles; otherwise a
+    // pending load can be collected and never fire onload/onerror.
+    inFlightImages.add(image);
+    const settle = (loaded) => {
+      if (!inFlightImages.delete(image)) return;
+      activeTextures--;
+      if (loaded) {
+        task.resolve(image);
+      } else {
+        textureCache.delete(task.ref);
+        task.reject(new Error(`Entity texture failed to load: ${task.ref}`));
+      }
+      pumpTextureQueue();
+    };
+    image.onload = () => settle(true);
+    image.onerror = () => settle(false);
+    image.src = assetUrl(task.ref);
+  }
+}
+
 function loadTexture(ref) {
   if (textureCache.has(ref)) return textureCache.get(ref);
   const promise = new Promise((resolve, reject) => {
@@ -251,13 +282,8 @@ function loadTexture(ref) {
       reject(new Error("Image is unavailable"));
       return;
     }
-    const image = new Image();
-    image.onload = () => resolve(image);
-    image.onerror = () => {
-      textureCache.delete(ref);
-      reject(new Error(`Entity texture failed to load: ${ref}`));
-    };
-    image.src = assetUrl(ref);
+    textureQueue.push({ ref, resolve, reject });
+    pumpTextureQueue();
   });
   textureCache.set(ref, promise);
   return promise;
@@ -294,6 +320,9 @@ export function registerEntityModels(model) {
   registry.clear();
   dataUrls.clear();
   failed.clear();
+  for (const job of pending.values()) {
+    if (job.timer) clearTimeout(job.timer);
+  }
   pending.clear();
   for (const entityId of Object.keys(model?.entityFaces ?? {})) {
     if (hasEntityModel(entityId)) registry.add(entityId);
@@ -303,6 +332,19 @@ export function registerEntityModels(model) {
 export function entityModelDataUrl(entityId, options = null, width = ENTITY_ICON_SIZE, height = ENTITY_ICON_SIZE) {
   if (!hasEntityModel(entityId)) return null;
   return dataUrls.get(cacheKeyFor(entityId, options, width, height)) ?? null;
+}
+
+function retryOrFail(key, job, start) {
+  if (pending.get(key) !== job) return;
+  if (job.attempts < MAX_RENDER_ATTEMPTS) {
+    job.timer = setTimeout(() => {
+      job.timer = null;
+      start();
+    }, RETRY_DELAY_MS * job.attempts);
+    return;
+  }
+  pending.delete(key);
+  failed.add(key);
 }
 
 export function ensureEntityModel(entityId, options = null, width = ENTITY_ICON_SIZE, height = ENTITY_ICON_SIZE, onReady = null) {
@@ -315,33 +357,34 @@ export function ensureEntityModel(entityId, options = null, width = ENTITY_ICON_
   const cached = dataUrls.get(key);
   if (cached) return cached;
   if (failed.has(key)) return null;
-  const waiting = pending.get(key);
-  if (waiting) {
-    if (onReady) waiting.listeners.add(onReady);
+  let job = pending.get(key);
+  if (job) {
+    if (onReady) job.listeners.add(onReady);
     return null;
   }
-  const listeners = new Set();
-  if (onReady) listeners.add(onReady);
-  const job = { listeners };
-  job.promise = renderEntityModel(model, normalized, w, h)
-    .then((dataUrl) => {
-      if (pending.get(key) !== job) return null;
-      if (dataUrl) dataUrls.set(key, dataUrl);
-      else failed.add(key);
-      return dataUrl;
-    })
-    .catch(() => {
-      if (pending.get(key) === job) failed.add(key);
-      return null;
-    })
-    .finally(() => {
-      if (pending.get(key) !== job) return;
-      pending.delete(key);
-      if (dataUrls.has(key)) {
-        for (const listener of listeners) listener();
-      }
-    });
+  job = { listeners: new Set(), attempts: 0, timer: null };
+  if (onReady) job.listeners.add(onReady);
+  const start = () => {
+    if (pending.get(key) !== job) return;
+    job.attempts++;
+    job.promise = renderEntityModel(model, normalized, w, h)
+      .then((dataUrl) => {
+        if (pending.get(key) !== job) return;
+        if (dataUrl) {
+          dataUrls.set(key, dataUrl);
+          return;
+        }
+        retryOrFail(key, job, start);
+      })
+      .catch(() => retryOrFail(key, job, start))
+      .finally(() => {
+        if (pending.get(key) !== job || !dataUrls.has(key)) return;
+        pending.delete(key);
+        for (const listener of job.listeners) listener();
+      });
+  };
   pending.set(key, job);
+  start();
   return null;
 }
 
