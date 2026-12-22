@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/gray_wall_corner",
+  "textures": {
+    "all": "friendly_furnishings:block/gray_cabinet_corner",
+    "particle": "friendly_furnishings:block/gray_cabinet_corner",
+    "0": "friendly_furnishings:block/gray_cabinet"
+  },
+  "render_type": "solid"
+}

@@ -11,6 +11,142 @@
 	id: "3CCCE39BE0E7DE70"
 	images: [
 		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC22210000000A5"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -0.5d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000A6"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000A7"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000AB"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000AC"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000B0"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000B1"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000B5"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000B6"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000BA"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000BB"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000C0"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000C1"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
 			alpha: 100
 			click_action: "none:"
 			height: 9.0d
@@ -197,12 +333,9 @@
 			id: "2B281CD3C318AC76"
 			preset: "normal"
 			rewards: [{
-				id: "20B2671FCC6EA7D3"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "38456671A1DCE83C"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -227,13 +360,11 @@
 			id: "01EA5B5316B060D4"
 			preset: "normal"
 			rewards: [{
-				id: "727576C35F3CD61D"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "0B8AE85AC17B01D8"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "7798348531E5832F"
 				item: { count: 1, id: "minecraft:potato" }
@@ -249,12 +380,9 @@
 			id: "77FFFEBAB6D4AC34"
 			preset: "normal"
 			rewards: [{
-				id: "78D28925D558A70A"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "728A238A33F80928"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -279,12 +407,9 @@
 			hide_dependent_lines: true
 			id: "74FAFB247C6417B1"
 			rewards: [{
-				id: "56E898648F2E53CF"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "39BE8B478FD0993A"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
@@ -311,13 +436,11 @@
 			id: "798370B7CF10DFB8"
 			preset: "normal"
 			rewards: [{
-				id: "183E58D7B43FC7BE"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "01DE0ED7BDDEAEAC"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "1DBC56C82265446F"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/ginger)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -333,13 +456,11 @@
 			id: "21B9C2F4A55F4429"
 			preset: "normal"
 			rewards: [{
-				id: "406A1154085CEFC0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "273291FCC598E8ED"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "4FF7F2D506C04601"
 				item: { count: 1, id: "flavor_immersed_daily:banana" }
@@ -355,13 +476,11 @@
 			id: "4226FDAB1233461F"
 			preset: "normal"
 			rewards: [{
-				id: "5A6C2F442BBE5E63"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "253E20A055D1F487"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2CDF69890A08456E"
 				item: { count: 1, id: "flavor_immersed_daily:carambola" }
@@ -377,13 +496,11 @@
 			id: "41EDE9A80AE24CEC"
 			preset: "normal"
 			rewards: [{
-				id: "0EF107827615D59E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "71CA8F5BC08E51F7"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "191E6064DE624B69"
 				item: { count: 1, id: "flavor_immersed_daily:dragonfruit" }
@@ -399,13 +516,11 @@
 			id: "60F73A999EBF441F"
 			preset: "normal"
 			rewards: [{
-				id: "5BDFBA6B54CA7B06"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "528B31ACAB3AC15E"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "257B1336C03EDE82"
 				item: { count: 1, id: "flavor_immersed_daily:hamimelon" }
@@ -421,13 +536,11 @@
 			id: "1656F00EF4FE30CA"
 			preset: "normal"
 			rewards: [{
-				id: "1795DBBFCA4766D8"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "188AE6A3539ADF60"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "5DC1440703354C75"
 				item: { count: 1, id: "flavor_immersed_daily:hawthorn" }
@@ -442,15 +555,13 @@
 			hide_dependent_lines: true
 			id: "52C320ACD3A248ED"
 			rewards: [{
-				id: "58BFA36081006935"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "52F1CC70CA2F5517"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "7A451EB44AC2400E"
 				item: { count: 1, id: "flavor_immersed_daily:honeypeach" }
@@ -465,14 +576,12 @@
 			hide_dependent_lines: true
 			id: "1609CA2D73840DEC"
 			rewards: [{
-				id: "53316C2E19654ED2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "4775A900AE3172C3"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "5E41E5C584BD11FE"
 				item: { count: 1, id: "flavor_immersed_daily:kiwifruit" }
@@ -487,15 +596,13 @@
 			hide_dependent_lines: true
 			id: "367C4CD0F3C4424B"
 			rewards: [{
-				id: "77864733FFC2833D"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "70C24EEAC8827901"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "0BD00A515D954453"
 				item: { count: 1, id: "flavor_immersed_daily:lemon" }
@@ -511,13 +618,11 @@
 			id: "2A22E8DDACDB45EA"
 			preset: "normal"
 			rewards: [{
-				id: "0E13B63BB33794F4"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "7DBD00EBC1D01F0D"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3E10684184F1508A"
 				item: { count: 1, id: "flavor_immersed_daily:loquat" }
@@ -533,13 +638,11 @@
 			id: "6005AFAE90AB4661"
 			preset: "normal"
 			rewards: [{
-				id: "1A6FC9E5622BDCD2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "579CDA588F091FFA"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "586CC08DDDE94BD8"
 				item: { count: 1, id: "flavor_immersed_daily:lychee" }
@@ -555,13 +658,11 @@
 			id: "1A2032195307B5A2"
 			preset: "normal"
 			rewards: [{
-				id: "1C97B688DDF690F1"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "11B342AAFD042692"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "207A278FCF014905"
 				item: { count: 1, id: "flavor_immersed_daily:mangosteen" }
@@ -576,14 +677,12 @@
 			hide_dependent_lines: true
 			id: "5633906F3D3C43FB"
 			rewards: [{
-				id: "2B58DA294207AEA6"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2A4D8375A30F14BC"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "304A751F99946937"
 				item: { count: 1, id: "flavor_immersed_daily:nectarine" }
@@ -599,13 +698,11 @@
 			id: "75207F4CF0FF647B"
 			preset: "normal"
 			rewards: [{
-				id: "227366AE2DC0EC61"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "18A857B8C79298B6"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "559289DDA4229322"
 				item: { count: 1, id: "flavor_immersed_daily:orange" }
@@ -621,15 +718,13 @@
 			id: "0B9FEDEE311C4A61"
 			preset: "normal"
 			rewards: [{
-				id: "3372382778449CF2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2BFD898F9FF3D072"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "59010760EF184BF1"
 				item: { count: 1, id: "flavor_immersed_daily:pear" }
@@ -645,14 +740,12 @@
 			id: "19F27800EBA70A50"
 			preset: "normal"
 			rewards: [{
-				id: "0268D735EC7BE051"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "677A51AD8AFEF528"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "706F6DDE871FDA0C"
 				item: { count: 1, id: "flavor_immersed_daily:pineapple" }
@@ -668,13 +761,11 @@
 			id: "07B444CFC98B048D"
 			preset: "normal"
 			rewards: [{
-				id: "5EAE92B7FF0B5D9A"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "49233EECF696D457"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "4EFB243192D74ECD"
 				item: { count: 1, id: "flavor_immersed_daily:pistachionut" }
@@ -689,14 +780,12 @@
 			hide_dependent_lines: true
 			id: "5757A0935807A82D"
 			rewards: [{
-				id: "372F994908A4B2A2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "24CE48DBC6143646"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "42D17463ADBD2CCB"
 				item: { count: 1, id: "flavor_immersed_daily:plum" }
@@ -711,14 +800,12 @@
 			hide_dependent_lines: true
 			id: "41CECA5C12C44505"
 			rewards: [{
-				id: "603B862FE3A1A65C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5C5BE4D3298DEBA7"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "1FB7632B371FAE2E"
 				item: { count: 1, id: "flavor_immersed_daily:pomegranate" }
@@ -734,13 +821,11 @@
 			id: "7F0C923AA9BEC444"
 			preset: "normal"
 			rewards: [{
-				id: "7A2F17976586D21A"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "0FAAAE5D24CC07D8"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "714ADF090D2D4A37"
 				item: { count: 1, id: "flavor_immersed_daily:reddate" }
@@ -755,15 +840,13 @@
 			hide_dependent_lines: true
 			id: "6CE2FD0F1AE0441D"
 			rewards: [{
-				id: "55F9E3C6F06977F9"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "093F81D1DB31872A"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "0CACAE9ACF66428E"
 				item: { count: 1, id: "flavor_immersed_daily:sweetmelon" }
@@ -779,14 +862,12 @@
 			id: "0E31DFB302AE4322"
 			preset: "normal"
 			rewards: [{
-				id: "600906C21249B8BE"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "4EE404FFC50A9E51"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "197B8D3983775277"
 				item: { count: 1, id: "flavor_immersed_daily:tangerine" }
@@ -802,13 +883,11 @@
 			id: "21758781B64E4EE3"
 			preset: "normal"
 			rewards: [{
-				id: "0FC2EBE5E958A6FD"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "40A2960445B8C575"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "604736C2408A9466"
 				item: { count: 1, id: "flavor_immersed_daily:walnut" }
@@ -823,15 +902,13 @@
 			hide_dependent_lines: true
 			id: "02ECE01D9E0141C1"
 			rewards: [{
-				id: "6557480BDD985CB0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6AA90CB707A23B44"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "62AD5B0DEDCE43CF"
 				item: { count: 1, id: "flavor_immersed_daily:winterjujube" }
@@ -847,13 +924,11 @@
 			id: "19C9119B872E3B00"
 			preset: "normal"
 			rewards: [{
-				id: "68E148DF86C54780"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2575296B0907C40E"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "679752AD116B4F40"
 				item: { count: 1, id: "flavor_immersed_daily:aniseed_0" }
@@ -869,13 +944,11 @@
 			id: "207C40B168F3C79E"
 			preset: "normal"
 			rewards: [{
-				id: "7A04FBDF84D02EB4"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5E3FE9D62EC8A050"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "6F4549E3B9B74104"
 				item: { count: 1, id: "flavor_immersed_daily:blackfungus" }
@@ -891,13 +964,11 @@
 			id: "5105347D7682BB43"
 			preset: "normal"
 			rewards: [{
-				id: "1F16A8EB00FA6B9C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "01E6471D295E10A4"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "68CDE407808A4973"
 				item: { count: 1, id: "flavor_immersed_daily:chineseyam" }
@@ -913,14 +984,12 @@
 			id: "77DBC9E78CC344EC"
 			preset: "normal"
 			rewards: [{
-				id: "1AB9F9F527D5F95E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "202B1C011D2684B2"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "750A5164403F4F0D"
 				item: { count: 1, id: "flavor_immersed_daily:enokimushroom" }
@@ -936,13 +1005,11 @@
 			id: "278D77869B8D9F1F"
 			preset: "normal"
 			rewards: [{
-				id: "578D745F4F639F61"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "434356AFAF9EFF58"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "51D432BA71AC46B4"
 				item: { count: 1, id: "flavor_immersed_daily:fennel" }
@@ -958,14 +1025,12 @@
 			id: "64C766847A9844F7"
 			preset: "normal"
 			rewards: [{
-				id: "3808ADEC81F5C4AA"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5841DBA811F1F6B8"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "0AFEA2A349575F5C"
 				item: { count: 1, id: "flavor_immersed_daily:fragrantmushroom" }
@@ -981,12 +1046,9 @@
 			id: "560FD5BCD7F2F4A7"
 			preset: "normal"
 			rewards: [{
-				id: "1CBE65E73F96452C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "0304E6889B255FEC"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -1010,12 +1072,9 @@
 			id: "378BD6E5843B43DD"
 			preset: "normal"
 			rewards: [{
-				id: "6320623F8B83916C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "116248FE6BC44EB5"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -1040,14 +1099,12 @@
 			id: "77341B165869416C"
 			preset: "normal"
 			rewards: [{
-				id: "516A55BB3C6E0067"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "3DA976B0832F1005"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "5804021B60D93231"
 				item: { count: 1, id: "flavor_immersed_daily:pleurotuseryngii" }
@@ -1063,13 +1120,11 @@
 			id: "085E4A5BC26A4FCF"
 			preset: "normal"
 			rewards: [{
-				id: "676C4817E3275872"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2E0B6763C2ED8A74"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2FBA5245484A633F"
 				item: { count: 1, id: "flavor_immersed_daily:purplesweetpotato" }
@@ -1085,12 +1140,9 @@
 			id: "384C821A6206C01D"
 			preset: "normal"
 			rewards: [{
-				id: "017E2CAB54653C79"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "72EFFA59D525347E"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -1115,13 +1167,11 @@
 			id: "6F508C9F64E74FB7"
 			preset: "normal"
 			rewards: [{
-				id: "03DEB9A9A3AD8309"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "64127C7F57446D8D"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "33172D2FEE8B4F06"
 				item: { count: 1, id: "flavor_immersed_daily:sweetgreenpepper" }
@@ -1137,13 +1187,11 @@
 			id: "5A097B824AAB34CA"
 			preset: "normal"
 			rewards: [{
-				id: "0DEAEE0F56E33A76"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "1AA9CCD309B0AF3B"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "38CEF8EF0814C435"
 				item: { count: 1, id: "flavor_immersed_daily:tremella" }
@@ -1159,13 +1207,11 @@
 			id: "6B49BC3228813B56"
 			preset: "normal"
 			rewards: [{
-				id: "0070A1D3832EAA64"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "41105DDD1BF6791A"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3418F1D2EB801DDC"
 				item: { count: 1, id: "flavor_immersed_daily:blueberry" }
@@ -1181,13 +1227,11 @@
 			id: "18E24BA6764E4BF6"
 			preset: "normal"
 			rewards: [{
-				id: "3ACB0E5075505336"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5B3ACD73225094F3"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "75D43A1AA21B45DC"
 				item: { count: 1, id: "flavor_immersed_daily:cassava" }
@@ -1203,12 +1247,9 @@
 			id: "6247658033DE4302"
 			preset: "normal"
 			rewards: [{
-				id: "2F9EB134EA4A5EB0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "549D65F189F9FAB2"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
@@ -1234,15 +1275,13 @@
 			hide_dependent_lines: true
 			id: "31601421107D4F32"
 			rewards: [{
-				id: "198432072199F4B1"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "415EC54CDE0785F6"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "3134935D941E4E99"
 				item: { count: 1, id: "flavor_immersed_daily:greengrape" }
@@ -1258,13 +1297,11 @@
 			id: "7650FD8BE7B25404"
 			preset: "normal"
 			rewards: [{
-				id: "57858519BC8666F8"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "1F08D507896C1FD7"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "29340D060D434973"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/lotus_root)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -1279,14 +1316,12 @@
 			hide_dependent_lines: true
 			id: "2641B055A0C34FA2"
 			rewards: [{
-				id: "435EB277A347A12C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "00696162B6273B07"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "242306A1BFA74F34"
 				item: { count: 1, id: "flavor_immersed_daily:mulberry" }
@@ -1302,12 +1337,9 @@
 			id: "766BA35CF5C74EBB"
 			preset: "normal"
 			rewards: [{
-				id: "07850C53E6C3EDD9"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "27A49258F836ED72"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -1333,13 +1365,11 @@
 			id: "2F7774E1A4E94E0A"
 			preset: "normal"
 			rewards: [{
-				id: "7A188D1E95F3EE48"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6EA030FBFBAB07C5"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "23E1B41BBF7D43D3"
 				item: { count: 1, id: "flavor_immersed_daily:radish" }
@@ -1354,14 +1384,12 @@
 			hide_dependent_lines: true
 			id: "0D66B9EFB78B4E6D"
 			rewards: [{
-				id: "701835BA09CB4EEE"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "0F2C1BA824FBEA54"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "02AA4C7CC0F44213"
 				item: { count: 1, id: "flavor_immersed_daily:strawberry" }
@@ -1376,12 +1404,9 @@
 			hide_dependent_lines: true
 			id: "7D860D611D194C9C"
 			rewards: [{
-				id: "13FAABAAE6D5ED71"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "7D13E35901F95FC6"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
 			tasks: [
@@ -1407,13 +1432,11 @@
 			id: "4CD1955C44B65496"
 			preset: "normal"
 			rewards: [{
-				id: "53AFC80FB8CCFD64"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2DE0AC996D4B397C"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "196D64E9F54BA0B5"
 				item: { count: 1, id: "flavor_immersed_daily:whitemushroom" }
@@ -1428,14 +1451,12 @@
 			hide_dependent_lines: true
 			id: "009B1516B8084105"
 			rewards: [{
-				id: "1CCFA0A62BE5D394"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6522E429525468AD"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "5377616D02A542C0"
 				item: { count: 1, id: "flavor_immersed_daily:apricot" }
@@ -1451,13 +1472,11 @@
 			id: "523500B93FF5FACE"
 			preset: "normal"
 			rewards: [{
-				id: "4D6A473A4079F613"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "7C37943663CDDC3A"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "26370205CE8E607C"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/cherry)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -1473,13 +1492,11 @@
 			id: "1C3706BFDA6A1232"
 			preset: "normal"
 			rewards: [{
-				id: "561B34DDD523D23E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "628B30150C908E5D"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "772564BEB67A40A6"
 				item: { count: 1, id: "flavor_immersed_daily:coconut" }
@@ -1495,13 +1512,11 @@
 			id: "2436E0AF53B7D24F"
 			preset: "normal"
 			rewards: [{
-				id: "1D6A388AC51E3343"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2C54C34818224754"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "7DFC2628A2348633"
 				item: { count: 1, id: "flavor_immersed_daily:durian" }
@@ -1517,13 +1532,11 @@
 			id: "3FC39933E0E4ECFC"
 			preset: "normal"
 			rewards: [{
-				id: "5AF87982AD67CEFE"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "04A5A69C6A783E7F"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "0C1007C3748EAD19"
 				item: { count: 1, id: "flavor_immersed_daily:mango" }
@@ -1539,14 +1552,12 @@
 			id: "4AE1C073ACFF4F7E"
 			preset: "normal"
 			rewards: [{
-				id: "51E7848196E1C342"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5C8FC22B281A5306"
+				type: "xp"
+				xp: 3
 			}]
 			size: 1.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "70472EB450D85F9E"
 				item: { count: 1, id: "flavor_immersed_daily:pawpaw" }
@@ -1563,50 +1574,14 @@
 			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			id: "3DF8D983371C2295"
-			rewards: [
-				{
-					id: "3CD1FF7618C669DC"
-					item: {
-						count: 1
-						id: "kaleidoscope_cookery:straw_hat_flower"
-					}
-					type: "item"
-				}
-				{
-					id: "72FECEEE38DA30CD"
-					item: {
-						count: 1
-						id: "kaleidoscope_cookery:farmer_chest_plate"
-					}
-					type: "item"
-				}
-				{
-					id: "50FF6F64C1AAD6CF"
-					item: {
-						count: 1
-						id: "kaleidoscope_cookery:farmer_leggings"
-					}
-					type: "item"
-				}
-				{
-					id: "384CCBFC5C532D71"
-					item: {
-						count: 1
-						id: "kaleidoscope_cookery:farmer_boots"
-					}
-					type: "item"
-				}
-				{
-					id: "3CB9E077A46B1797"
-					item: {
-						count: 1
-						id: "excessive_utilities:reinforced_watering_can"
-					}
-					type: "item"
-				}
-			]
-			shape: "none"
+			rewards: [{
+				id: "57ACA550D874F35A"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "awt_circle"
 			size: 6.0d
+			tags: ["atlas"]
 			tasks: [{
 				id: "5DECF54C43251D20"
 				item: { count: 1, id: "flavor_immersed_daily:kitchenscissor" }
@@ -1621,13 +1596,11 @@
 			id: "6A50257051A5DDF2"
 			preset: "normal"
 			rewards: [{
-				id: "1C9DFA3C05E10768"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6FD6E255D0D01DFB"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "19FBED8B080995C4"
 				item: { count: 1, id: "flavor_immersed_daily:mustard" }
@@ -1642,13 +1615,11 @@
 			id: "479BD653721C08B6"
 			preset: "normal"
 			rewards: [{
-				id: "684456CFE5FEC794"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "640397AA60420330"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "537FB3797F193A5B"
 				item: { count: 1, id: "flavor_immersed_daily:sesame" }
@@ -1663,13 +1634,11 @@
 			id: "4564DA1AC2D2DE21"
 			preset: "normal"
 			rewards: [{
-				id: "1FDBF2F239D33882"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "127EBE440A904652"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "74DF18E78A0B1C03"
 				item: { count: 1, id: "flavor_immersed_daily:cinnamon" }
@@ -1684,12 +1653,9 @@
 			id: "333C68AC4818065C"
 			preset: "normal"
 			rewards: [{
-				id: "2F13DB42EF49B8E0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2F3AE91F6F284E5A"
+				type: "xp"
+				xp: 3
 			}]
 			tasks: [
 				{
@@ -1713,13 +1679,11 @@
 			id: "72ECD9728CE43558"
 			preset: "normal"
 			rewards: [{
-				id: "5925A57A53610911"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2E8C6695AAFA8A32"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2A5CBB4C3E0373AF"
 				item: { count: 1, id: "flavor_immersed_daily:nutmegseed" }
@@ -1734,13 +1698,11 @@
 			id: "53597CD9C7572E3E"
 			preset: "normal"
 			rewards: [{
-				id: "20F078B7FE78D30E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "4CF50742EFCA5C33"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "44C2005020FAC17C"
 				item: { count: 1, id: "flavor_immersed_daily:lilac_seed" }
@@ -1755,13 +1717,11 @@
 			id: "6CDD909A25678149"
 			preset: "normal"
 			rewards: [{
-				id: "24E3F9C2B3F6BE9C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5255BBDF1D07A8A3"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "37ED672E45EB45CD"
 				item: { count: 1, id: "flavor_immersed_daily:cumin" }
@@ -1776,13 +1736,11 @@
 			id: "19DD56022EE30EA6"
 			preset: "normal"
 			rewards: [{
-				id: "6DE8D35023F855B7"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "3396A68E2B3C7232"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "25898A0F5B9A278C"
 				item: { count: 1, id: "flavor_immersed_daily:greenplum" }
@@ -1797,13 +1755,11 @@
 			id: "4E28674CD56334FB"
 			preset: "normal"
 			rewards: [{
-				id: "22E9A21A840CD601"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "12E62835C2BAB9F7"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "09F529B1EAD436AA"
 				item: { count: 1, id: "flavor_immersed_daily:chineseleaves" }
@@ -1818,13 +1774,11 @@
 			id: "57281CBF04A05C02"
 			preset: "normal"
 			rewards: [{
-				id: "6CDF971EC91A3621"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "3037F917EB4BC4AF"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "495C2DBB08E6DAF4"
 				item: { count: 1, id: "flavor_immersed_daily:spinach" }
@@ -1839,13 +1793,11 @@
 			id: "15B28F45C3BE2719"
 			preset: "normal"
 			rewards: [{
-				id: "02CBFDB3083A6E12"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "265536C501A42ABE"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "401CE89B2F1B2ECC"
 				item: { count: 1, id: "flavor_immersed_daily:sacllion" }
@@ -1860,13 +1812,11 @@
 			id: "4BFF865E710281C5"
 			preset: "normal"
 			rewards: [{
-				id: "3BEDEE05E7123B33"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "59D9B9387CABF1C3"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3FE0759AC48643BD"
 				item: { count: 1, id: "flavor_immersed_daily:cucumber" }
@@ -1881,13 +1831,11 @@
 			id: "577D8C1DCF570CB0"
 			preset: "normal"
 			rewards: [{
-				id: "3DB6D915B3FFCE9D"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "23A592E34706720B"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "7B79E6AD12B669E6"
 				item: { count: 1, id: "flavor_immersed_daily:chinesechives" }
@@ -1902,13 +1850,11 @@
 			id: "5583140A9180CAFF"
 			preset: "normal"
 			rewards: [{
-				id: "2120D542378F866E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5C025A297EFDC44F"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "330E95CD1BA294DA"
 				item: { count: 1, id: "flavor_immersed_daily:waxgourd" }
@@ -1923,13 +1869,11 @@
 			id: "68B0774D452CC7F4"
 			preset: "normal"
 			rewards: [{
-				id: "425F19B424D7BCE0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5D744F78E9FC2DD7"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "49D71F2A5903584E"
 				item: { count: 1, id: "flavor_immersed_daily:greentealeaves" }
@@ -1944,13 +1888,11 @@
 			id: "0C0DF03DCE0B3B47"
 			preset: "normal"
 			rewards: [{
-				id: "780F1AC2B69DDE0B"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "3E618A4F2C17DCD5"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "0C6762E4BA1F7DD8"
 				item: { count: 1, id: "flavor_immersed_daily:redtealeaves" }
@@ -1965,13 +1907,11 @@
 			id: "1A3D5998236F88AC"
 			preset: "normal"
 			rewards: [{
-				id: "2F138A3AFD6EB3B0"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6830E8B490924E0C"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "39E36F00EE6B4F2F"
 				item: { count: 1, id: "flavor_immersed_daily:cauliflower" }
@@ -1986,13 +1926,11 @@
 			id: "55B15A7414FBA2ED"
 			preset: "normal"
 			rewards: [{
-				id: "028AC0D006C858C1"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "1B819F4568546D94"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "098F6B247B27F5C4"
 				item: { count: 1, id: "flavor_immersed_daily:zucchini" }
@@ -2007,13 +1945,11 @@
 			id: "05AF879FA7D0F3F9"
 			preset: "normal"
 			rewards: [{
-				id: "305D17A233C20E4E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "41F7622BDDC2204A"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "316DAA9E6F944F3C"
 				item: { count: 1, id: "flavor_immersed_daily:broccoil" }
@@ -2028,13 +1964,11 @@
 			id: "3E928EA6812E56CD"
 			preset: "normal"
 			rewards: [{
-				id: "2CCCBF6CAC5EDE96"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6AEC0BB4F828F1AC"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "4BFDFE66C9D3E8D4"
 				item: { count: 1, id: "flavor_immersed_daily:cowpea" }
@@ -2049,13 +1983,11 @@
 			id: "3C97688FE4E0A2B9"
 			preset: "normal"
 			rewards: [{
-				id: "2FA64C4703985E96"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "60675EED9FFB085F"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "58D63FF833692533"
 				item: { count: 1, id: "flavor_immersed_daily:loofah" }
@@ -2070,13 +2002,11 @@
 			id: "77A6808E7D07513D"
 			preset: "normal"
 			rewards: [{
-				id: "40BC75CC19D9F772"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "4E7B8F078617E1ED"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2B6D8E9B319D6ADF"
 				item: { count: 1, id: "flavor_immersed_daily:kidneybean" }
@@ -2091,13 +2021,11 @@
 			id: "4E3FDB5B554477A6"
 			preset: "normal"
 			rewards: [{
-				id: "64B2855AF44C9212"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "4D9BE8CA8DFC4083"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "666748A9DCF9F1BA"
 				item: { count: 1, id: "flavor_immersed_daily:tomato" }
@@ -2112,13 +2040,11 @@
 			id: "5625D4D7A39CED6E"
 			preset: "normal"
 			rewards: [{
-				id: "65317BBB8198C92B"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "76B52F098B67839D"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "48636C3F0B69C7B9"
 				item: { count: 1, id: "flavor_immersed_daily:aubergine" }
@@ -2133,13 +2059,11 @@
 			id: "2C1F1BBBF8D2812A"
 			preset: "normal"
 			rewards: [{
-				id: "6E151E15013724D4"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "401BF43635828FF5"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3E0787DD3A041AE9"
 				item: { count: 1, id: "flavor_immersed_daily:celery" }
@@ -2154,13 +2078,11 @@
 			id: "22DF662F1944819F"
 			preset: "normal"
 			rewards: [{
-				id: "65E080B50646FB2C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "007544AECAEF81B3"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "6512371224B23774"
 				item: { count: 1, id: "flavor_immersed_daily:gumbo" }
@@ -2175,13 +2097,11 @@
 			id: "6F9575A96546C2C6"
 			preset: "normal"
 			rewards: [{
-				id: "7BAFEC2498F7201A"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "697351B751FBFE3B"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "0A4C64272EEE0556"
 				item: { count: 1, id: "flavor_immersed_daily:oilseedrape" }
@@ -2196,13 +2116,11 @@
 			id: "503B432034AD8834"
 			preset: "normal"
 			rewards: [{
-				id: "7D7F64FB646E53A6"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "132B581E70330601"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "19B091D33F859F38"
 				item: { count: 1, id: "flavor_immersed_daily:cabbage" }
@@ -2217,13 +2135,11 @@
 			id: "0CBDE4EF7A5D7021"
 			preset: "normal"
 			rewards: [{
-				id: "352DCB5C42EF5721"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "3DD343A16AC8D0A8"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "48DD04B2EA935D3B"
 				item: { count: 1, id: "flavor_immersed_daily:paddyseeds" }
@@ -2238,13 +2154,11 @@
 			id: "1BAB759470F5D1FB"
 			preset: "normal"
 			rewards: [{
-				id: "7C0920E708ECD384"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "001192DF8B1723F0"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "4F64635C06B97DDE"
 				item: { count: 1, id: "flavor_immersed_daily:millet" }
@@ -2259,13 +2173,11 @@
 			id: "6215A6CEC5C3C34C"
 			preset: "normal"
 			rewards: [{
-				id: "670B4889BE5962C7"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "1C483A098AA24305"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "15B44B8200CEDC78"
 				item: { count: 1, id: "flavor_immersed_daily:oat" }
@@ -2280,13 +2192,11 @@
 			id: "5F6FDA08D4070ED6"
 			preset: "normal"
 			rewards: [{
-				id: "4DDDAF579F318918"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "12EDC888D1B8B095"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "0A33E56DE29BF25E"
 				item: { count: 1, id: "flavor_immersed_daily:glutinousseeds" }
@@ -2301,13 +2211,11 @@
 			id: "603AF87277013086"
 			preset: "normal"
 			rewards: [{
-				id: "59B723F914061678"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "7C4C2F95CEDF0AA1"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "464D9884DE4034C6"
 				item: { count: 1, id: "flavor_immersed_daily:kao_liang_seed" }
@@ -2322,13 +2230,11 @@
 			id: "125FA466D76A5161"
 			preset: "normal"
 			rewards: [{
-				id: "01FF22D192CFA9D2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "24BB98F15F12A65E"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "767CD38BAFA0CB2E"
 				item: { count: 1, id: "flavor_immersed_daily:peanut" }
@@ -2343,13 +2249,11 @@
 			id: "62F0694292946BD4"
 			preset: "normal"
 			rewards: [{
-				id: "3343B60D55EF8E44"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "252199B2E3299F12"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3F0AC26839C835CA"
 				item: { count: 1, id: "flavor_immersed_daily:mungbean" }
@@ -2364,13 +2268,11 @@
 			id: "586F285FE3F6E53B"
 			preset: "normal"
 			rewards: [{
-				id: "583399870BA3855C"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2E272A40A924BE7B"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "043737F88EB9732F"
 				item: { count: 1, id: "flavor_immersed_daily:red_bean_block" }
@@ -2385,13 +2287,11 @@
 			id: "25D5E226DD0C1481"
 			preset: "normal"
 			rewards: [{
-				id: "72BBF85EA6796A3F"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "23A970AB04AD8D35"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "631A03EB620DDA1D"
 				item: { count: 1, id: "flavor_immersed_daily:soybean" }
@@ -2406,13 +2306,11 @@
 			id: "15A678B46FA13621"
 			preset: "normal"
 			rewards: [{
-				id: "22D5AD31CC54ED4F"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "2DC4114312D9B962"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2FAC1D9B4D447ED7"
 				item: { count: 1, id: "flavor_immersed_daily:buckwheat" }
@@ -2427,13 +2325,11 @@
 			id: "7774E8A73CBDAE17"
 			preset: "normal"
 			rewards: [{
-				id: "2E69202D547132A4"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5F4297947043FBA4"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "3997D1C6A806CC34"
 				item: { count: 1, id: "flavor_immersed_daily:pea" }
@@ -2448,13 +2344,11 @@
 			id: "44FDBCADC01C376A"
 			preset: "normal"
 			rewards: [{
-				id: "19F557E2885B72D2"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "7E78D2721C19CD65"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "64398B39B3194FA6"
 				item: { count: 1, id: "flavor_immersed_daily:corn" }
@@ -2469,13 +2363,11 @@
 			id: "198B21B1CAA40770"
 			preset: "normal"
 			rewards: [{
-				id: "0360E124870D55C8"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5134713715E44B42"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "12017F8D6B0A4524"
 				item: { count: 1, id: "flavor_immersed_daily:coffeebeanseed" }
@@ -2490,13 +2382,11 @@
 			id: "20A14A5A498FC476"
 			preset: "normal"
 			rewards: [{
-				id: "124431648DD294CF"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "52216259CEC0A849"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "1ED486E48909AF71"
 				item: { count: 1, id: "minecraft:wheat_seeds" }
@@ -2511,13 +2401,11 @@
 			id: "6613C239BDFFC4BE"
 			preset: "normal"
 			rewards: [{
-				id: "19767C20CA19158E"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "5E7CD06EF02D3F4E"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "061B97CA0FEFE6E0"
 				item: { count: 1, id: "minecraft:brown_mushroom" }
@@ -2532,13 +2420,11 @@
 			id: "6041747F62C53B92"
 			preset: "normal"
 			rewards: [{
-				id: "178B193FE48B7945"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "56A4E8C5EAC4A8BD"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2F2A84F64219B5DA"
 				item: { count: 1, id: "minecraft:red_mushroom" }
@@ -2553,13 +2439,11 @@
 			id: "704394248E9800CC"
 			preset: "normal"
 			rewards: [{
-				id: "5EF9B846C1C3705F"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "6C638700390370D0"
+				type: "xp"
+				xp: 3
 			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "60A2F9B73DB635D4"
 				item: { count: 1, id: "flavor_immersed_daily:sweetpotato" }
@@ -2569,28 +2453,16 @@
 			y: -3.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "0D7E6250F1167201"
 			preset: "normal"
-			rewards: [
-				{
-					count: 10
-					id: "4F7B2B70872F76D2"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "20711D515305EC66"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "204E3479C02E062A"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "1C3B14AB9A3AF7FF"
 				item: { count: 1, id: "flavor_immersed_daily:bloodorange" }
@@ -2600,29 +2472,17 @@
 			y: -18.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "3FAA8064740D621E"
 			preset: "normal"
-			rewards: [
-				{
-					count: 10
-					id: "585F47BC3A568AEF"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "3F3F380BFCD48B51"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "640EDB6A526B0C59"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "7E688B499A88AB14"
 				item: { count: 1, id: "flavor_immersed_daily:tangerine_1" }
@@ -2632,29 +2492,17 @@
 			y: -19.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "2206E9719418E360"
 			preset: "normal"
-			rewards: [
-				{
-					count: 10
-					id: "3DEAED2B42506D54"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "65BF56066D7A5225"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "43958189DF951FF4"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "5857E82BAD73C246"
 				item: { count: 1, id: "flavor_immersed_daily:uglyorange" }
@@ -2664,28 +2512,16 @@
 			y: -19.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "7A0E51CB5111E03A"
-			rewards: [
-				{
-					count: 10
-					id: "65591D1252EAAD01"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "1F9C864CF1ACCA41"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "05BB1E255D9B613C"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "7AD6B44FAED31C0C"
 				item: { count: 1, id: "flavor_immersed_daily:sweetmelon_1" }
@@ -2695,17 +2531,16 @@
 			y: -16.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "278A2C7370C0A356"
 			rewards: [{
-				id: "7555BC7BB1BF726F"
-				item: {
-					count: 1
-					id: "trailblazer:ambergris_of_abundance"
-				}
-				type: "item"
+				id: "123BC83F04C3442B"
+				type: "xp"
+				xp: 3
 			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "33918D90296197F5"
 				item: { count: 1, id: "flavor_immersed_daily:lifepeach" }
@@ -2715,28 +2550,16 @@
 			y: -16.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "2C9BFB3008B99112"
-			rewards: [
-				{
-					count: 10
-					id: "3E46A33B798ED5EA"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "697BE83C9E2529CD"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "36D5FFCE74C64193"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "46F1E97F21D57739"
 				item: { count: 1, id: "flavor_immersed_daily:greenapple" }
@@ -2746,28 +2569,16 @@
 			y: -15.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "671C3B69F94877FA"
 			preset: "normal"
-			rewards: [
-				{
-					count: 10
-					id: "4AAA86D09794DFD4"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "599B8AE6723EE0EF"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "765E9D454CAF22F6"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "205E55ACE22F5563"
 				item: { count: 1, id: "flavor_immersed_daily:greenmango" }
@@ -2777,28 +2588,16 @@
 			y: -18.0d
 		}
 		{
+			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "2F1F6A70B0A647EE"
-			rewards: [
-				{
-					count: 10
-					id: "4C2E1141DD4A6F26"
-					item: {
-						count: 1
-						id: "primogemcraft:stellar_jade"
-					}
-					type: "item"
-				}
-				{
-					id: "57E8DC8EF05CB917"
-					item: {
-						count: 1
-						id: "trailblazer:ambergris_of_abundance"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "66394F00EDEF2AFB"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "6690F7FA062220D5"
 				item: { count: 1, id: "flavor_immersed_daily:yellowpeach" }
@@ -2812,6 +2611,12 @@
 			entity_vis_size: 1.0f
 			id: "50D61B0D149D68C3"
 			preset: "normal"
+			rewards: [{
+				id: "53C0254635C06008"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "4CC55EA0AD27394F"
 				item: { count: 1, id: "flavor_immersed_daily_argo:shepherds_purse" }
@@ -2824,7 +2629,13 @@
 			dependencies: ["3DF8D983371C2295"]
 			entity_vis_size: 1.0f
 			id: "168084A8463D5540"
+			rewards: [{
+				id: "3777ADAD02BD6855"
+				type: "xp"
+				xp: 3
+			}]
 			shape: "none"
+			tags: ["atlas"]
 			tasks: [{
 				id: "0D761098E82A3D7F"
 				item: { count: 1, id: "flavor_immersed_daily_argo:pomelo" }
@@ -2838,6 +2649,12 @@
 			entity_vis_size: 1.0f
 			id: "0309DB04D7AD5E39"
 			preset: "normal"
+			rewards: [{
+				id: "4159CC281F2CB5A7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "2E4F51BD8AF15733"
 				item: { count: 1, id: "flavor_immersed_daily_argo:chestnut" }
@@ -2851,6 +2668,12 @@
 			entity_vis_size: 1.0f
 			id: "2A3D43A4CF734EA0"
 			preset: "normal"
+			rewards: [{
+				id: "617BE66949596F14"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
 			tasks: [{
 				id: "020D1092EAA90824"
 				item: { count: 1, id: "flavor_immersed_daily_argo:guava" }
@@ -2858,6 +2681,199 @@
 			}]
 			x: 1.0d
 			y: -17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000A8"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC22210000000AA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000A9"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -3.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000AD"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC22210000000AF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000AE"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -2.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000B2"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC22210000000B4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000B3"
+				target: 40
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -1.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000B7"
+			optional: true
+			rewards: [{
+				count: 40
+				id: "6AC22210000000B9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000B8"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 0.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000BC"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC22210000000BE"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC22210000000BF"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC22210000000BD"
+				target: 70
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 1.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank6.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000C2"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC22210000000C4"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6AC22210000000C5"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AC22210000000C6"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC22210000000C3"
+				target: 100
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 2.0d
+			y: 5.98d
 		}
 	]
 }

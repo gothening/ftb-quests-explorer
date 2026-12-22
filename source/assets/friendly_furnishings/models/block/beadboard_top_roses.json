@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/beadboard_top_roses",
+    "particle": "friendly_furnishings:block/beadboard_top_roses"
+  },
+  "render_type": "solid"
+}

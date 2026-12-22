@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/little_flower_pink_gingham",
+    "particle": "friendly_furnishings:block/little_flower_pink_gingham"
+  },
+  "render_type": "solid"
+}

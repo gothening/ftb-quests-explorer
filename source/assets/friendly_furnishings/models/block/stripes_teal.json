@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/stripes_teal",
+    "particle": "friendly_furnishings:block/stripes_teal"
+  },
+  "render_type": "solid"
+}

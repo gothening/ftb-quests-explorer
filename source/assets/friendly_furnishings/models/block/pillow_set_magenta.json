@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_magenta",
+  "textures": {
+    "all": "friendly_furnishings:block/patch_quilt_magenta",
+    "particle": "friendly_furnishings:block/patch_quilt_magenta",
+    "0": "friendly_furnishings:block/patch_quilt_magenta",
+    "1": "friendly_furnishings:block/lavender_picnic"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "spawn:block/octoduct_side_collect",
+    "top": "spawn:block/octoduct_top",
+    "bottom": "block/furnace_top"
+  }
+}

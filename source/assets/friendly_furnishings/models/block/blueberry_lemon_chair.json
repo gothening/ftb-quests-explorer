@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/blueberrylemon_chair",
+  "textures": {
+    "all": "friendly_furnishings:block/blueberrylemon_chair",
+    "particle": "friendly_furnishings:block/blueberrylemon_chair",
+    "0": "friendly_furnishings:block/blueberrylemon_chair"
+  },
+  "render_type": "cutout"
+}

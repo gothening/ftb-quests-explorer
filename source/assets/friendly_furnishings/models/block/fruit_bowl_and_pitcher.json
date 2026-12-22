@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/pitcher_and_fruit_bowl",
+  "textures": {
+    "all": "friendly_furnishings:block/pitcher_fruitbowl",
+    "particle": "friendly_furnishings:block/pitcher_fruitbowl",
+    "0": "friendly_furnishings:block/pitcher_fruitbowl"
+  },
+  "render_type": "translucent"
+}

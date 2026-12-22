@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/roses_table",
+  "textures": {
+    "all": "friendly_furnishings:block/rose_table",
+    "particle": "friendly_furnishings:block/rose_table",
+    "0": "friendly_furnishings:block/rose_table"
+  },
+  "render_type": "cutout"
+}

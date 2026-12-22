@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/floor_cabinet_island_corner_roses",
+  "textures": {
+    "all": "friendly_furnishings:block/roses_set",
+    "particle": "friendly_furnishings:block/roses_set",
+    "4": "friendly_furnishings:block/roses_set"
+  },
+  "render_type": "solid"
+}

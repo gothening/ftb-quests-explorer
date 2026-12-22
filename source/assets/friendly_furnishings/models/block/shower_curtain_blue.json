@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/shower_curtain_panel_blue",
+  "textures": {
+    "all": "friendly_furnishings:block/shower_curtain_plain_blue",
+    "particle": "friendly_furnishings:block/shower_curtain_plain_blue",
+    "0": "friendly_furnishings:block/shower_curtain_plain_blue"
+  },
+  "render_type": "translucent"
+}

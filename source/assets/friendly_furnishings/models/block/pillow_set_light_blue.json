@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_light_blue",
+  "textures": {
+    "all": "friendly_furnishings:block/blue_picnic",
+    "particle": "friendly_furnishings:block/blue_picnic",
+    "0": "friendly_furnishings:block/little_flower_blue_gingham",
+    "1": "friendly_furnishings:block/light_blue_plaid"
+  },
+  "render_type": "solid"
+}

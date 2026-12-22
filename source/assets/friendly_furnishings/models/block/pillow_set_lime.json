@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_lime",
+  "textures": {
+    "all": "friendly_furnishings:block/patch_quilt_lime",
+    "particle": "friendly_furnishings:block/patch_quilt_lime",
+    "0": "friendly_furnishings:block/patch_quilt_lime",
+    "1": "friendly_furnishings:block/lime_plaid"
+  },
+  "render_type": "solid"
+}

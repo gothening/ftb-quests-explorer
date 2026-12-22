@@ -1,0 +1,100 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:item/octopus_bucket"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "item": 0.0
+      },
+      "model": "spawn:item/octopus"
+    },
+    {
+      "predicate": {
+        "item": 0.01
+      },
+      "model": "spawn:item/octopus_bell"
+    },
+    {
+      "predicate": {
+        "item": 0.02
+      },
+      "model": "spawn:item/octopus_bowl"
+    },
+    {
+      "predicate": {
+        "item": 0.03
+      },
+      "model": "spawn:item/octopus_bucket"
+    },
+    {
+      "predicate": {
+        "item": 0.04
+      },
+      "model": "spawn:item/octopus_cauldron"
+    },
+    {
+      "predicate": {
+        "item": 0.05
+      },
+      "model": "spawn:item/octopus_flower_pot"
+    },
+    {
+      "predicate": {
+        "item": 0.06
+      },
+      "model": "spawn:item/octopus_glass_bottle"
+    },
+    {
+      "predicate": {
+        "item": 0.07,
+        "tooting": 0
+      },
+      "model": "spawn:item/octopus_goat_horn"
+    },
+    {
+      "predicate": {
+        "item": 0.07,
+        "tooting": 1
+      },
+      "model": "spawn:item/octopus_goat_horn_tooting"
+    },
+    {
+      "predicate": {
+        "item": 0.08
+      },
+      "model": "spawn:item/octopus_hopper"
+    },
+    {
+      "predicate": {
+        "item": 0.09
+      },
+      "model": "spawn:item/octopus_hopper_minecart"
+    },
+    {
+      "predicate": {
+        "item": 0.1
+      },
+      "model": "spawn:item/octopus_minecart"
+    },
+    {
+      "predicate": {
+        "item": 0.11
+      },
+      "model": "spawn:item/octopus_nautilus_shell"
+    },
+    {
+      "predicate": {
+        "item": 0.12
+      },
+      "model": "spawn:item/octopus_water_bucket"
+    },
+    {
+      "predicate": {
+        "item": 0.13
+      },
+      "model": "spawn:item/octopus_snail_shell"
+    }
+  ]
+}

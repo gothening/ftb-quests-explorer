@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/roses_floor_corner",
+  "textures": {
+    "all": "friendly_furnishings:block/roses_set",
+    "particle": "friendly_furnishings:block/roses_set",
+    "0": "friendly_furnishings:block/roses_set"
+  },
+  "render_type": "solid"
+}

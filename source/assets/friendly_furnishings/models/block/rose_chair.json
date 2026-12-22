@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/roses_chair_redo",
+  "textures": {
+    "all": "friendly_furnishings:block/roses_chair_redo",
+    "particle": "friendly_furnishings:block/roses_chair_redo",
+    "2": "friendly_furnishings:block/roses_chair_redo"
+  },
+  "render_type": "cutout"
+}

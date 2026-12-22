@@ -10,8 +10,145 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "3F55C241AAB4F414"
-	images: [ ]
-	order_index: 2
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC2221000000023"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000024"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000025"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 4.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000029"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000002A"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 5.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000002E"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000002F"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 6.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000033"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000034"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 7.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000038"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000039"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 8.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000003E"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000003F"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 9.5d
+			y: -3.48d
+		}
+	]
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -20,6 +157,7 @@
 				id: "ad_astra:jet_suit"
 			}
 			id: "3833C5ECB60F8F6A"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6974A765DD69B710"
@@ -35,6 +173,7 @@
 				id: "ad_astra:jet_suit_boots"
 			}
 			id: "7613AEAD90322E4C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3D4F10B3A520B1BE"
@@ -50,6 +189,7 @@
 				id: "ad_astra:jet_suit_helmet"
 			}
 			id: "0976C01946F63859"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3F990D450311C014"
@@ -65,6 +205,7 @@
 				id: "ad_astra:jet_suit_pants"
 			}
 			id: "32E78E941E297638"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0364328940CFD928"
@@ -80,6 +221,7 @@
 				id: "ad_astra:netherite_space_boots"
 			}
 			id: "04EBB2717F5DB75D"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "2DD469E4EC2A9524"
@@ -95,6 +237,7 @@
 				id: "ad_astra:netherite_space_helmet"
 			}
 			id: "078DA23AED273B3E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "77FA54114D900733"
@@ -110,6 +253,7 @@
 				id: "ad_astra:netherite_space_pants"
 			}
 			id: "6F5B5DF5FFAE92A8"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "43F9F86E31376E6A"
@@ -125,6 +269,7 @@
 				id: "ad_astra:netherite_space_suit"
 			}
 			id: "3BA5B092F583AD6F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "7F4BC2DF574DD1D2"
@@ -140,6 +285,7 @@
 				id: "ad_astra:space_boots"
 			}
 			id: "18AB44A4B87A66A4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5B5232F1871EFD70"
@@ -155,6 +301,7 @@
 				id: "ad_astra:space_helmet"
 			}
 			id: "2771EA074B074DC7"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "038942E3B9BDB6CF"
@@ -170,6 +317,7 @@
 				id: "ad_astra:space_pants"
 			}
 			id: "3B9B6058ADB0F30C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "42B4A881C0EF4CA4"
@@ -185,6 +333,7 @@
 				id: "ad_astra:space_suit"
 			}
 			id: "3627F27252B71FC5"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "46EDBA0AD01D906C"
@@ -200,6 +349,7 @@
 				id: "advanced_ae:quantum_boots"
 			}
 			id: "47E95467C2490234"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "30CBC1AC19956DDA"
@@ -215,6 +365,7 @@
 				id: "advanced_ae:quantum_chestplate"
 			}
 			id: "43F08F8E8C45ECA1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0AA19CD67610154B"
@@ -230,6 +381,7 @@
 				id: "advanced_ae:quantum_helmet"
 			}
 			id: "1AC3647AC524C7E8"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0814098D481AA1C8"
@@ -245,6 +397,7 @@
 				id: "advanced_ae:quantum_leggings"
 			}
 			id: "21992E0D76BE3950"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "1FB2E8AAD6E971B3"
@@ -260,6 +413,7 @@
 				id: "create:cardboard_boots"
 			}
 			id: "340EC2E30FBBD16A"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4B3AA0B9942B9346"
@@ -275,6 +429,7 @@
 				id: "create:cardboard_chestplate"
 			}
 			id: "3C595F981B71D468"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "59308E7A27219238"
@@ -290,6 +445,7 @@
 				id: "create:cardboard_helmet"
 			}
 			id: "3CE1037423532D45"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4AC7811EDE98B259"
@@ -305,6 +461,7 @@
 				id: "create:cardboard_leggings"
 			}
 			id: "09FA027F89EA1EAD"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3FA93F3F46D0C00F"
@@ -320,6 +477,7 @@
 				id: "draconicevolution:chaotic_chestpiece"
 			}
 			id: "3F705B9C60471D7E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "703DAA5BF7111A41"
@@ -335,6 +493,7 @@
 				id: "draconicevolution:draconic_chestpiece"
 			}
 			id: "521C67C7EDE03D01"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "017D4F69E950C909"
@@ -350,6 +509,7 @@
 				id: "draconicevolution:wyvern_chestpiece"
 			}
 			id: "4699FA6A9AD2748F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0335A21AF96D8AA6"
@@ -365,6 +525,7 @@
 				id: "kaleidoscope_cookery:farmer_boots"
 			}
 			id: "7ED1267D8406ED1E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0C970AD90695F356"
@@ -380,6 +541,7 @@
 				id: "kaleidoscope_cookery:farmer_chest_plate"
 			}
 			id: "3CFEBCC91953AEBB"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3416E82236744146"
@@ -395,6 +557,7 @@
 				id: "kaleidoscope_cookery:farmer_leggings"
 			}
 			id: "34E94B85D73E3848"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "626AA5CF2811C584"
@@ -410,6 +573,7 @@
 				id: "kaleidoscope_cookery:straw_hat"
 			}
 			id: "59285F9E602FACB1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3B831E79052EB852"
@@ -425,6 +589,7 @@
 				id: "kaleidoscope_cookery:straw_hat_flower"
 			}
 			id: "006DAE3F79C4B01F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "521EF9CAB53B38D9"
@@ -440,6 +605,7 @@
 				id: "l2complements:eternium_boots"
 			}
 			id: "4A282D78FFD02F2F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "14716EFF167900CA"
@@ -455,6 +621,7 @@
 				id: "l2complements:eternium_chestplate"
 			}
 			id: "55B7CFDD6767E58D"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "2CDFC8BA471EABFD"
@@ -470,6 +637,7 @@
 				id: "l2complements:eternium_helmet"
 			}
 			id: "034A1B18FF648BAC"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0680D5C2D2783D0A"
@@ -485,6 +653,7 @@
 				id: "l2complements:eternium_leggings"
 			}
 			id: "0539D866054E37B3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3695B117B2A344BB"
@@ -500,6 +669,7 @@
 				id: "l2complements:sculkium_boots"
 			}
 			id: "620ECFCEB5F98B66"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "08CBB5DEDDDFD88E"
@@ -515,6 +685,7 @@
 				id: "l2complements:sculkium_chestplate"
 			}
 			id: "21C27AA535401723"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "24BF61931A0055EB"
@@ -530,6 +701,7 @@
 				id: "l2complements:sculkium_helmet"
 			}
 			id: "787DFBD26ACCF13C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "7902CACF1A30127E"
@@ -545,6 +717,7 @@
 				id: "l2complements:sculkium_leggings"
 			}
 			id: "01BE9E62FEE5BE76"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "47CBFFCA39163325"
@@ -560,6 +733,7 @@
 				id: "l2complements:shulkerate_boots"
 			}
 			id: "1296D51E5951E01B"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0306644B1245B6E5"
@@ -575,6 +749,7 @@
 				id: "l2complements:shulkerate_chestplate"
 			}
 			id: "30DA531435FC9773"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "62453980087E7CEC"
@@ -590,6 +765,7 @@
 				id: "l2complements:shulkerate_helmet"
 			}
 			id: "15BDE1087758E2F1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "2A00F97C3DF4F636"
@@ -605,6 +781,7 @@
 				id: "l2complements:shulkerate_leggings"
 			}
 			id: "63A4D24321D59F66"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "34E7D5502514D711"
@@ -620,6 +797,7 @@
 				id: "l2complements:totemic_gold_boots"
 			}
 			id: "209E8A78CC1677E1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6D2F935AC4686BE4"
@@ -635,6 +813,7 @@
 				id: "l2complements:totemic_gold_helmet"
 			}
 			id: "504B762581D3E7EA"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "53D195A11A9A0437"
@@ -650,6 +829,7 @@
 				id: "l2complements:totemic_gold_leggings"
 			}
 			id: "05E97E3F62262DAB"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4B00B6350C848C2B"
@@ -665,6 +845,7 @@
 				id: "mekanism:hazmat_boots"
 			}
 			id: "4B512151326572D9"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "542AD599DDBE4CF7"
@@ -680,6 +861,7 @@
 				id: "mekanism:hazmat_gown"
 			}
 			id: "7046041DF3142653"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "709BA3D84010CF7B"
@@ -695,6 +877,7 @@
 				id: "mekanism:hazmat_mask"
 			}
 			id: "592E3A2D7D9381DD"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "57ADA640F15E5B9A"
@@ -710,6 +893,7 @@
 				id: "mekanism:hazmat_pants"
 			}
 			id: "3464E3291885EF0E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0BB0D3D76B562C4E"
@@ -725,6 +909,7 @@
 				id: "mekanism:mekasuit_bodyarmor"
 			}
 			id: "550511EF6BE7A7F0"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "54E6E50870A274D3"
@@ -740,6 +925,7 @@
 				id: "mekanism:mekasuit_boots"
 			}
 			id: "54B8EF9EAE893A87"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "161B556DBCBCEE4F"
@@ -755,6 +941,7 @@
 				id: "mekanism:mekasuit_helmet"
 			}
 			id: "4A24F0B89B6017B7"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "71F6F88722456323"
@@ -770,6 +957,7 @@
 				id: "mekanism:mekasuit_pants"
 			}
 			id: "329F91AA25858923"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4D043F08DE8091CC"
@@ -785,6 +973,7 @@
 				id: "minecraft:chainmail_boots"
 			}
 			id: "0398C6140B08A707"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "731D515B27C1C0A5"
@@ -800,6 +989,7 @@
 				id: "minecraft:chainmail_chestplate"
 			}
 			id: "139DF7D89B32DB70"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4299990AA3C4D7F2"
@@ -815,6 +1005,7 @@
 				id: "minecraft:chainmail_helmet"
 			}
 			id: "7C229E8E0E34438F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "03C94F3A3AC4F1A6"
@@ -830,6 +1021,7 @@
 				id: "minecraft:chainmail_leggings"
 			}
 			id: "0682B71255F27646"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "1E9B7165F5696671"
@@ -845,6 +1037,7 @@
 				id: "minecraft:diamond_boots"
 			}
 			id: "089CBF919F6EB3D4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5D9DDDE090DEE623"
@@ -860,6 +1053,7 @@
 				id: "minecraft:diamond_chestplate"
 			}
 			id: "4952857DD7FB4034"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5C6995D4CF67C0F1"
@@ -875,6 +1069,7 @@
 				id: "minecraft:diamond_helmet"
 			}
 			id: "2E18E10D952CF4EC"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "44A305E360FF4962"
@@ -890,6 +1085,7 @@
 				id: "minecraft:diamond_leggings"
 			}
 			id: "4CB1DD11E2F2F186"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "38FF52CDB9971EF8"
@@ -905,6 +1101,7 @@
 				id: "minecraft:golden_boots"
 			}
 			id: "28572B48464856F4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6F5FF3D6D7C085E9"
@@ -920,6 +1117,7 @@
 				id: "minecraft:golden_chestplate"
 			}
 			id: "63B5FF51438A2FE3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "51E1E4D536AAE748"
@@ -935,6 +1133,7 @@
 				id: "minecraft:golden_helmet"
 			}
 			id: "5275DE6EB0928CA3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "1A13617B7B06A196"
@@ -950,6 +1149,7 @@
 				id: "minecraft:golden_leggings"
 			}
 			id: "3ED1E2F5B1D0D1D0"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6E5556DF3E111978"
@@ -965,6 +1165,7 @@
 				id: "minecraft:iron_boots"
 			}
 			id: "410371A102B07222"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4201641E837A885E"
@@ -980,6 +1181,7 @@
 				id: "minecraft:iron_chestplate"
 			}
 			id: "5AE9967B0E44AA96"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "7204155C63724748"
@@ -995,6 +1197,7 @@
 				id: "minecraft:iron_helmet"
 			}
 			id: "31203C06BF1FFC88"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5B21531E5B6C3833"
@@ -1010,6 +1213,7 @@
 				id: "minecraft:iron_leggings"
 			}
 			id: "29B20E524310A93F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4279B75C18087B4B"
@@ -1025,6 +1229,7 @@
 				id: "minecraft:leather_boots"
 			}
 			id: "35261C9F0E6F91A3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6289B82F07A45209"
@@ -1040,6 +1245,7 @@
 				id: "minecraft:leather_chestplate"
 			}
 			id: "4B34EA319C8EB4DE"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6F6A6ACBAD67471B"
@@ -1055,6 +1261,7 @@
 				id: "minecraft:leather_helmet"
 			}
 			id: "2EDF3F08B24E3C19"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "1990C679DF6D2592"
@@ -1070,6 +1277,7 @@
 				id: "minecraft:leather_leggings"
 			}
 			id: "48258C504569F9E3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6BCB9023C6414CE4"
@@ -1085,6 +1293,7 @@
 				id: "minecraft:netherite_boots"
 			}
 			id: "7DC6D23E72F47D59"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6AA764C0BDDB65B2"
@@ -1100,6 +1309,7 @@
 				id: "minecraft:netherite_chestplate"
 			}
 			id: "75571347904EAC06"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4CE35D92FBF5C8F4"
@@ -1115,6 +1325,7 @@
 				id: "minecraft:netherite_helmet"
 			}
 			id: "3C18D364E5BA9452"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "030E369F4E75D6FD"
@@ -1130,6 +1341,7 @@
 				id: "minecraft:netherite_leggings"
 			}
 			id: "6A39C22EA5226082"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5589E60085837477"
@@ -1145,6 +1357,7 @@
 				id: "oritech:exo_boots"
 			}
 			id: "15881EDB138B40AD"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "230094DE90D6A8B7"
@@ -1160,6 +1373,7 @@
 				id: "oritech:exo_chestplate"
 			}
 			id: "4ABBE18D5A1227B3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "42DE8FA1224CEE27"
@@ -1175,6 +1389,7 @@
 				id: "oritech:exo_helmet"
 			}
 			id: "2CCD9927D7AA1428"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "12A458327D9201C7"
@@ -1190,6 +1405,7 @@
 				id: "oritech:exo_leggings"
 			}
 			id: "233B370F8CB8DE90"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4580F4A0E35DC36F"
@@ -1205,6 +1421,7 @@
 				id: "primogemcraft:mora_boots"
 			}
 			id: "7575081F0D4E1A88"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "57F5C4134522ECE4"
@@ -1220,6 +1437,7 @@
 				id: "primogemcraft:mora_chestplate"
 			}
 			id: "5677F39184BE1254"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "488A371B9BE01FA1"
@@ -1235,6 +1453,7 @@
 				id: "primogemcraft:mora_helmet"
 			}
 			id: "331510908707FCC9"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "2D07D789C703A1C7"
@@ -1250,6 +1469,7 @@
 				id: "projecte:gem_boots"
 			}
 			id: "43241D3971578003"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "06D8FF0F1B9953BE"
@@ -1265,6 +1485,7 @@
 				id: "projecte:gem_chestplate"
 			}
 			id: "2BEC4A3691F55675"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "68C29A57515C29F0"
@@ -1280,6 +1501,7 @@
 				id: "projecte:gem_helmet"
 			}
 			id: "7359262CAFD943E3"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "238C50E0834F1C68"
@@ -1295,6 +1517,7 @@
 				id: "projecte:gem_leggings"
 			}
 			id: "01100695CA6ACB4D"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "339CEF04BC1D4C4F"
@@ -1310,6 +1533,7 @@
 				id: "twilightforest:arctic_boots"
 			}
 			id: "41D03D63DE9728C5"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0DD7124BA7036D95"
@@ -1325,6 +1549,7 @@
 				id: "twilightforest:arctic_chestplate"
 			}
 			id: "0EACE342A6B8364A"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "53F8E51CA4140207"
@@ -1340,6 +1565,7 @@
 				id: "twilightforest:arctic_helmet"
 			}
 			id: "34549AF6DBBC1D2F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6BA17937A27877F2"
@@ -1355,6 +1581,7 @@
 				id: "twilightforest:arctic_leggings"
 			}
 			id: "34C682D5D6BC1CB8"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0987C5843F53CAA6"
@@ -1370,6 +1597,7 @@
 				id: "twilightforest:fiery_boots"
 			}
 			id: "3B35A968666011A8"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "62FECFBB90E52F1F"
@@ -1385,6 +1613,7 @@
 				id: "twilightforest:fiery_chestplate"
 			}
 			id: "347EB23B227A4A30"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "51608B06A734FCC5"
@@ -1400,6 +1629,7 @@
 				id: "twilightforest:fiery_helmet"
 			}
 			id: "0F0DD8A5CED29E34"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0CEB2DAC20D1A8DD"
@@ -1415,6 +1645,7 @@
 				id: "twilightforest:fiery_leggings"
 			}
 			id: "43FEE81633E3A489"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "65F785B4C3EFAF70"
@@ -1430,6 +1661,7 @@
 				id: "twilightforest:ironwood_boots"
 			}
 			id: "0CB84F5DCF64129A"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "152E4DB7CDDD86CE"
@@ -1445,6 +1677,7 @@
 				id: "twilightforest:ironwood_chestplate"
 			}
 			id: "4D6E5F10C77D590F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "06344103839433EB"
@@ -1460,6 +1693,7 @@
 				id: "twilightforest:ironwood_helmet"
 			}
 			id: "6A4B221F9117308C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4F380F23E7D73632"
@@ -1475,6 +1709,7 @@
 				id: "twilightforest:ironwood_leggings"
 			}
 			id: "4A57D2AF4E26AC7D"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "7D88D865B00CF8D3"
@@ -1490,6 +1725,7 @@
 				id: "twilightforest:knightmetal_boots"
 			}
 			id: "3C1F1898D1F0F1E4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "51EB09688FB2CB01"
@@ -1505,6 +1741,7 @@
 				id: "twilightforest:knightmetal_chestplate"
 			}
 			id: "6D6C5F2BC4BFD4E4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "13FD081D61182481"
@@ -1520,6 +1757,7 @@
 				id: "twilightforest:knightmetal_helmet"
 			}
 			id: "29980B4976E9FB07"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "04C5DD4AECABA1FF"
@@ -1535,6 +1773,7 @@
 				id: "twilightforest:knightmetal_leggings"
 			}
 			id: "445926D5064AB8CA"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "535772EC792E2C6B"
@@ -1550,6 +1789,7 @@
 				id: "twilightforest:naga_chestplate"
 			}
 			id: "3B26C1FC29761825"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4B399F6E8C37BDA7"
@@ -1565,6 +1805,7 @@
 				id: "twilightforest:naga_leggings"
 			}
 			id: "250AB3A162C134AB"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "15997A83B72CA424"
@@ -1580,6 +1821,7 @@
 				id: "twilightforest:phantom_chestplate"
 			}
 			id: "2BDA34393E92E9B0"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0BC3EAEC93C98553"
@@ -1595,6 +1837,7 @@
 				id: "twilightforest:phantom_helmet"
 			}
 			id: "7E886E31CB3BDF9B"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4634FB09EE4AB79D"
@@ -1610,6 +1853,7 @@
 				id: "twilightforest:steeleaf_boots"
 			}
 			id: "79E26CCE75D155F1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6BFFF62921382A20"
@@ -1625,6 +1869,7 @@
 				id: "twilightforest:steeleaf_chestplate"
 			}
 			id: "59B1ABD5B65BCA00"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4CBA3D97EF5C1B01"
@@ -1640,6 +1885,7 @@
 				id: "twilightforest:steeleaf_helmet"
 			}
 			id: "56F9BF50B6AED8A9"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "21EFD1A5233B1F43"
@@ -1655,6 +1901,7 @@
 				id: "twilightforest:steeleaf_leggings"
 			}
 			id: "74E4B9C9CD39D2C5"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "18C8D3C2E3FF7A8D"
@@ -1670,6 +1917,7 @@
 				id: "twilightforest:travellers_belt"
 			}
 			id: "2DDDBFCF4053006B"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "1549E75748254178"
@@ -1685,6 +1933,7 @@
 				id: "twilightforest:travellers_boots"
 			}
 			id: "3A8FA0F735C81B39"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "040AF0C6009F100A"
@@ -1700,6 +1949,7 @@
 				id: "twilightforest:travellers_gloves"
 			}
 			id: "3E1C9722C4F11C1A"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "0DA66D68E82F124C"
@@ -1715,6 +1965,7 @@
 				id: "twilightforest:travellers_goggles"
 			}
 			id: "03ED7598A5DB365C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "7C10CD1B53197761"
@@ -1730,6 +1981,7 @@
 				id: "twilightforest:travellers_vest"
 			}
 			id: "0088C08D13FA39BB"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4DFFB116523C53A1"
@@ -1745,6 +1997,7 @@
 				id: "twilightforest:travellers_wings"
 			}
 			id: "1065C01FDBF5F6A0"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "2E8E7C3F4AAE58C3"
@@ -1752,7 +2005,7 @@
 				type: "item"
 			}]
 			x: 20.5d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -1760,6 +2013,7 @@
 				id: "twilightforest:yeti_boots"
 			}
 			id: "28B75EF92B13489F"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "17D37FBA81623404"
@@ -1775,6 +2029,7 @@
 				id: "twilightforest:yeti_chestplate"
 			}
 			id: "1276D636FC9B37C4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "474B49BA6600A6FB"
@@ -1790,6 +2045,7 @@
 				id: "twilightforest:yeti_helmet"
 			}
 			id: "08B56B505A481819"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4508EF3A7623D1A3"
@@ -1805,6 +2061,7 @@
 				id: "allthemodium:unobtainium_helmet"
 			}
 			id: "19797AAA6F5F200E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "26F8BF77E9801AAC"
@@ -1820,6 +2077,7 @@
 				id: "allthemodium:unobtainium_chestplate"
 			}
 			id: "042894622A171B54"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "320C868A907D877E"
@@ -1835,6 +2093,7 @@
 				id: "allthemodium:unobtainium_boots"
 			}
 			id: "5453358252BF6949"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "415F6C959E98AA30"
@@ -1850,6 +2109,7 @@
 				id: "allthemodium:unobtainium_leggings"
 			}
 			id: "11005476B7C15058"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5CD5FC6E4076F607"
@@ -1865,6 +2125,7 @@
 				id: "allthemodium:vibranium_leggings"
 			}
 			id: "687895B53C4F52BD"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "63F9C221F1EA0919"
@@ -1880,6 +2141,7 @@
 				id: "allthemodium:vibranium_helmet"
 			}
 			id: "167076E6EDC7E657"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5EDC3E04B7173ECB"
@@ -1895,6 +2157,7 @@
 				id: "allthemodium:vibranium_chestplate"
 			}
 			id: "28C1E2351C3D6697"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "53EB6D290F2CFCCA"
@@ -1910,6 +2173,7 @@
 				id: "allthemodium:vibranium_boots"
 			}
 			id: "6520320376B860A1"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5DA9B202470F9CB1"
@@ -1925,6 +2189,7 @@
 				id: "allthemodium:allthemodium_chestplate"
 			}
 			id: "493E1B189B1B566E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6CC0009127FD09B6"
@@ -1940,6 +2205,7 @@
 				id: "allthemodium:allthemodium_leggings"
 			}
 			id: "5F3249FEC307297B"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6C71AA1BEE645A22"
@@ -1955,6 +2221,7 @@
 				id: "allthemodium:allthemodium_helmet"
 			}
 			id: "2A7E7E06338D6D0C"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "50FDFFF61CD6EF4B"
@@ -1970,6 +2237,7 @@
 				id: "allthemodium:allthemodium_boots"
 			}
 			id: "0947A0E5D5AB50C7"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "6754324644DA129F"
@@ -1985,6 +2253,7 @@
 				id: "twilightforest:yeti_leggings"
 			}
 			id: "66A5519EC264B0C8"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "3B26ABC50E3BA879"
@@ -2000,6 +2269,7 @@
 				id: "primogemcraft:mora_leggings"
 			}
 			id: "379F2A198ED68408"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "73985E4FB73B8404"
@@ -2015,6 +2285,7 @@
 				id: "l2complements:totemic_gold_chestplate"
 			}
 			id: "28E8187E55886F19"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "4B3ABFACAB90DFCF"
@@ -2030,6 +2301,7 @@
 				id: "l2complements:poseidite_leggings"
 			}
 			id: "4BC5A2788C349650"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "09227F6157D94321"
@@ -2045,6 +2317,7 @@
 				id: "l2complements:poseidite_helmet"
 			}
 			id: "2034738B0175C41E"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "38DADF1015618A33"
@@ -2060,6 +2333,7 @@
 				id: "l2complements:poseidite_chestplate"
 			}
 			id: "2A1CB3F5D255AAE4"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "59EEF1F3C871B81F"
@@ -2075,6 +2349,7 @@
 				id: "l2complements:poseidite_boots"
 			}
 			id: "331ADD19DF2F2FD0"
+			tags: ["atlas"]
 			tasks: [{
 				consume_items: false
 				id: "5C89F1B4C8583E87"
@@ -2090,6 +2365,7 @@
 				id: "enderscape:drift_leggings"
 			}
 			id: "504AAEE15F90D0EB"
+			tags: ["atlas"]
 			tasks: [{
 				id: "207956C0222A4BB2"
 				item: { count: 1, id: "enderscape:drift_leggings" }
@@ -2141,6 +2417,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "5FAF7C00AC27370F"
+			tags: ["atlas"]
 			tasks: [{
 				id: "21FF13D4B1CAB3CE"
 				item: { count: 1, id: "thetitansneo:harcadium_helmet" }
@@ -2152,6 +2429,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "4CECBEBF4FCA0A98"
+			tags: ["atlas"]
 			tasks: [{
 				id: "0CF5B604DE0592F5"
 				item: { components: { "minecraft:custom_data": { SolsItemRarity: "UNCOMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATK_PERCENT", MainStatValue: 7.0d, RerollCount: 0, Seed: -993108717638084448L, SubStats: [{ Type: "DEF_FLAT", Upgrades: 0, Value: 0.5d }], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_chestplate" }
@@ -2163,6 +2441,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "28372092490E8680"
+			tags: ["atlas"]
 			tasks: [{
 				id: "6D8C5863CF2073D3"
 				item: { components: { "minecraft:custom_data": { SolsItemRarity: "RARE", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "ATK_FLAT", MainStatValue: 1.0d, RerollCount: 0, Seed: 4942483600764926368L, SubStats: [ { Type: "MOVEMENT_SPEED", Upgrades: 0, Value: 1.5d }, { Type: "CRIT_DAMAGE", Upgrades: 0, Value: 7.0d } ], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_leggings" }
@@ -2174,6 +2453,7 @@
 		{
 			entity_vis_size: 1.0f
 			id: "7EC1217C462CA59E"
+			tags: ["atlas"]
 			tasks: [{
 				id: "6057801844D5DF61"
 				item: { components: { "minecraft:custom_data": { SolsItemRarity: "COMMON", SolsRelicData: { Ascended: 0b, AscensionLevel: 0, Level: 0, MainStat: "HP_FLAT", MainStatValue: 3.0d, RerollCount: 0, Seed: -2617493883245411980L, SubStats: [ ], XP: 0 } } }, count: 1, id: "thetitansneo:harcadium_boots" }
@@ -2181,6 +2461,223 @@
 			}]
 			x: 2.5d
 			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13E0F5809AAB5E93"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4BAC5CF683B58A31"
+				item: { count: 1, id: "oritech:jetpack" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "75825C882D0208B5"
+			tags: ["atlas"]
+			tasks: [{
+				id: "393D14D168D252FA"
+				item: { count: 1, id: "create:copper_diving_boots" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000026"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC2221000000028"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000027"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000002B"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC222100000002D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000002C"
+				target: 30
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000030"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC2221000000032"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000031"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000035"
+			optional: true
+			rewards: [{
+				count: 40
+				id: "6AC2221000000037"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000036"
+				target: 70
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000003A"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC222100000003C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC222100000003D"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC222100000003B"
+				target: 100
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank6.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000040"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC2221000000042"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6AC2221000000043"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AC2221000000044"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC2221000000041"
+				target: 130
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 9.5d
+			y: -2.5d
 		}
 	]
 }

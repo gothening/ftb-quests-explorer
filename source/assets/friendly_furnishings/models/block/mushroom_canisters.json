@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/canisters_mushroom",
+  "textures": {
+    "all": "friendly_furnishings:block/canisters_mushroom",
+    "particle": "friendly_furnishings:block/canisters_mushroom",
+    "0": "friendly_furnishings:block/canisters_mushroom"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:item/sea_bunny"
+  },
+  "overrides": [
+    {
+      "predicate": {"variant": 1},
+      "model": "spawn:item/block_entity_variants/sea_bunny_dmca"
+    },
+    {
+      "predicate": {"variant": 2},
+      "model": "spawn:item/block_entity_variants/sea_bunny_matcha"
+    },
+    {
+      "predicate": {"variant": 3},
+      "model": "spawn:item/block_entity_variants/sea_bunny_splotched"
+    },
+    {
+      "predicate": {"variant": 4},
+      "model": "spawn:item/block_entity_variants/sea_bunny_chorus"
+    },
+    {
+      "predicate": {"variant": 5},
+      "model": "spawn:item/block_entity_variants/sea_bunny_pepper"
+    },
+    {
+      "predicate": {"variant": 6},
+      "model": "spawn:item/block_entity_variants/sea_bunny_banana"
+    }
+  ]
+}

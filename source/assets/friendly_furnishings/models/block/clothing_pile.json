@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/clothing_pile_bright",
+  "textures": {
+    "all": "friendly_furnishings:block/clothes_rack_bright",
+    "particle": "friendly_furnishings:block/clothes_rack_bright",
+    "0": "friendly_furnishings:block/clothes_rack_bright"
+  },
+  "render_type": "solid"
+}

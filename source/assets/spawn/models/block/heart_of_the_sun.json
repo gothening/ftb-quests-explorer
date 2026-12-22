@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "spawn:block/heart_of_the_sun",
+    "side": "spawn:block/heart_of_the_sun_side",
+    "bottom": "spawn:block/heart_of_the_sun_bottom"
+  }
+}

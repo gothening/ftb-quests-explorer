@@ -56,14 +56,14 @@ test("loads the full real quest directory with global indexes", () => {
   assert.equal(book.chapters.length, 30);
   assert.equal(book.chapterGroups.length, 5);
   assert.equal(book.rewardTables.length, 13);
-  assert.equal(book.quests.length, 2929);
-  assert.equal(book.tasks.length, 3524);
-  assert.equal(book.rewards.length, 1981);
+  assert.equal(book.quests.length, 3583);
+  assert.equal(book.tasks.length, 4248);
+  assert.equal(book.rewards.length, 2493);
   assert.equal(book.questLinks.length, 11);
-  assert.equal(book.images.length, 86);
+  assert.equal(book.images.length, 294);
   assert.equal(book.metadata.parseErrors.length, 0);
   assert.equal(book.dependencyGraph.findMissingDependencies().length, 2);
-  assert.equal(book.dependencyGraph.getCrossChapterDependencies().length, 13);
+  assert.equal(book.dependencyGraph.getCrossChapterDependencies().length, 12);
   assert.equal(
     book.getRewardTable("1038066006360480407").id,
     "0E67F3886A865A97"

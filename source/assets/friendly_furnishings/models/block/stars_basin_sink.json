@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/sink_stars",
+  "textures": {
+    "all": "friendly_furnishings:block/basin_sink_stars",
+    "particle": "friendly_furnishings:block/basin_sink_stars",
+    "3": "friendly_furnishings:block/basin_sink_stars"
+  },
+  "render_type": "cutout"
+}

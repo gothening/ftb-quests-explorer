@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/lemon_plaid",
+    "particle": "friendly_furnishings:block/lemon_plaid"
+  },
+  "render_type": "solid"
+}

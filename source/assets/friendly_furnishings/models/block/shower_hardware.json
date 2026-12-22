@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/shower_hardware",
+  "textures": {
+    "all": "friendly_furnishings:block/shower_hardware",
+    "particle": "friendly_furnishings:block/shower_hardware",
+    "0": "friendly_furnishings:block/shower_hardware"
+  },
+  "render_type": "solid"
+}

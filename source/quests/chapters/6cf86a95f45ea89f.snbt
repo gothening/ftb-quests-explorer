@@ -1,0 +1,1031 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6cf86a95f45ea89f"
+	group: "64455473278BA5BB"
+	icon: {
+		id: "minecraft:music_disc_13"
+	}
+	id: "6CF86A95F45EA89F"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC222100000010B"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000010C"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000010D"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 0.0d
+			y: -3.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000111"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000112"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 1.0d
+			y: -3.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000116"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000117"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 2.0d
+			y: -3.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000011B"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000011C"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 3.0d
+			y: -3.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000120"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000121"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 4.0d
+			y: -3.98d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "63532162B939EA9B"
+			tags: ["atlas"]
+			tasks: [{
+				id: "605B9A8C1E5CEB9E"
+				item: { count: 1, id: "twilightforest:music_disc_wayfarer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68A57B48F7667FD3"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6344948FE51636D3"
+				item: { count: 1, id: "twilightforest:music_disc_thread" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "624C9CA3B80C1402"
+			tags: ["atlas"]
+			tasks: [{
+				id: "63930EF30BE4F5AD"
+				item: { count: 1, id: "twilightforest:music_disc_superstitious" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6AA0808A48FB2800"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6B22E63563C87393"
+				item: { count: 1, id: "twilightforest:music_disc_steps" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64827C3E1B97AB89"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6A59EA7A60483B88"
+				item: { count: 1, id: "twilightforest:music_disc_radiance" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65F3CF85985C195C"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6458679BDFC2644A"
+				item: { count: 1, id: "twilightforest:music_disc_motion" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66C5BD31D9D9CCCD"
+			tags: ["atlas"]
+			tasks: [{
+				id: "63AEEBF959EDE076"
+				item: { count: 1, id: "twilightforest:music_disc_maker" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64D831479F814418"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6FF6A3487CD63026"
+				item: { count: 1, id: "twilightforest:music_disc_home" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6C0E0D424053C2FE"
+			tags: ["atlas"]
+			tasks: [{
+				id: "61A28BBD00E04CF5"
+				item: { count: 1, id: "twilightforest:music_disc_findings" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "65584365B6D645A7"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6179FB51BE3829A6"
+				item: { count: 1, id: "spawn:music_disc_water_horse" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A1BF5E6DF557CAC"
+			tags: ["atlas"]
+			tasks: [{
+				id: "68C45F690764616B"
+				item: { count: 1, id: "spawn:music_disc_rot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61C7033FF8743D47"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6FCD539DF540A44D"
+				item: { count: 1, id: "spawn:music_disc_rain" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6CF055E7503E3CA3"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6CA4C49D7A2B9366"
+				item: { count: 1, id: "spawn:music_disc_jammed" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "60408D83621F5D8B"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6CC5BFCB74D2999B"
+				item: { count: 1, id: "spawn:music_disc_dally" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "671BAA3CCD2B5C2A"
+			tags: ["atlas"]
+			tasks: [{
+				id: "615F1077D2BC644D"
+				item: { count: 1, id: "spawn:music_disc_barbaric" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6300722E2CFDF9BE"
+			tags: ["atlas"]
+			tasks: [{
+				id: "61CD8D6DC1FD4A10"
+				item: { count: 1, id: "primogemcraft:take_the_journey" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6953AAC9C97C6E09"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6256125D1F8956CF"
+				item: { count: 1, id: "primogemcraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69DCC5DF71E16408"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6530219B3E497FA7"
+				item: { count: 1, id: "nomansland:music_disc_guidance" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A95941F63928FC6"
+			tags: ["atlas"]
+			tasks: [{
+				id: "601B580BD26C905F"
+				item: { count: 1, id: "naturalist:music_disc_wild_ones" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "60A05D84A6823704"
+			tags: ["atlas"]
+			tasks: [{
+				id: "614C2A8884862091"
+				item: { count: 1, id: "naturalist:music_disc_death_by_hogs" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6E7989A3F27D4568"
+			tags: ["atlas"]
+			tasks: [{
+				id: "60E36B04E07F5A4C"
+				item: { count: 1, id: "minecraft:music_disc_ward" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "604120BE8F8760CE"
+			tags: ["atlas"]
+			tasks: [{
+				id: "624B365F3D7E496F"
+				item: { count: 1, id: "minecraft:music_disc_wait" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "610064E931924CD2"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6EA3CD28F3E6B1DF"
+				item: { count: 1, id: "minecraft:music_disc_strad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "663B7E2899CB45E5"
+			tags: ["atlas"]
+			tasks: [{
+				id: "69EBF650FDEA1311"
+				item: { count: 1, id: "minecraft:music_disc_stal" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "634C11A6A45B0A38"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6E0A1A5D97B19E20"
+				item: { count: 1, id: "minecraft:music_disc_relic" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "67B97AEBD4DA71A7"
+			tags: ["atlas"]
+			tasks: [{
+				id: "640AD6134CBD229C"
+				item: { count: 1, id: "minecraft:music_disc_precipice" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F3033C388E0D2FD"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6F792FFD3A1853A8"
+				item: { count: 1, id: "minecraft:music_disc_pigstep" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62AD9CCCEED5DD18"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6E35414D45E2C1FA"
+				item: { count: 1, id: "minecraft:music_disc_otherside" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6BBA0AB46753FC60"
+			tags: ["atlas"]
+			tasks: [{
+				id: "66A2423DCC84B1E6"
+				item: { count: 1, id: "minecraft:music_disc_mellohi" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6525289AA8D151F0"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6E64FFE2A2E4908D"
+				item: { count: 1, id: "minecraft:music_disc_mall" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6EDFD7FA407A0AC1"
+			tags: ["atlas"]
+			tasks: [{
+				id: "60AD42AE6AB8BD8C"
+				item: { count: 1, id: "minecraft:music_disc_far" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "66EA18637EDE3341"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6B76019499B7481B"
+				item: { count: 1, id: "minecraft:music_disc_creator_music_box" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6D5B1C2FF94C3E42"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6329A5FF914F7FF3"
+				item: { count: 1, id: "minecraft:music_disc_creator" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "63E869ACD1B29E91"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6033F44EB960C94C"
+				item: { count: 1, id: "minecraft:music_disc_chirp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6513D564C574B079"
+			tags: ["atlas"]
+			tasks: [{
+				id: "61BF3243AEFA19B9"
+				item: { count: 1, id: "minecraft:music_disc_cat" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6D82859A6508911A"
+			tags: ["atlas"]
+			tasks: [{
+				id: "659D61D040B742F8"
+				item: { count: 1, id: "minecraft:music_disc_blocks" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6ACF9F63AC2F62EF"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6FDC5C681A5F4CB4"
+				item: { count: 1, id: "minecraft:music_disc_5" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "60D0645F65CBE502"
+			tags: ["atlas"]
+			tasks: [{
+				id: "69A3475D15DAD330"
+				item: { count: 1, id: "minecraft:music_disc_13" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "667D4DD5EDAB9DA5"
+			tags: ["atlas"]
+			tasks: [{
+				id: "60DFC43B7CED7E68"
+				item: { count: 1, id: "minecraft:music_disc_11" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6361F917570290F2"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6B5F9311A06CC4B0"
+				item: { count: 1, id: "happy_ghast_legacy:music_disc_tears" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6DD3D1793E5FA67F"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6F20CDA7C4DB1C1C"
+				item: { count: 1, id: "enderscape:music_disc_glare" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "67351948661B4BE0"
+			tags: ["atlas"]
+			tasks: [{
+				id: "60152FE171832875"
+				item: { count: 1, id: "enderscape:music_disc_decay" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6067394750903DA7"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6C9555E0DF88F421"
+				item: { count: 1, id: "enderscape:music_disc_bliss" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "663B925AC7126EFF"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6B4DA1C80A59F568"
+				item: { count: 1, id: "create_connected:music_disc_interlude" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6620DB5D6707FCF1"
+			tags: ["atlas"]
+			tasks: [{
+				id: "60A47652E9346839"
+				item: { count: 1, id: "create_connected:music_disc_elevator" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BF85B461B2E5E23"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0077FB6280E2A8DF"
+				item: { count: 1, id: "oneiricconcept:surpriseboxforgoodorbad" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E3C5B000EA723DC"
+			tags: ["atlas"]
+			tasks: [{
+				id: "26FB5A91BCBCF5D7"
+				item: { count: 1, id: "primogemcraft:salty_moon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "543802E5FFD305D7"
+			tags: ["atlas"]
+			tasks: [{
+				id: "7E921B5E1BD9AA55"
+				item: { count: 1, id: "primogemcraft:village_surrounded_by_green" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "515DF5FA5F41F07D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "283AA6343B106509"
+				item: { count: 1, id: "primogemcraft:the_village_no_longer_young" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0EED4D96C96D4F7D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "44A83004C6521374"
+				item: { count: 1, id: "primogemcraft:space_walk" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "073F9E13D4EFB737"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4DE880D3B3AB37CC"
+				item: { count: 1, id: "primogemcraft:hakushins_lullaby" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61D26985567EA383"
+			tags: ["atlas"]
+			tasks: [{
+				id: "422B6D9BF896FC85"
+				item: { count: 1, id: "primogemcraft:chasing_starlight_with_you" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "743691BAA1761625"
+			tags: ["atlas"]
+			tasks: [{
+				id: "7A4B9F70036E8475"
+				item: { count: 1, id: "primogemcraft:ballad_of_many_waters" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6BBD5DFC48AFEF4D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4655A1777E80B3CA"
+				item: { count: 1, id: "primogemcraft:a_day_of_hope" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "206BF1C25552959D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6A2A2D2CA882C1C7"
+				item: { count: 1, id: "quark:music_disc_endermosh" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3E9EF3028EA9D237"
+			tags: ["atlas"]
+			tasks: [{
+				id: "27731A5165E9B6BA"
+				item: { count: 1, id: "quark:music_disc_drips" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "505356832AFCAED9"
+			tags: ["atlas"]
+			tasks: [{
+				id: "50BF61E8389B5E1F"
+				item: { count: 1, id: "quark:music_disc_crickets" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B45475C31D5390B"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0D43B60D1FE5D48B"
+				item: { count: 1, id: "quark:music_disc_chatter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2CB81F202A9355E4"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1F9E5FCB4D0DF9E2"
+				item: { count: 1, id: "quark:music_disc_clock" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "769FF9B1B4E15356"
+			tags: ["atlas"]
+			tasks: [{
+				id: "38C1E884878BEEA2"
+				item: { count: 1, id: "quark:music_disc_fire" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1E6FE2789498C668"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6E9734CC38E2C51C"
+				item: { count: 1, id: "quark:music_disc_ocean" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2A5B3CBB8F9D9249"
+			tags: ["atlas"]
+			tasks: [{
+				id: "26B63750959C1CCB"
+				item: { count: 1, id: "quark:music_disc_wind" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4FDF236F68C57A1C"
+			tags: ["atlas"]
+			tasks: [{
+				id: "08AAF8191023B2D4"
+				item: { count: 1, id: "quark:music_disc_rain" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000010E"
+			optional: true
+			rewards: [{
+				id: "484A6CF8E5218BFE"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_pass"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000010F"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000113"
+			optional: true
+			rewards: [{
+				id: "5B91254E55E3BC53"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_special_pass"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000114"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000118"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "13D6E02F7F798D5E"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_pass"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000119"
+				target: 30
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000011D"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "2D751E41C4F8D8AA"
+				item: {
+					count: 1
+					id: "trailblazer:star_rail_special_pass"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000011E"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000122"
+			optional: true
+			rewards: [
+				{
+					count: 5
+					id: "69D404048D1905B7"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_special_pass"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3C50C5492812BC6F"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_pass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC2221000000123"
+				target: 60
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+	]
+}

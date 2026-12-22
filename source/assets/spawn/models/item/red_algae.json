@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:block/red_algae_dry"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [ 0, -90, 25 ],
+      "translation": [ 1.13, 6, 1.13],
+      "scale": [ 0.68, 0.68, 0.68 ]
+    }
+  }
+}

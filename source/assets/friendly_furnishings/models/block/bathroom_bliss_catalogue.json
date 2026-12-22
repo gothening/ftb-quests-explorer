@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/catalogue_bathroom_bliss",
+  "textures": {
+    "all": "friendly_furnishings:block/catalogue_bathroom_bliss",
+    "particle": "friendly_furnishings:block/catalogue_bathroom_bliss",
+    "0": "friendly_furnishings:block/catalogue_bathroom_bliss",
+    "1_0": "friendly_furnishings:block/candle_set_plain"
+  },
+  "render_type": "solid"
+}

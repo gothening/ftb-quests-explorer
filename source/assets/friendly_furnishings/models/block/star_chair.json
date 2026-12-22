@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/vinyl_star_chair",
+  "textures": {
+    "all": "friendly_furnishings:block/vinyl_star_chair",
+    "particle": "friendly_furnishings:block/vinyl_star_chair",
+    "1": "friendly_furnishings:block/vinyl_star_chair"
+  },
+  "render_type": "solid"
+}

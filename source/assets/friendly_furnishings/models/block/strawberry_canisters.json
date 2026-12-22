@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/canisters_strawberries",
+  "textures": {
+    "all": "friendly_furnishings:block/canisters_strawberries",
+    "particle": "friendly_furnishings:block/canisters_strawberries",
+    "0": "friendly_furnishings:block/canisters_strawberries"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/candle_set_plain",
+  "textures": {
+    "all": "friendly_furnishings:block/candle_set_plain",
+    "particle": "friendly_furnishings:block/candle_set_plain",
+    "0": "friendly_furnishings:block/candle_set_plain"
+  },
+  "render_type": "cutout"
+}

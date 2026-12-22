@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/wall_cabinet_rowan",
+  "textures": {
+    "all": "friendly_furnishings:block/rowan_cabinet",
+    "particle": "friendly_furnishings:block/rowan_cabinet",
+    "0": "friendly_furnishings:block/rowan_cabinet"
+  },
+  "render_type": "solid"
+}

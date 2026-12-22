@@ -1,0 +1,18 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "spawn:item/coastal_crab_claw"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [100, -90, 55],
+			"translation": [0, 2.25, 1],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [100, 90, -55],
+			"translation": [0, 2.25, 1],
+			"scale": [0.65, 0.65, 0.65]
+		}
+	}
+}

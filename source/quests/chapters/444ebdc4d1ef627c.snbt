@@ -1,6 +1,7 @@
 {
-	default_hide_dependency_lines: false
-	default_quest_shape: "awt_diamond"
+	autofocus_id: "3C626E598CBB7E05"
+	default_hide_dependency_lines: true
+	default_quest_shape: "awt_circle"
 	filename: "444ebdc4d1ef627c"
 	group: "387494013EF92831"
 	icon: {
@@ -10,7 +11,131 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "444EBDC4D1EF627C"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 29.984375d
+			id: "6D4A7B91CE052801"
+			image: "_trailblazer:textures/quests/danheng/decor/sky.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.03125d
+			x: -0.03125d
+			y: 5.9765625d
+		}
+		{
+			click_action: "none:"
+			height: 7.515625d
+			id: "6D4A7B91CE052941"
+			image: "_trailblazer:textures/quests/danheng/decor/compass.png"
+			rotation: 0.0d
+			width: 7.515625d
+			x: 0.0078125d
+			y: 0.0078125d
+		}
+		{
+			click_action: "none:"
+			height: 18.15625d
+			id: "6D4A7B91CE0529C8"
+			image: "_trailblazer:textures/quests/danheng/decor/routes.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 24.015625d
+			x: 0.0078125d
+			y: 3.953125d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:23:trailblazer:hyqihei_65j丹恒的勘察建议"
+			height: 1.625d
+			id: "62FA56FC19E2C7CF"
+			image: ""
+			rotation: 0.0d
+			width: 5.1875d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "6B4ABC9B00E2A121"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "25FA931458891D97"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "5DB2E1D10B4E8CCA"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "575590386043803E"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -5.6d
+			y: 7.2d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "692AFD1BE686623C"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.2d
+			y: 7.3d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "4687F632333E5BA6"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -5.6d
+			y: -3.6d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "591FA0B718BDF3EA"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "47462B2150709893"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/halo.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.0d
+			y: 2.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -18,15 +143,31 @@
 			dependencies: ["7641C28434802B50"]
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
 			id: "3C626E598CBB7E05"
-			rewards: [{
-				id: "34D056446F543A22"
-				item: {
-					count: 1
-					id: "projecte:transmutation_tablet"
+			rewards: [
+				{
+					id: "34D056446F543A22"
+					item: {
+						count: 1
+						id: "projecte:transmutation_tablet"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 5
+					id: "6FE2AB709D13240C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			shape: "awt_circle"
+			size: 2.5d
 			tasks: [
 				{
 					id: "125E7FCC30655AF7"
@@ -38,45 +179,15 @@
 					type: "checkmark"
 				}
 			]
-			x: -1.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["3C626E598CBB7E05"]
-			entity_vis_size: 1.0f
-			id: "75D569500F79FA1B"
-			rewards: [{
-				count: 5
-				id: "0EA10CEF82B40DF4"
-				item: {
-					count: 1
-					id: "primogemcraft:stellar_jade"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
-				id: "2CEED18A24DB3F8A"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "minecraft:villager"
-				type: "observation"
-			}]
-			x: -1.0d
-			y: 2.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["75D569500F79FA1B"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lectern"
+			}
 			id: "17E47CF1DC3748B4"
 			rewards: [{
 				count: 5
@@ -87,22 +198,73 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_circle"
+			size: 1.6d
 			tasks: [{
 				id: "3A32AD39ADB48771"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:villager_job_sites)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				optional_task: true
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -5.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "75D569500F79FA1B"
+			rewards: [{
+				count: 5
+				id: "0EA10CEF82B40DF4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "2CEED18A24DB3F8A"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:villager"
+					type: "observation"
+				}
+				{
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
+					id: "2836815A18B9FB86"
+					type: "advancement"
+				}
+			]
+			x: -5.6d
+			y: -2.4d
 		}
 		{
 			dependencies: ["17E47CF1DC3748B4"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:emerald"
+			}
 			id: "756B119D5990ABC6"
 			optional: true
 			rewards: [{
-				count: 20
+				count: 5
 				id: "1C786EA5562BCB1D"
 				item: {
 					count: 1
@@ -110,6 +272,8 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_circle"
+			size: 0.8d
 			tasks: [{
 				icon: {
 					id: "minecraft:emerald"
@@ -119,19 +283,75 @@
 				type: "stat"
 				value: 50
 			}]
-			x: -1.5d
-			y: 4.0d
+			x: -6.0d
+			y: -4.8d
+		}
+		{
+			dependencies: ["756B119D5990ABC6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "0D9C34A7FA4BE5B9"
+			rewards: [{
+				count: 5
+				id: "6C2860BAA445098A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/trade_at_world_height"
+				criterion: ""
+				ftbquestsentityvis_icon: {
+					enabled: 1b
+					entity: "trailblazer:star_merchant"
+					idle_mode: "USE_GLOBAL"
+					offset_x: 0.0f
+					offset_y: 0.0f
+					rotation: 0.0f
+					silhouette_mode: "NONE"
+					size: 1.0f
+					spin_mode: "USE_GLOBAL"
+					use_as_quest_icon: 0b
+					walk_mode: "USE_GLOBAL"
+				}
+				id: "4D4B1A89688D5E25"
+				type: "advancement"
+			}]
+			x: -5.6d
+			y: -5.6d
 		}
 		{
 			dependencies: ["75D569500F79FA1B"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:crossbow"
+			}
 			id: "2142CC80423B1288"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4899E36506D40479"
-				table_id: 3504009241940765542L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4899E36506D40479"
+					table_id: 3504009241940765542L
+					type: "loot"
+				}
+				{
+					count: 5
+					id: "74A1D540F2303C01"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			shape: "awt_circle"
+			size: 0.8d
 			tasks: [
 				{
 					entity_vis_idle_mode: "USE_GLOBAL"
@@ -157,84 +377,84 @@
 					type: "structure"
 				}
 			]
-			x: -0.5d
-			y: 3.0d
+			x: -6.0d
+			y: -1.5999999999999996d
 		}
 		{
 			dependencies: ["2142CC80423B1288"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:ominous_bottle"
+			}
 			id: "612CD89A632B5531"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "05290F64A8020777"
-				table_id: 3504009241940765542L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "05290F64A8020777"
+					table_id: 3504009241940765542L
+					type: "loot"
+				}
+				{
+					count: 5
+					id: "3CBDB43909EF0C09"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			shape: "awt_circle"
+			size: 0.8d
 			tasks: [{
 				id: "5F70BCF8B18C613E"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:drinks/ominous)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 4.0d
+			x: -5.2d
+			y: -0.8d
 		}
 		{
 			dependencies: ["612CD89A632B5531"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
 			id: "4EBF357EFAD55DE5"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "74832709000B0953"
-				table_id: 3504009241940765542L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74832709000B0953"
+					table_id: 3504009241940765542L
+					type: "loot"
+				}
+				{
+					count: 5
+					id: "43F80460E775AA48"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			shape: "awt_circle"
+			size: 0.8d
 			tasks: [{
 				advancement: "minecraft:adventure/hero_of_the_village"
 				criterion: ""
 				id: "4AEBB90A384DE8A8"
 				type: "advancement"
 			}]
-			x: -0.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["756B119D5990ABC6"]
-			entity_vis_size: 1.0f
-			id: "0D9C34A7FA4BE5B9"
-			rewards: [{
-				count: 20
-				id: "6C2860BAA445098A"
-				item: {
-					count: 1
-					id: "primogemcraft:stellar_jade"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "minecraft:adventure/trade_at_world_height"
-				criterion: ""
-				ftbquestsentityvis_icon: {
-					enabled: 1b
-					entity: "trailblazer:star_merchant"
-					idle_mode: "USE_GLOBAL"
-					offset_x: 0.0f
-					offset_y: 0.0f
-					rotation: 0.0f
-					silhouette_mode: "NONE"
-					size: 1.0f
-					spin_mode: "USE_GLOBAL"
-					use_as_quest_icon: 0b
-					walk_mode: "USE_GLOBAL"
-				}
-				id: "4D4B1A89688D5E25"
-				type: "advancement"
-			}]
-			x: -1.5d
-			y: 5.0d
+			x: -6.0d
+			y: -0.8d
 		}
 		{
 			dependencies: ["17E47CF1DC3748B4"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "utilitarian:white_soliciting_carpet"
+			}
 			id: "42CAD58B6D89A5D1"
 			rewards: [{
 				count: 5
@@ -245,6 +465,8 @@
 				}
 				type: "item"
 			}]
+			shape: "awt_circle"
+			size: 0.8d
 			tasks: [
 				{
 					id: "0C0DBB9E2AAC53F3"
@@ -257,8 +479,5316 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 4.0d
+			x: -5.2d
+			y: -4.8d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "75DAC0CE6AFB12BE"
+			rewards: [{
+				count: 5
+				id: "0AE0D6A35B6BA7EF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "53AA56E413C07A58"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:farmer\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "268A0D0BD962484C"
+			rewards: [{
+				count: 5
+				id: "79F624F159B08A36"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "15AF1E4B811B6B3C"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:fisherman\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "31D2328A3A074402"
+			rewards: [{
+				count: 5
+				id: "6601A6E7330B0632"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "600D426E6AFF7A0C"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:shepherd\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -4.4d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:arrow"
+			}
+			id: "53D1E112E550848E"
+			rewards: [{
+				count: 5
+				id: "2CF342ED414AAAFD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "2C8D5740D6692CC4"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:fletcher\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -8.4d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bookshelf"
+			}
+			id: "4A823E5095CD5E30"
+			rewards: [{
+				count: 5
+				id: "7F48E3369851EEBF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "25F9DF593C5C2B2C"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:librarian\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -6.8d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "482E35B5DC130339"
+			rewards: [{
+				count: 5
+				id: "44F8E25F5540C5C8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "547B7212E25C38F0"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:cartographer\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "710DF111C76C50A3"
+			rewards: [{
+				count: 5
+				id: "37B219A7986C97B4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "4C3F86F5D986B2EB"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:cleric\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -2.8d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "117F095496D33D99"
+			rewards: [{
+				count: 5
+				id: "144645F44E90B785"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "207B651E4A66CF2E"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:armorer\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -7.6d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "47C20B594260BAAF"
+			rewards: [{
+				count: 5
+				id: "790C954D6019707C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6CDDF4CD606FCF0C"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:weaponsmith\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "35A0189CACED7FA7"
+			rewards: [{
+				count: 5
+				id: "5E01730C66A3B3A0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "24AB93BFA2E7AB7D"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:toolsmith\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -1.2d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "04CFC033638E85E5"
+			rewards: [{
+				count: 5
+				id: "29913238E9C79A8E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "7414307B40BAD0DC"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:butcher\"}}"
+				type: "interaction"
+			}]
+			x: -8.0d
+			y: -0.4d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:leather"
+			}
+			id: "61C0896F43C49D72"
+			rewards: [{
+				count: 5
+				id: "5ED5810168A4E8ED"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "0090168B2903B43F"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:leatherworker\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -5.6d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "1FF56C2101A160E6"
+			rewards: [{
+				count: 5
+				id: "744E21C9F68D2C0A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "190BA90636B8557A"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"minecraft:mason\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -1.6d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "22560DF301EC4140"
+			rewards: [{
+				count: 5
+				id: "1DB8E59BCB2D5684"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "1CBD20B7363DD164"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"ae2:fluix_researcher\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -6.4d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_cookery:stove"
+			}
+			id: "1867CA95F8B562F1"
+			rewards: [{
+				count: 5
+				id: "7A904B235B935473"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "342BA155744F0956"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"kaleidoscope_cookery:chef\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -2.4d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "beautify:lamp_jar"
+			}
+			id: "296EC06D691A9E26"
+			rewards: [{
+				count: 5
+				id: "7B07537D75B4104D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3BB435A29F8D7EBA"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"beautify:botanist\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -3.2d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ultramarine:porcelain_teapot"
+			}
+			id: "0D75727AD4ED2AEA"
+			rewards: [{
+				count: 5
+				id: "62A7676C9C220B24"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "40E1AF6B4B4183FE"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"ultramarine:cook\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -4.0d
+		}
+		{
+			dependencies: ["17E47CF1DC3748B4"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:intertwined_fate"
+			}
+			id: "64475F6816E2D541"
+			rewards: [{
+				count: 5
+				id: "6D21B792EABE295F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "60E1FC544E0EB6C3"
+				interaction_type: "entity_type"
+				to_interact: "minecraft:villager{VillagerData:{profession:\"primogemcraft:primogem_scholar\"}}"
+				type: "interaction"
+			}]
+			x: -7.2d
+			y: -4.8d
+		}
+		{
+			dependencies: ["53D1E112E550848E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:frozen_arrow"
+			}
+			id: "7163F3F182A11A4E"
+			rewards: [{
+				count: 5
+				id: "1E82E6457672D66D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_frozen_arrow"
+				criterion: ""
+				id: "4CF82D9E1F579055"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: -8.4d
+		}
+		{
+			dependencies: ["53D1E112E550848E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:storm_arrow"
+			}
+			id: "61C9BCF6AF7A0801"
+			rewards: [{
+				count: 5
+				id: "27D5FA59E0316F93"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_storm_arrow"
+				criterion: ""
+				id: "79A83252FA19D2A6"
+				type: "advancement"
+			}]
+			x: -9.6d
+			y: -8.4d
+		}
+		{
+			dependencies: ["4A823E5095CD5E30"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:wanderers_advice"
+			}
+			id: "35390DDBC30BEDF9"
+			rewards: [{
+				count: 5
+				id: "38CD2D257897647C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_wanderers_advice"
+				criterion: ""
+				id: "539E692FC3650F60"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: -6.8d
+		}
+		{
+			dependencies: ["482E35B5DC130339"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "waystones:warp_scroll"
+			}
+			id: "5900DDE80F65598F"
+			rewards: [{
+				count: 5
+				id: "2F1A88FD94ED5AF6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_warp_scroll"
+				criterion: ""
+				id: "19A7F5AD8D4FD5EC"
+				type: "advancement"
+			}]
+			x: -9.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["482E35B5DC130339"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:complete_mora_compass"
+			}
+			id: "06F4A568F503F119"
+			rewards: [{
+				count: 5
+				id: "6FD80AA417AF1A49"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_complete_mora_compass"
+				criterion: ""
+				id: "4AC1B99A6372D81E"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: -3.6d
+		}
+		{
+			dependencies: ["710DF111C76C50A3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:life_essence"
+			}
+			id: "25AC734CF03C2CA0"
+			rewards: [{
+				count: 5
+				id: "2D1EF1C2E802561E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_life_essence"
+				criterion: ""
+				id: "65053C097A483EBB"
+				type: "advancement"
+			}]
+			x: -9.6d
+			y: -2.8d
+		}
+		{
+			dependencies: ["710DF111C76C50A3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:totem_of_dream"
+			}
+			id: "0D9847135C5408D1"
+			rewards: [{
+				count: 5
+				id: "7F3D9D722702E9B1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_totem_of_dream"
+				criterion: ""
+				id: "7EE844209B0AE448"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: -2.8d
+		}
+		{
+			dependencies: ["35A0189CACED7FA7"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oritech:hand_drill"
+			}
+			id: "24E48F53B42B4C46"
+			rewards: [{
+				count: 5
+				id: "692B2065F4BA6194"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "awt:trailblaze/danheng_trade_hand_drill"
+				criterion: ""
+				id: "2A4869EAEFF7449E"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "47DAECDDC137CE05"
+			rewards: [{
+				count: 5
+				id: "5E5A628B420D28AD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "666A78EA966ABEB4"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:capture_net"
+			}
+			id: "65270D195F253EE9"
+			rewards: [{
+				count: 5
+				id: "0C972D2E2B35D0C7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "3BCFA3FCA1284B64"
+					item: { count: 1, id: "naturalist:capture_net" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "2E7FA4B1B8C9CE26"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:butterfly"
+					type: "observation"
+				}
+			]
+			x: 6.8d
+			y: -3.999999999999999d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "6FD60426CB47FF17"
+			rewards: [{
+				count: 5
+				id: "15FD344E90465417"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/feed_bear_honeycomb"
+					criterion: ""
+					id: "78527868E94DE605"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "0BF258720DD2BFE2"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:bear"
+					type: "observation"
+				}
+			]
+			x: 7.199999999999999d
+			y: -3.1999999999999993d
+		}
+		{
+			dependencies: ["6FD60426CB47FF17"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:melon"
+			}
+			id: "394D10E73814F8B6"
+			rewards: [{
+				count: 5
+				id: "121DFB64B9A7C0ED"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/feed_hippo_melon"
+					criterion: ""
+					id: "486F02C00C30C526"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "6B3B7BCCE19AE184"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:hippo"
+					type: "observation"
+				}
+			]
+			x: 7.199999999999999d
+			y: -2.3999999999999995d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			id: "6A38AF1F16A33036"
+			rewards: [{
+				count: 5
+				id: "05D3D26D3CA84303"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "1F5C0787089A4196"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:giraffe"
+					type: "observation"
+				}
+				{
+					advancement: "naturalist:husbandry/ride_giraffe_with_map"
+					criterion: ""
+					id: "7369C104A7DC4D2B"
+					type: "advancement"
+				}
+			]
+			x: 7.199999999999999d
+			y: -4.799999999999999d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:plush_bear"
+			}
+			id: "0261CA67F2C16A57"
+			rewards: [{
+				count: 5
+				id: "168938BFCC5CD9E6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "191280A9EEE4C271"
+				item: { count: 1, id: "naturalist:plush_bear" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.799999999999999d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:queen_ant"
+			}
+			id: "3E494B208EE25A1E"
+			rewards: [{
+				count: 5
+				id: "67A06E9110F2BACD"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "44579F1C524F192D"
+					item: { count: 1, id: "naturalist:queen_ant" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "14FF341F52089CAA"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:ant"
+					type: "observation"
+				}
+			]
+			x: 8.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:ant_pupa"
+			}
+			id: "5BF3ADFCA98B609C"
+			rewards: [{
+				count: 5
+				id: "3B186AEB3D7F7201"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "spawn:husbandry/obtain_ant_pupa"
+				criterion: ""
+				id: "41C80CAFE1757A20"
+				type: "advancement"
+			}]
+			x: 9.6d
+			y: -5.6d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:ant_mound"
+			}
+			id: "2AA2C9E21ACAEE53"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "1E641B76E9E69BE4"
+				item: { count: 1, id: "spawn:ant_mound" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: -5.6d
+		}
+		{
+			dependencies: ["5BF3ADFCA98B609C"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:ant_pupa"
+			}
+			id: "137798049E665017"
+			rewards: [{
+				count: 5
+				id: "3D4FC1C4359C80AE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/hatch_ant"
+					criterion: ""
+					id: "758399F25F0A994C"
+					type: "advancement"
+				}
+				{
+					id: "2C281BC1DD1955EC"
+					item: { count: 1, id: "spawn:ant_pupa" }
+					type: "item"
+				}
+			]
+			x: 8.799999999999999d
+			y: -5.6d
+		}
+		{
+			dependencies: ["5BF3ADFCA98B609C"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:ant_farm"
+			}
+			id: "39C14927CF713369"
+			rewards: [{
+				count: 5
+				id: "25B3B0C357DB4AEB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/obtain_ant_farm"
+					criterion: ""
+					id: "0CDE364D383CE421"
+					type: "advancement"
+				}
+				{
+					id: "300709D8A99DFCB2"
+					item: { count: 1, id: "spawn:ant_farm" }
+					type: "item"
+				}
+			]
+			x: 10.4d
+			y: -5.6d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:mucus"
+			}
+			id: "2517AA253C1FC77C"
+			rewards: [{
+				count: 5
+				id: "58332599BAA6BBDE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "spawn:husbandry/obtain_mucus"
+				criterion: ""
+				id: "410A5C9E27197DE4"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:snail_shell"
+			}
+			id: "31FC8FF380239AFC"
+			rewards: [{
+				count: 5
+				id: "3513B095EB797AF1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/obtain_snail_shell"
+					criterion: ""
+					id: "7F0BB397E838CBB8"
+					type: "advancement"
+				}
+				{
+					id: "722D1FAA13B39FD6"
+					item: { count: 1, id: "spawn:snail_shell" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.3999999999999995d
+		}
+		{
+			dependencies: ["31FC8FF380239AFC"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:snail_shell"
+			}
+			id: "226A9366AA1994E7"
+			rewards: [{
+				count: 5
+				id: "3AC5934509C86351"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "3C5A11B28A00CDAD"
+					item: { count: 1, id: "naturalist:snail_shell" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "3B0C3DEDF0335D8B"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:snail"
+					type: "observation"
+				}
+			]
+			x: 8.799999999999999d
+			y: -2.3999999999999995d
+		}
+		{
+			dependencies: ["31FC8FF380239AFC"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:potted_sweet_berries"
+			}
+			id: "1BCC981B80E04F3A"
+			rewards: [{
+				count: 5
+				id: "33401034DA3E58FA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "0CDE8484950632B3"
+				item: { count: 1, id: "spawn:potted_sweet_berries" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: -2.3999999999999995d
+		}
+		{
+			dependencies: ["2517AA253C1FC77C"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:mucus"
+			}
+			id: "2DE4F0EE76455848"
+			rewards: [{
+				count: 5
+				id: "65EB68504017CC42"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/got_stuck_in_mucus"
+					criterion: ""
+					id: "02B9968FA3C73B68"
+					type: "advancement"
+				}
+				{
+					id: "2417514D02C1D4EF"
+					item: { count: 1, id: "spawn:mucus" }
+					type: "item"
+				}
+			]
+			x: 8.8d
+			y: -3.2d
+		}
+		{
+			dependencies: ["2DE4F0EE76455848"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:ghostly_mucus_block"
+			}
+			id: "2E07757EDB067C8D"
+			rewards: [{
+				count: 5
+				id: "6A215B8665AAC3AC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/went_through_ghostly_mucus"
+					criterion: ""
+					id: "3B0CD8CED646B2CF"
+					type: "advancement"
+				}
+				{
+					id: "6BC0214121B20554"
+					item: { count: 1, id: "spawn:ghostly_mucus_block" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: -3.2d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:suspicious_stick"
+			}
+			id: "0D9385D657221069"
+			rewards: [{
+				count: 5
+				id: "683EFD1320F9129B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/discover_stickbug"
+					criterion: ""
+					id: "23BE16154C8CACCC"
+					type: "advancement"
+				}
+				{
+					id: "3F303DF740E5A3D0"
+					item: { count: 1, id: "spawn:suspicious_stick" }
+					type: "item"
+				}
+			]
+			x: 7.6d
+			y: -3.999999999999999d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:hamster_spawn_egg"
+			}
+			id: "458ED8894CFF19B6"
+			rewards: [{
+				count: 5
+				id: "0C53D5F476208A51"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:husbandry/open_hamster_inventory"
+					criterion: ""
+					id: "701561DEAEF91B35"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "2D99BE287AA16D6D"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:hamster"
+					type: "observation"
+				}
+			]
+			x: 7.6d
+			y: -1.6d
+		}
+		{
+			dependencies: ["458ED8894CFF19B6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:hamster_wheel"
+			}
+			id: "57893799909C86D7"
+			rewards: [{
+				count: 5
+				id: "5C311C721FCE4873"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "67B945877E136CF7"
+					item: { count: 1, id: "spawn:hamster_wheel" }
+					type: "item"
+				}
+				{
+					id: "2C3CD905306CFB51"
+					item: { count: 1, id: "spawn:dried_hamster" }
+					type: "item"
+				}
+			]
+			x: 8.4d
+			y: -1.6d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:zombified_flower"
+			}
+			id: "4AFF620EF33CEA8F"
+			rewards: [{
+				count: 5
+				id: "40C8337C84279605"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "610707CFA5176A50"
+				item: { count: 1, id: "spawn:zombified_flower" }
+				type: "item"
+			}]
+			x: 8.4d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4AFF620EF33CEA8F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:fly_bottle"
+			}
+			id: "6B7B96E89D45420D"
+			rewards: [{
+				count: 5
+				id: "5D122389D0B7A45E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3F5A1AA32BE7472D"
+				item: { count: 1, id: "spawn:fly_bottle" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: -4.0d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:baby_sea_cow_bucket"
+			}
+			id: "19E1004B2D89FDBB"
+			rewards: [{
+				count: 5
+				id: "4E12A5C678516A35"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6DD01A1B312C86F3"
+				item: { count: 1, id: "spawn:baby_sea_cow_bucket" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: -4.8d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:maple_syrup_bottle"
+			}
+			id: "3751E3ABFAA78522"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "075F96460C00373F"
+				item: { count: 1, id: "nomansland:resin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["47DAECDDC137CE05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:bandage"
+			}
+			id: "72C3B7783B76665C"
+			rewards: [{
+				count: 5
+				id: "2D6522DA3CF343EF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "2126DB05A51A6AF5"
+					item: { count: 1, id: "nomansland:bandage" }
+					type: "item"
+				}
+				{
+					id: "09A70554FF3011B8"
+					item: { count: 1, id: "nomansland:medicinal_bandage" }
+					type: "item"
+				}
+			]
+			x: 8.8d
+			y: -4.8d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:casting_net"
+			}
+			id: "750A5690779BB0C9"
+			rewards: [{
+				count: 5
+				id: "037793A488789295"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "63D00A8F4F79CC4B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2CE790E953B3F63F"
+			rewards: [{
+				count: 5
+				id: "1D9C80E322D2F15D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "0E5B3D3870E790CC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:red_algae"
+			}
+			id: "7749E467104C86B6"
+			rewards: [{
+				count: 5
+				id: "15A11F71746A5B72"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:cold_island"
+				id: "476ED7F694E095CA"
+				type: "biome"
+			}]
+			x: -12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7749E467104C86B6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:seal_spawn_egg"
+			}
+			id: "75BC69507933E645"
+			rewards: [{
+				count: 5
+				id: "29BE23DE7477E22C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:adventure/find_cold_island"
+					criterion: ""
+					id: "054377EFBFB6AF74"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "22436FBB2D8C0D62"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:seal"
+					type: "observation"
+				}
+			]
+			x: -13.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["75BC69507933E645"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:seal_spawn_egg"
+			}
+			id: "735A1E87A518B000"
+			rewards: [{
+				count: 5
+				id: "1F07DC2CC85179C3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "spawn:adventure/seal_clap"
+				criterion: ""
+				id: "1AD6FB308FF9E414"
+				type: "advancement"
+			}]
+			x: -12.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["75BC69507933E645"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:baby_seal_bucket"
+			}
+			id: "5C93715F82394119"
+			rewards: [{
+				count: 5
+				id: "2985302A484015F2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "4AD171DD139C13EE"
+				item: { count: 1, id: "spawn:baby_seal_bucket" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["7749E467104C86B6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:red_algae"
+			}
+			id: "4CC6F52AD6D16B2E"
+			rewards: [{
+				count: 5
+				id: "3988F88EE52730CB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "4C64944E9E5B379C"
+				item: { count: 1, id: "spawn:red_algae" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7749E467104C86B6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:barnacle"
+			}
+			id: "09F9DF8B4E470C24"
+			rewards: [{
+				count: 5
+				id: "097A6088028D3A0C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6B03EA8E086DB9B3"
+				item: { count: 1, id: "spawn:barnacle" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7749E467104C86B6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sea_star"
+			}
+			id: "1753372A16BE5842"
+			rewards: [{
+				count: 5
+				id: "2B6B2189F153C659"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "20CCC66809F9911E"
+				item: { count: 1, id: "spawn:sea_star" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4CC6F52AD6D16B2E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:algal_reefstone"
+			}
+			id: "52B70049F47F043D"
+			rewards: [{
+				count: 5
+				id: "246ABAA039187914"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "1C26206C591CE583"
+				item: { count: 1, id: "spawn:algal_reefstone" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:booby_spawn_egg"
+			}
+			id: "1F4D1EE94C5880FB"
+			rewards: [{
+				count: 5
+				id: "2C444DBDB4A077E7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:sandy_island"
+				id: "38FB7233B0EF133C"
+				type: "biome"
+			}]
+			x: -8.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["1F4D1EE94C5880FB"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:booby_spawn_egg"
+			}
+			id: "3A471A24D1D8DA35"
+			rewards: [{
+				count: 5
+				id: "32787C4C09C20B13"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "spawn:adventure/discover_booby"
+					criterion: ""
+					id: "69FCA2BB6E210759"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "2B4A6DA182F2EE53"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:booby"
+					type: "observation"
+				}
+			]
+			x: -9.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["3A471A24D1D8DA35"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:booby_egg_shard"
+			}
+			id: "7F39129622B18DE2"
+			rewards: [{
+				count: 5
+				id: "3EAE849A828FAD20"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "57C6DA17E165AC05"
+				item: { count: 1, id: "spawn:booby_egg_shard" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["7F39129622B18DE2"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:blue_footed_boots"
+			}
+			id: "7E0E8A7E5A624600"
+			rewards: [{
+				count: 5
+				id: "3F6F193B30A4A176"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3169658E2C3E42DA"
+				item: { count: 1, id: "spawn:blue_footed_boots" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:dates"
+			}
+			id: "66557F0FFFB0B73E"
+			rewards: [{
+				count: 5
+				id: "19B5073821E432EC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:tropical_island"
+				id: "26FCA56C3E7378D6"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["66557F0FFFB0B73E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:iguana_spawn_egg"
+			}
+			id: "322E2E75416533F8"
+			rewards: [{
+				count: 5
+				id: "0B4926659E78C70F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "78597DDD42C899DB"
+				item: { count: 1, id: "spawn:iguana_egg" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["66557F0FFFB0B73E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:date_seed"
+			}
+			id: "0FDE8C061452D58F"
+			rewards: [{
+				count: 5
+				id: "55752E4997D1087E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "04DCCE9F96D381DE"
+				item: { count: 1, id: "spawn:date_seed" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0FDE8C061452D58F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:date_chest_raft"
+			}
+			id: "3507198B597F292B"
+			rewards: [{
+				count: 5
+				id: "667D0504D10B4D17"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "360E3984EA0A2EA5"
+					item: { count: 1, id: "spawn:date_raft" }
+					type: "item"
+				}
+				{
+					id: "31E4E16CB894875C"
+					item: { count: 1, id: "spawn:date_chest_raft" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["66557F0FFFB0B73E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:tropical_wildflowers"
+			}
+			id: "29C933EDD2790902"
+			rewards: [{
+				count: 5
+				id: "11F1DBF8B39D62CF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3FDB6888D3209929"
+				item: { count: 1, id: "spawn:tropical_wildflowers" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["66557F0FFFB0B73E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:barbed_spawn_egg"
+			}
+			id: "52CA3F2C4D4D79C9"
+			rewards: [{
+				count: 5
+				id: "0949D8BF98F2BC7C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "6BCA4AB6DA1B94DF"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:barbed"
+					type: "observation"
+				}
+				{
+					id: "51E4FBF72EB75F34"
+					item: { count: 1, id: "spawn:dead_sea_urchin" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sunstone"
+			}
+			id: "5F74F625AAA33617"
+			rewards: [{
+				count: 5
+				id: "614F178AC5CF223E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:volcanic_island"
+				id: "3596EAC2372D3243"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5F74F625AAA33617"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sunstone"
+			}
+			id: "45C44ECE09E8DCB6"
+			rewards: [{
+				count: 5
+				id: "66924896ED8A338F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "4AE3367175B19547"
+				item: { count: 1, id: "spawn:sunstone" }
+				type: "item"
+			}]
+			x: -0.8d
+			y: 16.8d
+		}
+		{
+			dependencies: ["5F74F625AAA33617"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:heart_of_the_sun"
+			}
+			id: "600C9FF7044E93D8"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "45375CCDE5BB41E1"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:firekeeper"
+					type: "observation"
+				}
+				{
+					id: "728FE76853FC54A5"
+					item: { count: 1, id: "spawn:heart_of_the_sun" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["45C44ECE09E8DCB6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:heliostone"
+			}
+			id: "469FA70015DC10B3"
+			rewards: [{
+				count: 5
+				id: "57D3E27B02D7DCDE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "5993D01D976A1247"
+					item: { count: 1, id: "spawn:heliostone" }
+					type: "item"
+				}
+				{
+					id: "47E9DBD7D998E4A5"
+					item: { count: 1, id: "spawn:moonstone" }
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 16.8d
+		}
+		{
+			dependencies: ["5F74F625AAA33617"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:blasted_sandstone"
+			}
+			id: "5A2CCCB39E7AE268"
+			rewards: [{
+				count: 5
+				id: "4B75A0556AF44510"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "4703EA3D84925AF1"
+					item: { count: 1, id: "spawn:blasted_sand" }
+					type: "item"
+				}
+				{
+					id: "42B5C6669994D229"
+					item: { count: 1, id: "spawn:blasted_sandstone" }
+					type: "item"
+				}
+			]
+			x: -0.8d
+			y: 17.6d
+		}
+		{
+			dependencies: ["5F74F625AAA33617"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:unstable_heliostone"
+			}
+			id: "4B7F51FCD0B5B2AB"
+			rewards: [{
+				count: 5
+				id: "7755FD53E1841C06"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "63108E05E32161EB"
+				item: { count: 1, id: "spawn:unstable_heliostone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.6d
+		}
+		{
+			dependencies: ["5F74F625AAA33617"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:magmatic_splatter"
+			}
+			id: "15FD39E22C292CC3"
+			rewards: [{
+				count: 5
+				id: "05409760C43326E2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "121A19A51FADA32C"
+				item: { count: 1, id: "spawn:magmatic_splatter" }
+				type: "item"
+			}]
+			x: 0.8d
+			y: 17.6d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:dodo_spawn_egg"
+			}
+			id: "5242C89886B0475F"
+			rewards: [{
+				count: 5
+				id: "4697124FE83D96BE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:dodo_island"
+				id: "6E066D8C8C86D2AF"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5242C89886B0475F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:dodo_translator"
+			}
+			id: "2BBD40EBF2FBD74A"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "07F5CDF8C31F2E75"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:dodo"
+					type: "observation"
+				}
+				{
+					id: "06D2E5FCEB891E83"
+					item: { count: 1, id: "spawn:dodo_translator" }
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 16.8d
+		}
+		{
+			dependencies: ["5242C89886B0475F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:music_disc_dally"
+			}
+			id: "2E23E5B1212D8847"
+			rewards: [{
+				count: 5
+				id: "5A3957A43A0D6500"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3A9BF1C6C3CFFB89"
+				item: { count: 1, id: "spawn:music_disc_dally" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["5242C89886B0475F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:torchflower"
+			}
+			id: "32D08730EAE794C6"
+			rewards: [{
+				count: 5
+				id: "08BD4A9A10637590"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "327A0DF574B4CB28"
+					item: { count: 1, id: "minecraft:torchflower" }
+					type: "item"
+				}
+				{
+					id: "22C9419DFDD8895F"
+					item: { count: 1, id: "minecraft:pitcher_plant" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 16.8d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sea_bunny"
+			}
+			id: "6AC0247B9F9C3951"
+			rewards: [{
+				count: 5
+				id: "474D02CB6A33B7BC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:tide_pool"
+				id: "4F223593C21313CC"
+				type: "biome"
+			}]
+			x: 7.800000000000001d
+			y: 14.950000000000001d
+		}
+		{
+			dependencies: ["6AC0247B9F9C3951"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sea_bunny"
+			}
+			id: "49D86AE29A12189F"
+			rewards: [{
+				count: 5
+				id: "4D051A71C12F4738"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "72C53F4EC7B7EEDB"
+				item: { count: 1, id: "spawn:sea_bunny" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 16.8d
+		}
+		{
+			dependencies: ["6AC0247B9F9C3951"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:blenny_spawn_egg"
+			}
+			id: "71B24D25531BFF8C"
+			rewards: [{
+				count: 5
+				id: "7AE7859FB85C585C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "0ABD99B82322201C"
+				item: { count: 1, id: "spawn:blenny_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["6AC0247B9F9C3951"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sea_urchin"
+			}
+			id: "3829B336953293C8"
+			rewards: [{
+				count: 5
+				id: "50FEE6B462214B9F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "63E20DA46330B2A5"
+				item: { count: 1, id: "spawn:sea_urchin" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 17.6d
+		}
+		{
+			dependencies: ["6AC0247B9F9C3951"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:red_algae_block"
+			}
+			id: "6B79CA8A161221D1"
+			rewards: [{
+				count: 5
+				id: "6076D17B34F50B41"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "789FC439AEEEE9B2"
+				item: { count: 1, id: "spawn:red_algae_block" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 17.6d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:marine_iguana_spawn_egg"
+			}
+			id: "6FD2CB7579634887"
+			rewards: [{
+				count: 5
+				id: "53C4B8FB9571D62C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.3d
+			tasks: [{
+				biome: "spawn:rocky_shore"
+				id: "123562BAEBC3D129"
+				type: "biome"
+			}]
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["6FD2CB7579634887"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:marine_iguana_spawn_egg"
+			}
+			id: "6962A235AAB85CC1"
+			rewards: [{
+				count: 5
+				id: "1AE2C936D7935C15"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "724C87D4EA402D4D"
+				item: { count: 1, id: "spawn:marine_iguana_egg" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 16.8d
+		}
+		{
+			dependencies: ["6FD2CB7579634887"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:short_windswept_grass"
+			}
+			id: "7991459F6DE9445D"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "20418A4B5AC5F9F2"
+					item: { count: 1, id: "spawn:short_windswept_grass" }
+					type: "item"
+				}
+				{
+					id: "009455CF6C28956D"
+					item: { count: 1, id: "spawn:tall_windswept_grass" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["2CE790E953B3F63F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:item_in_a_bottle"
+			}
+			id: "3B861D133B1309C7"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "0DE4AEEEC8B7E948"
+				item: { count: 1, id: "spawn:item_in_a_bottle" }
+				type: "item"
+			}]
+			x: 12.8d
+			y: 16.8d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:inverted_bell"
+			}
+			id: "06C97BAF179EEEE6"
+			rewards: [{
+				count: 5
+				id: "6781E3F970AE970B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "652A5BEA623C6943"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:mammoth_meat"
+			}
+			id: "4D7267FB02818512"
+			rewards: [{
+				count: 5
+				id: "72A1F27582215907"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "7B352E9EA4C8800C"
+					item: { count: 1, id: "naturalist:mammoth_meat" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "48EC6C34ED3C3C4B"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:mammoth"
+					type: "observation"
+				}
+			]
+			x: -0.8d
+			y: 8.4d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:hide"
+			}
+			id: "353017C644350687"
+			rewards: [{
+				count: 5
+				id: "615EA5CFA0725C73"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "1E73E98FD775DC6E"
+					item: { count: 1, id: "naturalist:hide" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "08398291550F8CEA"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:komodo_dragon"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "2B5B24FE0496936E"
+			rewards: [{
+				count: 5
+				id: "1425A37D4FB5D9FC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "nomansland:main/buddy_ascension"
+					criterion: ""
+					id: "0617413D98181538"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "0099CFAE4F8FC945"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "nomansland:buddy"
+					type: "observation"
+				}
+			]
+			x: -0.8d
+			y: 7.6d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:buddy_spawn_egg"
+			}
+			id: "53E3521745D91D60"
+			rewards: [{
+				count: 5
+				id: "120E3BE60AEBC33B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "nomansland:main/meet_friend_moon"
+				criterion: ""
+				id: "4FBC5099CEB139CB"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 9.2d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:moonlight_basin"
+			}
+			id: "00AA5B3E83D8FA72"
+			rewards: [{
+				count: 5
+				id: "1D52097D8A44ECD9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3CB5550375DF0CE8"
+				item: { count: 1, id: "nomansland:moonlight_basin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:ancient_bronze_mask"
+			}
+			id: "323412277C8191A5"
+			rewards: [{
+				count: 5
+				id: "733230077EC1541E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "nomansland:main/collect_ancient_tools"
+					criterion: ""
+					id: "2045B7560DEC8986"
+					type: "advancement"
+				}
+				{
+					id: "319FB9D8D1205FF8"
+					item: { count: 1, id: "nomansland:ancient_bronze_chisel" }
+					type: "item"
+				}
+				{
+					id: "235E1DCC3D5B53BD"
+					item: { count: 1, id: "nomansland:ancient_bronze_mask" }
+					type: "item"
+				}
+			]
+			x: -1.6d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"323412277C8191A5"
+				"06C97BAF179EEEE6"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:ancient_bronze_chisel"
+			}
+			id: "61075044AC068980"
+			rewards: [{
+				count: 5
+				id: "536A4FBF7B23DEC8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "37F70CC283DEF33B"
+					item: { count: 1, id: "nomansland:ancient_bronze_chisel" }
+					type: "item"
+				}
+				{
+					id: "257BE1A48BD5C05B"
+					type: "checkmark"
+				}
+			]
+			x: -1.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:trinket"
+			}
+			id: "5E74759A9B2D5900"
+			rewards: [{
+				count: 5
+				id: "1B03891CF0E885BA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "nomansland:main/find_alchemist_ruins"
+				criterion: ""
+				id: "19E9B359BBCB8A4E"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:warding_effigy"
+			}
+			id: "6CB18D04D91A780D"
+			rewards: [{
+				count: 5
+				id: "46DF6E645E018A73"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "79AC1AF383C22243"
+				item: { count: 1, id: "nomansland:warding_effigy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"nomansland:pot_variant": "nomansland:alchemist_pot_large_1"
+				}
+				id: "nomansland:large_ancient_pot"
+			}
+			id: "3AEB9EA2DA596769"
+			rewards: [{
+				count: 5
+				id: "7A4F3D23977E5D07"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3566C7A3BD2DFBB1"
+				item: { components: { "nomansland:pot_variant": "nomansland:alchemist_pot_large_1" }, count: 1, id: "nomansland:large_ancient_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:inverted_bell"
+			}
+			id: "49D15EC2ED9918AB"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3C429DABAA28C1C9"
+				item: { count: 1, id: "nomansland:inverted_bell" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "69536FC225C1C141"
+			rewards: [{
+				count: 5
+				id: "668D1F75C2FEE8C2"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "204F968C8CC1538C"
+				type: "checkmark"
+			}]
+			x: 6.2d
+			y: 7.3d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:glow_goop"
+			}
+			id: "49E3B548436F23C3"
+			rewards: [{
+				count: 5
+				id: "652DAA8D65BCDF23"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "635B0AE89F17B187"
+					item: { count: 1, id: "naturalist:glow_goop" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "154D5A60B8BF5C27"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:firefly"
+					type: "observation"
+				}
+			]
+			x: 7.2d
+			y: 6.4d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:scorpion_poison_gland"
+			}
+			id: "2854BC80387FE118"
+			rewards: [{
+				count: 5
+				id: "1480ACCFC23BAB33"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "05B84B30F958AACF"
+					item: { count: 1, id: "naturalist:scorpion_poison_gland" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "02C5CE2D139376A9"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:desert_scorpion"
+					type: "observation"
+				}
+			]
+			x: 7.6d
+			y: 7.199999999999999d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:antler"
+			}
+			id: "2DFC1456E63A1731"
+			rewards: [{
+				count: 5
+				id: "2885F109ABFEB674"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "028AA808B0E8BAD0"
+				item: { count: 1, id: "naturalist:antler" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 5.6d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "1129E4168A13A69D"
+			rewards: [{
+				count: 5
+				id: "41EB2D5925526EA3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "06A548AFBA8A5A21"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:dragonfly"
+				type: "observation"
+			}]
+			x: 9.6d
+			y: 6.4d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "3C758DEB70054B0D"
+			rewards: [{
+				count: 5
+				id: "1138E6100A9BC636"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				id: "535C362BA25C29C5"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:hedgehog"
+			}
+			id: "18D7287A1906BB5A"
+			rewards: [{
+				count: 5
+				id: "5326EBF35AF597E0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "634E6C53445BFC21"
+					item: { count: 1, id: "naturalist:hedgehog" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "4EE7A9DFDA3986B4"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:hedgehog"
+					type: "observation"
+				}
+			]
+			x: -6.8d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:tooth"
+			}
+			id: "022E770DA83208C2"
+			rewards: [{
+				count: 5
+				id: "1BE14066A7B075D5"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "675921C4E4B6C606"
+					item: { count: 1, id: "naturalist:tooth" }
+					type: "item"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "78C15386B8E2AEDC"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:snake"
+					type: "observation"
+				}
+			]
+			x: -7.2d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:explosive"
+			}
+			id: "771C166724119DE3"
+			rewards: [{
+				count: 5
+				id: "1ACA6A72477A7C7A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "nomansland:main/explode_ore"
+					criterion: ""
+					id: "28431B35CE5FC546"
+					type: "advancement"
+				}
+				{
+					id: "3FD1331ADAF557FC"
+					item: { count: 1, id: "nomansland:explosive" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:ritual_pick"
+			}
+			id: "77408F3568A6561B"
+			rewards: [{
+				count: 5
+				id: "23225C2A07384B7B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "70A0C4E97B33F285"
+				item: { count: 1, id: "nomansland:ritual_pick" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:ancestral_oath_sword"
+			}
+			id: "183884A8D2AE714C"
+			rewards: [{
+				count: 5
+				id: "0A7B1589312C12E6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "1A1D17A516982ED7"
+				item: { count: 1, id: "nomansland:ancestral_oath_sword" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 2.8d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:spike_trap"
+			}
+			id: "7E68A8D22B7991FE"
+			rewards: [{
+				count: 5
+				id: "173E16605EC4E258"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "3A8B79D2765862B8"
+				item: { count: 1, id: "nomansland:spike_trap" }
+				type: "item"
+			}]
+			x: -9.2d
+			y: 2.8d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:resin_oil_bottle"
+			}
+			id: "0FEB4A40081A0B81"
+			rewards: [{
+				count: 5
+				id: "31632B15F6C8D964"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "nomansland:main/ignite_flammable_enemy"
+					criterion: ""
+					id: "154E9C1E34130870"
+					type: "advancement"
+				}
+				{
+					id: "4ACA0FD711EE0D4A"
+					item: { count: 1, id: "nomansland:resin_oil_bottle" }
+					type: "item"
+				}
+			]
+			x: -8.4d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:monster_anchor"
+			}
+			id: "6AFAFE4D796939BF"
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "nomansland:main/kill_anchored_mob"
+					criterion: ""
+					id: "1D0CF4D7C75CDCEF"
+					type: "advancement"
+				}
+				{
+					id: "22A030E0F448D74A"
+					item: { count: 1, id: "nomansland:monster_anchor" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -8.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "nomansland:firebomb"
+			}
+			id: "45A6175D8644BFD2"
+			rewards: [{
+				count: 5
+				id: "0ED18425D543928B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "1772322052BA98D1"
+					item: { count: 1, id: "nomansland:firebomb" }
+					type: "item"
+				}
+				{
+					id: "47B733A7F6DEC1FE"
+					item: { count: 1, id: "nomansland:ink_bomb" }
+					type: "item"
+				}
+			]
+			x: -8.4d
+			y: 2.8d
+		}
+		{
+			dependencies: ["3C626E598CBB7E05"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "2B551BB609967AE9"
+			rewards: [{
+				count: 5
+				id: "3A4EB4D2B6881A16"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 1.6d
+			tasks: [{
+				disable_toast: true
+				id: "7ECB2C8F8E5BB994"
+				type: "custom"
+			}]
+			x: -5.6d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:whistle"
+			}
+			id: "27280FB4BDFAAAB1"
+			rewards: [{
+				count: 5
+				id: "2DFCC19AC0ED94D1"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "1CC0FA98C32BCE72"
+				type: "custom"
+			}]
+			x: -7.6d
+			y: 6.4d
+		}
+		{
+			dependencies: ["27280FB4BDFAAAB1"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:knapsack"
+			}
+			id: "7404A78215AFEF05"
+			rewards: [{
+				count: 5
+				id: "4FBDFCF283B90951"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "0C65D1D06EF22E2D"
+				type: "custom"
+			}]
+			x: -8.4d
+			y: 6.8d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "1B32C75A41D64E0B"
+			rewards: [{
+				count: 5
+				id: "36D9436A2AE78F28"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "57662F3363AD1D4E"
+				type: "custom"
+			}]
+			x: -6.799999999999999d
+			y: 9.2d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "649A851D0DFE3E0B"
+			rewards: [{
+				count: 5
+				id: "3C8DC697AD9E8ABF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "03E335532E500429"
+				type: "custom"
+			}]
+			x: -6.799999999999999d
+			y: 6.8d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1878BB9C28353795"
+			rewards: [{
+				count: 5
+				id: "3852CF0BBA3488F3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "2330578580A7E6FB"
+				type: "custom"
+			}]
+			x: -7.6d
+			y: 7.2d
+		}
+		{
+			dependencies: ["649A851D0DFE3E0B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "48C14695658939AC"
+			rewards: [{
+				count: 5
+				id: "2419F695DC9D348B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "06F434597C8E4826"
+				type: "custom"
+			}]
+			x: -7.6d
+			y: 5.6d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "20A27B179A7FC1B5"
+			rewards: [{
+				count: 5
+				id: "095C0A50300CEE6D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "1ECB1E37F03BD290"
+				type: "custom"
+			}]
+			x: -7.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["649A851D0DFE3E0B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "58F396B2C8C9261F"
+			rewards: [{
+				count: 5
+				id: "015B16ADEF8D388E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "01982D485C016AEA"
+				type: "custom"
+			}]
+			x: -8.4d
+			y: 6.0d
+		}
+		{
+			dependencies: ["58F396B2C8C9261F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:enchanted_golden_apple"
+			}
+			id: "44911694425C5D62"
+			rewards: [{
+				count: 5
+				id: "769A9289F845993A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "2ABD68D7F133DD86"
+				type: "custom"
+			}]
+			x: -9.2d
+			y: 6.4d
+		}
+		{
+			dependencies: ["58F396B2C8C9261F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "5702CBD4041B1789"
+			rewards: [{
+				count: 5
+				id: "6C71A55AA0F0959D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "20FE1003AEA7BA55"
+				type: "custom"
+			}]
+			x: -9.2d
+			y: 5.6d
+		}
+		{
+			dependencies: ["649A851D0DFE3E0B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "60530CAF2C9EEAF5"
+			rewards: [{
+				count: 5
+				id: "21D9044618B20389"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "4754372BC3C8F42A"
+				type: "custom"
+			}]
+			x: -6.799999999999999d
+			y: 6.0d
+		}
+		{
+			dependencies: ["649A851D0DFE3E0B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "7D23707D78D58EBC"
+			rewards: [{
+				count: 5
+				id: "57B5E1CD17864D30"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "2C7046C6C6901B30"
+				type: "custom"
+			}]
+			x: -6.799999999999999d
+			y: 7.6d
+		}
+		{
+			dependencies: ["649A851D0DFE3E0B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "0AF147E5928F54E9"
+			rewards: [{
+				count: 5
+				id: "5D619A2563881C50"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "5C74DD94565C117B"
+				type: "custom"
+			}]
+			x: -7.6d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0AF147E5928F54E9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "541CB332560557BA"
+			rewards: [{
+				count: 5
+				id: "15DC5392840D35BC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "564D4F942A235306"
+				type: "custom"
+			}]
+			x: -8.399999999999999d
+			y: 8.4d
+		}
+		{
+			dependencies: ["0AF147E5928F54E9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "6BDC565DA925E265"
+			rewards: [{
+				count: 5
+				id: "2E4F807884CF4299"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "3B6C0058F0A8EF9E"
+				type: "custom"
+			}]
+			x: -8.399999999999999d
+			y: 7.6d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "7FB5D28DACA841F6"
+			rewards: [{
+				count: 5
+				id: "17429A1AEDA968CE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "1FDA673050CDBFF8"
+				type: "custom"
+			}]
+			x: -6.799999999999999d
+			y: 8.4d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "5E8A516B4748B229"
+			rewards: [{
+				count: 5
+				id: "647753CC42FC30EB"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "76D28B7C880E3774"
+				type: "custom"
+			}]
+			x: -9.2d
+			y: 8.0d
+		}
+		{
+			dependencies: ["48C14695658939AC"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "7B2DA0AE1BA9721C"
+			rewards: [{
+				count: 5
+				id: "33510E8AFF6A1B99"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "08173513358CD4F1"
+				type: "custom"
+			}]
+			x: -9.2d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "013F5E98DEC6945F"
+			rewards: [{
+				count: 5
+				id: "32125C843B80B46C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "67F8929FFA037B8D"
+				type: "custom"
+			}]
+			x: -9.2d
+			y: 8.8d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:parrot_spawn_egg"
+			}
+			id: "79B57287E68BC6B8"
+			rewards: [{
+				count: 5
+				id: "3EDB388516E8135E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				disable_toast: true
+				id: "5422FB73F80AA0C6"
+				type: "custom"
+			}]
+			x: -8.399999999999999d
+			y: 9.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:seahorse_bucket"
+			}
+			id: "4DB79DE458BF2B7A"
+			rewards: [{
+				count: 5
+				id: "541ECC9DC54F3F1F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "610CB5552951B182"
+				item: { count: 1, id: "spawn:seahorse_bucket" }
+				type: "item"
+			}]
+			x: 10.8d
+			y: 3.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:big_sea_pickle"
+			}
+			id: "320949359F59E24B"
+			rewards: [{
+				count: 5
+				id: "4DCE5640502FA47F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "229F4F6809DF6E69"
+				item: { count: 1, id: "spawn:big_sea_pickle" }
+				type: "item"
+			}]
+			x: 10.4d
+			y: 2.4d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:stranded_spawn_egg"
+			}
+			id: "59DEC39DF61D3570"
+			rewards: [{
+				count: 5
+				id: "438B4A641D336D70"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "4FEB9760FF6D0278"
+				item: { count: 1, id: "minecraft:honeycomb" }
+				type: "item"
+			}]
+			x: 10.8d
+			y: 1.6d
+		}
+		{
+			dependencies: ["33A09F272C56102E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:coastal_crab_bucket"
+			}
+			id: "1C02F3FEA66B254C"
+			rewards: [{
+				count: 5
+				id: "37168AA97F752D8A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "65A2C8B9E599B24E"
+				item: { count: 1, id: "spawn:coastal_crab_bucket" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:coastal_crab_claw"
+			}
+			id: "33A09F272C56102E"
+			rewards: [{
+				count: 5
+				id: "2AAD78C3F32F9FE0"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6F0CB135FCDF309C"
+				item: { count: 1, id: "spawn:coastal_crab_claw" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 2.4d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:barnacle"
+			}
+			id: "4C9E01DE0B9C9C51"
+			rewards: [{
+				count: 5
+				id: "78F6C69CA3479B87"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6DE8F1A9BD9B6C73"
+				item: { count: 1, id: "minecraft:turtle_scute" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:fat"
+			}
+			id: "0B89EE31514529E6"
+			rewards: [{
+				count: 5
+				id: "261A979379BB7518"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "0FFC59E645B338E6"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:whale"
+					type: "observation"
+				}
+				{
+					id: "4F7E62775C5EE322"
+					item: { count: 1, id: "naturalist:fat" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["4FF6AA657D46E3E5"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:clam_case_red"
+			}
+			id: "02B3F55D8DD010AB"
+			rewards: [{
+				count: 5
+				id: "279FA119B1814BEE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "21192934ED4F5491"
+				item: { count: 1, id: "spawn:clam_case_red" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: 3.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:shell_fragments"
+			}
+			id: "4FF6AA657D46E3E5"
+			rewards: [{
+				count: 5
+				id: "3A9065870F90864C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				id: "6C53677D7FDAEF1C"
+				item: { count: 1, id: "spawn:shell_fragments" }
+				type: "item"
+			}]
+			x: 8.4d
+			y: 3.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "naturalist:clam_meat"
+			}
+			id: "1BCDC43E04C8E677"
+			rewards: [{
+				count: 5
+				id: "4F02302145835EC6"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "3943970DE3A09F44"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "naturalist:clam"
+					type: "observation"
+				}
+				{
+					id: "0B693F4E33DF58C5"
+					item: { count: 1, id: "naturalist:clam_meat" }
+					type: "item"
+				}
+			]
+			x: 8.8d
+			y: 2.4d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:pigment_shifter"
+			}
+			id: "1FDEF9B051E2D16A"
+			rewards: [{
+				count: 5
+				id: "4867A3437E68619E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "28D05488CAE37A90"
+					item: { count: 1, id: "spawn:pigment_shifter" }
+					type: "item"
+				}
+				{
+					advancement: "spawn:husbandry/modify_fish"
+					criterion: ""
+					id: "10F6F0E9DB6016AD"
+					type: "advancement"
+				}
+			]
+			x: 9.2d
+			y: 1.6d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:octoduct"
+			}
+			id: "4EADB06D3967DFA8"
+			rewards: [{
+				count: 5
+				id: "1064D332481F209F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "538D0238B479BF4F"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:octopus"
+					type: "observation"
+				}
+				{
+					id: "4C8954A75B34E07A"
+					item: { count: 1, id: "spawn:octoduct" }
+					type: "item"
+				}
+			]
+			x: 9.2d
+			y: 0.8d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:captured_octopus"
+			}
+			id: "6DF3456B90EAA77D"
+			rewards: [{
+				count: 5
+				id: "69EF28B7E47E4C88"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "423CB973BC70EAC6"
+					item: { count: 1, id: "spawn:captured_octopus" }
+					type: "item"
+				}
+				{
+					advancement: "spawn:husbandry/catch_octopus_in_nautilus_shell"
+					criterion: ""
+					id: "0BB0234937BA1705"
+					type: "advancement"
+				}
+			]
+			x: 7.6d
+			y: 3.2d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:jukebox"
+			}
+			id: "44FAAC65A82EB2AC"
+			rewards: [{
+				count: 5
+				id: "73C67F11A584675A"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "spawn:adventure/play_jukebox_in_seagrass_meadows"
+				criterion: ""
+				id: "5B3047385538FAD4"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:angler_fish_spawn_egg"
+			}
+			id: "3F2E458F0544D1A4"
+			rewards: [{
+				count: 5
+				id: "717D193638CC8CBE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "4EBF17A30F1E03F9"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:angler_fish"
+					type: "observation"
+				}
+				{
+					advancement: "spawn:adventure/interact_with_angler_fish"
+					criterion: ""
+					id: "29BDCD5824044390"
+					type: "advancement"
+				}
+			]
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:sunfish_spawn_egg"
+			}
+			id: "3A3822C83A6B6925"
+			rewards: [{
+				count: 5
+				id: "18B162E6ECAE9479"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "611F24FDA31A9FEC"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "spawn:sunfish"
+					type: "observation"
+				}
+				{
+					advancement: "spawn:husbandry/breed_sunfish"
+					criterion: ""
+					id: "329BF045B11C02E3"
+					type: "advancement"
+				}
+			]
+			x: 8.4d
+			y: 0.8d
+		}
+		{
+			dependencies: ["79FC774AA5B33464"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:casting_net"
+			}
+			id: "42692A0E9A1A95DD"
+			rewards: [{
+				count: 5
+				id: "64F11F5D9442C8A8"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [
+				{
+					id: "6EC0098AF4C5C057"
+					item: { count: 1, id: "spawn:casting_net" }
+					type: "item"
+				}
+				{
+					advancement: "spawn:husbandry/catch_16_mobs_with_net"
+					criterion: ""
+					id: "00A320BC1E841391"
+					type: "advancement"
+				}
+			]
+			x: 7.2d
+			y: 2.4d
+		}
+		{
+			dependencies: ["750A5690779BB0C9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spawn:casting_net"
+			}
+			id: "79FC774AA5B33464"
+			rewards: [{
+				count: 5
+				id: "3D0F1C77B74F9087"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			shape: "awt_circle"
+			size: 0.8d
+			tasks: [{
+				advancement: "spawn:husbandry/catch_with_net"
+				criterion: ""
+				id: "49BF35ADF17AD67E"
+				type: "advancement"
+			}]
+			x: 7.6d
+			y: 1.6d
+		}
+		{
+			dependencies: ["75D569500F79FA1B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "6AD712190000002B"
+			rewards: [{
+				count: 5
+				id: "2F121470D2041105"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/lightning_rod_with_villager_no_fire"
+				criterion: ""
+				id: "6AD712190000002C"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: -2.4d
+		}
+		{
+			dependencies: ["75D569500F79FA1B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "6AD712190000001D"
+			rewards: [{
+				count: 5
+				id: "5F97B38AA6EC5900"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/summon_iron_golem"
+				criterion: ""
+				id: "6AD712190000001E"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3C758DEB70054B0D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:dune_armor_trim_smithing_template"
+			}
+			id: "6AD712190000003D"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/trim_with_any_armor_pattern"
+				criterion: ""
+				id: "6AD712190000003E"
+				type: "advancement"
+			}]
+			x: -7.2d
+			y: 3.6d
+		}
+		{
+			dependencies: ["6AD712190000003D"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:silence_armor_trim_smithing_template"
+			}
+			id: "6AD712190000003F"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/trim_with_all_exclusive_armor_patterns"
+				criterion: ""
+				id: "6AD7121900000040"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["2142CC80423B1288"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"minecraft:banner_patterns": [
+						{
+							color: "cyan"
+							pattern: "minecraft:rhombus"
+						}
+						{
+							color: "light_gray"
+							pattern: "minecraft:stripe_bottom"
+						}
+						{
+							color: "gray"
+							pattern: "minecraft:stripe_center"
+						}
+						{
+							color: "light_gray"
+							pattern: "minecraft:border"
+						}
+						{
+							color: "black"
+							pattern: "minecraft:stripe_middle"
+						}
+						{
+							color: "light_gray"
+							pattern: "minecraft:half_horizontal"
+						}
+						{
+							color: "light_gray"
+							pattern: "minecraft:circle"
+						}
+						{
+							color: "black"
+							pattern: "minecraft:border"
+						}
+					]
+					"minecraft:hide_additional_tooltip": { }
+					"minecraft:item_name": "{\"color\":\"gold\",\"translate\":\"block.minecraft.ominous_banner\"}"
+				}
+				id: "minecraft:white_banner"
+			}
+			id: "6AD7121900000003"
+			rewards: [{
+				count: 5
+				id: "69F8B4C471A55485"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/voluntary_exile"
+				criterion: ""
+				id: "6AD7121900000004"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: -1.6d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:armadillo_scute"
+			}
+			id: "6AD7121900000041"
+			rewards: [{
+				count: 5
+				id: "0E4E3577AF32753E"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [
+				{
+					id: "0516542746ACF327"
+					item: { count: 1, id: "minecraft:armadillo_scute" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "09A447A6DCF0082F"
+					item: { count: 1, id: "minecraft:brush" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06C97BAF179EEEE6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "6AD7121900000037"
+			rewards: [{
+				count: 5
+				id: "1DD3A336524765EE"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [
+				{
+					id: "59B961F36E122E8E"
+					item: { count: 1, id: "minecraft:brush" }
+					type: "item"
+				}
+				{
+					id: "1DEBCCCF19A70EC6"
+					item: { count: 1, id: "minecraft:suspicious_gravel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7332173E50B5C5FD"
+					item: { count: 1, id: "minecraft:suspicious_sand" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 7.6d
+		}
+		{
+			dependencies: ["6AD7121900000037"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"minecraft:pot_decorations": [
+						"minecraft:brick"
+						"minecraft:heart_pottery_sherd"
+						"minecraft:brick"
+						"minecraft:explorer_pottery_sherd"
+					]
+				}
+				id: "minecraft:decorated_pot"
+			}
+			id: "6AD7121900000039"
+			rewards: [{
+				count: 5
+				id: "1FA51B785CF07A16"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "minecraft:adventure/craft_decorated_pot_using_only_sherds"
+					criterion: ""
+					id: "6AD712190000003A"
+					type: "advancement"
+				}
+				{
+					id: "6656BB648825F368"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:decorated_pot_sherds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 8.4d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "6AD7121900000023"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/walk_on_powder_snow_with_leather_boots"
+				criterion: ""
+				id: "6AD7121900000024"
+				type: "advancement"
+			}]
+			x: 8.4d
+			y: 5.6d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:jukebox"
+			}
+			id: "6AD7121900000029"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:adventure/play_jukebox_in_meadows"
+				criterion: ""
+				id: "6AD712190000002A"
+				type: "advancement"
+			}]
+			x: 6.8d
+			y: 5.6d
+		}
+		{
+			dependencies: ["6AD7121900000059"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "6AD712190000008D"
+			rewards: [{
+				count: 5
+				id: "7838859EFC2C4970"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [
+				{
+					id: "534FCE483C6CAF56"
+					item: { count: 1, id: "minecraft:honeycomb" }
+					type: "item"
+				}
+				{
+					id: "5005BB33690EB026"
+					item: { count: 1, id: "minecraft:iron_axe" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 8.8d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
+			id: "6AD7121900000059"
+			rewards: [{
+				count: 5
+				id: "35A1C6F81E8CD1AC"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				id: "61E88A181676D4EE"
+				item: { count: 1, id: "minecraft:honey_bottle" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 8.8d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bee_nest"
+			}
+			id: "6AD7121900000069"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/silk_touch_nest"
+				criterion: ""
+				id: "6AD712190000006A"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["6AD712190000007B"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:verdant_froglight"
+			}
+			id: "6AD712190000007D"
+			rewards: [{
+				count: 10
+				id: "1D8AC4644DC7D6DF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [
+				{
+					id: "62C31D23EBBB1D0B"
+					item: { count: 1, id: "minecraft:ochre_froglight" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "522BC26936BB5FDC"
+					item: { count: 1, id: "nomansland:vermilion_froglight" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3E9CF054E6A93C05"
+					item: { count: 1, id: "minecraft:verdant_froglight" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7E9E04A235421996"
+					item: { count: 1, id: "minecraft:pearlescent_froglight" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 8.8d
+			y: 6.4d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "6AD712190000007B"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/leash_all_frog_variants"
+					criterion: ""
+					id: "6AD712190000007C"
+					type: "advancement"
+				}
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "3C0C5EA8D3315B11"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:frog"
+					type: "observation"
+				}
+			]
+			x: 8.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["6AD7121900000083"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:pitcher_pod"
+			}
+			id: "6AD7121900000085"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/plant_any_sniffer_seed"
+				criterion: ""
+				id: "6AD7121900000086"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["6AD7121900000081"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:torchflower_seeds"
+			}
+			id: "6AD7121900000083"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/feed_snifflet"
+				criterion: ""
+				id: "6AD7121900000084"
+				type: "advancement"
+			}]
+			x: 9.2d
+			y: 7.2d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:sniffer_egg"
+			}
+			id: "6AD7121900000081"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/obtain_sniffer_egg"
+				criterion: ""
+				id: "6AD7121900000082"
+				type: "advancement"
+			}]
+			x: 8.4d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "6AD712190000005F"
+			tasks: [{
+				advancement: "minecraft:husbandry/complete_catalogue"
+				criterion: ""
+				id: "6AD7121900000060"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:wolf_armor"
+			}
+			id: "6AD7121900000087"
+			rewards: [{
+				count: 5
+				id: "7E2B5060E43290B3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				id: "0E3E402789E3F78B"
+				item: { count: 1, id: "minecraft:wolf_armor" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2B551BB609967AE9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "6AD7121900000089"
+			tasks: [{
+				advancement: "minecraft:husbandry/whole_pack"
+				criterion: ""
+				id: "6AD712190000008A"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6AD7121900000065"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:tropical_fish_bucket"
+			}
+			id: "6AD7121900000067"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/kill_axolotl_target"
+				criterion: ""
+				id: "6AD7121900000068"
+				type: "advancement"
+			}]
+			x: 9.6d
+			y: 8.0d
+		}
+		{
+			dependencies: ["69536FC225C1C141"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "6AD7121900000065"
+			size: 0.8d
+			tasks: [{
+				advancement: "minecraft:husbandry/axolotl_in_a_bucket"
+				criterion: ""
+				id: "6AD7121900000066"
+				type: "advancement"
+			}]
+			x: 8.8d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6AD7121900000037"]
+			entity_vis_size: 1.0f
+			id: "26EB3A860B4568C3"
+			rewards: [{
+				count: 20
+				id: "294C3E0367BCF88D"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			size: 0.8d
+			tasks: [{
+				id: "357B5097C14B68F9"
+				item: { count: 1, id: "more_than_decoration:a_thousand_li_of_rivers_and_mountains" }
+				type: "item"
+			}]
+			x: 0.8d
+			y: 9.2d
 		}
 	]
 }

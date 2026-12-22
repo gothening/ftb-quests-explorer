@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/rosebed",
+  "textures": {
+    "all": "friendly_furnishings:block/rose_bed",
+    "particle": "friendly_furnishings:block/rose_bed",
+    "3": "friendly_furnishings:block/rose_bed"
+  },
+  "render_type": "cutout"
+}

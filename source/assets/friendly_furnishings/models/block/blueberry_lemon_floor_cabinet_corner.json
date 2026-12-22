@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/floor_cabinet_inner_corner_lemonblueberry",
+  "textures": {
+    "all": "friendly_furnishings:block/blueberry_lemon",
+    "particle": "friendly_furnishings:block/blueberry_lemon",
+    "0": "friendly_furnishings:block/blueberry_lemon"
+  },
+  "render_type": "solid"
+}

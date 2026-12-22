@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_pink",
+  "textures": {
+    "all": "friendly_furnishings:block/patch_quilt_pink",
+    "particle": "friendly_furnishings:block/patch_quilt_pink",
+    "0": "friendly_furnishings:block/patch_quilt_pink",
+    "1": "friendly_furnishings:block/pink_picnic"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/sink_garden",
+  "textures": {
+    "all": "friendly_furnishings:block/basin_sink_garden",
+    "particle": "friendly_furnishings:block/basin_sink_garden",
+    "3": "friendly_furnishings:block/basin_sink_garden"
+  },
+  "render_type": "cutout"
+}

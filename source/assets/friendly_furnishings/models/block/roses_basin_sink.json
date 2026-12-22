@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/sink_roses",
+  "textures": {
+    "all": "friendly_furnishings:block/basin_sink_roses",
+    "particle": "friendly_furnishings:block/basin_sink_roses",
+    "3": "friendly_furnishings:block/basin_sink_roses"
+  },
+  "render_type": "cutout"
+}

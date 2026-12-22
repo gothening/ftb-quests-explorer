@@ -39,9 +39,9 @@ test("read-only dev server exposes load and search APIs", async () => {
     const model = await loadResponse.json();
     assert.equal(model.readonly, true);
     assert.equal(model.chapters.length, 30);
-    assert.equal(model.quests.length, 2929);
-    assert.equal(model.tasks.length, 3524);
-    assert.equal(model.rewards.length, 1981);
+    assert.equal(model.quests.length, 3583);
+    assert.equal(model.tasks.length, 4248);
+    assert.equal(model.rewards.length, 2493);
 
     const instanceResponse = await fetch(`${baseUrl}/api/load`, {
       method: "POST",

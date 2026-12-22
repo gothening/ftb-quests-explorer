@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/tub_plumbing_back",
+  "textures": {
+    "all": "friendly_furnishings:block/tub_plumbing",
+    "particle": "friendly_furnishings:block/tub_plumbing",
+    "0": "friendly_furnishings:block/tub_plumbing"
+  },
+  "render_type": "solid"
+}

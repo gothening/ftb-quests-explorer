@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/crochet_rug_white",
+  "textures": {
+    "all": "friendly_furnishings:block/crochet_rug",
+    "particle": "friendly_furnishings:block/crochet_rug",
+    "0": "friendly_furnishings:block/crochet_rug"
+  },
+  "render_type": "cutout"
+}

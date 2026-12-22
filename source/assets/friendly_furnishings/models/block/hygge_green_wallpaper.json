@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/rowan_wallpaper",
+    "particle": "friendly_furnishings:block/rowan_wallpaper"
+  },
+  "render_type": "solid"
+}

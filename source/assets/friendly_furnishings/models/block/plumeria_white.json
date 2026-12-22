@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/plumeria_shrub_yellow",
+  "textures": {
+    "all": "friendly_furnishings:block/plumeria_shrub_yellow",
+    "particle": "friendly_furnishings:block/plumeria_shrub_yellow",
+    "0": "friendly_furnishings:block/plumeria_shrub_yellow"
+  },
+  "render_type": "cutout"
+}

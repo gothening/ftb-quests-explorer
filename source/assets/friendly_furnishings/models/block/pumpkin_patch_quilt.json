@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/patch_quilt_pumpkin",
+    "particle": "friendly_furnishings:block/patch_quilt_pumpkin"
+  },
+  "render_type": "solid"
+}

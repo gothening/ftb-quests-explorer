@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/water",
+    "particle": "friendly_furnishings:block/water"
+  },
+  "render_type": "solid"
+}

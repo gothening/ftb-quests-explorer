@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/floor_cabinet_inner_corner_seaglass",
+  "textures": {
+    "all": "friendly_furnishings:block/seaglass",
+    "particle": "friendly_furnishings:block/seaglass",
+    "0": "friendly_furnishings:block/seaglass"
+  },
+  "render_type": "solid"
+}

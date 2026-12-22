@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/stars_wallpaper",
+    "particle": "friendly_furnishings:block/stars_wallpaper"
+  },
+  "render_type": "solid"
+}

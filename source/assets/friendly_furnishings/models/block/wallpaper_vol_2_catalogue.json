@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/catalogue_wallpaper_vol2",
+  "textures": {
+    "all": "friendly_furnishings:block/catalogue_wallpaper_vol2",
+    "particle": "friendly_furnishings:block/catalogue_wallpaper_vol2",
+    "0": "friendly_furnishings:block/catalogue_wallpaper_vol2"
+  },
+  "render_type": "cutout"
+}

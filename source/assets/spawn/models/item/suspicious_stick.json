@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spawn:item/stickbug"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "age": 1
+      },
+      "model": "spawn:item/suspicious_stick_baby"
+    }
+  ]
+}

@@ -1,0 +1,3712 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "713292fa7ad27d36"
+	group: "64455473278BA5BB"
+	icon: {
+		id: "flavor_immersed_daily:rawdicedcattlemeat"
+	}
+	id: "713292FA7AD27D36"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC22210000000E8"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 14.0d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000E9"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000EA"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 11.5d
+			y: 9.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000EB"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000EC"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 12.5d
+			y: 9.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000ED"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000EE"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000EF"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000F0"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 14.5d
+			y: 9.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000F1"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000F2"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 15.5d
+			y: 9.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000F3"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.5d
+			y: 10.48d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000F4"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 16.5d
+			y: 9.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "5D885FC126F52A22"
+			rewards: [{
+				id: "620DFCE80E4A8973"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1229E44D8FA7D8FF"
+				item: { count: 1, id: "spawn:dodo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4CCC25EEF79C9DE7"
+			rewards: [{
+				id: "7D09563AB3FC0BFD"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5131FD106E2260E6"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_dressed_duck" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F918F7C362BDD84"
+			rewards: [{
+				id: "58C4C1E958E1B671"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D8E5F24A8CC161E"
+					item: { count: 1, id: "twilightforest:raw_venison" }
+					type: "item"
+				}
+				{
+					id: "1004CF6B7AC4E8D5"
+					item: { count: 1, id: "twilightforest:cooked_venison" }
+					type: "item"
+				}
+				{
+					id: "5EE45FAA0D8EF238"
+					item: { count: 1, id: "twilightforest:venison_jerky" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "481E7E39BE55398A"
+			rewards: [{
+				id: "5FE2E78B80699E9A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "11F3B0B37835E8FF"
+					item: { count: 1, id: "twilightforest:raw_meef" }
+					type: "item"
+				}
+				{
+					id: "445CA77B3AFDBB86"
+					item: { count: 1, id: "twilightforest:cooked_meef" }
+					type: "item"
+				}
+				{
+					id: "37F645DB8EC18673"
+					item: { count: 1, id: "twilightforest:meef_jerky" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64E0AD4921A7C7E3"
+			rewards: [{
+				id: "18C73BFE0AFBD35A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "060B41E0132A46EC"
+					item: { count: 1, id: "minecraft:rotten_flesh" }
+					type: "item"
+				}
+				{
+					id: "0F82618764774EFC"
+					item: { count: 1, id: "twilightforest:monster_jerky" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F1519F40D4E6E18"
+			rewards: [{
+				id: "5C5C45FD506E21EB"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4E076301A14782E4"
+				item: { count: 1, id: "naturalist:venison" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "18AF2D19B278A81E"
+			rewards: [{
+				id: "0B3CA31AE2309524"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0D07FDCFC518ABC1"
+				item: { count: 1, id: "nomansland:raw_horse" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "06547A91A27C3907"
+			rewards: [{
+				id: "4F3F5B5AA75EE50D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0D120C62B0D76282"
+				item: { count: 1, id: "nomansland:frog_leg" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "06606739261A526C"
+			rewards: [{
+				id: "78E1B1D4D3882402"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4CC0B119AB0D0B5D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_camel_hump" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4CCFBED98AA00A48"
+			rewards: [{
+				id: "11AE578D39596FFF"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6BF85322F95E74FC"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_camel_meat" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "28F351CD1141FB17"
+			rewards: [{
+				id: "5008808E81A190DA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "04B2BB82D3A739EE"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_dog_meat" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "01C830E176FEF93D"
+			rewards: [{
+				id: "1F8741E30E5691BF"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7A4503F5F779F499"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_donkey_meat" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "59699E7528E8D2F7"
+			rewards: [{
+				id: "62D8DC6F4B5F0C49"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "74AD4C552F3C66D0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_llama_meat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "39AE6DD93E8238AD"
+			rewards: [{
+				id: "2E5D892D4CEC5FE1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4E2BB61EB5E21A81"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_blood" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "71BCDBA6A5C8870A"
+			rewards: [{
+				id: "73CCEA659BD168EC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "625556A4F1A4C1AE"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_heart" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55640A5D1739F15C"
+			rewards: [{
+				id: "668D5A68206172B0"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5B7EABE72D11F531"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_intestine" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5EDAC352AB21BBE2"
+			rewards: [{
+				id: "55A40DE13D766DC8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4AF4076DDCC73715"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_liver" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4894ED388A6968D8"
+			rewards: [{
+				id: "278C7A71AB36B8BE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3AEFDB774BF7C13D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_lung" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "296E683E9163E846"
+			rewards: [{
+				id: "367FF228C7AAD7B6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "55FA0AB258304314"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_animal_stomach" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6B4844E1C1F597E2"
+			rewards: [{
+				id: "5C2AE846CAD8C624"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "34D888BD83F8D28A"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_rabbit_head" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F329ED06C38C263"
+			rewards: [{
+				id: "6FBDBF92E894A0C2"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0FB4D72E4AD1F1BD"
+				item: { count: 1, id: "kaleidoscope_cookery:raw_meatball" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "15C619F83C377C99"
+			rewards: [{
+				id: "764EC4D699A51C52"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5541F7AA4498E676"
+				item: { count: 1, id: "kaleidoscope_grilling:chicken_wing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "497BEB00FC81E402"
+			rewards: [{
+				id: "571DCCD73E473CDE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "605CF56F88E97A0F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:bled_duck" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "642D37990EC8B769"
+			rewards: [{
+				id: "4BCDBF8FE39A023D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "078A092F88F2660D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_blood" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "06522F6921662AD2"
+			rewards: [{
+				id: "37DE9C86D1FEDE61"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "35167715278D218A"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_gizzard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "24DAA7B3BAD82E69"
+			rewards: [{
+				id: "0C0B3C4B64607422"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "649C11CBF701A751"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_head" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "59263201BFFE5679"
+			rewards: [{
+				id: "7DBA8C624FE91BFE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5F5762B678C06969"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_heart" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "182AA44DFDD8BFD6"
+			rewards: [{
+				id: "74B2D3DFECB3D7ED"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "525FC0BFC523F396"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_intestine" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3A419B82A60C177E"
+			rewards: [{
+				id: "201FFA49FF5D04BA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "747EDB8E20B1E9D0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_leg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "33C120E7480366F5"
+			rewards: [{
+				id: "286FBD00F2AB427F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5E40F2E67DDDBA10"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_liver" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1E4BABD80C3AB0F2"
+			rewards: [{
+				id: "6088912BD2D1C1B1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5402C66045A29F08"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_meat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "36A4841908ED79DC"
+			rewards: [{
+				id: "53D593264EFA5CD6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7E8F0E47CC8C9492"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_neck" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "60302CFDA7C7FFB6"
+			rewards: [{
+				id: "68ADEFA6C30F6669"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7F9217178C8C30E3"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_rump" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5B4FD3F59EE9FEC6"
+			rewards: [{
+				id: "4A5F8E33274F6DBD"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5144E30756C98D2D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_thigh" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "583E9D38AA8D7F91"
+			rewards: [{
+				id: "0D10C6794DD77591"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "230A5E98F22290DA"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_tongue" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1D1179BCC2CDAE73"
+			rewards: [{
+				id: "2B638795CD65BE14"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0655C56A2DE7B87C"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_web" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2CE77B875E6E53E2"
+			rewards: [{
+				id: "3ADC8D02055A7988"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6E4B42FD835CC826"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_duck_wing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3F7C11DF5B78DD7A"
+			rewards: [{
+				id: "27EE93DA74ADA6E5"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4D31126000DA2C2A"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily:raw_meats/pig)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6612E63E1927B8C0"
+			rewards: [{
+				id: "4A7CC9C6DEAFA23B"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "74820016BB865554"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily:raw_meats/cattle)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "652E2EC0AB973CB1"
+			rewards: [{
+				id: "68FAADB781CC5ABE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "31D6AC73533B7BC5"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily:raw_meats/sheep)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "49411F54EA281D78"
+			rewards: [{
+				id: "7784BAE53CA600A2"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1187EFA9DF0A90D6"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:raw_meats/rabbit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2162A22B5FBC035F"
+			rewards: [{
+				id: "69D09BCE599D1298"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "25D3242603B12F4B"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily_argo:raw_meats/goose)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "116DC3C9523A41CF"
+			rewards: [{
+				id: "7D0CEF5B16FF27D1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "67444523DC9D6B3C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily:raw_meats/chickens)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3A9EA94ECBF2CB67"
+			rewards: [{
+				id: "0C06F8647656E30D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5190394AE909C55F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:pickled_swordfish" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4CC29BA6CDDD9A02"
+			rewards: [{
+				id: "54521455296A9456"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "38B07D4DBE63EC7A"
+				item: { count: 1, id: "spawn:tuna_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4792A8D9FECB9AFB"
+			rewards: [{
+				id: "454CD69F39D7BD7B"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "56DBD0D0011B019B"
+				item: { count: 1, id: "spawn:herring_slice" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "232402A587E45E1F"
+			rewards: [{
+				id: "637496FFAE40417C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0C96EACAED659ABB"
+				item: { count: 1, id: "spawn:bluefish_slice" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "75FA2404474B6470"
+			rewards: [{
+				id: "0FB9C1D7F9F2B718"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2CD2FB06ED4BF4DF"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_mud_shrimp" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3162CEB5515E2DF7"
+			rewards: [{
+				id: "6D8B70EEF0154CD4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "14BDDAE6922E162B"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_snail" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3034FFC1A5257392"
+			rewards: [{
+				id: "23CA53ADCCB9D8BD"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "67C33C00DAA8294A"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "006ACB83168F0FDF"
+			rewards: [{
+				id: "312C12A88C7D4792"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "66CE8F4DA1422F11"
+				item: { count: 1, id: "flavor_immersed_daily_argo:stinky_swordfish" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "57B906BB3F3A1946"
+			rewards: [{
+				id: "77D58DC5FFD91C8D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2C548443793B0F8D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:shrimp_meat" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "45B10E4D117060EB"
+			rewards: [{
+				id: "7CD01049479E5FA6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1386D10CDFA50183"
+				item: { count: 1, id: "spawn:angler_fish" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3B155B85CA300595"
+			rewards: [{
+				id: "5938AE5291BCC8E8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2C4EFAB628FDCBD9"
+				item: { count: 1, id: "spawn:tuna_chunk" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "743524F2851C1050"
+			rewards: [{
+				id: "58F8C3854F7F0C44"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "668463EA9EC96CBA"
+				item: { count: 1, id: "spawn:herring" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4D0E084F24EFEBE9"
+			rewards: [{
+				id: "2DD4523ED70BF88F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "72BEB13DDE92B63F"
+				item: { count: 1, id: "spawn:bluefish" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7316516BF6072A61"
+			rewards: [{
+				id: "742012349279CB75"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0CC2E4A2E81C03CD"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_northern_shrimp" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7036DDC7A0BE439F"
+			rewards: [{
+				id: "432F170F798195E0"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "00A91C04186CF5A9"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_whiteleg_shrimp" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2837322AD431987B"
+			rewards: [{
+				id: "4B3B3BB94AC03DE9"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "536AAD202A3E487B"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_giant_tiger_prawn" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "42320FCE3BFE9649"
+			rewards: [{
+				id: "2B3E2E2588F86415"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6FB95BCC2412AC73"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_kuruma_prawn" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "09896861AD3A16AC"
+			rewards: [{
+				id: "0D1A2C478EE3FE29"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2E45ACC370757063"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_arctic_surf_clam" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "31202C792EA6D55D"
+			rewards: [{
+				id: "6BD9CF30F0099DD5"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "42485D2C63217F89"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_asiatic_hard_clam" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "71984CFF5593D671"
+			rewards: [{
+				id: "146944EEF7384946"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2DDB0B363993ACA0"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_white_hard_clam" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32461F18932CFE41"
+			rewards: [{
+				id: "41EAA02272E4894C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7B43CA571704DEFC"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_chinese_razor_clam" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "61613BEB9700D474"
+			rewards: [{
+				id: "577BAE545D77DFB4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "72629642C4FE7F63"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_geoduck" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "790B9929C12AD518"
+			rewards: [{
+				id: "01AF6A075B8F417F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "737C7F4B1CC6F122"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_japanese_spiny_lobster" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40629473E8EA7FD4"
+			rewards: [{
+				id: "4BDD42EE25F61B54"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0E59884027A7FBD4"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_slipper_lobster" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "39A775DDCF21D6C1"
+			rewards: [{
+				id: "45C7EB10E2DCD8B8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0CAB0F1D7C0D9BF0"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_blue_swimming_crab" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5A058ADFCD4ADAF7"
+			rewards: [{
+				id: "16F84CFCC0BFA2D7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5BD7208FB8777976"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_ornate_spiny_lobster" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4A1C5E248CB2D414"
+			rewards: [{
+				id: "4798301B8BC8AE0D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "294BA3B5E7E41ADB"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_snow_crab" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "297A6392E932F45F"
+			rewards: [{
+				id: "75EC9C21BFBDEA02"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "08C49E1C4CA71F4B"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_chinese_mackerel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E28F84CE5FA8A82"
+			rewards: [{
+				id: "7DB5A0401BA24A73"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0BC2AD7BD3A52E53"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairtail" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4B6E40ADBA4B45C7"
+			rewards: [{
+				id: "3F6801A0389420B6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "135AE99245113CC7"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_tuna" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "658CE3FAEB0A692D"
+			rewards: [{
+				id: "3A4AD3AADCEC0CFE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5CACA00BAF981429"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_eel" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1F342C5694A4F071"
+			rewards: [{
+				id: "2845C3001AF29320"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "643A3AAEBC924758"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_anglerfish" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4D883D61E22C8061"
+			rewards: [{
+				id: "671C7EE0B166A592"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5EB3F05D78DAF8B6"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_swordfish" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1AE271A98771A24E"
+			rewards: [{
+				id: "3D0F95B3996ACA7A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3E4FC0F00208C63C"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_lobster" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4A8892C32A0D1DB4"
+			rewards: [{
+				id: "61C5FDC58B418387"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "070E11149DCCC7B9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_brown_crab" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "22DC05646559A5A5"
+			rewards: [{
+				id: "31C003D6E3F55B31"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "06B84C034C700B58"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_king_crab" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0CFB67C16E9021CA"
+			rewards: [{
+				id: "242A6139323CB780"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6C68404299346E60"
+					item: { count: 1, id: "quark:crab_leg" }
+					type: "item"
+				}
+				{
+					id: "233E5D527CC08625"
+					item: { count: 1, id: "quark:cooked_crab_leg" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "67C40C7B37F2C296"
+			rewards: [{
+				id: "188F6A1B911ED8D1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5B612F478E5A2216"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_bass" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "69EFC1637A12C5A9"
+			rewards: [{
+				id: "448FCAD1A5E90379"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1009547A777A72E9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_bighead_carp" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "313835B34F1BCA9F"
+			rewards: [{
+				id: "19E64334D3B3C138"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1E2ABF9DE8070D65"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_black_carp" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "530E263097033FA1"
+			rewards: [{
+				id: "0C3C8B86DCC8EC10"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0547FCE14610B319"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_black_fish" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "33FBE6B111821D7A"
+			rewards: [{
+				id: "30F4C1CACF833822"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5B2A35008F4C30A3"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_catfish" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1602AA958E5941D1"
+			rewards: [{
+				id: "0C57EEBF8FD0682C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "40AFD49397D1E057"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_chinese_carp" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "28D70BCB9EE509A7"
+			rewards: [{
+				id: "201936914197D209"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3C7D5B89D82D32BB"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_crucian_carp" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "48F14059DA89A1B3"
+			rewards: [{
+				id: "68FBC556AE0DA74A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0B8C2E7FF07EE071"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_grass_carp" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0FA4402DE4D9B11A"
+			rewards: [{
+				id: "773B35178EAA3DD1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3D1FC1F825EB6F22"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_silver_carp" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "049C47222DE2B5C8"
+			rewards: [{
+				id: "22BECE571517E20F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "38D8D2669143CA2D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_loach" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6ECEFABACC0BC63D"
+			rewards: [{
+				id: "7180C8D3B0F07C64"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "09CE509468A590B2"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_goby" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47E752B3DDEA2ACC"
+			rewards: [{
+				id: "40EE22A4C0444A80"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3A466956B7B68B4E"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_tench" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3CB80C606FD4E2EB"
+			rewards: [{
+				id: "25A783C951A39A10"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3EAA851E75273111"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_mandarin_fish" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51911C1E05242614"
+			rewards: [{
+				id: "708BD5A73F2DB16A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1D473351BBBCBFAF"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_redfin" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "36FD0BEB6D7A4B2A"
+			rewards: [{
+				id: "6E9BFBBB123A74F6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "598C634306A180B4"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_pleco" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "10149C8915E041A4"
+			rewards: [{
+				id: "53FFF8436DB402A7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2DF195BD7763BAD7"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_tilapia" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0FB4FED064910C2E"
+			rewards: [{
+				id: "33A12EF18EC92D25"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5539BABC40D4F5D9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_rectum" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64C402D807B16B93"
+			rewards: [{
+				id: "587D30AD11C64528"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2297338DF20FB424"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_sardine" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3C0CFD0E2502D8AB"
+			rewards: [{
+				id: "7D346065F1C696ED"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "21F56FB513B387F9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_silvery_pomfret" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "56A6939964EBFC30"
+			rewards: [{
+				id: "39C09B9D5F7965CE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1522F9AF9AE675A0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_grouper" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54EDCA26D0AC27AD"
+			rewards: [{
+				id: "3579D7487F344579"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7B274D665A076AB3"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_japanese_halfbeak" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "03AC81668228D414"
+			rewards: [{
+				id: "1BE1C1AAEC9C7EC6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2C1750360C5F4084"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_pacific_saury" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "41C7BBCC94578A85"
+			rewards: [{
+				id: "6B9FDA0E6A2694A4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "70B9E9C76375E59E"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_prawn" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "74C2C3B55B29E9D8"
+			rewards: [{
+				id: "234D99ADE821566E"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "70A0409749DC7C9C"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairy_crab" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0D5C627F7D4DB33E"
+			rewards: [{
+				id: "6C705EFAE016B1F1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1D6F53F0081911E6"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_mud_crab" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "556B1461CE056218"
+			rewards: [{
+				id: "3A3F0F073291AEAC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4087DED7FF87EF3E"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_swimming_crab" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "11D226909477FDAC"
+			rewards: [{
+				id: "69AF4EFBDD69B6AC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0ADD1C8405CE28CD"
+				item: { count: 1, id: "nomansland:billhook_bass" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "24B5F3C64FDD60F6"
+			rewards: [{
+				id: "064E74BE33FD2EB8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "10C38F59D24FA10F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_turtle" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7AF79C64A41C8CA3"
+			rewards: [{
+				id: "22727B397C89D21D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4E0ABC4C9C8486D7"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_blood_cockle" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5AAC39EFC4070441"
+			rewards: [{
+				id: "69F126946016E63B"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "55185A1A3DBC27C8"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_tuna_meat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C87A23AF00FDABA"
+			rewards: [{
+				id: "2063E33483141CCB"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5AD49C29C9934E1E"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_swordfish_meat" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6216BCAFADF1A6EC"
+			rewards: [{
+				id: "0E082C54545FB5CC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "56373B4C24E358AC"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid_meat" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "76C26E059C931AB0"
+			rewards: [{
+				id: "1726C0959C0FB81C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "30ABD5ACC7734111"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_squid_tentacle" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "00B9B857F40E773B"
+			rewards: [{
+				id: "20D560D72336C7CC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "01204FDC08DEF291"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_anglerfish_liver" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "20BE3E3C83A90B2E"
+			rewards: [{
+				id: "75433033788D5C8E"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "584ED139542266F9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_head" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3E12301E88222678"
+			rewards: [{
+				id: "5B6EDABDA885606F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "73C763357496D288"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_liver" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64DC43635FE089F9"
+			rewards: [{
+				id: "65105FFBDAA55BCE"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "70CC3188910423A9"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_roe" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1AB598C930487D14"
+			rewards: [{
+				id: "609F9B8C833B53A5"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1F705435790680A4"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_skin" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "46B35AE5AA2B44C0"
+			rewards: [{
+				id: "679922F2A7959DB2"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4463E077AC20E517"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_fish_swim_bladder" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "461E6FBF8C4F24DA"
+			rewards: [{
+				id: "58ACA684A651C0AD"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7731E62A74F837E0"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_eel_segment" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "75329572AED01C5F"
+			rewards: [{
+				id: "4C08F42687B4707A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0515241B81436B06"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_hairtail_segment" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5D2518AC4F67B170"
+			rewards: [{
+				id: "30188CD22FBF2016"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5E041F958132BC67"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_mackerel_meat" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72386845A0A42830"
+			rewards: [{
+				id: "207E5C7342046750"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7FF1DEEBF4090921"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_crayfish" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "55222BF9A9EB0472"
+			rewards: [{
+				id: "19C1DCEDADF3A838"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "190A4CE9AB442AFB"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_akiami_shrimp" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "378D002DDA189B38"
+			rewards: [{
+				id: "5AD9FDE640F38E60"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "51FE91E165A148BA"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_mantis_shrimp" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "455182C62626CEFD"
+			rewards: [{
+				id: "5BE9C01A84D9F192"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "73ABAEFB6E4A9A30"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_clam" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "012CB21C2F6D9D83"
+			rewards: [{
+				id: "7D22CC122391DED7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "683CCE49109C34D6"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_oyster" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62152B45F3F95CB5"
+			rewards: [{
+				id: "173FCF4DE340D98C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "55686B95B26637FD"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_scallop" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "792BA78C3589426C"
+			rewards: [{
+				id: "03CD1E0E45D93391"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "37BABCDACCB43BD2"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_razor_clam" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2D02103AB0D05EB9"
+			rewards: [{
+				id: "488FA7974F6EAEA1"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2BA4F3BD2AB04566"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_river_snail" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E948485A45603F1"
+			rewards: [{
+				id: "4D66B2992A66A96E"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "235587E011D44231"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_abalone" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "64EDCC0088E199B6"
+			rewards: [{
+				id: "3C9AEC6C8B8C9906"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "49FFC2760326A40C"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_jellyfish" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3C21B260DCA9634C"
+			rewards: [{
+				id: "4B861B8226BED735"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6B092612728D2D8E"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_cucumber" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0CE034C8EECB88D3"
+			rewards: [{
+				id: "6C21BFAF808AE741"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2423827E06562A7D"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_sea_urchin" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "37E3B53F3CF1C754"
+			rewards: [{
+				id: "51E8D6084EEEC285"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "00677984F88AF78B"
+				item: { count: 1, id: "flavor_immersed_daily_argo:raw_spoon_worm" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "19B432E455D75BD8"
+			rewards: [{
+				id: "6AB197F1C92ABDF9"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1998AD35FF85175C"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_pacific_oyster" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54BBEA4F1AAE3A74"
+			rewards: [{
+				id: "63AFD34AB7F6737F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2B72EB61CCC3888A"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_variegated_abalone" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43E42F5AC4F199C6"
+			rewards: [{
+				id: "14D40E2475E715E4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6D648499F0F2995B"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_bay_scallop" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7E44E927573030DC"
+			rewards: [{
+				id: "166E3FC2406C5677"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3A00E8237FB2929C"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_sea_pineapple" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "62D14982A5F30016"
+			rewards: [{
+				id: "003ADE25856CE06D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4E3F9828C656FC25"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_sea_whelk" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "68D03BEB04FFE993"
+			rewards: [{
+				id: "44FCC58BF77FB92F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "41BC6EE3370B52B8"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_purple_sea_urchin" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2041BADBCBB5F56C"
+			rewards: [{
+				id: "1BB5EA9BBB4DFB9D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0679EB22CF312917"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_blue_mussel" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5A58696093E91E7C"
+			rewards: [{
+				id: "27FA4D6A256D0103"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "63BF727CB08DFFAA"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_yesso_scallop" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "553B945235B5C306"
+			rewards: [{
+				id: "3D0756E953455159"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4A4147B5B72D9202"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_red_sea_urchin" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4AD427FD93B2A13C"
+			rewards: [{
+				id: "409D05347839F9BA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "44998DB70118617E"
+				item: { count: 1, id: "spawn:roasted_sunflower_seeds" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07CD49E38508A46E"
+			rewards: [{
+				id: "6BF51B18E2EEA0E4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5940AB385E6CB482"
+				item: { count: 1, id: "spawn:dates" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4D245E5064AF863D"
+			rewards: [{
+				id: "22BE9AD7703B301A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "621BC170B8721462"
+				item: { count: 1, id: "kaleidoscope_grilling:houttuynia" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3BE2E65E7ADD4CCB"
+			rewards: [{
+				id: "094E26B047828C0C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "33ABA4A98A99B36E"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_green_tide_algae" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5804A186FEE2124E"
+			rewards: [{
+				id: "15BF7610DB3C1FBC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "34681FD0DA3A8D0E"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_funori" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "54C7111798E207CB"
+			rewards: [{
+				id: "582BA45EA182113B"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "124F2065A16BB433"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_agar_seaweed" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6788E3E409EA4782"
+			rewards: [{
+				id: "60886EE5573346FC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1DD7D0835A9F3267"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_sea_lettuce" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "14547BBB974B4B6A"
+			rewards: [{
+				id: "5D527F3CD6FD32C5"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1D1C2ECFC977B9F8"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_green_laver" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4765A8EFA59A5EC1"
+			rewards: [{
+				id: "14F2B6D835305BB5"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7C4D5C1CD70C12EC"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_laver" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "546B474AC4F966C8"
+			rewards: [{
+				id: "5F3E564D0B6B2833"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1D71ED48232811F0"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_chondrus" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6141AFF09721F8CD"
+			rewards: [{
+				id: "44E778092ADA7184"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6D2351226A107F2A"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_petalonia" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "49B1F7A9646543EA"
+			rewards: [{
+				id: "4712B430ECFF6E14"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "4A8061D78553F00C"
+				item: { count: 1, id: "flavor_immersed_daily_mari:raw_thunberg_sargassum" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "63BEC2A5648372F4"
+			rewards: [{
+				id: "14961DDFE3B46E28"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "76C52ABD2742C993"
+				item: { count: 1, id: "twilightforest:stingberry" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6949D2F19606F88B"
+			rewards: [{
+				id: "3F06A373F6EDAC97"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "02BFBD8303F7F070"
+				item: { count: 1, id: "twilightforest:skyberry" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7477C9EE08ACE22C"
+			rewards: [{
+				id: "2205C07A3054DB6D"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7DD9B22EFC379EE6"
+				item: { count: 1, id: "twilightforest:blightberry" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4DC58CDFDE349EEC"
+			rewards: [{
+				id: "055B143084D0F051"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "64633E116366E37D"
+				item: { count: 1, id: "twilightforest:raspberry" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7346EDAA0121725A"
+			rewards: [{
+				id: "5B75510D4C02CCD3"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "6909D6C11C76EF01"
+				item: { count: 1, id: "twilightforest:maloberry" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "42256FAF0368AF2E"
+			rewards: [{
+				id: "42E4548D1BABEF7B"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "511BF75BD64330BC"
+				item: { count: 1, id: "twilightforest:torchberries" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0609BCD5A0931195"
+			rewards: [{
+				id: "2629CB7E212D06AC"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "026868A8F462EA97"
+				item: { count: 1, id: "twilightforest:blueberry" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F321162BFF1C453"
+			rewards: [{
+				id: "63C8B7ADB686FFFD"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "31D3BB0428F00B26"
+				item: { count: 1, id: "twilightforest:duskberry" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0D102E4B8E50F79B"
+			rewards: [{
+				id: "42D3A28B927D5F25"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "29353D8436ACFB95"
+				item: { count: 1, id: "twilightforest:blackberry" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5FB7A46E099F997C"
+			rewards: [{
+				id: "4693794679BE0900"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7CC590DEB503233F"
+				item: { count: 1, id: "flavor_immersed_daily:cookedhawthorn" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "35593886F1CA8FFF"
+			rewards: [{
+				id: "5438B48DD3765C8C"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "15C32FFF192652FC"
+				item: { count: 1, id: "flavor_immersed_daily:roastedpeanut" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "37421BA4C93E65E6"
+			rewards: [{
+				id: "16D476FF0AD0D6F7"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "31EF59D99996A4A2"
+				item: { count: 1, id: "flavor_immersed_daily:shou_kai_xin_guo" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4C7E16F01EF86331"
+			rewards: [{
+				id: "4F50CCBAE949339A"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2BC517225C0F1A80"
+				item: { count: 1, id: "oneiricconcept:primogemfruit" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "528E0E3B2C2F2ECF"
+			rewards: [{
+				id: "4FE70E3AE697662E"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7B09D56BDC17D7BA"
+				item: { count: 1, id: "flavor_immersed_daily_argo:chestnut" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "33D07A7DFA9249FF"
+			rewards: [{
+				id: "6612ECDB8440B5A2"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "11BC5909732D6599"
+				item: { count: 1, id: "flavor_immersed_daily_argo:roasted_chestnut" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "549CCD7CD09D2329"
+			rewards: [{
+				id: "5ACB8251AE5698C8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "26BDB2BE0A77EE0F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:shepherds_purse" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43FF5E86BDC79817"
+			rewards: [{
+				id: "2624EE28CD99FBF6"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5E7DF9E31097D1B6"
+				item: { count: 1, id: "nomansland:pear" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0D08424748488DDD"
+			rewards: [{
+				id: "2E97384A0D7B517F"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "71815C4EC624BA07"
+				item: { count: 1, id: "nomansland:walnuts" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "74D6FD00B7BDAC44"
+			rewards: [{
+				id: "60C38031872E26DA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "05B657FF07245F36"
+				item: { count: 1, id: "nomansland:pine_nuts" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "04ABC64CA37BAAB4"
+			rewards: [{
+				id: "0E0164D4F537FAF4"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "706242DF1FEEEEEC"
+				item: { count: 1, id: "kaleidoscope_grilling:pepper_honey" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "124C2BB13A29856C"
+			rewards: [{
+				id: "4E9F40CE87140638"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "132FE71B631133D5"
+				item: { count: 1, id: "refurbished_furniture:glow_berry_jam" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "660E840FC339A4C6"
+			rewards: [{
+				id: "400EDE9486D669AB"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5734EFEE3C5B284D"
+				item: { count: 1, id: "refurbished_furniture:sweet_berry_jam" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "72A02362FA269CAC"
+			rewards: [{
+				id: "0E8CB19CF10E2EDA"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "2C20346441C10809"
+				item: { count: 1, id: "flavor_immersed_daily_mari:white_miso" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2295AE73F6533DC9"
+			rewards: [{
+				id: "1801AC1F980DC914"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5514320C32F95D33"
+				item: { count: 1, id: "flavor_immersed_daily_argo:dried_shrimp" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4366ED4413BD94FE"
+			rewards: [{
+				id: "586B3C55F3A3FEFF"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "144A97B5F0534F47"
+				item: { count: 1, id: "trailblazer:dream_syrup" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4E178DBD49AF9F65"
+			rewards: [{
+				id: "384E57B858A50EE8"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "1F8D66E75F93F34B"
+				item: { count: 1, id: "nomansland:maple_syrup_bottle" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "06F176BF92A3728F"
+			rewards: [{
+				id: "519756EE05AE2496"
+				type: "xp"
+				xp: 5
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3B2E2874052F25B4"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flavor_immersed_daily:jams)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC1221000000055"
+			optional: true
+			rewards: [
+				{
+					count: 5
+					id: "6AC1221000000056"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "6EA4D1F354B887FE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC1221000000057"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 11.5d
+			y: 10.48d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC1221000000059"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "6AC122100000005A"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "77E5BB5430AD64E1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC122100000005B"
+				target: 40
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 12.5d
+			y: 10.48d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC122100000005D"
+			optional: true
+			rewards: [
+				{
+					count: 20
+					id: "6AC122100000005E"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "46240701DA91F413"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC122100000005F"
+				target: 60
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 13.5d
+			y: 10.48d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC1221000000061"
+			optional: true
+			rewards: [
+				{
+					count: 40
+					id: "6AC1221000000062"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "205DBDABD3234792"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC1221000000063"
+				target: 90
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 14.5d
+			y: 10.48d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC1221000000065"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC1221000000066"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC1221000000067"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "6BBC6623E6FCE2FA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC1221000000068"
+				target: 130
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 15.5d
+			y: 10.48d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank6.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC122100000006A"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC122100000006B"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6AC122100000006C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AC122100000006D"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					id: "3F5BD3C3C6026345"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AC122100000006E"
+				target: 160
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 16.5d
+			y: 10.48d
+		}
+	]
+}

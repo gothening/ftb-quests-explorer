@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:item/sea_urchin"
+  },
+  "overrides": [
+    {
+      "predicate": {"variant": 1},
+      "model": "spawn:item/block_entity_variants/sea_urchin_floog"
+    },
+    {
+      "predicate": {"variant": 2},
+      "model": "spawn:item/block_entity_variants/sea_urchin_needle"
+    },
+    {
+      "predicate": {"variant": 3},
+      "model": "spawn:item/block_entity_variants/sea_urchin_oddball"
+    },
+    {
+      "predicate": {"variant": 4},
+      "model": "spawn:item/block_entity_variants/sea_urchin_snowball"
+    },
+    {
+      "predicate": {"variant": 5},
+      "model": "spawn:item/block_entity_variants/sea_urchin_sunset"
+    },
+    {
+      "predicate": {"variant": 6},
+      "model": "spawn:item/block_entity_variants/sea_urchin_venom"
+    }
+  ]
+}

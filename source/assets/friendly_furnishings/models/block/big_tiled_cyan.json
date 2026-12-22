@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/4tiledcyan",
+    "particle": "friendly_furnishings:block/4tiledcyan"
+  },
+  "render_type": "solid"
+}

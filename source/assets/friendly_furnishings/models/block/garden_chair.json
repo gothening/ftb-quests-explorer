@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/garden_chair",
+  "textures": {
+    "all": "friendly_furnishings:block/garden_chair",
+    "particle": "friendly_furnishings:block/garden_chair",
+    "0": "friendly_furnishings:block/garden_chair"
+  },
+  "render_type": "cutout"
+}

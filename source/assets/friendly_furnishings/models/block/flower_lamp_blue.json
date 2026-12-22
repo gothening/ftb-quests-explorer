@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/flower_table_lamp_light_blue",
+  "textures": {
+    "all": "friendly_furnishings:block/stained_glass_flower_pendant_light_blue",
+    "particle": "friendly_furnishings:block/stained_glass_flower_pendant_light_blue",
+    "0": "friendly_furnishings:block/stained_glass_flower_pendant_light_blue",
+    "1": "friendly_furnishings:block/flower_lamp_hardware"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,240 @@
+{
+	version: 1
+	chapter: "14675C2C463A709A"
+	clusters: [
+		{
+			id: "14675C2C463A70B0"
+			title: "低级奇物 B"
+			color: "#FFAAAAAA"
+			default_expanded: true
+			x: 3.75d
+			y: 3.875d
+			width: 9.6d
+			height: 7.5d
+			members: [
+				"1A0DE94BEC8ED7AB"
+				"6F1D52F5B8414D81"
+				"1235B5219A85CFC5"
+				"4FDF097CC1C02FE2"
+				"1DF60632BDDF6173"
+				"4DCAD10982DE0B8D"
+				"282EC83144444C59"
+				"1D8500C12B96115E"
+				"7E1ECB51708FA348"
+				"4E74BCB537020B59"
+				"72D3ACEA88099A94"
+				"7C42B7B2FDDE377D"
+				"5E8539D7382922D0"
+				"14F6FD56E1583D92"
+				"4205995E614596A9"
+				"696D18E14A8A621B"
+				"755F50ED6AC5F0C4"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B3"
+			title: "低级融合奇物 B"
+			color: "#FFAAAAAA"
+			default_expanded: true
+			x: 3.75d
+			y: 10.875d
+			width: 9.6d
+			height: 9.0d
+			members: [
+				"5AA24FD9AC477BE2"
+				"273F88559BEF2541"
+				"056D604EC74C6C9F"
+				"6278A5A282E57AE2"
+				"54A0438171C7DE4F"
+				"146B70E595C02EB5"
+				"7FCC86CB40CBC745"
+				"11450E653D478DD6"
+				"56DF6FDA4F326508"
+				"5A6B87179DD7CB50"
+				"2303213096163441"
+				"327CC9D8C3E4C63B"
+				"1D0E69C9B37AE9CF"
+				"1F3310E414FB1B7C"
+				"18CFDEE15CFED475"
+				"5571B4BCA31888E3"
+				"4551D08D4E7E71BF"
+				"5BFAF32703645BBC"
+				"2D0DFCCA7021A9C5"
+				"7BF95F74A94A2930"
+				"2F6E33DD6DC9B396"
+				"47F03D447759274C"
+				"125E93F5DF50204E"
+				"1518FF45C008C6CA"
+				"461E264E315B9BEF"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B1"
+			title: "中级奇物 A"
+			color: "#FF55FFFF"
+			default_expanded: true
+			x: 11.375d
+			y: 3.25d
+			width: 9.6d
+			height: 6.0d
+			members: [
+				"0C9E12B2CD6C4963"
+				"2F394B75A5EF9AB9"
+				"57218760570479D7"
+				"4B97CD8A9E95A40B"
+				"7C3F58498C99CA52"
+				"64656C41F4BA0827"
+				"176F54558F4B64F1"
+				"6F602B677644EC64"
+				"180FF056D23C9C70"
+				"3F0A59E6A69BED19"
+				"573C06E025035605"
+				"470947A93383F17F"
+				"03E080C4EAF088A2"
+				"5CA0FF7576F5987C"
+				"7F72B9C6D99DD2F8"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B4"
+			title: "中级融合奇物 A"
+			color: "#FF55FFFF"
+			default_expanded: true
+			x: 11.375d
+			y: 9.0d
+			width: 9.6d
+			height: 7.5d
+			members: [
+				"617DE01F5E9753EE"
+				"4853BDDCCD8F31ED"
+				"46EA5F21FC7F0B8A"
+				"6C8FD6990BAF3CFB"
+				"3CBCA727F22ADD63"
+				"5BDF2109382485DA"
+				"73678C23C27FE1FC"
+				"0D9D19EBCF27BE8E"
+				"69CB3310FD1B88BA"
+				"5217CD13536E532F"
+				"38D6956194D1E142"
+				"484C9E4D9DE8E5A9"
+				"7A97C6409B252DBF"
+				"5716D964A9508CCA"
+				"0A2694E8C987E035"
+				"3402FE1A57D4CB7E"
+				"4BA7ACB412AE7137"
+				"6ABDFC7826F62A19"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B2"
+			title: "高级奇物 S"
+			color: "#FFFFAA00"
+			default_expanded: true
+			x: 18.375d
+			y: 1.875d
+			width: 9.6d
+			height: 3.0d
+			members: [
+				"5D62421588915586"
+				"4A3E149F8054C672"
+				"6B981580ECAC72BF"
+				"6A0DF868BA1420AA"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B5"
+			title: "高级融合奇物 S"
+			color: "#FFFFAA00"
+			default_expanded: true
+			x: 23.125d
+			y: 1.875d
+			width: 9.6d
+			height: 3.0d
+			members: [
+				"78D50D38DBF442CA"
+				"10BD5A605CD0EB9A"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B6"
+			title: "负面奇物"
+			color: "#FFFF5555"
+			default_expanded: true
+			x: 19.125d
+			y: 4.75d
+			width: 9.6d
+			height: 4.5d
+			members: [
+				"1CFB17491EE1779B"
+				"40D444537AC32E40"
+				"1279A2D7AD4D62D1"
+				"36C5AED7F592EDE0"
+				"2CD33841A99252A9"
+				"326030E654DA091D"
+				"1D9A1005A2975DE9"
+				"14ACC641E0B4B6A5"
+				"0184F9B0103A447D"
+				"724E2445D57677D9"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+		{
+			id: "14675C2C463A70B7"
+			title: "其他奇物"
+			color: "#FFBB99EE"
+			default_expanded: true
+			x: 19.125d
+			y: 10.625d
+			width: 9.6d
+			height: 9.0d
+			members: [
+				"3A8529DF782B10E3"
+				"5AEBE619B5BFB569"
+				"22F39C0A067960B6"
+				"528DE8C4072FCCB9"
+				"7C9AD57D895AE5E3"
+				"65E8C8C983A58C93"
+				"7C2C7E4114DC3A09"
+				"199A7FC2766C65FB"
+				"15C07B1C22A3445F"
+				"51258436F7A3D195"
+				"2959D89BD6507C1C"
+				"7C5D68357DEC631C"
+				"67E538E2AA040BEE"
+				"6C91779164882751"
+				"6DBA8C4629B7FF14"
+				"0A88BD1B02E443F2"
+				"17DC1B6297624CB2"
+				"127C9478467BC7D7"
+				"4C74931C05AD5533"
+				"19995A6934ADB731"
+				"659ED92C38FCDE94"
+				"22CA21F5DFFE1C43"
+				"472EEDC45866E70E"
+			]
+			style: {
+				icon: "auto"
+			}
+		}
+	]
+}

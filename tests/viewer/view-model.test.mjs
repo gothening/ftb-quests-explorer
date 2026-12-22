@@ -13,12 +13,12 @@ test("builds a read-only view model from the live quest book", () => {
   const viewer = model();
   assert.equal(viewer.readonly, true);
   assert.equal(viewer.metadata.counts.chapters, 30);
-  assert.equal(viewer.metadata.counts.quests, 2929);
-  assert.equal(viewer.metadata.counts.tasks, 3524);
-  assert.equal(viewer.metadata.counts.rewards, 1981);
+  assert.equal(viewer.metadata.counts.quests, 3583);
+  assert.equal(viewer.metadata.counts.tasks, 4248);
+  assert.equal(viewer.metadata.counts.rewards, 2493);
   assert.equal(viewer.metadata.counts.questLinks, 11);
   assert.equal(viewer.metadata.counts.rewardTables, 13);
-  assert.equal(viewer.metadata.counts.translations, 1947);
+  assert.equal(viewer.metadata.counts.translations, 3278);
 });
 
 test("keeps chapter groups, translated chapters, and detail data", () => {
@@ -48,8 +48,8 @@ test("exposes entity visualisation options for kill and entity observation tasks
   assert.equal(kill.every((task) => task.entityOptions?.silhouetteMode === "NONE"), true);
   assert.equal(kill.every((task) => task.entityOptions?.useAsQuestIcon === false), true);
   const observation = viewer.tasks.filter((task) => task.type === "observation");
-  assert.equal(observation.length, 211);
-  assert.equal(observation.filter((task) => task.entityOptions).length, 207);
+  assert.equal(observation.length, 237);
+  assert.equal(observation.filter((task) => task.entityOptions).length, 233);
   assert.equal(observation.filter((task) => !task.entityOptions && task.icon?.id).length, 4);
 });
 

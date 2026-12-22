@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/towel_bar_green",
+  "textures": {
+    "all": "friendly_furnishings:block/towel_rod_green",
+    "particle": "friendly_furnishings:block/towel_rod_green",
+    "0": "friendly_furnishings:block/towel_rod_green"
+  },
+  "render_type": "solid"
+}

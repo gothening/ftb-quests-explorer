@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/beadboard_bottom_lemonblueberry",
+    "particle": "friendly_furnishings:block/beadboard_bottom_lemonblueberry"
+  },
+  "render_type": "solid"
+}

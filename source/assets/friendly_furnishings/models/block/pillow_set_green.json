@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_green",
+  "textures": {
+    "all": "friendly_furnishings:block/green_plaid",
+    "particle": "friendly_furnishings:block/green_plaid",
+    "0": "friendly_furnishings:block/lime_plaid",
+    "1": "friendly_furnishings:block/green_plaid"
+  },
+  "render_type": "solid"
+}

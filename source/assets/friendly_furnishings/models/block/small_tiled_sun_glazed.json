@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/12tiles_sunglazed",
+    "particle": "friendly_furnishings:block/12tiles_sunglazed"
+  },
+  "render_type": "solid"
+}

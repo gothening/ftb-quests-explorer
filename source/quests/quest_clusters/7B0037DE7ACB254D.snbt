@@ -3,15 +3,518 @@
 	chapter: "7B0037DE7ACB254D"
 	clusters: [
 		{
-			id: "5C47A07CBE0DFE6D"
-			title: "米饭粥 · 饭碗配方"
-			color: "#FFC6A15B"
+			id: "88BDB23DDC526BF5"
+			title: "荤菜"
+			color: "#FFE89579"
 			default_expanded: true
-			x: 24.0d
-			y: 23.0d
-			width: 22.0d
-			height: 11.0d
+			x: -21.625d
+			y: 3.375d
+			width: 16.0d
+			height: 10.0d
 			members: [
+				"4BF15535E3EA8F72"
+				"3E8908B16378EAE2"
+				"007E834406A21C31"
+				"744878CBFCA5C129"
+				"2628F290C544D7D7"
+				"7D48C9F2A911BB3E"
+				"58109D19A9839A00"
+				"2C668F8566BB4C84"
+				"0FBAE87386775D74"
+				"11C31FCB9BE85FF9"
+				"327EF23888397DC0"
+				"6D836A7DD6E9A792"
+				"6BD2198682B96B8F"
+				"2303213D628460E6"
+				"55CC1E7C1044E6DE"
+				"044E97B9EF08654D"
+				"0D5B55E6FEF6E384"
+				"0D3E722E7DE205F6"
+				"48BE2111EB4DBC2D"
+				"3D6DE78358F6C8F6"
+				"713CD5BFBC8D25A3"
+				"64BD91D47C560C8B"
+				"32EA66F338B27C43"
+				"3AE7704BC9958C5E"
+				"1A08728677827328"
+				"0AF1213E5B26763C"
+				"5A8C68F452801A12"
+				"760DECD1F6B020A7"
+				"4AC982047FAF7466"
+				"7F20D8A5CA585487"
+				"1CE9C5C5C959F7CC"
+				"5519F66C83684AD2"
+				"64CC5D2EC94D1232"
+				"5D7ED7846D558C61"
+				"789F2F76E4BECE59"
+				"46324CE86160E626"
+				"7C1C5F4127BCA059"
+				"57F7825CCCDB1CAE"
+				"25F7CAC4D03FB0BF"
+				"193F2AB52A293423"
+				"40EC1A320BEDDFDC"
+				"5FC4FF270708C046"
+				"00C425E0C542974E"
+				"6207D77A0832BC27"
+				"7A268B7EE948EEDD"
+				"764F4FDBA59A2748"
+				"3F4F0CD40A5E1117"
+				"0B96062266917684"
+				"359DA76F57128E1A"
+				"0475B2D2465DC34A"
+				"6A1D52C94FAB7443"
+				"729FB47B1302743B"
+				"65E7C2D032F13C5C"
+				"41BB0D6D6AD9F431"
+				"5F5D5989CB78A7B8"
+				"040F16CE34738E75"
+				"1C5821AE06C498AB"
+				"3785E14086CBEBE3"
+				"3F916BB0976C5EC1"
+				"34D9E2A15F6FD1A4"
+				"7BD59A776C67188A"
+				"32F2884438F315D6"
+				"10CCB80E36AFAA58"
+				"4E1CA5DBB83BB7EA"
+				"119DE679F8344377"
+				"25FCC64C24B2EB95"
+				"5FEE969C47FD223F"
+				"59EAA1105B6C7823"
+				"78C87B1E395012C6"
+				"5B1F11ADE660CEB0"
+				"1FD8FB44B28DB140"
+				"76658272B7FADD78"
+				"2A309CF879056FAD"
+				"37C17169450EE0A6"
+				"4ED47F04A87BC483"
+				"6C6DEDA7D0D08225"
+				"2E8093369DD7E6C4"
+				"4E71EF453E5C48C8"
+				"6DA5F752016B41BC"
+				"0B658D6059BB6330"
+				"19F1621150114BF2"
+				"6416C82028BCC5B6"
+				"5851DC74BB44F66C"
+				"462A02CBDA6A7D8B"
+				"1FB3BA8235395C78"
+				"287C1AAB8250F97D"
+				"7339758128364CD4"
+				"159C06FA95E0D94C"
+				"4D5927464DD6CBC3"
+				"3CE6B8C573FDC5E9"
+				"06F346FDABC9A697"
+				"07514FE381654822"
+				"245C0AE1AFDC2BB2"
+				"2C656D672A334669"
+				"35FFEFFC0B0487FF"
+				"423F9BF69BA8BEFF"
+				"662CCE223014763B"
+				"672AB1B85DADE954"
+				"6631B1F9FCBFA4CA"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "7B71D81E5A14BBFE"
+			title: "凉菜"
+			color: "#FF8AC89A"
+			default_expanded: true
+			x: -35.75d
+			y: -24.625d
+			width: 10.0d
+			height: 4.0d
+			members: [
+				"43E3805BF6B0FADD"
+				"53347BBC2B10BE30"
+				"5E573423B520F185"
+				"05931B4A6856C91A"
+				"449D38E8D8BF5A22"
+				"67DA27537BBBEB41"
+				"1E27689DCA554853"
+				"578413370C177A46"
+				"5124DB21D61A2607"
+				"52F4FC550252DA57"
+				"2D45F55705ADC370"
+				"19343B98EA77A193"
+				"01E3B81A712A7335"
+				"05F4A38C540D5081"
+				"13EC65B34CBE3C8A"
+				"038542C9CE1C0196"
+				"4699D97CB811D6C7"
+				"6658FDD15BC5A242"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "3862E504BF963FEA"
+			title: "刺身"
+			color: "#FF8AC89A"
+			default_expanded: true
+			x: -35.875d
+			y: -21.0d
+			width: 6.0d
+			height: 4.0d
+			members: [
+				"1E189D486C6AE275"
+				"425A4964A39DBAF2"
+				"065E9661EE66645E"
+				"67DDC4D9D31319B9"
+				"5719A055DEC9B2F5"
+				"692EEDA3A13882A6"
+				"026DF63B64798251"
+				"76C70DEEEF14F0C4"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "26531A024C25EFD9"
+			title: "海鲜"
+			color: "#FFE89579"
+			default_expanded: true
+			x: -21.5d
+			y: 18.0d
+			width: 14.0d
+			height: 10.0d
+			members: [
+				"50704650A02866BC"
+				"365E1BAC4A372658"
+				"6F6E655773AEB1FB"
+				"2AFBECB4ECDC4274"
+				"2FCF49231CFF3C05"
+				"7F5146AE09D36E82"
+				"02CCFDDB4AAA1E91"
+				"0AE7E7CF516B02E4"
+				"55FAC4F7DAC266ED"
+				"786F847BED16D306"
+				"5E0082A8322E6853"
+				"0B33EC5B355AF049"
+				"59A1D629247A2A08"
+				"583F869A7C2CF66D"
+				"4AFC2EC58D324CE2"
+				"6BB201FFBE590406"
+				"03F6E7F68663EE3E"
+				"0BF4DB5EABEB12B8"
+				"0E4CC6839A9787FB"
+				"7DAD2ACA3A79ABA2"
+				"11D7C7F6F2F94F15"
+				"6A77BF9643991932"
+				"228DC947B00A03EF"
+				"733FE2DB0F3211EB"
+				"03DF413A898EDE4A"
+				"574978DF83235631"
+				"5C75F4BDA272468A"
+				"41BA2058A1D1FF1C"
+				"128D608995515F17"
+				"40CA57C620369C23"
+				"718FC9933489564F"
+				"425291953B631968"
+				"4EFCE0A1A43816C1"
+				"62B3C2462B9D7633"
+				"414266EDC783EEA2"
+				"43B4B8C6778EB6F9"
+				"7183C267FF5124C6"
+				"0FD68020EDA72F6E"
+				"5BF4A3EC3BA14BC9"
+				"5E646E9DD2767551"
+				"0F4556475E954D5E"
+				"0FCE7FA758DAC67E"
+				"5B6699D307480D7D"
+				"6E0057847460C188"
+				"4E5DFB1AF3E9C5E6"
+				"3479939FF1EFAC44"
+				"08872928BE2A64BB"
+				"55B218ECF1919438"
+				"302FEF2ACCFA9CC3"
+				"542612D9C5C2C1F6"
+				"1E02EDBD22735720"
+				"3753012A835EAC74"
+				"5E37190AA6259C0B"
+				"77FC065CCC5218B3"
+				"00E33F7D9D4E134F"
+				"524A16DDCA73B74A"
+				"3D302CA4C8855EC8"
+				"4C0CBC6EE08919B0"
+				"567BD7539CE94AA3"
+				"1ADC5AD83B0E50A1"
+				"5CA0B6A2B3FB5F05"
+				"2FD7736A5DEB9E5D"
+				"34C18854B6EF3C7F"
+				"356A76CB7B0A55B2"
+				"6591C116F77BC4B2"
+				"5BBB49FF9497847A"
+				"64990CFBC48EF244"
+				"3BEB0E07AD977097"
+				"0C5F8A15FE8BC7C9"
+				"615CC6D92D8C8D3A"
+				"40DB22967E279412"
+				"36B970FD254D737E"
+				"4BB611D5DAF0C0BB"
+				"72EB12820963FA26"
+				"5AB26B6DACC33C08"
+				"71B8962619FD6057"
+				"153AA0152426E1AF"
+				"00A9BCA436AD358D"
+				"53915647140E5782"
+				"67DD399D56AF1309"
+				"522B1E1D297A2EAA"
+				"189001514FF1C83B"
+				"210DA9D60B0FEDBD"
+				"4CFCA47C8B7792FF"
+				"07C75D63B60A6822"
+				"5996A633F79E7C5F"
+				"2FEB5DF96AB4549C"
+				"13BD82FB3D2E3912"
+				"0ADA00D97CB9DAD7"
+				"630EC705604B5A19"
+				"1409DFB46F009956"
+				"22E1D9D6F615816A"
+				"4329F65E2EFE712F"
+				"36BC5903FDB147E2"
+				"62700CCA578AB50D"
+				"1F4C493C669E880D"
+				"72667BEA2ABF6600"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "5BF544B309FB06B9"
+			title: "小吃"
+			color: "#FFEFAC7C"
+			default_expanded: true
+			x: -38.75d
+			y: 12.625d
+			width: 7.0d
+			height: 5.0d
+			members: [
+				"3D65BAEB6E491AD7"
+				"7D6E1C2B42C0DCAA"
+				"54DA4781E691C1A8"
+				"183FC1554A753D83"
+				"54D84FF7BE80237F"
+				"063737285160E9AB"
+				"595675405B40D1F3"
+				"485161C8AD8FCCE7"
+				"3ABC78C8B18E1509"
+				"3008853BA5D2FE07"
+				"3003316460FA1B71"
+				"2591D5F7A42EECAF"
+				"77EBA0D68F4C0CAF"
+				"4BBD1A32A7C7FCA9"
+				"32015574BD1966B6"
+				"40B4B66CAF9FF6F7"
+				"44A19DA951D1B444"
+				"293F59B0926CF042"
+				"1F46C5BE06A5C706"
+				"63E622F32CD176FE"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "D3E8B225B8C7B38B"
+			title: "零食"
+			color: "#FFD9A2CE"
+			default_expanded: true
+			x: -32.0d
+			y: 12.625d
+			width: 7.0d
+			height: 5.0d
+			members: [
+				"654827141F81E6DC"
+				"2D0B836E1744A7CF"
+				"5DB259096BF62EF4"
+				"69726CAEE522870D"
+				"1778455D4CB4D52D"
+				"533676E3EB01EBA9"
+				"540619F95B1D28C1"
+				"2C16E48C9194411C"
+				"091AA6C56162CE35"
+				"43B4C66D22C5AE85"
+				"1147B8C90E89F8C2"
+				"2B01F7B64C84DF84"
+				"4B6DB053E65AE224"
+				"68B6DC3E4DE9DCBF"
+				"153071FE548148F5"
+				"3F0B04CDB527995D"
+				"6561ABD0AF560600"
+				"1CDFE9D663330BEA"
+				"6F4CF3F3FAB5B42D"
+				"13CB6066241C2DEF"
+				"3BCA4D0F682DDE1F"
+				"24D7C0D3AF02EFDE"
+				"70AD88FF813D11AE"
+				"49DAB28AF7E66FC3"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "7B94BC30706FF780"
+			title: "甜点"
+			color: "#FFD9A2CE"
+			default_expanded: true
+			x: -35.875d
+			y: 17.625d
+			width: 12.0d
+			height: 5.0d
+			members: [
+				"40D1D1EC8DC9CA6B"
+				"3BCDA487336BEFCE"
+				"4DC8B5F8F4EBC5E8"
+				"3919E8058AD3354B"
+				"32EBD51BB15C561D"
+				"7358C25B9CF6FF9F"
+				"526ACE094E0A1972"
+				"7884555A9844CF3D"
+				"176B040ED8BD590A"
+				"3E2F65A2F69572C3"
+				"1C3E46D34EDF36CA"
+				"47F65B3B841E8CC4"
+				"6F8A1A6503857151"
+				"07E94B4365B5596A"
+				"06AB2DE0D2A6A01C"
+				"357565D95D2A6E12"
+				"500127B5B7C4D1B4"
+				"08EA53C0DF4DD929"
+				"4B55E223C2964810"
+				"64FA20A148BA98F9"
+				"48C446434435A50F"
+				"153912FEF7A4D9F8"
+				"2F8677AD0CF1B11E"
+				"2E2FD9D176A8F2E8"
+				"50F566121CFA4B40"
+				"2EFC9AB2F0162CC8"
+				"1AFBDD9E8E7F81D1"
+				"5108B673E0766428"
+				"65C1BF4212702EFD"
+				"7D7AE158FD313DCC"
+				"01FD9CD52EE2E195"
+				"59AD1CA191273ED7"
+				"0F8F1F7F048DD173"
+				"05DC59564526FA7D"
+				"24FF0344E09C6E8D"
+				"565288FBE97E104F"
+				"1AB502B9A4BDD976"
+				"5CAFE7137853276A"
+				"0B852E24A923CD01"
+				"6DB5E902DE945ED4"
+				"2537151633E6E205"
+				"35052E72305B3D80"
+				"77CE9C3A8F593506"
+				"2BCD685E927298A7"
+				"20FCAA3313C873B8"
+				"206868C40D522CF4"
+				"2B65D61E4FE72EB8"
+				"62388362C65E8B98"
+				"5124FA5BDDB148A3"
+				"261F17DE32957366"
+				"43F45EA53717C844"
+				"72D827D2F4A3EC53"
+				"447ED000E0516774"
+				"6DC6426090C2322C"
+				"3CDD7C3ABDA419F0"
+				"502BE1A564DC22A3"
+				"0A0DFDCC40FB8C06"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "item:flavor_immersed_daily:eggcake"
+			}
+		}
+		{
+			id: "7C3856F2FAC59BCA"
+			title: "素菜"
+			color: "#FFE89579"
+			default_expanded: true
+			x: -26.0d
+			y: 13.25d
+			width: 4.0d
+			height: 8.0d
+			members: [
+				"6AE0FA1B8BB24147"
+				"51A7A3E37EAE6848"
+				"114D176F5F016850"
+				"4D01B856067D6BF5"
+				"38127CF5AADC573E"
+				"3EE0A859279B551F"
+				"203F7394375812B6"
+				"132657EAD19205DE"
+				"76EA61DCC5BB5F5E"
+				"545BFD5E7BF3B7F9"
+				"09810A764EFB1EEB"
+				"3A404F1554BFFE0C"
+				"7FA87F59741C0310"
+				"2C4E3F8738B986F6"
+				"65B6EC74158477C0"
+				"343A16FECE013477"
+				"5CFF91E3AF740500"
+				"1BA63640443BCC91"
+				"47E9F1546E59E3E5"
+				"73B635A8B164A0A6"
+				"024978EF8F1F8986"
+				"1BD83084B898D409"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "EA350BF8A51268A7"
+			title: "米食"
+			color: "#FFE3BA79"
+			default_expanded: true
+			x: -10.0d
+			y: 2.375d
+			width: 6.0d
+			height: 8.0d
+			members: [
+				"1B0174EB1F02980E"
+				"4A0921FA1993601D"
+				"06B55326F523F5E3"
+				"7DE6AD1682F24E19"
+				"7FA6B5D6A3DD9D65"
+				"554A5889EC45F121"
+				"6C92BDE294B8A097"
+				"4F5D98176D3B1544"
+				"3562A5D8144D204C"
+				"4811D4C9BEC19A91"
+				"4E50BA3769BD9D90"
+				"712ED21F7E95AC83"
+				"1961E99F55D93705"
+				"60CF74514B8D8A24"
+				"5C0AF7C1163A2A51"
+				"0C6C8E5B861785DE"
+				"3612AD9933652A64"
+				"62C542DD983C8CD6"
+				"64F12537B4B19D57"
+				"016C0F1B5BE4078E"
+				"19B0E155F3B2FFEF"
+				"46FD82D66998C00C"
 				"4076F9F468E33CE7"
 				"592FBB22A20D74E7"
 				"7964B0B80F0F9236"
@@ -21,230 +524,66 @@
 				"293D739F225BDDB6"
 				"417451763D5E524B"
 				"78F33654F11B1137"
+				"455E006DC511E510"
+				"47499A87608D68AA"
+				"5A3E2C36BF4EE872"
+				"13E595652714747E"
+				"20C3BFB97F0D8964"
+				"742705ECD93CE6A6"
+				"2E7952B2622B8C80"
+				"44DE801B43DA7BE8"
+				"55F32E03027F06CB"
+				"68AA96AA08F19399"
+				"5F74BEAB18CF2C9C"
+				"555C624A8938B7F1"
+				"6AB06A2B23022685"
+				"11D012B75DA30995"
+				"675A8C1876E683D2"
+				"678481E9CB512168"
 			]
 			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "C11B3501C59E5593"
-			title: "炖煮菜 · 汤锅"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 77.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"789F2F76E4BECE59"
-				"46324CE86160E626"
-				"7C1C5F4127BCA059"
-				"425291953B631968"
-				"4EFCE0A1A43816C1"
-				"57F7825CCCDB1CAE"
-				"25F7CAC4D03FB0BF"
-				"193F2AB52A293423"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "50876ABA92639F83"
-			title: "炖煲"
-			color: "#FF6293B5"
-			default_expanded: true
-			x: 24.0d
-			y: 185.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"5B51F09836AF95EA"
-				"496F5CA4DA6C60B3"
-				"1912913564DEDD31"
-				"6B788755C6C371F1"
-				"5AEA2D7F0F3BA25A"
-				"661BF965AF0C58A1"
-				"74C5C24535AD41AB"
-				"21D52B1E47D78AC1"
-				"25EE5C5AE6735164"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "A5B2D8B45D55EFE3"
-			title: "其他"
-			color: "#FF6293B5"
-			default_expanded: true
-			x: 48.0d
-			y: 185.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"64B7018936A35559"
-				"201616B2E129BF7C"
-				"3B45A7547111E552"
-				"2B4F43ABCB299C92"
-				"4AE73B944195739C"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "9AFDF8122A560116"
-			title: "其他"
-			color: "#FF779ABB"
-			default_expanded: true
-			x: 48.0d
-			y: 251.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"3CDD7C3ABDA419F0"
-				"6DCF8D48654D2F65"
-				"2E2CF7DABC62E007"
-				"58B3FA86958E7E30"
-				"24D7C0D3AF02EFDE"
-				"39C29DBA56FBC332"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "4E8975C2E788F3A6"
-			title: "饺子包子馄饨"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 0.0d
-			y: 4.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"7B94D6B98475A2BC"
-				"08FBC34F01765578"
-				"3C61BD993D152521"
-				"61001F7D0CD607B2"
-				"40D1D1EC8DC9CA6B"
-				"10ECFB51E04BF1E3"
-				"0EB1BB6DB7F35B45"
-				"7C01E5F28A0DFE29"
-				"4A9A3274C9142F88"
-				"3BCDA487336BEFCE"
-				"1B0174EB1F02980E"
-				"474E64659D6ABEB2"
-				"73969B519BDE75C5"
-				"581BF50ACB3513DB"
-				"1243DCAAE5C9943D"
-				"4DC8B5F8F4EBC5E8"
-				"1DC8FC1603AF348B"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "EA350BF8A51268A7"
-			title: "其他（1）"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 24.0d
-			y: 4.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"4A0921FA1993601D"
-				"06B55326F523F5E3"
-				"7DE6AD1682F24E19"
-				"7FA6B5D6A3DD9D65"
-				"554A5889EC45F121"
-				"2AC842BCF8A2300A"
-				"6C92BDE294B8A097"
-				"4F5D98176D3B1544"
-				"3562A5D8144D204C"
-				"4811D4C9BEC19A91"
-				"4D8ECB5045748DB5"
-				"0C6655B33E49909C"
-				"4E50BA3769BD9D90"
-				"712ED21F7E95AC83"
-				"1961E99F55D93705"
-				"6AE0FA1B8BB24147"
-				"3919E8058AD3354B"
-				"32EBD51BB15C561D"
-				"603360A27D114AF0"
-				"47576990A9C9F229"
-				"299242CC88DFE149"
-				"73FBA2DD248B2DCC"
-				"18F4F79388878E96"
-				"7D3DDBD21520DEC4"
-				"35C9AE233C8875A7"
-				"2EAADC01C364A118"
-				"69A87B505A918363"
-				"6D637DCD5C3E3CF1"
-				"133A42132CB488BF"
-				"5ED251A6C6095EDF"
-				"788945A32EF07578"
-				"482B77983A412775"
-				"46B23902F0365699"
-				"4BF15535E3EA8F72"
-				"51A7A3E37EAE6848"
-				"60CF74514B8D8A24"
-				"5C0AF7C1163A2A51"
-				"0C6C8E5B861785DE"
-				"62C542DD983C8CD6"
-				"3E8908B16378EAE2"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "8240178301875BE8"
-			title: "其他（2）"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 48.0d
-			y: 4.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"365E1BAC4A372658"
-				"4AD427FD93B2A13C"
-				"007E834406A21C31"
-				"22D9D0B308042BDE"
-				"6F6E655773AEB1FB"
-			]
-			style: {
-				free_box: true
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
 				icon: "auto"
 			}
 		}
 		{
 			id: "871FDC4E0A341C8B"
-			title: "面条意面"
-			color: "#FFC6A15B"
+			title: "面食"
+			color: "#FFE3BA79"
 			default_expanded: true
-			x: 72.0d
-			y: 4.0d
-			width: 22.0d
-			height: 15.0d
+			x: -9.625d
+			y: 8.625d
+			width: 7.0d
+			height: 8.0d
 			members: [
+				"7B94D6B98475A2BC"
+				"08FBC34F01765578"
+				"3C61BD993D152521"
+				"61001F7D0CD607B2"
+				"10ECFB51E04BF1E3"
+				"0EB1BB6DB7F35B45"
+				"7C01E5F28A0DFE29"
+				"4A9A3274C9142F88"
+				"474E64659D6ABEB2"
+				"73969B519BDE75C5"
+				"1DC8FC1603AF348B"
+				"2AC842BCF8A2300A"
+				"4D8ECB5045748DB5"
+				"0C6655B33E49909C"
+				"73FBA2DD248B2DCC"
+				"18F4F79388878E96"
+				"7D3DDBD21520DEC4"
+				"35C9AE233C8875A7"
+				"482B77983A412775"
+				"46B23902F0365699"
+				"60BDE1CD2821C89F"
+				"22D9D0B308042BDE"
 				"32557C4688ED4EEE"
 				"404F85776B230A0A"
 				"15008C4E5CCFA7B0"
 				"56F1E07174988219"
 				"0DDB670CE0F10816"
-				"722C394E53A736EE"
 				"368CD46BC036047A"
 				"773859583026DDB8"
 				"40F40EA1A8C3FEF8"
@@ -257,689 +596,110 @@
 				"1F6565C2C0DA9BEA"
 				"34CE4DB36FD99CE6"
 				"1E1984C69167194F"
-				"526ACE094E0A1972"
+				"6795EDAE52F93C34"
+				"38D1C554E3B3520E"
+				"4281B5F3285A2DC7"
+				"1CC97783089CB62B"
+				"54F0AD2933186C00"
+				"2E705C0561A51F60"
+				"11971D8BD5F46550"
+				"427C7D22E50FF489"
+				"722C394E53A736EE"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "54F57DF63378B90B"
+			title: "西式主食"
+			color: "#FFE3BA79"
+			default_expanded: true
+			x: -11.5d
+			y: 15.0d
+			width: 4.0d
+			height: 8.0d
+			members: [
+				"603360A27D114AF0"
+				"47576990A9C9F229"
+				"299242CC88DFE149"
+				"5426E85D09AB776D"
+				"2EAADC01C364A118"
+				"69A87B505A918363"
+				"6D637DCD5C3E3CF1"
+				"44A3B81127FC968E"
+				"788945A32EF07578"
+				"1C06B21949B3E389"
 				"4DB4B0CF92B3FEBA"
 				"35CF574B8822F2B4"
 				"5E0A8880E78FA0C4"
-				"61E51E7B8763E21D"
-				"502BE1A564DC22A3"
-				"7ED092EC1D7D9E88"
-				"38D1C554E3B3520E"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "A678E1993B78A83F"
-			title: "米饭粥 · 炒锅"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 0.0d
-			y: 23.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"3D65BAEB6E491AD7"
-				"64F12537B4B19D57"
-				"016C0F1B5BE4078E"
-				"744878CBFCA5C129"
-				"19B0E155F3B2FFEF"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "12026DEA78E24B46"
-			title: "米饭粥 · 工作台合成"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 48.0d
-			y: 23.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"455E006DC511E510"
-				"47499A87608D68AA"
-				"5A3E2C36BF4EE872"
-				"13E595652714747E"
-				"20C3BFB97F0D8964"
+				"430F5C71C194B787"
 				"1C716F8F1F4B7244"
-				"2E7952B2622B8C80"
-				"44DE801B43DA7BE8"
-				"2AFBECB4ECDC4274"
 				"2AA1726F8B092B45"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "3EB7194A5B237E91"
-			title: "面包饼三明治 · 工作台合成"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 72.0d
-			y: 23.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"7D6E1C2B42C0DCAA"
 				"2603EDC19D817234"
 				"2CA208DA7D5DD34F"
-				"176B040ED8BD590A"
-				"3E2F65A2F69572C3"
-				"114D176F5F016850"
-				"1BA996AD35F697A3"
+				"0CE26082F54B0EC7"
+				"395819E516066EB4"
+				"21F3911F3DE6A98D"
 			]
 			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "B65907C244514DFD"
-			title: "米饭粥 · 锅煮"
-			color: "#FFC6A15B"
-			default_expanded: true
-			x: 0.0d
-			y: 38.0d
-			width: 22.0d
-			height: 7.0d
-			members: [
-				"6AB06A2B23022685"
-				"2A2A4CC8B255CAC8"
-				"72D741FC93F7FE96"
-				"061D84D5F1906550"
-				"7D48C9F2A911BB3E"
-				"58109D19A9839A00"
-				"11D012B75DA30995"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "DCC30335FD7A9B74"
-			title: "其他（2）"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 56.0d
-			width: 22.0d
-			height: 17.0d
-			members: [
-				"006ACB83168F0FDF"
-				"583F869A7C2CF66D"
-				"7316516BF6072A61"
-				"2837322AD431987B"
-				"32461F18932CFE41"
-				"790B9929C12AD518"
-				"40629473E8EA7FD4"
-				"5A058ADFCD4ADAF7"
-				"4AFC2EC58D324CE2"
-				"6BB201FFBE590406"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "3365BD833506DD12"
-			title: "烤煎炸菜 · 炒锅"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 77.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"40EC1A320BEDDFDC"
-				"5FC4FF270708C046"
-				"00C425E0C542974E"
-				"6207D77A0832BC27"
-				"414266EDC783EEA2"
-				"43B4B8C6778EB6F9"
-				"7183C267FF5124C6"
-				"0FD68020EDA72F6E"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "5DB011EF1D6E9DF4"
-			title: "成品方块掉落"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 48.0d
-			y: 77.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"132657EAD19205DE"
-				"764F4FDBA59A2748"
-				"3F4F0CD40A5E1117"
-				"0B96062266917684"
-				"76EA61DCC5BB5F5E"
-				"359DA76F57128E1A"
-				"0475B2D2465DC34A"
-				"6A1D52C94FAB7443"
-				"545BFD5E7BF3B7F9"
-				"09810A764EFB1EEB"
-				"2B518BFBC32DFF17"
-				"3A404F1554BFFE0C"
-				"729FB47B1302743B"
-				"5E646E9DD2767551"
-				"7FA87F59741C0310"
-				"2C4E3F8738B986F6"
-				"65E7C2D032F13C5C"
-				"41BB0D6D6AD9F431"
-				"5F5D5989CB78A7B8"
-				"65B6EC74158477C0"
-				"040F16CE34738E75"
-				"343A16FECE013477"
-				"5E28F84CE5FA8A82"
-				"1F342C5694A4F071"
-				"22DC05646559A5A5"
-				"5CFF91E3AF740500"
-			]
-			style: {
-				free_box: true
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
 				icon: "auto"
 			}
 		}
 		{
 			id: "56A90460B5B325BB"
-			title: "蒸菜"
-			color: "#FFB66C57"
+			title: "蛋类"
+			color: "#FFE89579"
 			default_expanded: true
-			x: 72.0d
-			y: 77.0d
-			width: 22.0d
-			height: 13.0d
+			x: -10.875d
+			y: 19.125d
+			width: 4.0d
+			height: 8.0d
 			members: [
-				"1C5821AE06C498AB"
-				"0F4556475E954D5E"
-				"47F65B3B841E8CC4"
-				"5B6699D307480D7D"
-				"6E0057847460C188"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "3A257B61382C7BA7"
-			title: "食材与半成品"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 94.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"2ED9F98C64891212"
-				"04ABC64CA37BAAB4"
-				"70AD88FF813D11AE"
-				"3479939FF1EFAC44"
-				"1201DD939ECACAD1"
-				"4D245E5064AF863D"
-				"3BE2E65E7ADD4CCB"
-				"5804A186FEE2124E"
-				"6788E3E409EA4782"
-				"27E459353F61B499"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "F7A9F97656FAEFA8"
-			title: "烤煎炸菜 · 熔炉烧制"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 94.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"47E9F1546E59E3E5"
-				"73B635A8B164A0A6"
-				"704D1641775CF6B3"
-				"3785E14086CBEBE3"
-				"024978EF8F1F8986"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "88BDB23DDC526BF5"
-			title: "烤煎炸菜 · 营火烹饪（1）"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 48.0d
-			y: 94.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"34D9E2A15F6FD1A4"
-				"7BD59A776C67188A"
-				"1BD83084B898D409"
-				"32F2884438F315D6"
-				"10CCB80E36AFAA58"
-				"4E1CA5DBB83BB7EA"
-				"119DE679F8344377"
-				"55B218ECF1919438"
-				"302FEF2ACCFA9CC3"
-				"542612D9C5C2C1F6"
-				"1E02EDBD22735720"
-				"3753012A835EAC74"
-				"77FC065CCC5218B3"
-				"4C0CBC6EE08919B0"
-				"567BD7539CE94AA3"
-				"5CA0B6A2B3FB5F05"
-				"25FCC64C24B2EB95"
-				"59EAA1105B6C7823"
-				"27886FA68B23B237"
-				"200051F368C42718"
-				"51DAFC4F6CFF8D24"
-				"4530F1E5FE9050E9"
-				"03AE18DCD580E55B"
-				"269C8117642A19AF"
-				"58CED74CFD37DEE8"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "36B9F58BAE69FE89"
-			title: "烤煎炸菜 · 营火烹饪（2）"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 72.0d
-			y: 94.0d
-			width: 22.0d
-			height: 15.0d
-			members: [
-				"338C8946FFC24569"
-				"1AB3099F3B72379B"
-				"7AA1EA1A09B4392D"
-				"1D949620FBD788ED"
-				"356A76CB7B0A55B2"
-				"3C5E461A6CE68508"
-				"0A5FBF39CB6C925B"
-				"0D43A62891716047"
-				"1E2BCEAB55838F31"
-				"2DBCEE032A79CF13"
-				"5219922EAFF5D2FC"
-				"325FB507BC593837"
-				"15FBFAC477DA7A5E"
-				"0688728EC74BA8AD"
-				"63276E5F785752CD"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "98E16B554CBDC0FA"
-			title: "生鲜水产 · 实体掉落"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 113.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"0CFB67C16E9021CA"
-				"67C40C7B37F2C296"
-				"69EFC1637A12C5A9"
-				"313835B34F1BCA9F"
-				"530E263097033FA1"
-				"33FBE6B111821D7A"
-				"049C47222DE2B5C8"
-				"51911C1E05242614"
-				"10149C8915E041A4"
-				"64C402D807B16B93"
-				"56A6939964EBFC30"
-				"54EDCA26D0AC27AD"
-				"41C7BBCC94578A85"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "378C8409E055F322"
-			title: "生鲜肉类"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 113.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"6F918F7C362BDD84"
-				"481E7E39BE55398A"
-				"64E0AD4921A7C7E3"
-				"6F1519F40D4E6E18"
-				"18AF2D19B278A81E"
-				"78C87B1E395012C6"
-				"5B1F11ADE660CEB0"
-				"11D226909477FDAC"
-				"06606739261A526C"
-				"4CCFBED98AA00A48"
-				"59699E7528E8D2F7"
-				"71BCDBA6A5C8870A"
-				"296E683E9163E846"
-				"24B5F3C64FDD60F6"
-				"7AF79C64A41C8CA3"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "38D4C6C2151E7839"
-			title: "炖煮菜 · 锅煮"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 48.0d
-			y: 113.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"5BBB49FF9497847A"
-				"64990CFBC48EF244"
-				"615CC6D92D8C8D3A"
-				"40DB22967E279412"
-				"4BB611D5DAF0C0BB"
-				"5AB26B6DACC33C08"
-				"71B8962619FD6057"
-				"153AA0152426E1AF"
-				"76658272B7FADD78"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "5ECB5957E0391445"
-			title: "炖煮菜 · 陶罐"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 72.0d
-			y: 113.0d
-			width: 22.0d
-			height: 11.0d
-			members: [
-				"5712CED675452C98"
-				"3779366CFD9B2C1B"
-				"29A6EC3542D4C09A"
-				"4F5CE68FD9273193"
-				"05BA5FF749BEDE26"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "7EE3D3A18D560875"
-			title: "炒菜 · 锅煮"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 128.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"53915647140E5782"
-				"2A309CF879056FAD"
-				"67DD399D56AF1309"
-				"189001514FF1C83B"
-				"4CFCA47C8B7792FF"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "EE365CB4FC5ABAF3"
-			title: "炒菜 · 熔炉烧制"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 128.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"07C75D63B60A6822"
-				"2FEB5DF96AB4549C"
-				"13BD82FB3D2E3912"
-				"630EC705604B5A19"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "1CBB9A48356DE03B"
-			title: "生鲜肉类 · 屠宰分割"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 48.0d
-			y: 128.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"497BEB00FC81E402"
-				"06522F6921662AD2"
-				"24DAA7B3BAD82E69"
-				"59263201BFFE5679"
-				"36A4841908ED79DC"
-				"60302CFDA7C7FFB6"
-				"5B4FD3F59EE9FEC6"
-				"583E9D38AA8D7F91"
-				"2CE77B875E6E53E2"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "D5ACA9AFD2D45FD4"
-			title: "生鲜水产 · 砧板分切"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 72.0d
-			y: 128.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"5AAC39EFC4070441"
-				"76C26E059C931AB0"
-				"00B9B857F40E773B"
-				"64DC43635FE089F9"
-				"46B35AE5AA2B44C0"
-				"461E6FBF8C4F24DA"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "321DD96EF5CD1929"
-			title: "生鲜水产 · 河泥养殖"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 141.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"012CB21C2F6D9D83"
-				"62152B45F3F95CB5"
-				"792BA78C3589426C"
-				"2D02103AB0D05EB9"
-				"7E948485A45603F1"
-				"64EDCC0088E199B6"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "D51760F6E72B2AA0"
-			title: "生鲜水产 · 徒手采集"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 24.0d
-			y: 141.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"54BBEA4F1AAE3A74"
-				"68D03BEB04FFE993"
-				"2041BADBCBB5F56C"
-				"5A58696093E91E7C"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "0C6F18AB2B59BDFC"
-			title: "腌渍冷切"
-			color: "#FF67987B"
-			default_expanded: true
-			x: 0.0d
-			y: 161.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
+				"061D84D5F1906550"
+				"1F4FBF7F89C08F32"
+				"6A0D9662792F85F9"
+				"2804C2F8C99A5EAD"
+				"5054AD43F437B95F"
+				"72B454BA0029F1BB"
+				"3C9E897BCAF53B90"
+				"518B8118E54BD30C"
+				"2B518BFBC32DFF17"
+				"46F848E668892017"
+				"030F37AAC13514F8"
 				"46439A8A8BB4D422"
-				"427C7D22E50FF489"
-				"675A8C1876E683D2"
-				"37C17169450EE0A6"
-				"1409DFB46F009956"
-				"4ED47F04A87BC483"
-				"6C6DEDA7D0D08225"
-				"2E8093369DD7E6C4"
-				"6631B1F9FCBFA4CA"
-				"43E3805BF6B0FADD"
-				"53347BBC2B10BE30"
-				"5E573423B520F185"
-				"7B677792C53145BB"
-				"621E58398F3E73B8"
 				"6C62AC1E957BE922"
 				"53747833C2DC34AF"
-				"4E71EF453E5C48C8"
-				"4329F65E2EFE712F"
-				"54CDCC3478B6B9BC"
-				"7C16F1E44E188AC3"
-				"0B658D6059BB6330"
+				"4B72A4DBDBA80197"
+				"201616B2E129BF7C"
 			]
 			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "7B71D81E5A14BBFE"
-			title: "凉拌菜"
-			color: "#FF67987B"
-			default_expanded: true
-			x: 24.0d
-			y: 161.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"05931B4A6856C91A"
-				"19F1621150114BF2"
-				"449D38E8D8BF5A22"
-				"6416C82028BCC5B6"
-				"5851DC74BB44F66C"
-				"67DA27537BBBEB41"
-				"1E27689DCA554853"
-				"462A02CBDA6A7D8B"
-				"578413370C177A46"
-				"1F4C493C669E880D"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "260F7B418E22FA57"
-			title: "沙拉生食"
-			color: "#FF67987B"
-			default_expanded: true
-			x: 48.0d
-			y: 161.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"52F4FC550252DA57"
-				"2D45F55705ADC370"
-				"19343B98EA77A193"
-				"01E3B81A712A7335"
-				"05F4A38C540D5081"
-				"1E189D486C6AE275"
-				"425A4964A39DBAF2"
-				"065E9661EE66645E"
-				"67DDC4D9D31319B9"
-				"5719A055DEC9B2F5"
-				"1FB3BA8235395C78"
-				"13EC65B34CBE3C8A"
-				"038542C9CE1C0196"
-				"6949D2F19606F88B"
-				"4DC58CDFDE349EEC"
-				"7346EDAA0121725A"
-				"4699D97CB811D6C7"
-				"42256FAF0368AF2E"
-				"0609BCD5A0931195"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "item:kaleidoscope_cookery:fried_egg"
 			}
 		}
 		{
 			id: "6EFAE8565E344A37"
-			title: "清汤浓汤"
-			color: "#FF6293B5"
+			title: "汤羹"
+			color: "#FF87C5DF"
 			default_expanded: true
-			x: 0.0d
-			y: 185.0d
-			width: 22.0d
-			height: 11.0d
+			x: 10.125d
+			y: -0.25d
+			width: 20.0d
+			height: 4.0d
 			members: [
+				"63DE2FE0A232D167"
+				"1884BA9B83A2B7CA"
+				"0DFC47FC59280819"
+				"2A2A4CC8B255CAC8"
+				"72D741FC93F7FE96"
+				"6CBF3EF35C0231B5"
+				"792DE80E1A0BDA14"
 				"61EF32363631E6C3"
 				"4CC726891F95088E"
 				"6B168DA5F5A14120"
@@ -957,302 +717,52 @@
 				"36AE9EAD04035EE2"
 				"7A599507B7CDDB4C"
 				"36D07DFB38306B6F"
-				"3C3053877BB18117"
+				"41A3BE18E404A47A"
+				"3C7CAE0D36099538"
+				"7786945EEA33A6AE"
+				"377ED48F54C64838"
+				"5A0F00895EAF8039"
+				"02123D273BA129ED"
+				"7764285F19AB0CEF"
+				"708CA051134AD56B"
+				"4C51477CFF697D06"
+				"395006F7F797BDAE"
 				"5F660055CC5BC996"
 				"1A9A978C12927820"
+				"5B51F09836AF95EA"
+				"496F5CA4DA6C60B3"
+				"74C5C24535AD41AB"
+				"21D52B1E47D78AC1"
+				"64B7018936A35559"
+				"3B45A7547111E552"
 			]
 			style: {
-				free_box: true
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
 				icon: "auto"
 			}
 		}
 		{
-			id: "4B79FCCAC9D56877"
-			title: "脆片坚果零食"
-			color: "#FFD49762"
+			id: "A5B2D8B45D55EFE3"
+			title: "锅物"
+			color: "#FF87C5DF"
 			default_expanded: true
-			x: 0.0d
-			y: 207.0d
-			width: 22.0d
-			height: 9.0d
+			x: 5.875d
+			y: 8.25d
+			width: 8.0d
+			height: 4.0d
 			members: [
-				"2D0B836E1744A7CF"
-				"5FB7A46E099F997C"
-				"35593886F1CA8FFF"
-				"37421BA4C93E65E6"
-				"4C7E16F01EF86331"
-				"0A0DFDCC40FB8C06"
-				"5DB259096BF62EF4"
-				"69726CAEE522870D"
-				"3003316460FA1B71"
-				"1778455D4CB4D52D"
-				"533676E3EB01EBA9"
-				"540619F95B1D28C1"
-				"2C16E48C9194411C"
-				"528E0E3B2C2F2ECF"
-				"33D07A7DFA9249FF"
+				"1912913564DEDD31"
+				"6B788755C6C371F1"
+				"5AEA2D7F0F3BA25A"
+				"661BF965AF0C58A1"
+				"25EE5C5AE6735164"
+				"2B4F43ABCB299C92"
+				"4AE73B944195739C"
 			]
 			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "5BF544B309FB06B9"
-			title: "其他"
-			color: "#FFD49762"
-			default_expanded: true
-			x: 24.0d
-			y: 207.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"77EBA0D68F4C0CAF"
-				"4BBD1A32A7C7FCA9"
-				"32015574BD1966B6"
-				"40B4B66CAF9FF6F7"
-				"44A19DA951D1B444"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "D3E8B225B8C7B38B"
-			title: "糖果巧克力"
-			color: "#FFAC82B3"
-			default_expanded: true
-			x: 0.0d
-			y: 227.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"357565D95D2A6E12"
-				"500127B5B7C4D1B4"
-				"08EA53C0DF4DD929"
-				"4B55E223C2964810"
-				"64FA20A148BA98F9"
-				"48C446434435A50F"
-				"153912FEF7A4D9F8"
-				"2F8677AD0CF1B11E"
-				"4864CF07E55662E3"
-				"091AA6C56162CE35"
-				"2E2FD9D176A8F2E8"
-				"43B4C66D22C5AE85"
-				"1147B8C90E89F8C2"
-				"7339758128364CD4"
-				"2B01F7B64C84DF84"
-				"4B6DB053E65AE224"
-				"68B6DC3E4DE9DCBF"
-				"4366ED4413BD94FE"
-				"4E178DBD49AF9F65"
-				"50F566121CFA4B40"
-				"466EBBA364608E3A"
-				"43FF5E86BDC79817"
-				"1AFBDD9E8E7F81D1"
-				"153071FE548148F5"
-				"6561ABD0AF560600"
-				"1CDFE9D663330BEA"
-				"159C06FA95E0D94C"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "AB233522FC502908"
-			title: "蛋糕派挞"
-			color: "#FFAC82B3"
-			default_expanded: true
-			x: 24.0d
-			y: 227.0d
-			width: 22.0d
-			height: 13.0d
-			members: [
-				"4D5927464DD6CBC3"
-				"65C1BF4212702EFD"
-				"7D7AE158FD313DCC"
-				"01FD9CD52EE2E195"
-				"59AD1CA191273ED7"
-				"0F8F1F7F048DD173"
-				"05DC59564526FA7D"
-				"24FF0344E09C6E8D"
-				"565288FBE97E104F"
-				"1AB502B9A4BDD976"
-				"5CAFE7137853276A"
-				"0B852E24A923CD01"
-				"4FB19439F7D9E068"
-				"6DB5E902DE945ED4"
-				"2537151633E6E205"
-				"35052E72305B3D80"
-				"77CE9C3A8F593506"
-				"2BCD685E927298A7"
-				"20FCAA3313C873B8"
-				"206868C40D522CF4"
-				"62388362C65E8B98"
-				"5124FA5BDDB148A3"
-				"261F17DE32957366"
-				"43F45EA53717C844"
-				"72D827D2F4A3EC53"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "0D906F4C53972CAF"
-			title: "奶饮奶昔"
-			color: "#FF779ABB"
-			default_expanded: true
-			x: 24.0d
-			y: 251.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"4FE3234607D9BCD0"
-				"6F4CF3F3FAB5B42D"
-				"13CB6066241C2DEF"
-				"3BCA4D0F682DDE1F"
-				"0BA5CDD458C46366"
-				"13F49FE0F527B2FA"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "40DA90758489F198"
-			title: "果汁汽水"
-			color: "#FF779ABB"
-			default_expanded: true
-			x: 0.0d
-			y: 251.0d
-			width: 22.0d
-			height: 9.0d
-			members: [
-				"463F36F046267BDF"
-				"3CE6B8C573FDC5E9"
-				"36961B45D1C24876"
-				"0B3A537A7BC4FC44"
-				"56A05D3693FA23A6"
-				"0EA5D32B3942FDD6"
-				"549B33128B2E981E"
-				"13F4062CAFF41E36"
-				"79E175EB29CDC0B6"
-				"22F106A80CE7CE41"
-				"7F880FA70B1266F1"
-				"1A2FDD45FB86CB4E"
-				"545662F58E82F333"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "7C3856F2FAC59BCA"
-			title: "炒菜 · 炒锅"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 72.0d
-			y: 56.0d
-			width: 22.0d
-			height: 17.0d
-			members: [
-				"0BF4DB5EABEB12B8"
-				"5519F66C83684AD2"
-				"0E4CC6839A9787FB"
-				"11D7C7F6F2F94F15"
-				"6A77BF9643991932"
-				"733FE2DB0F3211EB"
-				"5C75F4BDA272468A"
-				"41BA2058A1D1FF1C"
-				"128D608995515F17"
-				"40CA57C620369C23"
-				"718FC9933489564F"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "B836F900778CCF27"
-			title: "炖煮菜 · 炒锅"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 48.0d
-			y: 56.0d
-			width: 22.0d
-			height: 17.0d
-			members: [
-				"11971D8BD5F46550"
-				"760DECD1F6B020A7"
-				"4AC982047FAF7466"
-				"7F20D8A5CA585487"
-			]
-			style: {
-				free_box: true
-				icon: "auto"
-			}
-		}
-		{
-			id: "0FD828AA8AB392BD"
-			title: "其他（1）"
-			color: "#FFB66C57"
-			default_expanded: true
-			x: 0.0d
-			y: 56.0d
-			width: 22.0d
-			height: 17.0d
-			members: [
-				"1CC97783089CB62B"
-				"1F4FBF7F89C08F32"
-				"6A0D9662792F85F9"
-				"2C668F8566BB4C84"
-				"2804C2F8C99A5EAD"
-				"0FBAE87386775D74"
-				"11C31FCB9BE85FF9"
-				"02AE60BF3C0512A6"
-				"7F5146AE09D36E82"
-				"327EF23888397DC0"
-				"6D836A7DD6E9A792"
-				"6BD2198682B96B8F"
-				"2303213D628460E6"
-				"280DD21BEAA692BE"
-				"55CC1E7C1044E6DE"
-				"02CCFDDB4AAA1E91"
-				"4CC29BA6CDDD9A02"
-				"232402A587E45E1F"
-				"3034FFC1A5257392"
-				"044E97B9EF08654D"
-				"0D5B55E6FEF6E384"
-				"0D3E722E7DE205F6"
-				"4D01B856067D6BF5"
-				"48BE2111EB4DBC2D"
-				"55FAC4F7DAC266ED"
-				"3D6DE78358F6C8F6"
-				"713CD5BFBC8D25A3"
-				"64BD91D47C560C8B"
-				"32EA66F338B27C43"
-				"38127CF5AADC573E"
-				"3AE7704BC9958C5E"
-				"1A08728677827328"
-				"3EE0A859279B551F"
-				"203F7394375812B6"
-				"0AF1213E5B26763C"
-				"786F847BED16D306"
-				"5E0082A8322E6853"
-				"2E705C0561A51F60"
-				"5054AD43F437B95F"
-				"5A8C68F452801A12"
-			]
-			style: {
-				free_box: true
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
 				icon: "auto"
 			}
 		}

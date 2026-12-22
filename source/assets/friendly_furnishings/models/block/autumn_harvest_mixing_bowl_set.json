@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/mixing_bowl_set_harvest",
+  "textures": {
+    "all": "friendly_furnishings:block/mixing_bowl_set_harvest",
+    "particle": "friendly_furnishings:block/mixing_bowl_set_harvest",
+    "0": "friendly_furnishings:block/mixing_bowl_set_harvest"
+  },
+  "render_type": "cutout"
+}

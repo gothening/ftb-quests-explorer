@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/egg_basket",
+  "textures": {
+    "all": "friendly_furnishings:block/egg_basket",
+    "particle": "friendly_furnishings:block/egg_basket",
+    "0": "friendly_furnishings:block/egg_basket"
+  },
+  "render_type": "cutout"
+}

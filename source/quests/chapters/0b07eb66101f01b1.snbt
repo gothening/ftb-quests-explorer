@@ -250,7 +250,7 @@
 			shape: "awt_diamond"
 			tasks: [{
 				id: "144E28DD901531B5"
-				item: { count: 1, id: "oritech:silicon" }
+				item: { count: 1, id: "ae2:silicon" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -385,8 +385,8 @@
 			id: "07E16257F85933D6"
 			shape: "awt_diamond"
 			tasks: [{
-				id: "0C34C1E59B2339DC"
-				item: { count: 1, id: "chemlib:phosphorus" }
+				id: "7471C491D9455B58"
+				item: { count: 1, id: "moremekanismprocessing:dust_apatite" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -592,8 +592,8 @@
 			id: "778532C4D6B2C63C"
 			shape: "awt_diamond"
 			tasks: [{
-				id: "64732D98AD93D332"
-				item: { count: 1, id: "chemlib:mercury_sulfide_dust" }
+				id: "7DA19230DD82E4C6"
+				item: { count: 1, id: "elementarium:raw_cinnabar" }
 				type: "item"
 			}]
 			x: 13.5d

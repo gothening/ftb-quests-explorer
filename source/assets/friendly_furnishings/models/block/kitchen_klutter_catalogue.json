@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/catalogue_kitchen_klutter",
+  "textures": {
+    "all": "friendly_furnishings:block/catalogue_kitchen_klutter",
+    "particle": "friendly_furnishings:block/catalogue_kitchen_klutter",
+    "0": "friendly_furnishings:block/catalogue_kitchen_klutter"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/clawfoot_tub_plain_water",
+  "textures": {
+    "all": "friendly_furnishings:block/clawfoot_tub_plain",
+    "particle": "friendly_furnishings:block/clawfoot_tub_plain",
+    "0": "friendly_furnishings:block/clawfoot_tub_plain"
+  },
+  "render_type": "cutout"
+}

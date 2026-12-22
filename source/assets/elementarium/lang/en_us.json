@@ -1,0 +1,16 @@
+{
+  "fluid_type.elementarium.hydrogen_gas": "Hydrogen Gas",
+  "fluid_type.elementarium.helium_gas": "Helium Gas",
+  "fluid_type.elementarium.nitrogen_gas": "Nitrogen Gas",
+  "fluid_type.elementarium.oxygen_gas": "Oxygen Gas",
+  "fluid_type.elementarium.fluorine_gas": "Fluorine Gas",
+  "fluid_type.elementarium.neon_gas": "Neon Gas",
+  "fluid_type.elementarium.chlorine_gas": "Chlorine Gas",
+  "fluid_type.elementarium.argon_gas": "Argon Gas",
+  "fluid_type.elementarium.bromine_liquid": "Bromine Liquid",
+  "fluid_type.elementarium.krypton_gas": "Krypton Gas",
+  "fluid_type.elementarium.xenon_gas": "Xenon Gas",
+  "fluid_type.elementarium.mercury_liquid": "Mercury Liquid",
+  "fluid_type.elementarium.radon_gas": "Radon Gas",
+  "fluid_type.elementarium.oganesson_gas": "Oganesson Gas"
+}

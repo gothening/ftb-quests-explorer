@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/blueberrylemon_table",
+  "textures": {
+    "all": "friendly_furnishings:block/blueberrylemon_table",
+    "particle": "friendly_furnishings:block/blueberrylemon_table",
+    "2": "friendly_furnishings:block/blueberrylemon_table"
+  },
+  "render_type": "solid"
+}

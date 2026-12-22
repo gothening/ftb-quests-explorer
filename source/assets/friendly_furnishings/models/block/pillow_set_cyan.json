@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_cyan",
+  "textures": {
+    "all": "friendly_furnishings:block/yagasuri_cyan",
+    "particle": "friendly_furnishings:block/yagasuri_cyan",
+    "0": "friendly_furnishings:block/yagasuri_cyan",
+    "1": "friendly_furnishings:block/cyan_plaid"
+  },
+  "render_type": "solid"
+}

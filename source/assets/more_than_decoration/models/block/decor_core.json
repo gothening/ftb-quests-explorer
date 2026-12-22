@@ -1,6 +1,18 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/block",
   "textures": {
-    "all": "more_than_decoration:block/decor_core"
-  }
+    "all": "more_than_decoration:block/decor_core",
+    "particle": "#all"
+  },
+  "elements": [{
+    "from": [0, 0, 0], "to": [16, 16, 16],
+    "faces": {
+      "down": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "down"},
+      "up": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "up"},
+      "north": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "north"},
+      "south": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "south"},
+      "west": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "west"},
+      "east": {"uv": [1.75, 1.9375, 14.25, 14.4375], "texture": "#all", "cullface": "east"}
+    }
+  }]
 }

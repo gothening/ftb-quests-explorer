@@ -1,0 +1,6 @@
+{
+  "parent": "spawn:block/non_shaded_cube_all",
+  "textures": {
+    "all": "spawn:block/unstable_heliostone"
+  }
+}

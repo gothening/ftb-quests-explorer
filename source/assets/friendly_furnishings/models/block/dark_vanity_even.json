@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/vanity_mirror_dark_even",
+  "textures": {
+    "all": "friendly_furnishings:block/vanity_mirror_dark",
+    "particle": "friendly_furnishings:block/vanity_mirror_dark",
+    "0": "friendly_furnishings:block/vanity_mirror_dark"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:item/coastal_crab_bucket"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "variant": 0.25
+      },
+      "model": "spawn:item/coastal_crab_bucket_empty"
+    },
+    {
+      "predicate": {
+        "variant": 0.5
+      },
+      "model": "spawn:item/coastal_crab_baby_bucket_empty"
+    },
+    {
+      "predicate": {
+        "variant": 0.75
+      },
+      "model": "spawn:item/coastal_crab_bucket_water"
+    },
+    {
+      "predicate": {
+        "variant": 1
+      },
+      "model": "spawn:item/coastal_crab_baby_bucket_water"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/pebble_cobblestones_street",
+    "particle": "friendly_furnishings:block/pebble_cobblestones_street"
+  },
+  "render_type": "solid"
+}

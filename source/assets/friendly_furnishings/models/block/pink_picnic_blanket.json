@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/pink_picnic_blanket",
+  "textures": {
+    "all": "friendly_furnishings:block/picnicblanket",
+    "particle": "friendly_furnishings:block/picnicblanket",
+    "0": "friendly_furnishings:block/picnicblanket"
+  },
+  "render_type": "cutout"
+}

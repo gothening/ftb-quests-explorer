@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/sink_seaglass",
+  "textures": {
+    "all": "friendly_furnishings:block/basin_sink_seaglass",
+    "particle": "friendly_furnishings:block/basin_sink_seaglass",
+    "3": "friendly_furnishings:block/basin_sink_seaglass"
+  },
+  "render_type": "cutout"
+}

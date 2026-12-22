@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/milk_hanging_pennant_2",
+  "textures": {
+    "all": "friendly_furnishings:block/mik_hanging_pennant2",
+    "particle": "friendly_furnishings:block/mik_hanging_pennant2",
+    "0": "friendly_furnishings:block/mik_hanging_pennant2"
+  },
+  "render_type": "solid"
+}

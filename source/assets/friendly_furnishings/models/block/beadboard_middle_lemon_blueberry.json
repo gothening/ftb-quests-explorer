@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/beadboard_middle_lemon",
+    "particle": "friendly_furnishings:block/beadboard_middle_lemon"
+  },
+  "render_type": "solid"
+}

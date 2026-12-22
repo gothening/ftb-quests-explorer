@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "trailblazer:item/simple_first_aid_device"
-  }
-}

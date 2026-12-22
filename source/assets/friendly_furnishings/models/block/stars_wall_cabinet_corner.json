@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/stars_wall_corner",
+  "textures": {
+    "all": "friendly_furnishings:block/stars_set",
+    "particle": "friendly_furnishings:block/stars_set",
+    "0": "friendly_furnishings:block/stars_set"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/shower_curtain_panel",
+  "textures": {
+    "all": "friendly_furnishings:block/shower_curtain_plain",
+    "particle": "friendly_furnishings:block/shower_curtain_plain",
+    "0": "friendly_furnishings:block/shower_curtain_plain"
+  },
+  "render_type": "translucent"
+}

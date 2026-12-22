@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/flower_glass_pendant_white",
+  "textures": {
+    "all": "friendly_furnishings:block/stained_glass_flower_pendant_white",
+    "particle": "friendly_furnishings:block/stained_glass_flower_pendant_white",
+    "0": "friendly_furnishings:block/stained_glass_flower_pendant_white"
+  },
+  "render_type": "cutout"
+}

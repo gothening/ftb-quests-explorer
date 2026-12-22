@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/catalogue_wood_stone",
+  "textures": {
+    "all": "friendly_furnishings:block/catalogue_wood_stone",
+    "particle": "friendly_furnishings:block/catalogue_wood_stone",
+    "0": "friendly_furnishings:block/catalogue_wood_stone"
+  },
+  "render_type": "solid"
+}

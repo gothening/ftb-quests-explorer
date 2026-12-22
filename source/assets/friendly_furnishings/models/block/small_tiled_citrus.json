@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/12tiles_citrus",
+    "particle": "friendly_furnishings:block/12tiles_citrus"
+  },
+  "render_type": "solid"
+}

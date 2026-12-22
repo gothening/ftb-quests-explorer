@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "awt_diamond"
 	filename: "1f80769a0daa75f3"
-	group: "374F9CF3808ED22B"
+	group: "7E18D2B281281CE2"
 	icon: {
 		components: {
 			"ftbquests:icon": "excessive_utilities:block/depths_portal"
@@ -285,6 +285,142 @@
 			y: 0.0d
 		}
 		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010008"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C030009"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C040009"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_9"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C050009"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010009"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000A"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000A"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_10"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000A"
+				type: "checkmark"
+			}]
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C01000A"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000B"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000B"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_11"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000B"
+				type: "checkmark"
+			}]
+			x: 38.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C01000B"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000C"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000C"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_12"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000C"
+				type: "checkmark"
+			}]
+			x: 42.0d
+			y: 0.0d
+		}
+		{
 			can_repeat: false
 			entity_vis_size: 1.0f
 			id: "6F48414C4C010001"
@@ -381,68 +517,52 @@
 			y: 0.0d
 		}
 		{
+			can_repeat: false
 			entity_vis_size: 1.0f
-			icon: {
-				id: "legendarybosses:herobrine_head"
-			}
-			id: "1F2CA8340225B7B4"
-			rewards: [
-				{
-					id: "6F47102DE660B814"
-					item: {
-						count: 1
-						id: "legendarybosses:herobrine_spawn_egg"
-					}
-					type: "item"
-				}
-				{
-					id: "79F235BD35CF0CEF"
-					item: {
-						count: 1
-						id: "legendarybosses:entity_303_spawn_egg"
-					}
-					type: "item"
-				}
-				{
-					id: "299D62B46C9544BC"
-					item: {
-						count: 1
-						id: "legendarybosses:null_spawn_egg"
-					}
-					type: "item"
-				}
-				{
-					id: "25F9A34B658E00C4"
-					item: {
-						count: 1
-						id: "legendarybosses:notch_spawn_egg"
-					}
-					type: "item"
-				}
-				{
-					id: "4EE5B7883E8B9D7E"
-					item: {
-						count: 1
-						id: "legendarybosses:naeus_spawn_egg"
-					}
-					type: "item"
-				}
-				{
-					id: "290CAD546222180C"
-					item: {
-						count: 1
-						id: "legendarybosses:blackbone_spawn_egg"
-					}
-					type: "item"
-				}
-			]
-			size: 2.0d
+			id: "6F48414C4C010009"
+			invisible: true
 			tasks: [{
-				id: "6A15FF41E060E60B"
-				type: "checkmark"
+				id: "6F48414C4C020009"
+				type: "custom"
 			}]
-			x: -2.0d
-			y: 2.5d
+			x: 30.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000A"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000A"
+				type: "custom"
+			}]
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000B"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000B"
+				type: "custom"
+			}]
+			x: 38.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000C"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000C"
+				type: "custom"
+			}]
+			x: 42.0d
+			y: 0.0d
 		}
 	]
 }

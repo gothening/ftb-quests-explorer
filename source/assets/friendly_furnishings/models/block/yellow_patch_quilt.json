@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/patch_quilt_yellow",
+    "particle": "friendly_furnishings:block/patch_quilt_yellow"
+  },
+  "render_type": "solid"
+}

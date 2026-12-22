@@ -5,4 +5,8 @@
 		"7641C28434802B50"
 		"3C626E598CBB7E05"
 	]
+	node_line_presets: [{
+		node: "q:14b976a7b483bb57"
+		preset: "6f808771559c"
+	}]
 }

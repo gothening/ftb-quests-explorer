@@ -1,4 +1,5 @@
 {
+	autofocus_id: "079E04420F7DF2ED"
 	default_hide_dependency_lines: false
 	default_quest_shape: "awt_diamond"
 	filename: "3bdfa3f494f23874"
@@ -10,7 +11,38 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "3BDFA3F494F23874"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 0.765625d
+			id: "5C20000000000004"
+			image: "_trailblazer:textures/quests/himeko/decor/footer.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: 7.0078125d
+			y: 7.5078125d
+		}
+		{
+			click_action: "none:"
+			height: 0.765625d
+			id: "5D6381EBD972FAD9"
+			image: "_trailblazer:textures/quests/himeko/decor/footer.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: 7.0078125d
+			y: -6.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:23:trailblazer:hyqihei_65j姬子的生存建议"
+			height: 1.3125d
+			id: "060A83C182D5F6B7"
+			image: ""
+			rotation: 0.0d
+			width: 3.1875d
+			x: -6.0d
+			y: -5.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -244,7 +276,7 @@
 				type: "item"
 			}]
 			x: -8.0d
-			y: -1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -626,7 +658,7 @@
 				item: { count: 1, id: "minecraft:name_tag" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.5d
 			y: -3.0d
 		}
 		{
@@ -701,11 +733,20 @@
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "4EDE48202BE17057"
-				structure: "#minecraft:ancient_city"
-				type: "structure"
-			}]
+			tasks: [
+				{
+					advancement: "nomansland:main/find_ancient_city"
+					criterion: ""
+					id: "62E51C9D8A61C1C2"
+					optional_task: true
+					type: "advancement"
+				}
+				{
+					id: "4EDE48202BE17057"
+					structure: "#minecraft:ancient_city"
+					type: "structure"
+				}
+			]
 			x: 8.5d
 			y: -2.0d
 		}
@@ -821,10 +862,7 @@
 			dependencies: ["54D53F1A8D6C6C7D"]
 			entity_vis_size: 1.0f
 			icon: {
-				components: {
-					"ftbquests:icon": "customnetherportals:block/nether_portal"
-				}
-				id: "ftbquests:custom_icon"
+				id: "allthemodium:teleport_pad"
 			}
 			id: "18940A55C1B6AE47"
 			preset: "goal"
@@ -1705,6 +1743,15 @@
 			dependencies: ["66BE66E1C8B8A289"]
 			entity_vis_size: 1.0f
 			id: "69E4A306175D9D4B"
+			rewards: [{
+				count: 5
+				id: "5C5BDC7280EA6F06"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "00E04529D67AE700"
 				item: { count: 1, id: "l2complements:poseidite_ingot" }
@@ -1793,6 +1840,14 @@
 			dependencies: ["69E4A306175D9D4B"]
 			entity_vis_size: 1.0f
 			id: "12A5D0FC4053C711"
+			rewards: [{
+				id: "6A0E3F6107BD4545"
+				item: {
+					count: 1
+					id: "l2complements:poseidite_axe"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "7B1B3CA8401EE955"
 				item: { count: 1, id: "l2complements:poseidite_sword" }
@@ -2870,8 +2925,92 @@
 				item: { count: 1, id: "create:crushing_wheel" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.5d
 			y: -4.0d
+		}
+		{
+			dependencies: ["079E04420F7DF2ED"]
+			entity_vis_size: 1.0f
+			id: "20474FEEE59288A7"
+			rewards: [{
+				count: 5
+				id: "3297F27F72839A7F"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7134425960346019"
+				item: { count: 1, id: "quark:torch_arrow" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["482258C9B200088E"]
+			entity_vis_size: 1.0f
+			id: "5409ED5924565A8F"
+			rewards: [{
+				count: 5
+				id: "4F4898694AE6D977"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "66489063E2F3113C"
+				item: { count: 1, id: "waystones:blank_scroll" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["482258C9B200088E"]
+			entity_vis_size: 1.0f
+			id: "49F033D991AFEED6"
+			rewards: [{
+				count: 5
+				id: "48F5849A0FE9AFD3"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6709BE968B59BAC6"
+				item: { count: 1, id: "waystones:warp_scroll" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["76AC2862AD1CD23D"]
+			entity_vis_size: 1.0f
+			id: "1C98BE855263A4B2"
+			rewards: [{
+				count: 5
+				id: "6E67F46A7D4D7274"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1FCBDFB54D61CDB3"
+				item: { count: 1, id: "l2complements:eternal_anvil" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
 		}
 	]
 }

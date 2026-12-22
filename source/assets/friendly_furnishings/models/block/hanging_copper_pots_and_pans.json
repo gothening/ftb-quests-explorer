@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/hanging_copper_pots_pans",
+  "textures": {
+    "all": "friendly_furnishings:block/hanging_pots_pans",
+    "particle": "friendly_furnishings:block/hanging_pots_pans",
+    "0": "friendly_furnishings:block/hanging_pots_pans"
+  },
+  "render_type": "cutout"
+}

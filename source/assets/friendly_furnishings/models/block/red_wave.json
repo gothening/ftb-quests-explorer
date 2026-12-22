@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/wave_red",
+    "particle": "friendly_furnishings:block/wave_red"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/floor_cabinet_inner_corner_stars",
+  "textures": {
+    "all": "friendly_furnishings:block/stars_set",
+    "particle": "friendly_furnishings:block/stars_set",
+    "0": "friendly_furnishings:block/stars_set"
+  },
+  "render_type": "solid"
+}

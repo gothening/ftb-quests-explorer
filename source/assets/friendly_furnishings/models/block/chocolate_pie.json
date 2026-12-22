@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/chocolate_pie",
+    "particle": "friendly_furnishings:block/chocolate_pie"
+  },
+  "render_type": "solid"
+}

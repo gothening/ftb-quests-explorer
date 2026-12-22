@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/fancy_light_blue",
+    "particle": "friendly_furnishings:block/fancy_light_blue"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+	version: 1
+	line_presets: [{
+		id: "6f808771559c"
+		name: "细线"
+		texture: "chisel:block/road_line/white"
+		width: 0.3f
+	}]
+}

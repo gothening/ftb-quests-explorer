@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spawn:item/sea_star"
+  },
+  "overrides": [
+    {
+      "predicate": {"variant": 1},
+      "model": "spawn:item/block_entity_variants/sea_star_tangerine"
+    },
+    {
+      "predicate": {"variant": 2},
+      "model": "spawn:item/block_entity_variants/sea_star_grape"
+    },
+    {
+      "predicate": {"variant": 3},
+      "model": "spawn:item/block_entity_variants/sea_star_berry"
+    },
+    {
+      "predicate": {"variant": 4},
+      "model": "spawn:item/block_entity_variants/sea_star_chocolate"
+    },
+    {
+      "predicate": {"variant": 5},
+      "model": "spawn:item/block_entity_variants/sea_star_mint"
+    },
+    {
+      "predicate": {"variant": 6},
+      "model": "spawn:item/block_entity_variants/sea_star_patrick"
+    }
+  ]
+}

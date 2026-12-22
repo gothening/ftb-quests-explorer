@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": { "layer0": "flavor_immersed_daily_mari:item/frozen_tilapia" }
+}

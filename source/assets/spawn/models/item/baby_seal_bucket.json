@@ -1,0 +1,9 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "spawn:item/baby_seal_bucket"
+  },
+  "overrides": [
+    { "predicate": { "variant": 1 }, "model": "spawn:item/baby_seal_bucket_water" }
+  ]
+}

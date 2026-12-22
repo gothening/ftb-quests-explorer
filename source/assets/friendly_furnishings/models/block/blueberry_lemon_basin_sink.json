@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/sink_lemonblueberry",
+  "textures": {
+    "all": "friendly_furnishings:block/basin_sink_lemonblueberry",
+    "particle": "friendly_furnishings:block/basin_sink_lemonblueberry",
+    "3": "friendly_furnishings:block/basin_sink_lemonblueberry"
+  },
+  "render_type": "cutout"
+}

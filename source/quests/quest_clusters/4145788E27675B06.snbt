@@ -1,0 +1,191 @@
+{
+	version: 1
+	chapter: "4145788E27675B06"
+	clusters: [
+		{
+			id: "7F33D82E7850014B"
+			title: "酒"
+			color: "#FFEBCB8B"
+			default_expanded: true
+			x: -4.0d
+			y: -2.75d
+			width: 3.0d
+			height: 1.0d
+			members: [
+				"31A24CD9FEB0CD9B"
+				"6EC3528E70A33F6D"
+				"7579EFA0A26F185D"
+				"5150D3E8F728FD86"
+				"333D30A1B0FDABF5"
+				"69E4BF9264B3B0B4"
+				"1243AD377E7BB301"
+				"3ACE31F7E442B31B"
+				"7F09F55B00862C07"
+				"62B1955CB77A6C55"
+				"697EDCCAA50F8FBB"
+				"729907EF2E391D4C"
+				"2D593CA4BD13AA61"
+				"4A223803079D6651"
+				"5B1E85E8E8D86D6E"
+				"79AD8A8FB3EDE39B"
+				"0E10BB5CB66CA5C6"
+				"65F3F0FE3FF08000"
+				"7338E1E2C50015EC"
+				"244B6F82451E20D8"
+				"5F560AC5FD8354A0"
+				"4AF9D7149267241C"
+				"539DE950994179AB"
+				"4A851624B20118D4"
+				"1170B20E6CF86700"
+				"181A2DB7093D62C1"
+				"6CE66E412DE58FC1"
+				"56C804B90C25164E"
+				"605AE041AFC66BF9"
+				"132CA7119B6CB419"
+				"70278451D11A8CE1"
+				"1D666D76A50F8055"
+				"77EEF4AAEA481C5D"
+				"42007993AB07A9D0"
+				"01EE64E2BA21387F"
+				"020F7D0437B3C861"
+				"6DDCF16ADE65CD01"
+				"5500090ECB8419F7"
+				"5C6AA0EE0DE8E333"
+				"73E2EBFDB2CADC38"
+				"4997B57F47DD0489"
+				"13884D935C104767"
+				"0EA5D32B3942FDD6"
+				"549B33128B2E981E"
+				"79E175EB29CDC0B6"
+				"39C29DBA56FBC332"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "2EA2EDA72D827B1D"
+			title: "奶"
+			color: "#FFECEFF4"
+			default_expanded: true
+			x: -8.0d
+			y: 5.25d
+			width: 3.0d
+			height: 1.0d
+			members: [
+				"549F136BCC4417C9"
+				"3291662B15A7EA15"
+				"6E70486C8D6AA2A7"
+				"781CE341415C93EB"
+				"5E15C5504F404F16"
+				"4C866E77E9537CE3"
+				"0BA5CDD458C46366"
+			]
+			style: {
+				title_color: "#FF2E3440"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "1FFA42507A16D8F6"
+			title: "咖啡"
+			color: "#FFD08770"
+			default_expanded: true
+			x: -9.0d
+			y: 7.5d
+			width: 3.0d
+			height: 1.0d
+			members: [
+				"697B941E14AD5E33"
+				"0944972BE6FB0C11"
+				"1FD1F1008131808A"
+				"735BBF0C57F42AB6"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "auto"
+			}
+		}
+		{
+			id: "3F7E353EBE58C388"
+			title: "茶"
+			color: "#FFA3BE8C"
+			default_expanded: true
+			x: -8.0d
+			y: 1.875d
+			width: 3.0d
+			height: 1.0d
+			members: [
+				"3C1571B743AC38C2"
+				"01B7F5F85295E50B"
+				"1B43C8C3917F0A8A"
+				"282651543B197745"
+				"59FF43185F5F7E53"
+				"790ED80AF5147685"
+				"4529E92B67E95A51"
+				"1BDA1549750F17E6"
+				"1029E0918FF3DBE1"
+				"58D9EBC7A23CAC1F"
+				"7DBF303DCF9E1BF1"
+				"4B0EDDF25C564D6E"
+				"1137CE7C9D0A816B"
+				"2E2CF7DABC62E007"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "item:flavor_immersed_daily:redtea"
+			}
+		}
+		{
+			id: "00B31DF7C76763C9"
+			title: "饮料"
+			color: "#FF88C0D0"
+			default_expanded: true
+			x: 0.5d
+			y: 3.375d
+			width: 3.0d
+			height: 1.0d
+			members: [
+				"796367045BEEFA61"
+				"1602F4A30543683E"
+				"15A05F9EF548ECA5"
+				"7E80B470F99F3DD8"
+				"350F758C1921B59D"
+				"6A4BCF77CEEE39B2"
+				"34C3C9545A4A4145"
+				"4AC9430D99FB84C8"
+				"5770816B4EB568D6"
+				"6ABF470C391C1808"
+				"00155C2BE3949A11"
+				"326EEC7F214BBE46"
+				"424E767798D5DD64"
+				"2A1D3C3311876F9B"
+				"62A7F04FDC69FB08"
+				"50C3F04E080579A3"
+				"02B83A1586FF0185"
+				"61E51E7B8763E21D"
+				"463F36F046267BDF"
+				"36961B45D1C24876"
+				"0B3A537A7BC4FC44"
+				"56A05D3693FA23A6"
+				"13F4062CAFF41E36"
+				"22F106A80CE7CE41"
+				"7F880FA70B1266F1"
+				"1A2FDD45FB86CB4E"
+				"545662F58E82F333"
+				"6DCF8D48654D2F65"
+				"58B3FA86958E7E30"
+			]
+			style: {
+				title_color: "#FFFFFFFF"
+				subtitle_color: "#FFBBBBBB"
+				icon: "item:flavor_immersed_daily:icedblacktea"
+			}
+		}
+	]
+}

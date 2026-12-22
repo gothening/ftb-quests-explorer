@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "trailblazer:item/anti_meme_toy_box"
-  }
-}

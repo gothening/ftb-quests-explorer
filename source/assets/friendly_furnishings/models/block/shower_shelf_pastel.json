@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/shampoo_soap_rack_pastel",
+  "textures": {
+    "all": "friendly_furnishings:block/shampoo_soap_rack_pastel",
+    "particle": "friendly_furnishings:block/shampoo_soap_rack_pastel",
+    "0": "friendly_furnishings:block/shampoo_soap_rack_pastel"
+  },
+  "render_type": "translucent"
+}

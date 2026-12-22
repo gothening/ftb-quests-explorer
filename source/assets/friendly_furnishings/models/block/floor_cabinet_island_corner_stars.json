@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/floor_cabinet_island_corner_stars",
+  "textures": {
+    "all": "friendly_furnishings:block/stars_set",
+    "particle": "friendly_furnishings:block/stars_set",
+    "4": "friendly_furnishings:block/stars_set"
+  },
+  "render_type": "solid"
+}

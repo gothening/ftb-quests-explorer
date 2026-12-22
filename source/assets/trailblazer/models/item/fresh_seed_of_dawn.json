@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "trailblazer:item/fresh_seed_of_dawn"
-  }
-}

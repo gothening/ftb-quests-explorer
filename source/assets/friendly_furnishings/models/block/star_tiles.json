@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/backsplash_stars",
+    "particle": "friendly_furnishings:block/backsplash_stars"
+  },
+  "render_type": "solid"
+}

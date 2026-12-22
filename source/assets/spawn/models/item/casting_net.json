@@ -1,0 +1,9 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "spawn:item/casting_net"
+  },
+  "overrides": [
+    { "predicate": { "full": 1 }, "model": "spawn:item/casting_net_full" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/lace_curtain",
+  "textures": {
+    "all": "friendly_furnishings:block/lace_curtain",
+    "particle": "friendly_furnishings:block/lace_curtain",
+    "0": "friendly_furnishings:block/lace_curtain"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "friendly_furnishings:block/lavender_picnic",
+    "particle": "friendly_furnishings:block/lavender_picnic"
+  },
+  "render_type": "solid"
+}

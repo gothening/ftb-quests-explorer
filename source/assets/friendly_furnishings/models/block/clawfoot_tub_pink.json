@@ -1,0 +1,9 @@
+{
+  "parent": "friendly_furnishings:custom/clawfoot_tub_pink",
+  "textures": {
+    "all": "friendly_furnishings:block/clawfoot_tub_pink",
+    "particle": "friendly_furnishings:block/clawfoot_tub_pink",
+    "0": "friendly_furnishings:block/clawfoot_tub_pink"
+  },
+  "render_type": "cutout"
+}

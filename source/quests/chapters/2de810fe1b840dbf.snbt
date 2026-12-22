@@ -253,7 +253,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -3.0d
+			y: -3.6669921875d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -269,7 +269,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -3.0d
+			y: -3.6669921875d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -312,7 +312,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: -3.0d
+			y: -3.6669921875d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -381,7 +381,7 @@
 				}
 			]
 			x: 2.0d
-			y: -1.0d
+			y: -1.3330078125d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -431,7 +431,7 @@
 				}
 			]
 			x: 4.0d
-			y: -1.0d
+			y: -1.3330078125d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -489,7 +489,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -1.0d
+			y: -1.3330078125d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -501,7 +501,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -1.0d
+			y: -1.3330078125d
 		}
 		{
 			entity_vis_size: 1.0f
@@ -996,7 +996,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -3.0d
+			y: -3.6669921875d
 		}
 	]
 }

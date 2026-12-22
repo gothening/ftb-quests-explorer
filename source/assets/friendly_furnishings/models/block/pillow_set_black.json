@@ -1,0 +1,10 @@
+{
+  "parent": "friendly_furnishings:custom/pillow_set_black",
+  "textures": {
+    "all": "friendly_furnishings:block/wave_black",
+    "particle": "friendly_furnishings:block/wave_black",
+    "0": "friendly_furnishings:block/wave_black",
+    "1": "friendly_furnishings:block/yagasuri_black"
+  },
+  "render_type": "solid"
+}

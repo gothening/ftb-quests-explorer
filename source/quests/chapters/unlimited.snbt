@@ -731,7 +731,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["3118D1A0EF903C61"]
+			dependencies: ["2977E2180DC7DFC5"]
 			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "1A427BD00D3A913D"
@@ -746,8 +746,8 @@
 				item: { count: 1, id: "mekanism:solar_neutron_activator" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 4.5d
+			x: 1.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2977E2180DC7DFC5"]
@@ -959,7 +959,7 @@
 			}]
 			tasks: [{
 				id: "6AE2F8E0017988AB"
-				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				item: { count: 1, id: "mekanism:purification_chamber" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -1791,6 +1791,55 @@
 			}]
 			x: 1.0d
 			y: 5.5d
+		}
+		{
+			dependencies: ["24224059F7018EFC"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				id: "mekanism:boiler_casing"
+			}
+			id: "50B705D6091D1869"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "535093A2C0928AD3"
+				table_id: 2766003341087500217L
+				type: "loot"
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					count: 24L
+					id: "434DF511C06A2F3D"
+					item: { count: 1, id: "mekanism:boiler_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28B997A055FB2EAC"
+					item: { count: 1, id: "mekanism:boiler_valve" }
+					type: "item"
+				}
+				{
+					id: "6BF238C8C578CECB"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					id: "1B7C59CE99DD6B40"
+					item: { count: 1, id: "mekanism:superheating_element" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1D58B343AEC9BC49"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
 		}
 	]
 }
