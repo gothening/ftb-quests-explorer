@@ -63,6 +63,7 @@ export class ItemNameResolver {
       && parts.length >= 3) {
       namespaces.unshift(parts[1]);
     }
+    if (parts[1] === "task" && parts.length >= 3) namespaces.unshift(parts[0]);
     for (const namespace of new Set(namespaces)) {
       const resolved = this.lookup(namespace, value);
       if (resolved) return resolved.value;

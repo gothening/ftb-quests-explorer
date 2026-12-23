@@ -24,7 +24,8 @@ const TASK_FALLBACKS = {
   observation: "ftbquests:textures/gui/info.png",
   gamestage: "ftbquests:textures/gui/editor.png",
   fluid: "minecraft:textures/item/water_bucket.png",
-  custom: "ftbquests:textures/gui/settings.png"
+  custom: "ftbquests:textures/gui/settings.png",
+  "trailblazer:atlas_milestone": "minecraft:textures/item/book.png"
 };
 
 const REWARD_FALLBACKS = {

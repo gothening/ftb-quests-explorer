@@ -20,7 +20,8 @@ export const KNOWN_TASK_TYPES = new Set([
   "biome",
   "structure",
   "gamestage",
-  "fluid"
+  "fluid",
+  "trailblazer:atlas_milestone"
 ]);
 
 export const KNOWN_REWARD_TYPES = new Set([

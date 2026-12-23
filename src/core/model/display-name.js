@@ -12,7 +12,8 @@ const TASK_TYPE_NAMES = Object.freeze({
   fluid: "Fluid",
   xp: "XP",
   custom: "Custom",
-  gamestage: "Game Stage"
+  gamestage: "Game Stage",
+  "trailblazer:atlas_milestone": "Atlas Milestone"
 });
 
 const REWARD_TYPE_NAMES = Object.freeze({

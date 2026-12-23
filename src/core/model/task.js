@@ -57,7 +57,10 @@ const KNOWN_TASK_KEYS = new Set([
   "tag",
   "nbt",
   "nbt_filter",
-  "permission_level"
+  "permission_level",
+  "target",
+  "chapter",
+  "count_tag"
 ]);
 
 export class Task {

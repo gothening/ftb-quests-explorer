@@ -107,8 +107,16 @@ function plainTextToJson(text, locale) {
 }
 
 function localizedTypeName(itemResolver, category, type, fallback) {
-  const key = `ftbquests.${category}.ftbquests.${String(type ?? "").toLowerCase()}`;
-  return itemResolver?.translateKey?.(key) ?? fallback;
+  const lower = String(type ?? "").toLowerCase();
+  const colon = lower.indexOf(":");
+  const keys = colon < 0
+    ? [`ftbquests.${category}.ftbquests.${lower}`]
+    : [`${lower.slice(0, colon)}.${category}.${lower.slice(colon + 1)}`, `ftbquests.${category}.ftbquests.${lower}`];
+  for (const key of keys) {
+    const translated = itemResolver?.translateKey?.(key);
+    if (translated) return translated;
+  }
+  return fallback;
 }
 
 function firstTaskFallbackTitle(quest, itemResolver) {
@@ -278,6 +286,11 @@ function taskToJson(task, book, itemResolver = null) {
   const fluidIcon = taskType === "fluid" && typeof raw?.fluid?.id === "string" && assetResolver
     ? publicFluidIcon(resolveFluidIcon(assetResolver, raw.fluid.id))
     : null;
+  const atlasMilestone = taskType === "trailblazer:atlas_milestone" ? {
+    target: Math.max(1, finiteNumber(raw?.target, 1)),
+    chapter: typeof raw?.chapter === "string" && raw.chapter.trim() ? raw.chapter.trim().toUpperCase() : null,
+    countTag: typeof raw?.count_tag === "string" && raw.count_tag.trim() ? raw.count_tag.trim() : "atlas"
+  } : null;
   return {
     id: task.id,
     type: task.type,
@@ -291,6 +304,7 @@ function taskToJson(task, book, itemResolver = null) {
     entityFace,
     entityOptions,
     fluidIcon,
+    atlasMilestone,
     data: mapNodesToObjects(task.raw),
     raw: rawToJson(task.raw),
     rawSnbt: task.raw ? serializeSnbt(task.raw) : null,

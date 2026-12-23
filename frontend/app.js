@@ -889,14 +889,21 @@ function renderReferenceMenu(quest, type) {
 }
 
 function renderTaskButton(task) {
-  const count = task.item?.count ?? task.data?.count ?? task.data?.value;
+  const atlas = task.atlasMilestone;
+  const count = atlas?.target ?? task.item?.count ?? task.data?.count ?? task.data?.value;
+  const atlasChapter = atlas?.chapter
+    ? viewerState.model.chapters.find((entry) => entry.id === atlas.chapter)
+    : null;
   const tooltip = {
     title: task.title ?? task.displayName ?? task.type,
     meta: [
       task.id,
       task.type,
       task.optional ? "optional" : "",
-      task.item?.id ? `item: ${task.item.id}` : ""
+      task.item?.id ? `item: ${task.item.id}` : "",
+      atlas ? `target: ${atlas.target}` : "",
+      atlas?.chapter ? `chapter: ${plainMinecraftText(atlasChapter?.title) || atlas.chapter}` : "",
+      atlas ? `count_tag: ${atlas.countTag}` : ""
     ].filter(Boolean),
     item: task.item?.components && Object.keys(task.item.components).length > 0
       ? `components: ${Object.keys(task.item.components).length}`
